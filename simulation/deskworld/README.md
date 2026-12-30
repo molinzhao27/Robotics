@@ -2,9 +2,25 @@
 
 A simulated desk for the Deskarm: the arm clamped to the edge, a MacBook, and whatever you put on it.
 
+<p>
+  <img src="docs/images/typing.png" width="49%" alt="Talon typing on a laptop">
+  <img src="docs/images/cup.png" width="49%" alt="The claw lifting a cup by its rim">
+</p>
+
 ```sh
 uv run python -m deskworld.live --open     # http://127.0.0.1:8777
 ```
+
+Run these commands from `simulation/deskworld`. The simulator includes its own copy of [Deskarm Talon V1](../../arms/deskarm/README.md). The three hand previews use the same local server.
+
+| Local page | Model |
+| --- | --- |
+| [Desk and arm](http://127.0.0.1:8777/) | Interactive Talon with its claw |
+| [Motion studio](http://127.0.0.1:8777/hardware.html) | Current hand, earlier ten pulls and 19 joint controls |
+| [Personal hand](http://127.0.0.1:8777/personal.html) | Earlier five-pull hand mounted on Talon |
+| [AmazingHand](http://127.0.0.1:8777/amazing.html) | Five-finger palm-servo study on Talon |
+
+The hand pages preview motion and geometry. They do not measure grip or command motors.
 
 - **Drag the claw** to move the arm. Hold Shift, or use the small arrows, to change height.
 - **Drag a joint's number** to turn that joint, or click it and type. Dragging the link itself works too.
@@ -70,7 +86,9 @@ The plan is in [docs/PLAN.md](docs/PLAN.md), and how the code fits together is i
 
 ## When the arm design changes
 
-`uv run python sync_arm.py` copies the design from `../deskarm` and refuses a copy whose fingertip doesn't match the arm's own math. Then run `uv run pytest` and the checks:
+`uv run python sync_arm.py --check` compares the frozen model, meshes and geometry code with [Deskarm](../../arms/deskarm/). It compiles the saved MuJoCo model and checks the fingertip over 200 poses without changing the snapshot.
+
+To adopt a reviewed change, `uv run python sync_arm.py` copies the design from `../../arms/deskarm` and refuses a copy whose fingertip doesn't match the arm's own math. Then run `uv run pytest` and the checks:
 
 ```sh
 uv run python -m deskworld.check type      # also: move, reach
