@@ -9,3 +9,7 @@ runs/
 tmp/
 
 viewer/node_modules/
+
+# Local extractions of the packaged releases
+/talon/output/Deskarm-Talon/
+/talon/output/Talon-Print/
