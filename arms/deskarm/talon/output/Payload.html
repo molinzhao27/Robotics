@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Talon · Simulated transfers</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#21313b);font:14px/1.42 var(--font-sans,system-ui,sans-serif)}
+main{max-width:790px;margin:0 auto;font-variant-numeric:tabular-nums}
+p{margin:0}small,.muted,.head{color:var(--muted-foreground,#5b6874);font-size:12px}
+.title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:5px 0 10px}
+.title strong{font-size:15px;font-weight:650}.choice{display:flex;gap:4px}
+button{font:inherit;font-size:12px;padding:4px 9px;background:transparent;color:inherit;border-radius:var(--radius,6px);border:1px solid var(--border,#c5d0d3);cursor:pointer}
+button[aria-pressed=true]{background:var(--secondary,#e7f2f0);color:var(--secondary-foreground,#15423a);font-weight:600}
+.line{display:grid;grid-template-columns:99px 1fr 105px;gap:10px;align-items:center;height:36px}
+.head{height:28px;border-bottom:1px solid var(--border,#cbd5dc);font-weight:550}
+.bar{display:flex;gap:9px;align-items:center;padding-right:54px;min-width:0}
+.bar i{background:var(--chart-2,#11786f);height:14px;flex-shrink:0;border-radius:0 3px 3px 0}
+b{font-weight:650;white-space:nowrap}.extra{text-align:right}
+.caption{border-top:1px solid var(--border,#cbd5dc);padding-top:8px;margin-top:3px}.muted{margin:3px 0 0}
+@media(max-width:460px){.line{grid-template-columns:78px minmax(0,1fr) 88px;gap:5px;font-size:13px}.head{font-size:11px}.bar{gap:5px;padding-right:43px}.muted,small{font-size:11px}}
+@media print{button{display:none}.bar i{print-color-adjust:exact}}
+</style></head>
+<body><main>
+<div class="title"><strong>Simulated transfers · both grip settings</strong>
+<div class="choice" aria-label="Last column" role="group"><button id="failed" aria-pressed="true">Next test</button><button id="torque" aria-pressed="false">Shoulder torque</button></div></div>
+<div role="table" aria-label="Transfer tests by distance from the base axis">
+<div class="line head" role="row"><span role="columnheader">Reach</span><span role="columnheader">Passed both ways</span><span class="extra" id="label" role="columnheader">Failed at</span></div>
+<div class="line" role="row">
+        <span role="cell">30 cm<small></small></span>
+        <div class="bar" role="cell"><i aria-hidden="true" style="width:100.000%"></i><b>150 g</b></div>
+        <span class="extra" role="cell" data-failed="200 g" data-torque="1.771 N·m">200 g</span></div>
+<div class="line" role="row">
+        <span role="cell">40 cm<small></small></span>
+        <div class="bar" role="cell"><i aria-hidden="true" style="width:50.000%"></i><b>75 g</b></div>
+        <span class="extra" role="cell" data-failed="100 g" data-torque="2.069 N·m">100 g</span></div>
+<div class="line" role="row">
+        <span role="cell">45 cm<small></small></span>
+        <div class="bar" role="cell"><i aria-hidden="true" style="width:13.333%"></i><b>20 g</b></div>
+        <span class="extra" role="cell" data-failed="25 g" data-torque="2.082 N·m">25 g</span></div>
+<div class="line" role="row">
+        <span role="cell">50 cm<small> · 20°</small></span>
+        <div class="bar" role="cell"><i aria-hidden="true" style="width:10.000%"></i><b>15 g</b></div>
+        <span class="extra" role="cell" data-failed="20 g" data-torque="2.085 N·m">20 g</span></div>
+</div>
+<div class="caption"><p class="muted" id="note" aria-live="polite">At least one transfer failed at the next heavier mass. A 20° wrist tilt was used at 50 cm.</p>
+<p class="muted">224 trials with a 24 mm cube and a 60° turn. Bars show the heaviest mass that passed at both pad friction settings. Distances start at the base axis.
+Real loads still need testing for flex, heat, grip and electrical limits.</p></div>
+</main>
+<script>
+for (const button of document.querySelectorAll('button')) {
+ button.onclick=()=>{
+ const field=button.id;
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ document.querySelectorAll('[data-failed]').forEach(e=>e.textContent=e.dataset[field]);
+ document.querySelector('#label').textContent=field==='failed'?'Failed at':'Peak torque';
+ document.querySelector('#note').textContent=field==='failed'?'At least one transfer failed at the next heavier mass. A 20° wrist tilt was used at 50 cm.':'Peak shoulder torque at each passing mass. The model limits this joint to 2.1 N·m. Very little margin remains beyond 40 cm.';
+ };
+}
+</script></body></html>

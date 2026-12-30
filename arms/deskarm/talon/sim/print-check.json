@@ -1,0 +1,431 @@
+{
+  "00_first_fit": {
+    "objects": 5,
+    "model_layers": 125,
+    "layers_per_object": {
+      "00a_horn": [
+        17
+      ],
+      "00b_back": [
+        17
+      ],
+      "00c_gauge": [
+        60
+      ],
+      "00d_wire": [
+        15
+      ],
+      "00f_edge": [
+        16
+      ]
+    },
+    "transitions": {
+      "count": 81,
+      "travel_mm": 5728.49,
+      "long_over_100mm": 15,
+      "longest_mm": 156.52,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 47.95,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "dfe05c8f2e65e34b85e6624035eec6f2c2ae5974d6a963960003b191bdbecbfb",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 15.64,
+    "time": "45m 44s"
+  },
+  "00_petg_adjusters": {
+    "objects": 4,
+    "model_layers": 143,
+    "layers_per_object": {
+      "33_pad": [
+        40
+      ],
+      "34_riser": [
+        63
+      ],
+      "35_wheel": [
+        20,
+        20
+      ]
+    },
+    "transitions": {
+      "count": 120,
+      "travel_mm": 7073.35,
+      "long_over_100mm": 19,
+      "longest_mm": 136.02,
+      "min_retraction_mm": 0.8,
+      "max_retraction_mm": 0.8,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 56.15,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "4f0adad0f1603dbd7dd1f1d07730b22cfac9bb001f8d7dca7f9a517ab138e9a8",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 35.4,
+    "time": "1h 46m 29s"
+  },
+  "00_tip_fit": {
+    "objects": 1,
+    "model_layers": 60,
+    "layers_per_object": {
+      "00g_tip_fit": [
+        60
+      ]
+    },
+    "transitions": {
+      "count": 0,
+      "travel_mm": 0,
+      "long_over_100mm": 0,
+      "longest_mm": 0,
+      "min_retraction_mm": null,
+      "max_retraction_mm": null,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 115.84,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "478f63f10d19f0c0954ab5a76ed4552ee73b868ca78edc1db6bd361789d98886",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 1.35,
+    "time": "8m 43s",
+    "support_g": 0.08
+  },
+  "01_black_base": {
+    "objects": 2,
+    "model_layers": 333,
+    "layers_per_object": {
+      "01_deck": [
+        288
+      ],
+      "31_bus_tray": [
+        45
+      ]
+    },
+    "transitions": {
+      "count": 90,
+      "travel_mm": 6132.64,
+      "long_over_100mm": 8,
+      "longest_mm": 119.36,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 61.99,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "304a2c1a12704bbeba3e4c1460ab5af1c73c75600de95afe7d882bd9cee08a05",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 113.1,
+    "time": "4h 18m 8s"
+  },
+  "01_petg_saddle": {
+    "objects": 1,
+    "model_layers": 360,
+    "layers_per_object": {
+      "32_saddle": [
+        360
+      ]
+    },
+    "transitions": {
+      "count": 0,
+      "travel_mm": 0,
+      "long_over_100mm": 0,
+      "longest_mm": 0,
+      "min_retraction_mm": null,
+      "max_retraction_mm": null,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 84.98,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "216634511af8d828c8f8ffa0df86d2fe2a47f173493169794254755ebaa65ddf",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 178.74,
+    "time": "9h 8m 33s"
+  },
+  "01_tpu_liners": {
+    "objects": 6,
+    "model_layers": 93,
+    "layers_per_object": {
+      "39_upper_liner": [
+        16
+      ],
+      "40_lower_liner": [
+        57
+      ],
+      "41_lace": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "transitions": {
+      "count": 52,
+      "travel_mm": 3651.75,
+      "long_over_100mm": 3,
+      "longest_mm": 101.49,
+      "min_retraction_mm": 0.8,
+      "max_retraction_mm": 0.8,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 71.3,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "9bfd6a34ec62ba9c3c8b1f9230131d5ef3e3d9f5854bbf21a040e4221d148525",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 15.34,
+    "time": "2h 1m 46s"
+  },
+  "02_black_turntable": {
+    "objects": 4,
+    "model_layers": 386,
+    "layers_per_object": {
+      "02_ring": [
+        30
+      ],
+      "03_yaw_strap": [
+        18,
+        18
+      ],
+      "04_turntable": [
+        320
+      ]
+    },
+    "transitions": {
+      "count": 95,
+      "travel_mm": 9486.01,
+      "long_over_100mm": 54,
+      "longest_mm": 186.17,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 31.21,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "24be608d2ce61bc15a4927b6a1efa578ab3ccfa5168f2eab4526f8f1f86932d4",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 59.71,
+    "time": "2h 32m 40s"
+  },
+  "03_black_joints": {
+    "objects": 4,
+    "model_layers": 710,
+    "layers_per_object": {
+      "08_wrist": [
+        50,
+        50
+      ],
+      "09_socket": [
+        305,
+        305
+      ]
+    },
+    "transitions": {
+      "count": 709,
+      "travel_mm": 39241.28,
+      "long_over_100mm": 49,
+      "longest_mm": 157.36,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 40.16,
+    "bridged_seats": 8,
+    "clear_pilots": 0,
+    "sha256": "2e93a9e63517b135165e5b7b0b5772e69082c420baa82b132d4201af30a67145",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 77.97,
+    "time": "3h 7m 2s"
+  },
+  "04_black_claw": {
+    "objects": 5,
+    "model_layers": 654,
+    "layers_per_object": {
+      "11_yoke": [
+        45
+      ],
+      "12_roll_cup": [
+        179
+      ],
+      "29_band": [
+        73
+      ],
+      "36_cradle": [
+        224
+      ],
+      "37_hook": [
+        133
+      ]
+    },
+    "transitions": {
+      "count": 674,
+      "travel_mm": 72820.25,
+      "long_over_100mm": 356,
+      "longest_mm": 182.97,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 42.09,
+    "bridged_seats": 4,
+    "clear_pilots": 4,
+    "sha256": "e49de74a408684c8434e95e6937241763a6bbb7051f9f1cc2973cab5c0c32774",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 81.94,
+    "time": "3h 19m 46s",
+    "support_g": 3.39
+  },
+  "04_tpu_tips": {
+    "objects": 2,
+    "model_layers": 116,
+    "layers_per_object": {
+      "38_round_tip_TPU": [
+        58,
+        58
+      ]
+    },
+    "transitions": {
+      "count": 115,
+      "travel_mm": 2361.31,
+      "long_over_100mm": 0,
+      "longest_mm": 30.73,
+      "min_retraction_mm": 0.8,
+      "max_retraction_mm": 0.8,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 114.0,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "e921969973eb7572d4dd7b8760113ffad6d27f799834bf5ce0f033ee222e6911",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 1.47,
+    "time": "12m 30s"
+  },
+  "05_black_trim": {
+    "objects": 5,
+    "model_layers": 683,
+    "layers_per_object": {
+      "23_collar": [
+        30
+      ],
+      "25_crown": [
+        176,
+        176,
+        176
+      ],
+      "30_bus_lid": [
+        125
+      ]
+    },
+    "transitions": {
+      "count": 682,
+      "travel_mm": 47531.13,
+      "long_over_100mm": 138,
+      "longest_mm": 213.7,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 17.4,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "51cf28daf9d3e248ca4d9745d110e93cb6e3cfb5c42c4cc17378beeb2614c53b",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 35.71,
+    "time": "1h 19m 6s"
+  },
+  "06_white_channels": {
+    "objects": 4,
+    "model_layers": 260,
+    "layers_per_object": {
+      "06_upper_L": [
+        65
+      ],
+      "06_upper_R": [
+        65
+      ],
+      "07_forearm_L": [
+        65
+      ],
+      "07_forearm_R": [
+        65
+      ]
+    },
+    "transitions": {
+      "count": 259,
+      "travel_mm": 35235.23,
+      "long_over_100mm": 184,
+      "longest_mm": 255.1,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 10.5,
+    "bridged_seats": 20,
+    "clear_pilots": 0,
+    "sha256": "971bbf27d4f1684cb4aa4ebef33f6733cf57ac4c51ce79a523ccfbcb2ad6bb95",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 89.53,
+    "time": "3h 12m 18s"
+  },
+  "07_white_practice": {
+    "objects": 1,
+    "model_layers": 120,
+    "layers_per_object": {
+      "20_block": [
+        120
+      ]
+    },
+    "transitions": {
+      "count": 0,
+      "travel_mm": 0,
+      "long_over_100mm": 0,
+      "longest_mm": 0,
+      "min_retraction_mm": null,
+      "max_retraction_mm": null,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 118.0,
+    "bridged_seats": 0,
+    "clear_pilots": 0,
+    "sha256": "478d57c5bb5aa52b036c25d6cc63dca98f977749063f87d41606032103a96c19",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 6.97,
+    "time": "19m 35s"
+  },
+  "04_claw_only": {
+    "objects": 2,
+    "model_layers": 357,
+    "layers_per_object": {
+      "36_cradle": [
+        224
+      ],
+      "37_hook": [
+        133
+      ]
+    },
+    "transitions": {
+      "count": 266,
+      "travel_mm": 28543.15,
+      "long_over_100mm": 140,
+      "longest_mm": 167.03,
+      "min_retraction_mm": 1.3,
+      "max_retraction_mm": 1.3,
+      "unretracted": 0
+    },
+    "edge_clearance_mm": 42.09,
+    "bridged_seats": 4,
+    "clear_pilots": 0,
+    "sha256": "78f4b76d9f4a1559ab5126f1eb416d2817434b0730370b2647e9a28a4547e7c5",
+    "slicer": "AnycubicSlicerNext 2.0.0.3",
+    "grams": 45.12,
+    "time": "1h 41m 57s",
+    "support_g": 3.39
+  }
+}

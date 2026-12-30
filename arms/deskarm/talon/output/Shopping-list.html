@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Talon shopping list</title>
+<style>
+:root{color-scheme:light;--ink:#1d2326;--soft:#4d575b;--line:#cdd4d5;--tip:#cfeed6;--go:#24733d}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.4 "Avenir Next",-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:800px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:34px;line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+.intro{margin:0;max-width:60ch}
+.scale{margin:8px 0 0;color:var(--soft);font-size:15px;max-width:64ch}
+section{margin-top:36px}
+h2{font-size:22px;line-height:1.2;letter-spacing:-.01em;margin:0 0 8px;padding-top:10px;border-top:3px solid var(--ink)}
+.note{margin:0 0 8px;color:var(--soft);font-size:15px;max-width:68ch}
+.note b,.detail strong{color:var(--ink)}
+.after{margin:8px 0 0}
+.order{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:12px;margin:23px 0}
+.order a{background:#eff6f4;color:inherit;text-decoration:none;border-radius:9px;padding:16px 18px;border:1px solid #bed7ce}
+.order a:hover,.order a:focus-visible{background:#e0f1eb;outline:2px solid #26664e}
+.order b,.order strong,.order span{display:block}
+.order b{color:#206452;letter-spacing:.06em;font-size:.76em;text-transform:uppercase}
+.order strong{font-size:1.04em;line-height:1.2;margin:6px 0}
+.order span{color:var(--soft);font-size:.9em}
+.order small{display:inline-block;margin-top:10px;text-decoration:underline;text-underline-offset:3px}
+
+ul{list-style:none;margin:0;padding:0}
+.row{border-top:1px solid var(--line)}
+label{display:grid;grid-template-columns:24px 62px minmax(0,1fr);column-gap:10px;padding:11px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+input{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:0;border:2px solid var(--ink);border-radius:5px;background:#fff;display:grid;place-items:center;cursor:pointer}
+input::after{content:"";width:6px;height:12px;margin-top:-3px;border:solid var(--go);border-width:0 3px 3px 0;transform:rotate(45deg);visibility:hidden}
+input:checked{border-color:var(--go);background:var(--tip)}
+input:checked::after{visibility:visible}
+input:focus-visible,button:focus-visible{outline:3px solid var(--go);outline-offset:3px}
+.qty{font-weight:700;font-size:18px;line-height:24px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.what b{display:block;font-size:17px;line-height:24px}
+.what em{font-style:normal;text-decoration:underline;text-underline-offset:3px}
+.detail{display:block;color:var(--soft);font-size:15px}
+.screw{grid-column:3;display:block;margin-top:8px;fill:var(--ink);stroke:var(--ink);stroke-width:0;overflow:visible}
+input:checked~.what,input:checked~.qty{color:var(--soft)}
+.hold{margin:28px 0 0;padding:12px 14px;border:2px solid var(--ink);border-radius:8px}
+button{font:inherit;font-weight:600;margin-top:28px;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+@media (min-width:640px){
+ main{padding-top:44px}
+ h1{font-size:42px}
+ label{grid-template-columns:24px 66px minmax(0,1fr) 28mm;column-gap:12px}
+ .screw{grid-column:4;margin:3px 0 0}
+ .row:not(:has(svg)) .what{grid-column:3/-1}
+ .duo{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+ .duo label{grid-template-columns:24px 58px minmax(0,1fr)}
+}
+@page{size:letter portrait;margin:11mm 13mm}
+@media print{
+ body{font-size:10pt;line-height:1.25}
+ main{max-width:none;padding:0}
+ h1{font-size:22pt;margin-bottom:3pt}
+ .intro,.scale,.note{max-width:none}
+ .scale,.note,.detail{font-size:9.25pt}
+ .scale{margin-top:2pt}
+ section{margin-top:11pt}
+ h2{font-size:13.5pt;margin-bottom:2pt;padding-top:4pt;border-top-width:1.5pt}
+ .note{margin-bottom:4pt}
+ .after{margin:4pt 0 0}
+ label{grid-template-columns:4mm 15mm minmax(0,1fr) 28mm;column-gap:3mm;padding:3.5pt 0}
+ .screw{grid-column:4;margin:0}
+ .row:not(:has(svg)) .what{grid-column:3/-1}
+ .duo{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm}
+ .duo label{grid-template-columns:4mm 14mm minmax(0,1fr);padding:4.5pt 0}
+ input{width:4mm;height:4mm;border-width:1pt;border-radius:.7mm}
+ input::after{width:1.1mm;height:2.2mm;margin-top:-.5mm;border-width:0 1.5pt 1.5pt 0}
+ .qty,.what b{font-size:10.5pt;line-height:4.4mm}
+ .page+.page{break-before:page}
+ .page+.page section{margin-top:15pt}
+ .page+.page section:first-child{margin-top:0}
+ .row,.hold,.note{break-inside:avoid}
+ h2,.note{break-after:avoid}
+ .hold{margin-top:15pt;padding:6pt 8pt;border-width:1pt}
+ button{display:none}
+ .order{grid-template-columns:1fr 1fr;gap:8pt;margin:8pt 0}
+ .order a{border-radius:5pt;padding:6pt 8pt}
+ .order b{font-size:8pt}
+ .order strong{margin:2pt 0}
+ .order span{font-size:9pt}
+ .order small{margin-top:3pt;font-size:8pt}
+
+}
+</style>
+</head>
+<body>
+<main>
+<div class="page">
+<header>
+<h1>Talon shopping list</h1>
+<p class="intro">One M3 kit covers the frame, clamp and electronics pod. Check the servo bags before adding the M2 pack.</p>
+<div class="order">
+<a href="https://www.amazon.com/dp/B0DFWYJ9T1" target="_blank" rel="noopener noreferrer"><b>01 &nbsp; / &nbsp; Frame and desk clamp</b><strong>810-piece M3 button kit</strong><span>30 × 10 mm, 20 × 25 mm, hex nuts and flat washers. Check one of each against the dimensions below.</span><small>Amazon US &nbsp;·&nbsp; B0DFWYJ9T1 &nbsp;↗</small></a>
+<a href="https://www.amazon.com/dp/B011BNTW76" target="_blank" rel="noopener noreferrer"><b>02 &nbsp; / &nbsp; Only if missing</b><strong>uxcell M2 × 6 mm, 100 pack</strong><span>For the nine discs. Check metal threads and depth first. The listed head is 3.5 × 1.3 mm.</span><small>Amazon US &nbsp;·&nbsp; B011BNTW76 &nbsp;↗</small></a>
+</div>
+<p class="scale">The counts below are what you use. The links are examples. The M3 seller omits head, nut and washer dimensions. Check a sample with calipers and 00f. Print at 100% for actual-size screw drawings.</p>
+</header>
+<section><h2>What to take from the M3 kit</h2>
+<p class="note">Fully threaded M3 × 0.5. Use plain <b>ISO 7380-1</b> button heads up to <b>5.7 × 1.65 mm</b>. Avoid flanges.</p>
+<ul>
+<li class="row"><label><input type="checkbox" data-id="t1"><span class="qty">18</span><span class="what"><b>M3 × 10 button head</b><span class="detail">6 ring · 4 straps · 4 link keys · 4 wrist screws</span></span><svg class="screw" style="width:11.65mm;height:5.7mm" viewBox="0 0 11.65 5.7" aria-hidden="true"><path d="M1.65 0C0.58 0.46 0 1.71 0 2.85S0.58 5.24 1.65 5.7Z"/><rect x="1.65" y="1.65" width="10" height="2.4"/><line x1="1.65" y1="2.85" x2="11.65" y2="2.85" stroke-width="3" stroke-dasharray=".3 .2"/></svg></label></li>
+<li class="row"><label><input type="checkbox" data-id="t2"><span class="qty">10</span><span class="what"><b>M3 × 25 button head</b><span class="detail">4 deck · 4 hand · 2 through jaw pad 33</span></span><svg class="screw" style="width:26.65mm;height:5.7mm" viewBox="0 0 26.65 5.7" aria-hidden="true"><path d="M1.65 0C0.58 0.46 0 1.71 0 2.85S0.58 5.24 1.65 5.7Z"/><rect x="1.65" y="1.65" width="25" height="2.4"/><line x1="1.65" y1="2.85" x2="26.65" y2="2.85" stroke-width="3" stroke-dasharray=".3 .2"/></svg></label></li>
+<li class="row"><label><input type="checkbox" data-id="t3"><span class="qty">8</span><span class="what"><b>M3 hex nuts</b><span class="detail">5.5 mm across flats, 2.4 mm high · 4 deck, 2 pad, 2 inside wheels</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t4"><span class="qty">10</span><span class="what"><b>M3 flat washers</b><span class="detail">3.2 × 7 × 0.5 mm · 4 deck, 3 per adjuster</span></span></label></li>
+</ul>
+</section>
+<section><h2>Print the rest of the clamp</h2>
+<p class="note">Use <b>00_black_fit</b>, <b>01_tpu_flex</b> and <b>02_petg_adjusters</b> in Packed. Try both studs, wheels and washers before printing saddle 32. Use riser 34 for a solid top from 12 to under 22 mm. Leave it out from 22 to 32 mm. Plate 01 includes the liners, both tips and the ties.</p>
+</section>
+<section><h2>Check the discs before buying M2 screws</h2>
+<p class="note">Print gauges <b>00a, 00b and 00c</b> first. Confirm M2 threads on a <b>14 mm hole circle</b> and room for 2.5 mm of screw in each metal disc. Test the actual screw for bottoming. Use low button heads, no larger than <b>3.8 mm wide × 1.4 mm tall</b>.</p>
+<ul>
+<li class="row"><label><input type="checkbox" data-id="t9"><span class="qty">36</span><span class="what"><b>M2 × 6 low button head</b><span class="detail">4 per disc · 4 each on 04, 11 and 37 · 8 per pair on 06, 07 and 08</span></span><svg class="screw" style="width:7.4mm;height:3.8mm" viewBox="0 0 7.4 3.8" aria-hidden="true"><path d="M1.4 0C0.49 0.3 0 1.14 0 1.9S0.49 3.5 1.4 3.8Z"/><rect x="1.4" y="1.1" width="6" height="1.6"/><line x1="1.4" y1="1.9" x2="7.4" y2="1.9" stroke-width="2" stroke-dasharray=".3 .2"/></svg></label></li>
+</ul>
+</section>
+
+<section><h2>Optional BusLinker pod</h2>
+<p class="note">The lid and tray capture the board at the corners. <b>No PCB screws needed.</b> Dry-fit the board and cables with the power off. Leave the pod off if it presses on components.</p>
+<ul>
+<li class="row"><label><input type="checkbox" data-id="t11"><span class="qty">+2</span><span class="what"><b>M3 × 25 button head</b><span class="detail">12 long screws in all with the pod.</span></span><svg class="screw" style="width:26.65mm;height:5.7mm" viewBox="0 0 26.65 5.7" aria-hidden="true"><path d="M1.65 0C0.58 0.46 0 1.71 0 2.85S0.58 5.24 1.65 5.7Z"/><rect x="1.65" y="1.65" width="25" height="2.4"/><line x1="1.65" y1="2.85" x2="26.65" y2="2.85" stroke-width="3" stroke-dasharray=".3 .2"/></svg></label></li>
+</ul>
+<p class="note after"><strong>With the pod</strong> you need 36 M2 × 6, 18 M3 × 10 and 12 M3 × 25. See page 2 for the servo hardware.</p>
+</section>
+</div>
+<div class="page">
+<section><h2>Check the servo bags before buying</h2>
+<p class="note">Metal horns may be sold separately. Count the small screws in each horn pack. Skip the M2 pack if you already have 36 that pass the fit check. Case fasteners are separate.</p>
+<ul class="duo">
+<li class="row"><label><input type="checkbox" data-id="t13"><span class="qty">6</span><span class="what"><b>Metal drive discs</b><span class="detail">One for each joint, J1 to J6</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t14"><span class="qty">3</span><span class="what"><b>Passive discs and supports</b><span class="detail">For J2 to J4, matched to the original bearings</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t15"><span class="qty">9</span><span class="what"><b>Disc centre screws</b><span class="detail">6 drive and 3 passive, as supplied for each servo model</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t16"><span class="qty">20</span><span class="what"><b>Servo case <em>mounting</em> screws</b><span class="detail">4 each for J2 to J6. Thread and depth are <strong>unconfirmed</strong>, so measure before buying.</span></span></label></li>
+</ul>
+<p class="note after">Leave the screws that hold the cases closed in place. Only use accessory mounting holes.</p>
+</section>
+<section><h2>Filament</h2>
+<p class="note">Minimum to have on hand. Add extra for purging and failed prints.</p>
+<ul class="duo">
+<li class="row"><label><input type="checkbox" data-id="t17"><span class="qty">450 g</span><span class="what"><b>Black PLA</b><span class="detail">Base, joints, wrist, claw and gauges</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t18"><span class="qty">110 g</span><span class="what"><b>White PLA</b><span class="detail">Arm links</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t19"><span class="qty">240 g</span><span class="what"><b>PETG</b><span class="detail">Saddle, pad, riser and two thumbwheels</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t20"><span class="qty">25 g</span><span class="what"><b>TPU 95A</b><span class="detail">Tips, liners and four wire ties</span></span></label></li>
+</ul>
+</section>
+<section><h2>Tools and wiring</h2>
+<ul class="duo">
+<li class="row"><label><input type="checkbox" data-id="t21"><span class="qty">1</span><span class="what"><b>Slim M2 driver</b><span class="detail">Shaft at least 70 mm long and no wider than 4.0 mm</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t22"><span class="qty">1</span><span class="what"><b>M3 driver</b><span class="detail">2 mm hex, 80 mm reach and slim handle (up to 24 mm)</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t23"><span class="qty">1</span><span class="what"><b>Calipers</b><span class="detail">For screw heads, discs, washers and the desk</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t24"><span class="qty">1</span><span class="what"><b>Multimeter</b><span class="detail">For polarity, voltage and lead pinout</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t25"><span class="qty">1</span><span class="what"><b>Flush cutters</b><span class="detail">For removing print supports</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t27"><span class="qty">1 set</span><span class="what"><b>Servo leads</b><span class="detail">Measure with the arm fully stretched, plus slack. Match pinout and wire rating.</span></span></label></li>
+</ul>
+</section>
+<section><h2>Already owned</h2>
+<p class="note">Tick each one once it is in hand.</p>
+<ul class="duo">
+<li class="row"><label><input type="checkbox" data-id="t29"><span class="qty">4</span><span class="what"><b>Hiwonder HX-35HM servos</b><span class="detail">J1 to J4</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t30"><span class="qty">2</span><span class="what"><b>Hiwonder HX-35H servos</b><span class="detail">Double shaft, J5 and J6</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t31"><span class="qty">1</span><span class="what"><b>BusLinker V3.0</b><span class="detail">Servo controller board</span></span></label></li>
+<li class="row"><label><input type="checkbox" data-id="t32"><span class="qty">1</span><span class="what"><b>Regulated 12 V 5 A adapter</b><span class="detail">Bench test only, one unloaded servo</span></span></label></li>
+</ul>
+</section>
+<p class="hold"><b>Keep power disconnected during assembly.</b> Verify the supply, wiring, board current limits and a physical cutoff before powering the arm.</p>
+</div>
+<button type="button" id="clear">Clear ticks</button>
+</main>
+<script>
+(function(){
+  var key="talon-shopping-list-v5",boxes=document.querySelectorAll("input[data-id]"),saved={};
+  try{saved=JSON.parse(localStorage.getItem(key))||{}}catch(e){}
+  function save(){
+    var s={};boxes.forEach(function(b){if(b.checked)s[b.dataset.id]=1});
+    try{localStorage.setItem(key,JSON.stringify(s))}catch(e){}
+  }
+  boxes.forEach(function(b){b.checked=!!saved[b.dataset.id];b.addEventListener("change",save)});
+  document.getElementById("clear").addEventListener("click",function(){
+    if(confirm("Clear every tick?")){boxes.forEach(function(b){b.checked=false});save()}
+  });
+})();
+</script>
+</body>
+</html>

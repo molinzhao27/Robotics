@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Deskworld</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports": {"three": "./vendor/three.module.js"}}</script>
+<script type="module" src="app.js"></script>
+
+<canvas id="desk" aria-label="Robot arm on a desk"></canvas>
+<svg id="marks" aria-hidden="true">
+  <path id="wish"></path>
+  <path id="drop"></path>
+  <path id="spot"></path>
+  <g id="ring">
+    <circle r="24"></circle>
+    <path d="M-6 -35 L0 -41 L6 -35 M-6 35 L0 41 L6 35"></path>
+  </g>
+</svg>
+<div id="joints" role="group" aria-label="Joints"></div>
+<nav>
+  <button id="reset" hidden>Reset</button>
+  <div id="shapes" hidden></div>
+  <button id="plus" aria-label="Add an object" aria-expanded="false">
+    <svg viewBox="-10 -10 20 20"><path d="M-7 0H7M0 -7V7"></path></svg>
+  </button>
+</nav>
+<p id="line" role="status"></p>
+</html>

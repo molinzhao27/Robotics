@@ -1,0 +1,589 @@
+{
+  "Packed": {
+    "00_black_fit": {
+      "deposition_gap_mm": 4.95,
+      "objects": 6,
+      "model_layers": 185,
+      "layers_per_object": {
+        "00a_horn": [
+          17
+        ],
+        "00b_back": [
+          17
+        ],
+        "00c_gauge": [
+          60
+        ],
+        "00d_wire": [
+          15
+        ],
+        "00f_edge": [
+          16
+        ],
+        "00g_tip_fit": [
+          60
+        ]
+      },
+      "transitions": {
+        "count": 184,
+        "travel_mm": 8398.18,
+        "long_over_100mm": 3,
+        "longest_mm": 123.99,
+        "min_retraction_mm": 1.3,
+        "max_retraction_mm": 1.3,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 68.01,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 16.98,
+      "time": "58m 31s",
+      "support_g": 0.08,
+      "sha256": "5cd685a8ad32b0ce543eeebf3b1450eebd6d86ce1e53d595fc3a0cbe2018cec6",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "00a_horn": 1.16,
+        "00b_back": 2.55,
+        "00c_gauge": 4.62,
+        "00d_wire": 1.15,
+        "00f_edge": 6.16,
+        "00g_tip_fit": 1.27
+      },
+      "material": "PLA",
+      "nozzle_first_c": 220,
+      "nozzle_c": 205,
+      "bed_c": 60,
+      "outer_mm_s": 85,
+      "first_mm_s": 25,
+      "seam": "aligned",
+      "snaps": {
+        "00g_tip_fit": {
+          "support_top_mm": 0.8,
+          "first_plastic_top_mm": 1.2,
+          "nominal_air_gap_mm": 0.2
+        }
+      }
+    },
+    "01_tpu_flex": {
+      "deposition_gap_mm": 4.8,
+      "objects": 8,
+      "model_layers": 209,
+      "layers_per_object": {
+        "38_round_tip_TPU": [
+          58,
+          58
+        ],
+        "39_upper_liner": [
+          16
+        ],
+        "40_lower_liner": [
+          57
+        ],
+        "41_lace": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "transitions": {
+        "count": 208,
+        "travel_mm": 6683.93,
+        "long_over_100mm": 2,
+        "longest_mm": 111.74,
+        "min_retraction_mm": 0.8,
+        "max_retraction_mm": 0.8,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 65.0,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 16.81,
+      "time": "2h 13m 51s",
+      "sha256": "2bf635f72e29ddc820f8080d15920d5cb0736a95d1b319691312a6193a2cfc65",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "38_round_tip_TPU": 0.74,
+        "39_upper_liner": 7.95,
+        "40_lower_liner": 6.22,
+        "41_lace": 0.29
+      },
+      "material": "TPU 95A",
+      "nozzle_first_c": 215,
+      "nozzle_c": 210,
+      "bed_c": 60,
+      "outer_mm_s": 20,
+      "first_mm_s": 15,
+      "seam": "nearest"
+    },
+    "02_petg_adjusters": {
+      "deposition_gap_mm": 5.0,
+      "objects": 4,
+      "model_layers": 143,
+      "layers_per_object": {
+        "33_pad": [
+          40
+        ],
+        "34_riser": [
+          63
+        ],
+        "35_wheel": [
+          20,
+          20
+        ]
+      },
+      "transitions": {
+        "count": 119,
+        "travel_mm": 5715.14,
+        "long_over_100mm": 0,
+        "longest_mm": 92.4,
+        "min_retraction_mm": 0.8,
+        "max_retraction_mm": 0.8,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 76.59,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 35.4,
+      "time": "2h 2m 45s",
+      "sha256": "7ea4990af0a237bde0200e2f52a25e0a8cbbd7753872e3e8446896d63c93a4da",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "33_pad": 14.52,
+        "34_riser": 14.58,
+        "35_wheel": 3.15
+      },
+      "material": "PETG",
+      "nozzle_first_c": 230,
+      "nozzle_c": 230,
+      "bed_c": 75,
+      "outer_mm_s": 60,
+      "first_mm_s": 20,
+      "seam": "nearest"
+    },
+    "03_petg_saddle": {
+      "deposition_gap_mm": null,
+      "objects": 1,
+      "model_layers": 360,
+      "layers_per_object": {
+        "32_saddle": [
+          360
+        ]
+      },
+      "transitions": {
+        "count": 0,
+        "travel_mm": 0,
+        "long_over_100mm": 0,
+        "longest_mm": 0,
+        "min_retraction_mm": null,
+        "max_retraction_mm": null,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 84.98,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 178.74,
+      "time": "9h 30m 42s",
+      "sha256": "702105e98c8126dfaf9847c6acd2179a6c09651fd873a7c611f2fc4c35b9a1c6",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "32_saddle": 178.74
+      },
+      "material": "PETG",
+      "nozzle_first_c": 230,
+      "nozzle_c": 230,
+      "bed_c": 75,
+      "outer_mm_s": 60,
+      "first_mm_s": 20,
+      "seam": "aligned"
+    },
+    "04_white_links": {
+      "deposition_gap_mm": 5.4,
+      "objects": 5,
+      "model_layers": 380,
+      "layers_per_object": {
+        "06_upper_L": [
+          65
+        ],
+        "06_upper_R": [
+          65
+        ],
+        "07_forearm_L": [
+          65
+        ],
+        "07_forearm_R": [
+          65
+        ],
+        "20_block": [
+          120
+        ]
+      },
+      "transitions": {
+        "count": 325,
+        "travel_mm": 31034.6,
+        "long_over_100mm": 115,
+        "longest_mm": 218.51,
+        "min_retraction_mm": 1.3,
+        "max_retraction_mm": 1.3,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 10.5,
+      "bridged_seats": 20,
+      "clear_pilots": 0,
+      "grams": 96.49,
+      "time": "4h 1m 12s",
+      "sha256": "d972926a2a2353d0a089d7147f1e039cc519d58e491372fade96006d57470f6d",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "06_upper_L": 21.48,
+        "06_upper_R": 21.46,
+        "07_forearm_L": 23.29,
+        "07_forearm_R": 23.3,
+        "20_block": 6.97
+      },
+      "material": "PLA",
+      "nozzle_first_c": 220,
+      "nozzle_c": 205,
+      "bed_c": 60,
+      "outer_mm_s": 85,
+      "first_mm_s": 25,
+      "seam": "nearest"
+    },
+    "05_black_frame": {
+      "deposition_gap_mm": 4.4,
+      "objects": 11,
+      "model_layers": 1694,
+      "layers_per_object": {
+        "02_ring": [
+          30
+        ],
+        "03_yaw_strap": [
+          18,
+          18
+        ],
+        "04_turntable": [
+          320
+        ],
+        "09_socket": [
+          305,
+          305
+        ],
+        "25_crown": [
+          176,
+          176,
+          176
+        ],
+        "30_bus_lid": [
+          125
+        ],
+        "31_bus_tray": [
+          45
+        ]
+      },
+      "transitions": {
+        "count": 1678,
+        "travel_mm": 88643.74,
+        "long_over_100mm": 59,
+        "longest_mm": 186.11,
+        "min_retraction_mm": 1.3,
+        "max_retraction_mm": 1.3,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 8.01,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 168.56,
+      "time": "7h 8m 59s",
+      "sha256": "d97ab9c88d5634c756ce29048c16645998d168a9c56249a147b6596dfc7f2d9d",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "02_ring": 12.32,
+        "03_yaw_strap": 0.84,
+        "04_turntable": 45.71,
+        "09_socket": 33.26,
+        "25_crown": 5.24,
+        "30_bus_lid": 16.34,
+        "31_bus_tray": 10.28
+      },
+      "material": "PLA",
+      "nozzle_first_c": 220,
+      "nozzle_c": 205,
+      "bed_c": 60,
+      "outer_mm_s": 85,
+      "first_mm_s": 25,
+      "seam": "nearest"
+    },
+    "06_black_hand": {
+      "deposition_gap_mm": 4.2,
+      "objects": 9,
+      "model_layers": 1072,
+      "layers_per_object": {
+        "01_deck": [
+          288
+        ],
+        "08_wrist": [
+          50,
+          50
+        ],
+        "11_yoke": [
+          45
+        ],
+        "12_roll_cup": [
+          179
+        ],
+        "23_collar": [
+          30
+        ],
+        "29_band": [
+          73
+        ],
+        "36_cradle": [
+          224
+        ],
+        "37_hook": [
+          133
+        ]
+      },
+      "transitions": {
+        "count": 1049,
+        "travel_mm": 74484.06,
+        "long_over_100mm": 169,
+        "longest_mm": 161.59,
+        "min_retraction_mm": 1.3,
+        "max_retraction_mm": 1.3,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 8.1,
+      "bridged_seats": 12,
+      "clear_pilots": 4,
+      "grams": 199.87,
+      "time": "9h 0m 43s",
+      "support_g": 3.39,
+      "sha256": "b7f8615ab5f4622c468420f98daf4798b731a2d6cc39e2cbcab46a14ddc0501b",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "01_deck": 102.83,
+        "08_wrist": 5.72,
+        "11_yoke": 9.13,
+        "12_roll_cup": 20.28,
+        "23_collar": 3.66,
+        "29_band": 7.41,
+        "36_cradle": 31.06,
+        "37_hook": 10.66
+      },
+      "material": "PLA",
+      "nozzle_first_c": 220,
+      "nozzle_c": 205,
+      "bed_c": 60,
+      "outer_mm_s": 85,
+      "first_mm_s": 25,
+      "seam": "aligned",
+      "snaps": {
+        "36_cradle": {
+          "support_top_mm": 18.8,
+          "first_plastic_top_mm": 19.2,
+          "nominal_air_gap_mm": 0.2
+        },
+        "37_hook": {
+          "support_top_mm": 15.2,
+          "first_plastic_top_mm": 15.6,
+          "nominal_air_gap_mm": 0.2
+        }
+      }
+    }
+  },
+  "Combine-PETG": {
+    "02_petg_all": {
+      "deposition_gap_mm": 4.99,
+      "objects": 5,
+      "model_layers": 503,
+      "layers_per_object": {
+        "32_saddle": [
+          360
+        ],
+        "33_pad": [
+          40
+        ],
+        "34_riser": [
+          63
+        ],
+        "35_wheel": [
+          20,
+          20
+        ]
+      },
+      "transitions": {
+        "count": 206,
+        "travel_mm": 14083.24,
+        "long_over_100mm": 40,
+        "longest_mm": 171.23,
+        "min_retraction_mm": 0.8,
+        "max_retraction_mm": 0.8,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 19.0,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 214.14,
+      "time": "11h 32m 11s",
+      "sha256": "5a4c04441092a0224792e1d3a6a884a0e8c78c0ccf9fd08f87b1c4396cb8f1dd",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "32_saddle": 178.74,
+        "33_pad": 14.52,
+        "34_riser": 14.58,
+        "35_wheel": 3.15
+      },
+      "material": "PETG",
+      "nozzle_first_c": 230,
+      "nozzle_c": 230,
+      "bed_c": 75,
+      "outer_mm_s": 60,
+      "first_mm_s": 20,
+      "seam": "nearest"
+    }
+  },
+  "Calibration": {
+    "test_pla": {
+      "deposition_gap_mm": 55.4,
+      "objects": 2,
+      "model_layers": 84,
+      "layers_per_object": {
+        "sample_post": [
+          42,
+          42
+        ]
+      },
+      "transitions": {
+        "count": 83,
+        "travel_mm": 5400.21,
+        "long_over_100mm": 0,
+        "longest_mm": 68.54,
+        "min_retraction_mm": 1.3,
+        "max_retraction_mm": 1.3,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 92.7,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 0.67,
+      "time": "5m 25s",
+      "sha256": "c19c44ca47686c97771d694ec4221d83c40a5d3d8f78bc4c56123ed1824aca26",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "sample_post": 0.33
+      },
+      "material": "PLA",
+      "nozzle_first_c": 220,
+      "nozzle_c": 205,
+      "bed_c": 60,
+      "outer_mm_s": 85,
+      "first_mm_s": 25,
+      "seam": "aligned"
+    },
+    "test_petg": {
+      "deposition_gap_mm": 55.4,
+      "objects": 2,
+      "model_layers": 84,
+      "layers_per_object": {
+        "sample_post": [
+          42,
+          42
+        ]
+      },
+      "transitions": {
+        "count": 83,
+        "travel_mm": 5373.6,
+        "long_over_100mm": 0,
+        "longest_mm": 67.04,
+        "min_retraction_mm": 0.8,
+        "max_retraction_mm": 0.8,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 92.7,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 0.67,
+      "time": "5m 59s",
+      "sha256": "43fa3d7b9810f66dde8110eea53fe1a2151f09c35ec2ab8b7ad1bb75cbf825b3",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "sample_post": 0.33
+      },
+      "material": "PETG",
+      "nozzle_first_c": 230,
+      "nozzle_c": 230,
+      "bed_c": 75,
+      "outer_mm_s": 60,
+      "first_mm_s": 20,
+      "seam": "nearest"
+    },
+    "test_tpu": {
+      "deposition_gap_mm": 55.4,
+      "objects": 2,
+      "model_layers": 84,
+      "layers_per_object": {
+        "sample_post": [
+          42,
+          42
+        ]
+      },
+      "transitions": {
+        "count": 83,
+        "travel_mm": 5381.83,
+        "long_over_100mm": 0,
+        "longest_mm": 67.77,
+        "min_retraction_mm": 0.8,
+        "max_retraction_mm": 0.8,
+        "unretracted": 0
+      },
+      "edge_clearance_mm": 92.7,
+      "bridged_seats": 0,
+      "clear_pilots": 0,
+      "grams": 0.69,
+      "time": "6m 34s",
+      "sha256": "128d5b57d22f4dec2c29ce58cd9ac7ffa5a2456741344e1ecf6c0566761a3490",
+      "slicer": "AnycubicSlicerNext 2.0.0.3",
+      "grams_per_part": {
+        "sample_post": 0.35
+      },
+      "material": "TPU 95A",
+      "nozzle_first_c": 215,
+      "nozzle_c": 210,
+      "bed_c": 60,
+      "outer_mm_s": 20,
+      "first_mm_s": 15,
+      "seam": "nearest"
+    }
+  },
+  "standard": {
+    "plates": 13,
+    "seconds": 115940,
+    "grams": 712.87,
+    "objects": 44,
+    "count": 2877,
+    "travel_mm": 229261.44,
+    "long_over_100mm": 826,
+    "unretracted": 0
+  },
+  "packed": {
+    "plates": 7,
+    "seconds": 125803,
+    "grams": 712.85,
+    "objects": 44,
+    "count": 3563,
+    "travel_mm": 214959.65,
+    "long_over_100mm": 348,
+    "unretracted": 0
+  },
+  "six_plate": {
+    "plates": 6,
+    "seconds": 125727,
+    "grams": 712.85,
+    "objects": 44,
+    "count": 3650,
+    "travel_mm": 223327.75,
+    "long_over_100mm": 388,
+    "unretracted": 0
+  }
+}

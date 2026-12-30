@@ -1,0 +1,8 @@
+{
+  "name":"deskarm-offline-viewer",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"cd .. && python -m scripts.talon_view"},
+  "dependencies":{"three":"0.187.0"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}

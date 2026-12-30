@@ -1,0 +1,42 @@
+{
+  "00_tip_fit": {
+    "sha256": "478f63f10d19f0c0954ab5a76ed4552ee73b868ca78edc1db6bd361789d98886",
+    "snaps": {
+      "00g_tip_fit": {
+        "support_top_mm": 0.8,
+        "first_plastic_top_mm": 1.2,
+        "nominal_air_gap_mm": 0.2
+      }
+    }
+  },
+  "04_black_claw": {
+    "sha256": "e49de74a408684c8434e95e6937241763a6bbb7051f9f1cc2973cab5c0c32774",
+    "snaps": {
+      "36_cradle": {
+        "support_top_mm": 18.8,
+        "first_plastic_top_mm": 19.2,
+        "nominal_air_gap_mm": 0.2
+      },
+      "37_hook": {
+        "support_top_mm": 15.2,
+        "first_plastic_top_mm": 15.6,
+        "nominal_air_gap_mm": 0.2
+      }
+    }
+  },
+  "upgrade/04_claw_only": {
+    "sha256": "78f4b76d9f4a1559ab5126f1eb416d2817434b0730370b2647e9a28a4547e7c5",
+    "snaps": {
+      "36_cradle": {
+        "support_top_mm": 18.8,
+        "first_plastic_top_mm": 19.2,
+        "nominal_air_gap_mm": 0.2
+      },
+      "37_hook": {
+        "support_top_mm": 15.2,
+        "first_plastic_top_mm": 15.6,
+        "nominal_air_gap_mm": 0.2
+      }
+    }
+  }
+}

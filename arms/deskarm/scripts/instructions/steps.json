@@ -1,0 +1,3899 @@
+{
+  "edge": [
+    {
+      "title": "Fit the two pad studs",
+      "text": "Turn pad 33 with its round wells up. Drop a washer, then an M3 × 25 screw, into each well.",
+      "note": "Both screw heads must sit below the pad face.",
+      "view": [
+        0.72,
+        -1,
+        0.83
+      ],
+      "fixed": [
+        5
+      ],
+      "moves": [
+        {
+          "ids": [
+            10,
+            17
+          ],
+          "by": [
+            0,
+            0,
+            18
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            9,
+            16
+          ],
+          "by": [
+            0,
+            0,
+            55
+          ],
+          "arrows": [
+            9,
+            16
+          ]
+        }
+      ],
+      "tray": [
+        [
+          5,
+          1,
+          "33  Pad"
+        ],
+        [
+          "M3x25",
+          2,
+          "M3 × 25"
+        ],
+        [
+          "washer",
+          2,
+          "M3 washer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          5,
+          9,
+          10,
+          16,
+          17
+        ],
+        "view": [
+          0,
+          -1,
+          1.2
+        ],
+        "label": "Heads below the face"
+      }
+    },
+    {
+      "title": "Lock both studs from below",
+      "text": "Fit a washer and nut on each tail. Hold the nut and snug the screw with a 2 mm hex key.",
+      "note": "Wheel 35 can hold the nut, hex side to the pad. No stud may wobble or spin.",
+      "view": [
+        0.72,
+        -1,
+        -0.6
+      ],
+      "fixed": [
+        5,
+        9,
+        10,
+        16,
+        17
+      ],
+      "moves": [
+        {
+          "ids": [
+            11,
+            18
+          ],
+          "by": [
+            0,
+            0,
+            -31
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            12,
+            19
+          ],
+          "by": [
+            0,
+            0,
+            -45
+          ],
+          "arrows": [
+            12,
+            19
+          ]
+        }
+      ],
+      "tray": [
+        [
+          "washer",
+          2,
+          "M3 washer"
+        ],
+        [
+          "nut",
+          2,
+          "M3 nut"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          5,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          19
+        ],
+        "view": [
+          0.72,
+          -1,
+          -0.6
+        ],
+        "label": "Both nuts snug"
+      }
+    },
+    {
+      "title": "Clip on the soft lower liner",
+      "text": "Lay liner 40 over the screw heads. Stretch its two ends around pad 33 until they clip underneath.",
+      "note": "The liner must lie flat with no gap over the heads.",
+      "view": [
+        0.72,
+        -1,
+        0.83
+      ],
+      "fixed": [
+        5,
+        9,
+        10,
+        11,
+        12,
+        16,
+        17,
+        18,
+        19
+      ],
+      "moves": [
+        {
+          "ids": [
+            8
+          ],
+          "by": [
+            0,
+            0,
+            44
+          ],
+          "arrows": [
+            8
+          ]
+        }
+      ],
+      "tray": [
+        [
+          8,
+          1,
+          "40  Lower liner"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          19
+        ],
+        "view": [
+          0.72,
+          -1,
+          -0.6
+        ],
+        "label": "Both ends clipped"
+      }
+    },
+    {
+      "title": "Try the stack on the bench",
+      "text": "Hold riser 34 level, pins down. Add a washer, a wheel with round recess up and a nut per side. Start both studs.",
+      "note": "Check free rotation. Take the stacks apart. Keep the studs locked in pad 33.",
+      "view": [
+        1,
+        -0.65,
+        0.33
+      ],
+      "fixed": [
+        6
+      ],
+      "moves": [
+        {
+          "ids": [
+            13,
+            20
+          ],
+          "by": [
+            0,
+            0,
+            10
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            15,
+            22
+          ],
+          "by": [
+            0,
+            0,
+            24
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            14,
+            21
+          ],
+          "by": [
+            0,
+            0,
+            40
+          ],
+          "arrows": [
+            14,
+            21
+          ]
+        },
+        {
+          "ids": [
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19
+          ],
+          "by": [
+            0,
+            0,
+            84
+          ],
+          "arrows": [
+            9,
+            16
+          ]
+        }
+      ],
+      "tray": [
+        [
+          6,
+          1,
+          "34  Riser"
+        ],
+        [
+          15,
+          2,
+          "35  Wheel"
+        ],
+        [
+          "washer",
+          2,
+          "M3 washer"
+        ],
+        [
+          "nut",
+          2,
+          "M3 nut"
+        ],
+        [
+          5,
+          1,
+          "Pad assembly"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          6,
+          13,
+          14,
+          15,
+          20,
+          21,
+          22,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          19
+        ],
+        "view": [
+          0.5,
+          -1,
+          0.35
+        ],
+        "label": "Trial fit only"
+      }
+    },
+    {
+      "title": "Set the deck on the saddle",
+      "text": "Try a nut in each hex pocket under the top jaw. Set deck 01 on saddle 32 with its cable exit over the spine.",
+      "note": "Clear any stray strands so all four nuts slide in freely.",
+      "view": [
+        1,
+        -0.17,
+        -0.29
+      ],
+      "fixed": [
+        4
+      ],
+      "moves": [
+        {
+          "ids": [
+            24,
+            27,
+            30,
+            33
+          ],
+          "by": [
+            0,
+            0,
+            -27
+          ],
+          "arrows": [
+            24,
+            27,
+            30,
+            33
+          ]
+        },
+        {
+          "ids": [
+            0
+          ],
+          "by": [
+            0,
+            0,
+            51
+          ],
+          "arrows": [
+            0
+          ]
+        }
+      ],
+      "tray": [
+        [
+          4,
+          1,
+          "32  Saddle"
+        ],
+        [
+          0,
+          1,
+          "01  Deck"
+        ],
+        [
+          "nut",
+          4,
+          "M3 nut"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          4,
+          24,
+          27,
+          30,
+          33
+        ],
+        "view": [
+          0.8,
+          -0.6,
+          -0.9
+        ],
+        "label": "Four hex pockets underneath"
+      }
+    },
+    {
+      "title": "Bolt the deck down",
+      "text": "Drop a washer and an M3 × 25 screw into each raised seat. Snug all four evenly with a 2 mm hex key.",
+      "note": "Hold each nut up with a fingertip until its screw catches.",
+      "view": [
+        0.6,
+        -0.8,
+        1.25
+      ],
+      "fixed": [
+        0,
+        4,
+        24,
+        27,
+        30,
+        33
+      ],
+      "moves": [
+        {
+          "ids": [
+            25,
+            28,
+            31,
+            34
+          ],
+          "by": [
+            0,
+            0,
+            68
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            23,
+            26,
+            29,
+            32
+          ],
+          "by": [
+            0,
+            0,
+            113
+          ],
+          "arrows": [
+            23,
+            26,
+            29,
+            32
+          ]
+        }
+      ],
+      "tray": [
+        [
+          "M3x25",
+          4,
+          "M3 × 25"
+        ],
+        [
+          "washer",
+          4,
+          "M3 washer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          0,
+          4,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "view": [
+          0,
+          0,
+          1
+        ],
+        "label": "Four seats from above"
+      }
+    },
+    {
+      "title": "Press in the upper liner",
+      "text": "Hold liner 39 with its four pegs up. Press the pegs into the nut pockets under the top jaw.",
+      "note": "Check that all four pegs seat and the liner lies flat without rocking.",
+      "view": [
+        0.8,
+        -1,
+        -0.45
+      ],
+      "fixed": [
+        0,
+        4,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "moves": [
+        {
+          "ids": [
+            7
+          ],
+          "by": [
+            0,
+            0,
+            -26
+          ],
+          "arrows": [
+            7
+          ]
+        }
+      ],
+      "tray": [
+        [
+          7,
+          1,
+          "39  Upper liner"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          7
+        ],
+        "view": [
+          0.72,
+          -1,
+          0.83
+        ],
+        "label": "Pegs face up"
+      }
+    },
+    {
+      "title": "Choose the jaw height",
+      "text": "Tops from 12 to under 22 mm need riser 34. Slide it in and drop both pins into the lower jaw.",
+      "note": "For 22 to 32 mm tops, leave riser 34 out.",
+      "view": [
+        0.55,
+        -1,
+        0.48
+      ],
+      "fixed": [
+        0,
+        4,
+        7,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "moves": [
+        {
+          "ids": [
+            6
+          ],
+          "by": [
+            62,
+            0,
+            9
+          ],
+          "arrows": [
+            6
+          ]
+        }
+      ],
+      "tray": [
+        [
+          6,
+          1,
+          "34 from trial"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          6
+        ],
+        "view": [
+          0.72,
+          -1,
+          -0.7
+        ],
+        "label": "Pins point down"
+      }
+    },
+    {
+      "title": "Stack the two wheels",
+      "text": "Centre a washer over each guide hole. Add a wheel with its round recess up, then drop a nut into its hex.",
+      "note": "Reuse the trial stacks. At 22 to 32 mm, stack directly on the lower jaw.",
+      "view": [
+        1,
+        -0.6,
+        0.2
+      ],
+      "fixed": [
+        0,
+        4,
+        7,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        6
+      ],
+      "moves": [
+        {
+          "ids": [
+            13,
+            20
+          ],
+          "by": [
+            0,
+            0,
+            7
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            15,
+            22
+          ],
+          "by": [
+            0,
+            0,
+            14
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            14,
+            21
+          ],
+          "by": [
+            0,
+            0,
+            25
+          ],
+          "arrows": [
+            14,
+            21
+          ]
+        }
+      ],
+      "tray": [
+        [
+          15,
+          2,
+          "35  Wheel"
+        ],
+        [
+          "reuse_washer",
+          2,
+          "Washer from trial"
+        ],
+        [
+          "reuse_nut",
+          2,
+          "Nut from trial"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          13,
+          14,
+          15
+        ],
+        "view": [
+          0.5,
+          -0.7,
+          1.2
+        ],
+        "label": "Washer below, nut in recess"
+      }
+    },
+    {
+      "title": "Slide in the pad",
+      "text": "Slide the pad in just above the wheels, then lower it. Turn the wheels alternately to start both studs.",
+      "note": "Both stud ends should enter the guide holes. Raise the pad evenly.",
+      "view": [
+        0.5,
+        -1,
+        0.35
+      ],
+      "fixed": [
+        0,
+        4,
+        7,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        6,
+        13,
+        14,
+        15,
+        20,
+        21,
+        22
+      ],
+      "moves": [
+        {
+          "ids": [
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19
+          ],
+          "by": [
+            105,
+            0,
+            14.5
+          ],
+          "arrows": [
+            5
+          ],
+          "unit": true
+        }
+      ],
+      "tray": [
+        [
+          5,
+          1,
+          "Pad assembly"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          4,
+          6,
+          7,
+          13,
+          14,
+          15,
+          20,
+          21,
+          22,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          19
+        ],
+        "view": [
+          1,
+          -0.7,
+          0.25
+        ],
+        "label": "Both studs started"
+      }
+    },
+    {
+      "title": "Slide the clamp onto the desk",
+      "text": "Set the gap 0.5 to 1 mm wider than the top. Slide the clamp on until its rear stop meets the edge.",
+      "note": "Use a solid, reinforced edge 12 to 32 mm thick. Check for rails below.",
+      "view": [
+        0.5,
+        -1,
+        0.35
+      ],
+      "fixed": [
+        140
+      ],
+      "moves": [
+        {
+          "ids": [
+            0,
+            4,
+            7,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            6,
+            13,
+            14,
+            15,
+            20,
+            21,
+            22
+          ],
+          "by": [
+            -78,
+            0,
+            0
+          ],
+          "arrows": [
+            0
+          ]
+        },
+        {
+          "ids": [
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19
+          ],
+          "by": [
+            -78,
+            0,
+            -1
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          4,
+          1,
+          "Clamp assembly"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          140,
+          0,
+          4,
+          7,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          6,
+          13,
+          14,
+          15,
+          20,
+          21,
+          22,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          19
+        ],
+        "view": [
+          0,
+          -1,
+          0
+        ],
+        "label": "Side view, fully on"
+      }
+    },
+    {
+      "title": "Snug it with your fingertips",
+      "text": "Alternate small wheel turns until both liners lie flat. Clockwise from above raises the pad. Check by hand for rocking.",
+      "note": "Never use a wrench. Stop if a stud turns, a wheel binds or the top flexes.",
+      "view": [
+        1,
+        -0.7,
+        -0.35
+      ],
+      "fixed": [
+        140,
+        0,
+        4,
+        7,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        6,
+        13,
+        14,
+        15,
+        20,
+        21,
+        22,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        16,
+        17,
+        18,
+        19
+      ],
+      "moves": [],
+      "tray": [],
+      "inset": {
+        "ids": [
+          4,
+          6,
+          13,
+          14,
+          15,
+          20,
+          21,
+          22,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          19
+        ],
+        "view": [
+          1,
+          -0.7,
+          0.25
+        ],
+        "label": "Turn both wheels evenly"
+      }
+    },
+    {
+      "title": "Remove and recheck",
+      "text": "Support the clamp. Back both wheels off evenly, two turns at most from light contact, then slide it off.",
+      "note": "After a day and after each removal, unload the clamp. Unclip 40, check both nuts and refit 40.",
+      "view": [
+        0.5,
+        -1,
+        0.35
+      ],
+      "fixed": [
+        140
+      ],
+      "moves": [
+        {
+          "ids": [
+            0,
+            4,
+            7,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            6,
+            13,
+            14,
+            15,
+            20,
+            21,
+            22
+          ],
+          "by": [
+            -78,
+            0,
+            0
+          ],
+          "arrows": [
+            0
+          ],
+          "reverse": true
+        },
+        {
+          "ids": [
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19
+          ],
+          "by": [
+            -78,
+            0,
+            -1
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [],
+      "inset": {
+        "ids": [
+          5,
+          9,
+          10,
+          11,
+          12,
+          16,
+          17,
+          18,
+          19
+        ],
+        "view": [
+          0.72,
+          -1,
+          -0.6
+        ],
+        "label": "Recheck these nuts"
+      }
+    }
+  ],
+  "tower": [
+    {
+      "title": "Optional controller pod",
+      "text": "Power off. Set the board on all four pads in 31. Attach the controller lead for J1. Slip lid 30 over the ports.",
+      "note": "No screws through the board. Stop if the lid presses on a plug or solder.",
+      "view": [
+        -0.65,
+        -1.1,
+        0.55
+      ],
+      "fixed": [
+        38
+      ],
+      "moves": [
+        {
+          "ids": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "by": [
+            -53,
+            0,
+            0
+          ],
+          "arrows": [
+            40
+          ]
+        },
+        {
+          "ids": [
+            37
+          ],
+          "by": [
+            -114,
+            0,
+            0
+          ],
+          "arrows": [
+            37
+          ]
+        }
+      ],
+      "tray": [
+        [
+          38,
+          1,
+          "31  Pod tray"
+        ],
+        [
+          40,
+          1,
+          "BusLinker V3"
+        ],
+        [
+          37,
+          1,
+          "30  Pod lid"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "view": [
+          -1,
+          -0.45,
+          0.4
+        ],
+        "label": "Board on all four pads"
+      }
+    },
+    {
+      "title": "Bolt the pod to the saddle",
+      "text": "Turn the USB and power ports down. Hold both halves together and drive two M3 × 25 into the saddle.",
+      "note": "Skip both pod pages if you mount the board elsewhere.",
+      "view": [
+        -1,
+        -0.72,
+        0.62
+      ],
+      "fixed": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        140
+      ],
+      "moves": [
+        {
+          "ids": [
+            37,
+            38,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "by": [
+            -64,
+            0,
+            0
+          ],
+          "arrows": [
+            37
+          ]
+        },
+        {
+          "ids": [
+            35,
+            36
+          ],
+          "by": [
+            -126,
+            0,
+            0
+          ],
+          "arrows": [
+            35,
+            36
+          ]
+        }
+      ],
+      "tray": [
+        [
+          37,
+          1,
+          "Closed pod"
+        ],
+        [
+          "M3x25",
+          2,
+          "M3 × 25"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          37,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "view": [
+          -0.5,
+          -0.4,
+          -1
+        ],
+        "label": "USB and power face down"
+      }
+    },
+    {
+      "title": "Drop in J1",
+      "text": "Pass the controller and J2 leads through the low rear exit one at a time. Plug both into J1, then lower it.",
+      "note": "Long tail toward the desk edge. Ports down, drive up. Leave off the lower disc.",
+      "view": [
+        -0.72,
+        -1,
+        1.3
+      ],
+      "fixed": [
+        0,
+        23,
+        25,
+        26,
+        28,
+        29,
+        31,
+        32,
+        34
+      ],
+      "moves": [
+        {
+          "ids": [
+            62,
+            63,
+            64,
+            65
+          ],
+          "by": [
+            0,
+            0,
+            92
+          ],
+          "arrows": [
+            62
+          ]
+        }
+      ],
+      "tray": [
+        [
+          62,
+          1,
+          "J1  HX-35HM"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          62,
+          63,
+          64,
+          65
+        ],
+        "view": [
+          -0.72,
+          -1,
+          -1.5
+        ],
+        "label": "Two ports underneath"
+      }
+    },
+    {
+      "title": "Strap J1 down",
+      "text": "Rest both 03 straps over the rails with their cutouts around the factory screws. Drive four M3 × 10.",
+      "note": "All four heads must sit below the top of the straps.",
+      "view": [
+        -0.72,
+        -1,
+        1.3
+      ],
+      "fixed": [
+        0,
+        23,
+        25,
+        26,
+        28,
+        29,
+        31,
+        32,
+        34,
+        62,
+        63,
+        64,
+        65
+      ],
+      "moves": [
+        {
+          "ids": [
+            2,
+            3
+          ],
+          "by": [
+            0,
+            0,
+            35
+          ],
+          "arrows": [
+            2,
+            3
+          ]
+        },
+        {
+          "ids": [
+            105,
+            106,
+            107,
+            108
+          ],
+          "by": [
+            0,
+            0,
+            66
+          ],
+          "arrows": [
+            105,
+            106,
+            107,
+            108
+          ]
+        }
+      ],
+      "tray": [
+        [
+          2,
+          2,
+          "03  Strap"
+        ],
+        [
+          "M3x10",
+          4,
+          "M3 × 10"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          0,
+          2,
+          3,
+          62,
+          63,
+          105,
+          106,
+          107,
+          108
+        ],
+        "view": [
+          0,
+          0,
+          1
+        ],
+        "label": "Straps flat, heads sunk"
+      }
+    },
+    {
+      "title": "Fit the J1 drive disc",
+      "text": "Keep J1 centred. Seat its drive disc with the four holes like a plus sign. Lock it with its own centre retainer.",
+      "note": "Align one hole toward the desk edge. Check the disc clears both straps.",
+      "view": [
+        -0.72,
+        -1,
+        1.3
+      ],
+      "fixed": [
+        0,
+        2,
+        3,
+        23,
+        25,
+        26,
+        28,
+        29,
+        31,
+        32,
+        34,
+        62,
+        63,
+        64,
+        65,
+        105,
+        106,
+        107,
+        108
+      ],
+      "moves": [
+        {
+          "ids": [
+            66
+          ],
+          "by": [
+            0,
+            0,
+            26
+          ],
+          "arrows": [
+            66
+          ]
+        },
+        {
+          "ids": [
+            67
+          ],
+          "by": [
+            0,
+            0,
+            46
+          ],
+          "arrows": [
+            67
+          ]
+        }
+      ],
+      "tray": [
+        [
+          "drive",
+          1,
+          "Drive disc"
+        ],
+        [
+          "retainer",
+          1,
+          "Retainer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          2,
+          3,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          105,
+          106,
+          107,
+          108
+        ],
+        "view": [
+          -0.72,
+          -1,
+          0.7
+        ],
+        "label": "Disc and retainer seated"
+      }
+    },
+    {
+      "title": "Tower first, then the ring",
+      "text": "Face into the desk. Seat tower 04 on the disc with its closed wall to your right. Lower ring 02, screw pockets up.",
+      "note": "Do this before J2. The ring cannot pass over a fitted motor.",
+      "view": [
+        -0.8,
+        -1,
+        0.48
+      ],
+      "fixed": [
+        0,
+        2,
+        3,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        105,
+        106,
+        107,
+        108
+      ],
+      "moves": [
+        {
+          "ids": [
+            39
+          ],
+          "by": [
+            0,
+            0,
+            53
+          ],
+          "arrows": [
+            39
+          ]
+        },
+        {
+          "ids": [
+            1
+          ],
+          "by": [
+            0,
+            0,
+            166
+          ],
+          "arrows": [
+            1
+          ]
+        }
+      ],
+      "tray": [
+        [
+          39,
+          1,
+          "04  Tower"
+        ],
+        [
+          1,
+          1,
+          "02  Ring"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          0,
+          1,
+          39
+        ],
+        "view": [
+          -0.72,
+          -1,
+          0.83
+        ],
+        "label": "Ring pockets face up"
+      }
+    },
+    {
+      "title": "Screw down the tower and ring",
+      "text": "Fit four M2 × 6 through the tower floor into the disc. Then snug the six M3 × 10 around ring 02 evenly.",
+      "note": "Use a slim driver, 70 mm or longer, for M2. Stop if the tower rocks or drags.",
+      "view": [
+        -0.76,
+        -1,
+        0.95
+      ],
+      "fixed": [
+        0,
+        1,
+        39
+      ],
+      "moves": [
+        {
+          "ids": [
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "by": [
+            0,
+            0,
+            44
+          ],
+          "arrows": [
+            109,
+            110,
+            111,
+            113,
+            114
+          ]
+        },
+        {
+          "ids": [
+            121,
+            123,
+            125,
+            127
+          ],
+          "by": [
+            0,
+            0,
+            106
+          ],
+          "arrows": [
+            123,
+            127
+          ]
+        }
+      ],
+      "tray": [
+        [
+          "M2x6",
+          4,
+          "M2 × 6"
+        ],
+        [
+          "M3x10",
+          6,
+          "M3 × 10"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          0,
+          1,
+          39,
+          66,
+          67,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          121,
+          123,
+          125,
+          127
+        ],
+        "view": [
+          0,
+          0,
+          1
+        ],
+        "label": "4 inside, 6 around"
+      }
+    },
+    {
+      "title": "Slide in J2, then the crown",
+      "text": "Insert centred J2 tail first. Its ports face left as you look in from the desk edge. Fit crown 25 over the motor nose.",
+      "note": "Hold J2 until the four case screws are in.",
+      "view": [
+        -0.72,
+        1,
+        0.83
+      ],
+      "fixed": [
+        1,
+        39,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        121,
+        123,
+        125,
+        127
+      ],
+      "moves": [
+        {
+          "ids": [
+            68,
+            69,
+            70,
+            71
+          ],
+          "by": [
+            0,
+            0,
+            68
+          ],
+          "arrows": [
+            68
+          ]
+        },
+        {
+          "ids": [
+            47
+          ],
+          "by": [
+            0,
+            0,
+            124
+          ],
+          "arrows": [
+            47
+          ]
+        }
+      ],
+      "tray": [
+        [
+          68,
+          1,
+          "J2  HX-35HM"
+        ],
+        [
+          47,
+          1,
+          "25  Crown"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          1,
+          39,
+          47,
+          68,
+          69,
+          70,
+          71,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114
+        ],
+        "view": [
+          -0.72,
+          1,
+          0.83
+        ],
+        "label": "Ports on the open side"
+      }
+    },
+    {
+      "title": "Four case screws hold J2",
+      "text": "Drive two screws through the crown and two low on the port side. Connect the lead from J1 and a new lead for J3.",
+      "note": "Leave slack outside the base. Use the mounts. Leave the case closure screws alone.",
+      "view": [
+        -0.72,
+        -1,
+        0.5
+      ],
+      "fixed": [
+        1,
+        39,
+        47,
+        68,
+        69,
+        70,
+        71,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "moves": [
+        {
+          "ids": [
+            115
+          ],
+          "by": [
+            0,
+            0,
+            0
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          "case",
+          4,
+          "Case screw"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          39,
+          47,
+          68,
+          69,
+          70,
+          71,
+          115
+        ],
+        "view": [
+          -0.72,
+          1,
+          0.5
+        ],
+        "label": "Port side, lower pair"
+      }
+    },
+    {
+      "title": "Fit both J2 discs",
+      "text": "Keep J2 centred. Fit the drive disc on the smooth side. Fit the passive disc and support on the port side.",
+      "note": "Lock both retainers. Align the four holes on each disc like a plus sign.",
+      "view": [
+        -1,
+        -0.62,
+        0.55
+      ],
+      "fixed": [
+        1,
+        39,
+        47,
+        68,
+        69,
+        70,
+        71,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "moves": [
+        {
+          "ids": [
+            72
+          ],
+          "by": [
+            0,
+            -34,
+            0
+          ],
+          "arrows": [
+            72
+          ]
+        },
+        {
+          "ids": [
+            73
+          ],
+          "by": [
+            0,
+            -55,
+            0
+          ],
+          "arrows": [
+            73
+          ]
+        },
+        {
+          "ids": [
+            74
+          ],
+          "by": [
+            0,
+            34,
+            0
+          ],
+          "arrows": [
+            74
+          ]
+        },
+        {
+          "ids": [
+            75
+          ],
+          "by": [
+            0,
+            55,
+            0
+          ],
+          "arrows": [
+            75
+          ]
+        }
+      ],
+      "tray": [
+        [
+          "drive",
+          1,
+          "Drive disc"
+        ],
+        [
+          "passive",
+          1,
+          "Passive + support"
+        ],
+        [
+          "retainer",
+          2,
+          "Retainer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          39,
+          47,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          115
+        ],
+        "view": [
+          -0.72,
+          1,
+          0.5
+        ],
+        "label": "Passive side seated"
+      }
+    }
+  ],
+  "links": [
+    {
+      "title": "Slide J3 into its socket",
+      "text": "Push the centred J3 motor in tail first. Smooth drive face in front, ports behind.",
+      "note": "First run one M3 × 10 in and out of each side hole of 09.",
+      "view": [
+        0.72,
+        -1,
+        0.83
+      ],
+      "fixed": [
+        50
+      ],
+      "moves": [
+        {
+          "ids": [
+            76,
+            77,
+            78,
+            79
+          ],
+          "by": [
+            74,
+            0,
+            0
+          ],
+          "arrows": [
+            76
+          ]
+        }
+      ],
+      "tray": [
+        [
+          50,
+          1,
+          "09  Socket"
+        ],
+        [
+          76,
+          1,
+          "J3  HX-35HM"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          50,
+          76,
+          77,
+          78,
+          79
+        ],
+        "view": [
+          0.72,
+          1,
+          0.83
+        ],
+        "label": "Ports on the back"
+      }
+    },
+    {
+      "title": "Cap the motor",
+      "text": "Slide the crown over the motor nose. Its two flat tabs go in front.",
+      "note": "The tab holes must line up with the holes in 09.",
+      "view": [
+        0.72,
+        -1,
+        0.83
+      ],
+      "fixed": [
+        50,
+        76,
+        77,
+        78,
+        79
+      ],
+      "moves": [
+        {
+          "ids": [
+            48
+          ],
+          "by": [
+            59,
+            0,
+            0
+          ],
+          "arrows": [
+            48
+          ]
+        }
+      ],
+      "tray": [
+        [
+          48,
+          1,
+          "25  Crown"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          48,
+          50,
+          76,
+          77,
+          78,
+          79
+        ],
+        "view": [
+          0.72,
+          -1,
+          0.83
+        ],
+        "label": "Crown seated"
+      }
+    },
+    {
+      "title": "Add four case screws",
+      "text": "Drive two in front through the crown tabs. Turn the unit around and drive two behind.",
+      "note": "Use the servo mounting screws. Leave the case closure screws alone.",
+      "view": [
+        0.42,
+        -1,
+        0.5
+      ],
+      "fixed": [
+        48,
+        50,
+        76,
+        77,
+        78,
+        79
+      ],
+      "moves": [
+        {
+          "ids": [
+            116
+          ],
+          "by": [
+            0,
+            0,
+            0
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          "case",
+          4,
+          "Case screw"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          48,
+          50,
+          76,
+          77,
+          78,
+          79,
+          116
+        ],
+        "view": [
+          -0.42,
+          1,
+          0.5
+        ],
+        "label": "Back pair"
+      }
+    },
+    {
+      "title": "Fit both J3 discs",
+      "text": "Plug in the J2 lead and a new lead for J4. Lock the drive disc in front and the passive disc with support behind.",
+      "note": "Keep J3 centred. Set the four holes on each disc like a plus sign.",
+      "view": [
+        0.72,
+        -1,
+        0.83
+      ],
+      "fixed": [
+        48,
+        50,
+        76,
+        77,
+        78,
+        79,
+        116
+      ],
+      "moves": [
+        {
+          "ids": [
+            80
+          ],
+          "by": [
+            0,
+            -42,
+            0
+          ],
+          "arrows": [
+            80
+          ]
+        },
+        {
+          "ids": [
+            81
+          ],
+          "by": [
+            0,
+            -65,
+            0
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            82
+          ],
+          "by": [
+            0,
+            42,
+            0
+          ],
+          "arrows": [
+            82
+          ]
+        },
+        {
+          "ids": [
+            83
+          ],
+          "by": [
+            0,
+            65,
+            0
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          "drive",
+          1,
+          "Drive disc"
+        ],
+        [
+          "passive",
+          1,
+          "Passive + support"
+        ],
+        [
+          "retainer",
+          2,
+          "Retainer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          48,
+          50,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          116
+        ],
+        "view": [
+          0.72,
+          1,
+          0.83
+        ],
+        "label": "Passive side"
+      }
+    },
+    {
+      "title": "Start the matching J4 unit",
+      "text": "Build a second one the same way. Slide in the centred J4 motor, then add the crown.",
+      "note": "Drive face in front, ports behind. Pre-thread both side holes again.",
+      "view": [
+        0.72,
+        -1,
+        0.83
+      ],
+      "fixed": [
+        53
+      ],
+      "moves": [
+        {
+          "ids": [
+            84,
+            85,
+            86,
+            87
+          ],
+          "by": [
+            77,
+            0,
+            0
+          ],
+          "arrows": [
+            84
+          ]
+        },
+        {
+          "ids": [
+            49
+          ],
+          "by": [
+            134,
+            0,
+            0
+          ],
+          "arrows": [
+            49
+          ]
+        }
+      ],
+      "tray": [
+        [
+          53,
+          1,
+          "09  Socket"
+        ],
+        [
+          84,
+          1,
+          "J4  HX-35HM"
+        ],
+        [
+          49,
+          1,
+          "25  Crown"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          49,
+          53,
+          84,
+          85,
+          86,
+          87
+        ],
+        "view": [
+          0.72,
+          -1,
+          0.83
+        ],
+        "label": "Both seated"
+      }
+    },
+    {
+      "title": "Finish the J4 unit",
+      "text": "Fit two case screws per side. Connect the J3 lead and leave a port for J5. Fit and retain both discs as on J3.",
+      "note": "Centre J4. Set both hole patterns like plus signs. Check the spare port is accessible.",
+      "view": [
+        0.72,
+        -1,
+        0.83
+      ],
+      "fixed": [
+        49,
+        53,
+        84,
+        85,
+        86,
+        87
+      ],
+      "moves": [
+        {
+          "ids": [
+            117
+          ],
+          "by": [
+            0,
+            0,
+            0
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            88
+          ],
+          "by": [
+            0,
+            -44,
+            0
+          ],
+          "arrows": [
+            88
+          ]
+        },
+        {
+          "ids": [
+            89
+          ],
+          "by": [
+            0,
+            -66,
+            0
+          ],
+          "arrows": []
+        },
+        {
+          "ids": [
+            90
+          ],
+          "by": [
+            0,
+            44,
+            0
+          ],
+          "arrows": [
+            90
+          ]
+        },
+        {
+          "ids": [
+            91
+          ],
+          "by": [
+            0,
+            66,
+            0
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          "case",
+          4,
+          "Case screw"
+        ],
+        [
+          "drive",
+          1,
+          "Drive disc"
+        ],
+        [
+          "passive",
+          1,
+          "Passive + support"
+        ],
+        [
+          "retainer",
+          2,
+          "Retainer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          49,
+          53,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          117
+        ],
+        "view": [
+          -0.42,
+          1,
+          0.5
+        ],
+        "label": "Back pair and disc"
+      }
+    },
+    {
+      "title": "Join J2 to J3",
+      "text": "With J2 and J3 facing the same way, fit 06 L on the port side and R on the drive side. Press both keys inward.",
+      "note": "Use the 191 mm pair. Keep the elbow open. Both long slotted edges face away from the bend.",
+      "view": [
+        0.43,
+        -1,
+        1.15
+      ],
+      "fixed": [
+        39,
+        47,
+        48,
+        50,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        115,
+        116
+      ],
+      "moves": [
+        {
+          "ids": [
+            52
+          ],
+          "by": [
+            0,
+            -66,
+            0
+          ],
+          "arrows": [
+            52
+          ]
+        },
+        {
+          "ids": [
+            51
+          ],
+          "by": [
+            0,
+            66,
+            0
+          ],
+          "arrows": [
+            51
+          ]
+        }
+      ],
+      "tray": [
+        [
+          51,
+          1,
+          "06 L · Port side"
+        ],
+        [
+          52,
+          1,
+          "06 R · Drive side"
+        ],
+        [
+          50,
+          1,
+          "J3 unit"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          51
+        ],
+        "view": [
+          0.45,
+          -1,
+          0.6
+        ],
+        "label": "Relieved corner toward bend"
+      }
+    },
+    {
+      "title": "Fasten both 06 sides",
+      "text": "Each side takes four M2 at J2 and one M3 at the key. Start all five by hand, then snug evenly.",
+      "note": "Check both keys sit flat against 09. Support J3 until both sides are secure.",
+      "view": [
+        0.42,
+        -1,
+        0.5
+      ],
+      "fixed": [
+        39,
+        47,
+        48,
+        50,
+        51,
+        52,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        115,
+        116
+      ],
+      "moves": [
+        {
+          "ids": [
+            102
+          ],
+          "by": [
+            0,
+            0,
+            0
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          "M2x6",
+          8,
+          "M2 × 6"
+        ],
+        [
+          "M3x10",
+          2,
+          "M3 × 10"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          39,
+          47,
+          48,
+          50,
+          51,
+          52,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          102,
+          115,
+          116
+        ],
+        "view": [
+          0.42,
+          1,
+          0.5
+        ],
+        "label": "Same five on the back"
+      }
+    },
+    {
+      "title": "Join J3 to J4",
+      "text": "Keep 06 fitted. Align the drives of J4 and J3. Press the 239 mm pair inward, L on the port side and R on the drive side.",
+      "note": "Both short ribs face into the bend. The drawing hides 06. Leave the J4 port free.",
+      "view": [
+        0.43,
+        -1,
+        1.15
+      ],
+      "fixed": [
+        48,
+        49,
+        50,
+        53,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        116,
+        117
+      ],
+      "moves": [
+        {
+          "ids": [
+            55
+          ],
+          "by": [
+            0,
+            -66,
+            0
+          ],
+          "arrows": [
+            55
+          ]
+        },
+        {
+          "ids": [
+            54
+          ],
+          "by": [
+            0,
+            66,
+            0
+          ],
+          "arrows": [
+            54
+          ]
+        }
+      ],
+      "tray": [
+        [
+          54,
+          1,
+          "07 L · Port side"
+        ],
+        [
+          55,
+          1,
+          "07 R · Drive side"
+        ],
+        [
+          53,
+          1,
+          "J4 unit"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          54
+        ],
+        "view": [
+          0.45,
+          -1,
+          0.6
+        ],
+        "label": "Long rib outside the bend"
+      }
+    },
+    {
+      "title": "Fasten both 07 sides",
+      "text": "Each side takes four M2 at J3 and one M3 at the key. Start all five by hand, then snug evenly.",
+      "note": "Support the arm. Check that 07 passes inside 06 without rubbing. Stop if a cable snags.",
+      "view": [
+        0.51,
+        -1,
+        0.46
+      ],
+      "fixed": [
+        48,
+        49,
+        50,
+        53,
+        54,
+        55,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        116,
+        117
+      ],
+      "moves": [
+        {
+          "ids": [
+            103
+          ],
+          "by": [
+            0,
+            0,
+            0
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          "M2x6",
+          8,
+          "M2 × 6"
+        ],
+        [
+          "M3x10",
+          2,
+          "M3 × 10"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          48,
+          49,
+          50,
+          53,
+          54,
+          55,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          103,
+          116,
+          117
+        ],
+        "view": [
+          0.42,
+          1,
+          0.5
+        ],
+        "label": "Same five on the back"
+      }
+    }
+  ],
+  "hand": [
+    {
+      "title": "Seat J5 in the rear cup",
+      "text": "Slide centred J5 into the open end of cup 12, drive shaft toward the wrist. Fit four case screws from the rear.",
+      "note": "Check 7.5 mm of clear depth in all four M3 pilots on 12 before fitting J5.",
+      "view": [
+        -0.7,
+        -1,
+        0.65
+      ],
+      "fixed": [
+        59
+      ],
+      "moves": [
+        {
+          "ids": [
+            92,
+            93,
+            94
+          ],
+          "by": [
+            -77,
+            0,
+            0
+          ],
+          "arrows": [
+            92
+          ]
+        },
+        {
+          "ids": [
+            118
+          ],
+          "by": [
+            42,
+            0,
+            0
+          ],
+          "arrows": [
+            118
+          ]
+        }
+      ],
+      "tray": [
+        [
+          59,
+          1,
+          "12  Rear cup"
+        ],
+        [
+          92,
+          1,
+          "J5  HX-35H"
+        ],
+        [
+          "case",
+          4,
+          "Case screw"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          59,
+          92,
+          93,
+          94,
+          118
+        ],
+        "view": [
+          1,
+          -0.75,
+          0.6
+        ],
+        "label": "Four screws in the rear"
+      }
+    },
+    {
+      "title": "Add the J5 drive disc",
+      "text": "Centre J5. Fit its drive disc with the holes like a plus sign. Lock the centre retainer. Plug in leads for J4 and J6.",
+      "note": "Seat both plugs fully before the rear of J5 is covered.",
+      "view": [
+        -0.7,
+        -1,
+        0.65
+      ],
+      "fixed": [
+        59,
+        92,
+        93,
+        94,
+        118
+      ],
+      "moves": [
+        {
+          "ids": [
+            95
+          ],
+          "by": [
+            -37,
+            0,
+            0
+          ],
+          "arrows": [
+            95
+          ]
+        },
+        {
+          "ids": [
+            96
+          ],
+          "by": [
+            -61,
+            0,
+            0
+          ],
+          "arrows": [
+            96
+          ]
+        }
+      ],
+      "tray": [
+        [
+          "drive",
+          1,
+          "Drive disc"
+        ],
+        [
+          "retainer",
+          1,
+          "Centre retainer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          59,
+          92,
+          93,
+          94,
+          95,
+          96,
+          118
+        ],
+        "view": [
+          1,
+          -0.75,
+          0.6
+        ],
+        "label": "J5 ports at the rear"
+      }
+    },
+    {
+      "title": "Fit the trim and yoke",
+      "text": "Slip trim 23 over the disc. Line up the outer edges of yoke 11 with cup 12. Start all four M2 × 6, then snug evenly.",
+      "note": "The disc sits off centre. Rotate the yoke 180° if it overhangs. Skip trim that rubs.",
+      "view": [
+        -0.55,
+        -1,
+        0.44
+      ],
+      "fixed": [
+        59,
+        92,
+        93,
+        94,
+        95,
+        96,
+        118
+      ],
+      "moves": [
+        {
+          "ids": [
+            61
+          ],
+          "by": [
+            -37,
+            0,
+            0
+          ],
+          "arrows": [
+            61
+          ]
+        },
+        {
+          "ids": [
+            58
+          ],
+          "by": [
+            -89,
+            0,
+            0
+          ],
+          "arrows": [
+            58
+          ]
+        },
+        {
+          "ids": [
+            120,
+            122,
+            124,
+            126
+          ],
+          "by": [
+            -116,
+            0,
+            0
+          ],
+          "arrows": [
+            120,
+            122
+          ]
+        }
+      ],
+      "tray": [
+        [
+          61,
+          1,
+          "23  Trim"
+        ],
+        [
+          58,
+          1,
+          "11  Yoke"
+        ],
+        [
+          "M2x6",
+          4,
+          "M2 × 6"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          58,
+          59,
+          61,
+          92,
+          93,
+          94,
+          95,
+          96,
+          118,
+          120,
+          122,
+          124,
+          126
+        ],
+        "view": [
+          -0.7,
+          -1,
+          0.65
+        ],
+        "label": "Yoke edges align with cup 12"
+      }
+    },
+    {
+      "title": "Add the band and claw body",
+      "text": "Feed both J5 leads out through the top window in band 29. Hold band 29 and claw body 36 to the cup, pocket up.",
+      "note": "Keep the leads clear of the four screw posts.",
+      "view": [
+        0.6,
+        -1,
+        0.75
+      ],
+      "fixed": [
+        58,
+        59,
+        61,
+        92,
+        93,
+        94,
+        95,
+        96,
+        118,
+        120,
+        122,
+        124,
+        126
+      ],
+      "moves": [
+        {
+          "ids": [
+            60
+          ],
+          "by": [
+            49,
+            0,
+            0
+          ],
+          "arrows": [
+            60
+          ]
+        },
+        {
+          "ids": [
+            128
+          ],
+          "by": [
+            108,
+            0,
+            0
+          ],
+          "arrows": [
+            128
+          ]
+        }
+      ],
+      "tray": [
+        [
+          60,
+          1,
+          "29  Band"
+        ],
+        [
+          128,
+          1,
+          "36  Claw body"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          58,
+          59,
+          60,
+          61,
+          92,
+          93,
+          94,
+          95,
+          96,
+          118,
+          120,
+          122,
+          124,
+          126,
+          128
+        ],
+        "view": [
+          -0.35,
+          -0.8,
+          1
+        ],
+        "label": "Window faces up"
+      }
+    },
+    {
+      "title": "Drive the four long screws",
+      "text": "Insert four M3 × 25 through the empty claw body and band into cup 12. Reach the lower screw through the finger channel.",
+      "note": "Fit all four before J6. Use a 2 mm hex driver with an 80 mm shaft.",
+      "view": [
+        1,
+        -0.16,
+        0.096
+      ],
+      "fixed": [
+        58,
+        59,
+        60,
+        61,
+        92,
+        93,
+        94,
+        95,
+        96,
+        118,
+        120,
+        122,
+        124,
+        126,
+        128
+      ],
+      "moves": [
+        {
+          "ids": [
+            132,
+            133
+          ],
+          "by": [
+            135,
+            0,
+            0
+          ],
+          "arrows": [
+            132,
+            133
+          ],
+          "bore": 0
+        },
+        {
+          "ids": [
+            134,
+            135
+          ],
+          "by": [
+            148,
+            0,
+            0
+          ],
+          "arrows": [
+            134,
+            135
+          ],
+          "bore": 33
+        }
+      ],
+      "tray": [
+        [
+          "M3x25",
+          4,
+          "M3 × 25"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          59,
+          60,
+          128,
+          132,
+          133,
+          134,
+          135
+        ],
+        "view": [
+          1,
+          0,
+          0
+        ],
+        "label": "All four heads seated"
+      }
+    },
+    {
+      "title": "Lower J6 into the claw",
+      "text": "Lower centred J6 into the pocket, shaft up. Fit four case screws from below, then plug in the outside lead from J5.",
+      "note": "Leave a slack loop outside the claw. Keep the wires clear of its moving parts.",
+      "view": [
+        0.7,
+        -1,
+        0.45
+      ],
+      "fixed": [
+        58,
+        59,
+        60,
+        61,
+        92,
+        93,
+        94,
+        95,
+        96,
+        118,
+        120,
+        122,
+        124,
+        126,
+        128,
+        132,
+        133,
+        134,
+        135
+      ],
+      "moves": [
+        {
+          "ids": [
+            97,
+            98,
+            99
+          ],
+          "by": [
+            0,
+            0,
+            75
+          ],
+          "arrows": [
+            97
+          ]
+        },
+        {
+          "ids": [
+            119
+          ],
+          "by": [
+            0,
+            0,
+            -42
+          ],
+          "arrows": [
+            119
+          ]
+        }
+      ],
+      "tray": [
+        [
+          97,
+          1,
+          "J6  HX-35H"
+        ],
+        [
+          "case",
+          4,
+          "Case screw"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          59,
+          60,
+          97,
+          98,
+          99,
+          119,
+          128
+        ],
+        "view": [
+          0.6,
+          -0.7,
+          -1
+        ],
+        "label": "Ports and screws below"
+      }
+    },
+    {
+      "title": "Add the J6 drive disc",
+      "text": "With J6 centred, set the four drive disc holes like a plus sign. Fit the centre retainer.",
+      "note": "The disc must sit flat. Match the hook to the neutral position in step 41.",
+      "view": [
+        0.7,
+        -1,
+        0.75
+      ],
+      "fixed": [
+        58,
+        59,
+        60,
+        61,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        118,
+        119,
+        120,
+        122,
+        124,
+        126,
+        128,
+        132,
+        133,
+        134,
+        135
+      ],
+      "moves": [
+        {
+          "ids": [
+            100
+          ],
+          "by": [
+            0,
+            0,
+            32
+          ],
+          "arrows": [
+            100
+          ]
+        },
+        {
+          "ids": [
+            101
+          ],
+          "by": [
+            0,
+            0,
+            63
+          ],
+          "arrows": [
+            101
+          ]
+        }
+      ],
+      "tray": [
+        [
+          "drive",
+          1,
+          "Drive disc"
+        ],
+        [
+          "retainer",
+          1,
+          "Centre retainer"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          59,
+          60,
+          97,
+          98,
+          99,
+          100,
+          101,
+          128,
+          132,
+          133,
+          134,
+          135
+        ],
+        "view": [
+          0.7,
+          -1,
+          0.75
+        ],
+        "label": "J6 disc fitted"
+      }
+    },
+    {
+      "title": "Fasten the moving hook",
+      "text": "Set hook 37 on the J6 disc with its finger forward. Start all four M2 × 6, then snug them evenly.",
+      "note": "Clear all four screw recesses first. Check that the hook turns freely.",
+      "view": [
+        0.38,
+        -1,
+        0.9
+      ],
+      "fixed": [
+        58,
+        59,
+        60,
+        61,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        118,
+        119,
+        120,
+        122,
+        124,
+        126,
+        128,
+        132,
+        133,
+        134,
+        135
+      ],
+      "moves": [
+        {
+          "ids": [
+            129
+          ],
+          "by": [
+            0,
+            0,
+            59
+          ],
+          "arrows": [
+            129
+          ],
+          "target": 100
+        },
+        {
+          "ids": [
+            136,
+            137,
+            138,
+            139
+          ],
+          "by": [
+            0,
+            0,
+            95
+          ],
+          "arrows": [
+            136,
+            137
+          ]
+        }
+      ],
+      "tray": [
+        [
+          129,
+          1,
+          "37  Hook"
+        ],
+        [
+          "M2x6",
+          4,
+          "M2 × 6"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          59,
+          60,
+          97,
+          98,
+          99,
+          100,
+          101,
+          128,
+          129,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139
+        ],
+        "view": [
+          0,
+          0,
+          1
+        ],
+        "label": "Fingers point forward"
+      }
+    },
+    {
+      "title": "Slide on the soft tips",
+      "text": "Turn one tip over so both longer lips face inward. Slide each tip along its tongue until both bumps snap in.",
+      "note": "Aim for a 24 mm gap at centre. Tug gently to check both tips stay put.",
+      "view": [
+        0.008,
+        -0.21,
+        1
+      ],
+      "fixed": [
+        60,
+        97,
+        98,
+        99,
+        100,
+        101,
+        128,
+        129,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "moves": [
+        {
+          "ids": [
+            130
+          ],
+          "by": [
+            14.454,
+            10.1353,
+            0.0
+          ],
+          "arrows": [
+            130
+          ]
+        },
+        {
+          "ids": [
+            131
+          ],
+          "by": [
+            14.454,
+            -10.1353,
+            0.0
+          ],
+          "arrows": [
+            131
+          ]
+        }
+      ],
+      "tray": [
+        [
+          130,
+          2,
+          "38  Soft tip"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          128,
+          129,
+          130,
+          131,
+          136,
+          137,
+          138,
+          139,
+          97,
+          100,
+          101
+        ],
+        "view": [
+          0,
+          0,
+          1
+        ],
+        "label": "Longer lips face inward"
+      }
+    },
+    {
+      "title": "Bring the claw to J4",
+      "text": "Connect the free lead from J5 to J4. Hold the claw pocket up. Fit both 08 plates over the J4 discs and yoke 11.",
+      "note": "J4’s drive side matches J2 and J3. Keep the bosses inward and the leads slack.",
+      "view": [
+        -0.55,
+        -1,
+        0.9
+      ],
+      "fixed": [
+        49,
+        53,
+        58,
+        59,
+        60,
+        61,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        117,
+        118,
+        119,
+        120,
+        122,
+        124,
+        126,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "moves": [
+        {
+          "ids": [
+            56
+          ],
+          "by": [
+            0,
+            48,
+            0
+          ],
+          "arrows": [
+            56
+          ]
+        },
+        {
+          "ids": [
+            57
+          ],
+          "by": [
+            0,
+            -48,
+            0
+          ],
+          "arrows": [
+            57
+          ]
+        }
+      ],
+      "tray": [
+        [
+          56,
+          2,
+          "08  Wrist plate"
+        ],
+        [
+          128,
+          1,
+          "Finished claw"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          49,
+          53,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          84,
+          85,
+          88,
+          89,
+          90,
+          91,
+          97,
+          100,
+          101,
+          128,
+          129,
+          130,
+          131,
+          136,
+          137,
+          138,
+          139
+        ],
+        "view": [
+          0,
+          0,
+          1
+        ],
+        "label": "Plates seated on both sides"
+      }
+    },
+    {
+      "title": "Fasten both sides of the wrist",
+      "text": "Fit four M2 × 6 into the J4 disc and two M3 × 10 into yoke 11 on each side. Support the claw as you work.",
+      "note": "Keep supporting the arm. Check both sides and the slack in the leads.",
+      "view": [
+        -0.3,
+        -1,
+        0.25
+      ],
+      "fixed": [
+        49,
+        53,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        117,
+        118,
+        119,
+        120,
+        122,
+        124,
+        126,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "moves": [
+        {
+          "ids": [
+            104
+          ],
+          "by": [
+            0,
+            0,
+            0
+          ],
+          "arrows": []
+        }
+      ],
+      "tray": [
+        [
+          "M2x6",
+          8,
+          "M2 × 6"
+        ],
+        [
+          "M3x10",
+          4,
+          "M3 × 10"
+        ]
+      ],
+      "inset": {
+        "ids": [
+          49,
+          53,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          95,
+          96,
+          104,
+          117
+        ],
+        "view": [
+          -0.3,
+          1,
+          0.25
+        ],
+        "label": "Same six screws on the far side"
+      }
+    }
+  ]
+}

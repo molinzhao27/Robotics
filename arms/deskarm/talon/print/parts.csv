@@ -1,0 +1,35 @@
+part,quantity,group,render_color,x_mm,y_mm,z_mm,solid_cm3_each,print_note
+00a_horn,1,check,Black PLA,21.99,22.0,3.5,1.1,Test the actual four-hole pattern on both models and both sides.
+00b_back,1,check,Black PLA,43.6,28.0,3.5,2.449,"Test rear hole spacing, socket access and the raised rear panel on J5/J6."
+00c_gauge,1,check,Black PLA,54.0,16.0,12.0,4.763,"1 notch HM, 2 notches H. Holes increase in size: 1.72 / 2.45 / 2.62 / 3.45."
+00d_wire,1,check,Black PLA,20.5,25.0,3.0,1.065,Feed the two actual lead ends through the wrist opening one at a time.
+00f_edge,1,check,Black PLA,108.0,42.5,3.2,6.103,"Unloaded desk gauge only. Top tongue 68 mm, bottom 42 mm. Try 5.85 AF nut, 6.35 head and 7.7 washer holes."
+00g_tip_fit,1,check,Black PLA,21.78,14.4,12.0,1.293,Check one sleeve on the tongue first. Remove supports from both snap bumps.
+01_deck,1,base,Black PLA,80.0,80.0,57.55,123.159,"Four M3 x 25 through raised seats, washers and saddle nuts. Inspect all six thrust shoes for equal height."
+02_ring,1,base,Black PLA,80.0,79.98,6.1,14.76,Counterbores up. Keep the underside flat over the rotor.
+03_yaw_strap,2,base,Black PLA,26.5,12.55,3.6,0.795,"Two M3 x 10 low heads, fully seated below the top face. Keep the swept surface clear."
+04_turntable,1,base,Black PLA,61.6,61.58,64.0,61.937,Print shoulder and disc together. Ring goes over the bare tower before J2.
+06_upper_L,1,arms,White PLA,191.0,32.6,13.0,21.785,Matched L/R pair. Both slotted edges face away from the fold. Outside face down. Clear four head recesses. Four M2 x 6 per plate. Horn boss up.
+06_upper_R,1,arms,White PLA,191.0,32.6,13.0,21.785,Matched L/R pair. Both slotted edges face away from the fold. Outside face down. Clear four head recesses. Four M2 x 6 per plate. Horn boss up.
+07_forearm_L,1,arms,White PLA,239.0,32.6,13.0,22.289,Matched L/R pair. Both slotted edges face away from the fold. Outside face down. Clear four head recesses. Four M2 x 6 per plate. Horn boss up.
+07_forearm_R,1,arms,White PLA,239.0,32.6,13.0,22.289,Matched L/R pair. Both slotted edges face away from the fold. Outside face down. Clear four head recesses. Four M2 x 6 per plate. Horn boss up.
+08_wrist,2,arms,Black PLA,44.64,31.5,10.0,5.81,Outside face down. Clear four head recesses. Four M2 x 6 per plate. Horn boss up.
+09_socket,2,arms,Black PLA,33.2,44.5,61.0,36.937,Common keyed J3/J4 socket. Pre-thread one M3 pilot per side.
+11_yoke,1,hand,Black PLA,29.3,53.0,9.0,11.819,Fixed to J5 horn before the wrist cheeks. Recess up.
+12_roll_cup,1,hand,Black PLA,51.2,41.6,35.7,19.003,J5 points back toward the wrist. Rear face on bed.
+20_block,1,practice,White PLA,24.0,24.0,24.0,13.794,Optional practice piece. Weigh the print before matching simulation.
+23_collar,1,hand,Black PLA,51.2,41.6,5.95,3.063,Show face down. Fit over the J5 horn before part 11.
+25_crown,3,skins,Black PLA,25.8,33.2,35.11,4.471,Fit after seating the servo. Share the two front case screws.
+29_band,1,hand,Black PLA,50.6,41.0,14.5,6.327,Side window on local +Z for the servo bus. Check plugs before fastening.
+30_bus_lid,1,pod,Black PLA,48.0,69.0,24.95,14.403,"Print roof down, no support. Two low M3 x 25 in the wells, 2 mm hex key. USB and power point down when installed."
+31_bus_tray,1,pod,Black PLA,48.0,69.0,9.0,11.934,"Seat the unpowered board gently inside the four corner guides. Check underside clearance. Install with lid 30, no screws through the PCB."
+32_saddle,1,saddle,Black PETG,90.0,83.6,72.0,229.583,Print on its broad C side. Check both stud bores and riser sockets. Inspect continuous jaw perimeters.
+33_pad,1,saddle,Black PETG,32.0,68.0,8.0,16.842,"Recesses up. Insert two M3 x 25 from above, threads down. Washers under heads and upper nuts."
+34_riser,1,saddle,Black PETG,26.0,66.0,12.6,16.932,"For desks 12 to under 22 mm only. Print pins up, install pins down in 32. Omit for 22 to 32 mm."
+35_wheel,2,saddle,Black PETG,32.85,32.85,4.0,3.032,Two identical wheels. Wide relief up. Hex down over M3 nut on washer. Alternate small fingertip turns only.
+36_cradle,1,claw,Black PLA,84.9,65.92,44.8,30.197,Pocket up. Clean supports from the tongue and both snap bumps. Fit one sleeve.
+37_hook,1,claw,Black PLA,76.8,40.54,26.55,13.989,Recesses down. Clean both snap bumps. Fit one sleeve with its longer edge inside.
+38_round_tip_TPU,2,claw,TPU 95A,12.0,13.9,11.52,0.61,Two identical sleeves. Print on the flat open seam. Turn one over before fitting.
+39_upper_liner,1,saddle,TPU 95A,60.0,66.0,3.2,6.393,"Same 95A as 38. Desk face on bed. Seat pegs below the four deck nuts, flat against 32."
+40_lower_liner,1,saddle,TPU 95A,35.6,71.6,11.4,5.039,Same 95A as 38. Desk face on bed. Stretch ends over 33 after installing both studs.
+41_lace,4,routing,TPU 95A,54.7,8.8,1.0,0.243,"Print flat with 39 and 40. Optional loose servo lead keeper. Two per link, clear of pivots. Never carry load."

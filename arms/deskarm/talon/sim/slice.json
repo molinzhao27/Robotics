@@ -1,0 +1,99 @@
+{
+  "plates": {
+    "00_first_fit": {
+      "grams": 15.64,
+      "time": "45m 44s"
+    },
+    "00_petg_adjusters": {
+      "grams": 35.4,
+      "time": "1h 46m 29s"
+    },
+    "00_tip_fit": {
+      "grams": 1.35,
+      "time": "8m 43s",
+      "support_g": 0.08
+    },
+    "01_black_base": {
+      "grams": 113.1,
+      "time": "4h 18m 8s"
+    },
+    "01_petg_saddle": {
+      "grams": 178.74,
+      "time": "9h 8m 35s"
+    },
+    "01_tpu_liners": {
+      "grams": 15.34,
+      "time": "2h 1m 46s"
+    },
+    "02_black_turntable": {
+      "grams": 59.71,
+      "time": "2h 32m 40s"
+    },
+    "03_black_joints": {
+      "grams": 77.97,
+      "time": "3h 7m 2s"
+    },
+    "04_black_claw": {
+      "grams": 81.94,
+      "time": "3h 19m 46s",
+      "support_g": 3.39
+    },
+    "04_claw_only": {
+      "grams": 45.12,
+      "time": "1h 41m 57s",
+      "support_g": 3.39
+    },
+    "04_tpu_tips": {
+      "grams": 1.47,
+      "time": "12m 30s"
+    },
+    "05_black_trim": {
+      "grams": 35.71,
+      "time": "1h 19m 6s"
+    },
+    "06_white_channels": {
+      "grams": 89.53,
+      "time": "3h 12m 18s"
+    },
+    "07_white_practice": {
+      "grams": 6.97,
+      "time": "19m 35s"
+    }
+  },
+  "grams_per_part": {
+    "00a_horn": 1.16,
+    "00b_back": 2.55,
+    "00c_gauge": 4.62,
+    "00d_wire": 1.15,
+    "00f_edge": 6.16,
+    "00g_tip_fit": 1.27,
+    "01_deck": 102.83,
+    "02_ring": 12.32,
+    "03_yaw_strap": 0.84,
+    "04_turntable": 45.71,
+    "06_upper_L": 21.48,
+    "06_upper_R": 21.46,
+    "07_forearm_L": 23.29,
+    "07_forearm_R": 23.3,
+    "08_wrist": 5.72,
+    "09_socket": 33.26,
+    "11_yoke": 9.13,
+    "12_roll_cup": 20.28,
+    "20_block": 6.97,
+    "23_collar": 3.66,
+    "25_crown": 5.24,
+    "29_band": 7.41,
+    "30_bus_lid": 16.34,
+    "31_bus_tray": 10.28,
+    "32_saddle": 178.74,
+    "33_pad": 14.52,
+    "34_riser": 14.58,
+    "35_wheel": 3.15,
+    "36_cradle": 31.06,
+    "37_hook": 10.66,
+    "38_round_tip_TPU": 0.74,
+    "39_upper_liner": 7.95,
+    "40_lower_liner": 6.22,
+    "41_lace": 0.29
+  }
+}

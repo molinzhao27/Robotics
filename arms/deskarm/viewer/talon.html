@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deskarm Talon • Assembly</title>
+<style>
+:root {color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,CanvasText);font:14px/1.4 var(--font-sans,-apple-system,system-ui,sans-serif)}
+main{max-width:1024px;margin:auto}
+button{font:inherit;font-weight:530;color:inherit;cursor:pointer;padding:7px 12px;border:1px solid transparent;background:none;border-radius:8px;white-space:nowrap}
+button:hover{border-color:var(--border,#a3aeaf)}
+button[aria-pressed=true]{background:#2b393c;color:white}
+#stage{height:clamp(310px,76vw,752px);position:relative;overflow:hidden;border-radius:var(--radius,14px);background:linear-gradient(150deg,#bcc5c6 0%,#d4d8d6 58%,#b8bdbc 100%);color:#243536}
+#stage:focus-visible{outline:2px solid #409f7b;outline-offset:-3px}
+canvas{display:block;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+#stage>div{position:absolute;z-index:1}
+#zoom{right:12px;top:12px;display:flex;gap:2px;align-items:center;border-radius:9px;background:#f4f5f3f0;padding:2px}
+#zoom button{padding:2px 9px;font-size:18px;line-height:1.4}
+#zoom #reset{font-size:12px}
+#hint{top:17px;left:16px;font-size:12px;font-weight:540;pointer-events:none}
+nav,.options,.controls,.variants,section{display:flex;align-items:center;gap:3px}
+.options{justify-content:space-between;flex-wrap:wrap;gap:5px;margin-top:9px;font-size:13px}
+.variants{display:none}
+.close .variants{display:flex}
+label{display:flex;gap:8px;align-items:center}
+section{margin:8px 5px 0;justify-content:space-between;gap:15px}
+section label{flex:1;gap:12px;font-size:13px}
+output{font-variant-numeric:tabular-nums;min-width:47px;text-align:right;font-weight:600}
+input{accent-color:#258464;cursor:pointer}
+input[type=range]{flex:1;min-width:54px}
+input[type=checkbox]{width:16px;height:16px;margin:0}
+button:disabled{opacity:.36;cursor:auto}
+@media(max-width:560px){#hint{font-size:11px;left:11px}#stage{height:clamp(306px,90vw,480px)}button{padding:6px 9px}.options{font-size:12px;justify-content:center}section{flex-wrap:wrap;gap:7px}section label{gap:8px}nav{justify-content:center;flex-wrap:wrap}.variants{width:100%;justify-content:center}.controls{display:flex}}
+</style>
+<main>
+<div id="stage" tabindex="0" aria-label="Drag or use arrow keys to rotate the assembled arm"><div id="hint">Drag to rotate</div><div id="zoom"><button id="out" aria-label="Zoom out">−</button><button id="reset">Reset</button><button id="in" aria-label="Zoom in">+</button></div></div>
+<div class="options" id="options">
+<nav aria-label="Arm pose"><button id="upright" aria-pressed="true">Upright</button><button id="reach" aria-pressed="false">Reach</button><button id="pickup" aria-pressed="false">Pickup</button><button id="close" aria-pressed="false">Close</button><button id="hand" aria-pressed="false">Wrist</button></nav>
+<div class="variants" role="group" aria-label="Close pickup angle"><button id="straight" aria-pressed="false">Straight</button><button id="tilted" aria-pressed="true">Tilted</button></div>
+<div class="controls" role="group" aria-label="Camera"><button id="iso" aria-pressed="true">3D</button><button id="side" aria-pressed="false">Side</button><button id="top" aria-pressed="false">Top</button></div></div>
+<section><label for="gap">Opening<input id="gap" type="range" min="2" max="48" value="31" step="1"><output for="gap" id="readout">31 mm</output></label><label><input type="checkbox" checked id="desk">Desk</label></section>
+</main>
+<template id="license">%%LICENSE%%</template>
+<script type="application/json" id="data">%%DATA%%</script>
+<script>%%APP%%</script></html>

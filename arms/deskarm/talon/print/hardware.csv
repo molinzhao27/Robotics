@@ -1,0 +1,20 @@
+item,quantity,source,location,selection_or_fit_check
+Hiwonder HX-35HM,4,owned,J1 to J4,Two horn planes 40.50 mm for J2 to J4 / verify with 00c
+Hiwonder HX-35H double shaft,2,owned,J5 and J6,One horn / verify rear posts and 35.50 mm rear land to drive face with 00b and 00c
+BusLinker V3.0,1,owned,optional rear enclosure,Test 42 x 33 x 15 mm board / 36 x 28 mm mounting lands / check corner and plug clearance / captured by lid without PCB screws
+Regulated 12 V 5 A adapter,1,owned,one unloaded servo bench check only,Check polarity voltage and connector / six-servo power system unresolved
+Metal drive discs,6,check kit or purchase,J1 to J6,Match each model and spline / confirm 4 threaded M2 positions on 14 mm circle with 00a / metal option may be separate
+Passive discs and supports,3,check kit or purchase,J2 to J4,Match shafts and original bearings / test both sides
+Disc centre retainers,9,check kit or purchase,6 active plus 3 passive,Use model-specific hardware / check clearance through 7.7 mm hole
+M2 x 6 low head,36,M2 pack if missing and compatible,4 per disc / 4 each on 04 11 37 and 8 each on pairs 06 07 08,3.50 to 3.55 mm nominal stack / 2.45 to 2.50 mm in horn / head <= 3.8 mm by 1.4 mm
+Servo case mounting screws,20,verify thread and length,J2 to J4 use 4 each including two front through 25 / J5 and J6 use 4 rear each,2.45 mm clearance holes / use the correct mounting hardware and safe engagement / leave case closure screws alone
+M3 x 10 low button,18,M3 kit,6 ring 02 / 4 straps 03 / 4 keys 06 and 07 / 4 wrist 08 to 11,Unflanged ISO 7380-1 button <= 5.7 mm by 1.65 mm / seat below straps and verify free rotation
+M3 x 25 low button,10,M3 kit,4 from 01 to 32 / 4 through 36 and 29 into 12 / 2 down through pad 33,Same low head / fully threaded M3 x 0.5 / hand screws before installing J6
+M3 x 25 low button (pod),2,M3 kit if using pod,30 and 31 into 32,Same low head / 12 total with pod / confirm USB and power clearance
+M3 hex nuts,8,M3 kit,4 in 32 upper jaw / 2 snug under 33 / 2 turning inside 35,Plain 5.5 mm across flats and 2.4 mm high / check pocket in 00f / use 35 to hold the top nut during assembly
+M3 flat washers,10,M3 kit,4 on deck 01 / 2 under heads in 33 / 2 under 33 / 2 beneath wheels 35,3.2 x 7 x 0.5 mm / plain flat / both adjuster nuts bear on steel
+39_upper_liner,1,print,32 top jaw,1.6 mm TPU 95A / seat the four pegs in the nut pockets
+40_lower_liner,1,print,33 pad,1.6 mm TPU 95A at desk / fit over the ends after tightening both upper nuts
+41_lace,4,print,2 along 06 and 2 along 07,Optional TPU 95A / pass through lacing slot and close loosely around wires only / check for snagging
+Servo leads,as needed,verify reach and rating,slack loops throughout 210 and 258 mm links and each joint,Check plug pinout and current rating / measure before buying extensions
+38_round_tip_TPU,2,print,snap tongues on 36 and 37,TPU sleeves / try one on 00g / long lips inward / test for slip and tearing
