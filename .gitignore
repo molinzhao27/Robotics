@@ -1,7 +1,14 @@
-.venv/
-__pycache__/
 .DS_Store
-
-# mock-up slicing scratch (oriented STLs, G-code, presets per plate)
-cad/five_finger/mockup/plates/.work/
-cad/five_finger/mockup/plates/*.3mf
+.venv/
+.work/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+!.env.example
+*.gcode
+*.gcode.3mf
+*.blend[0-9]*
