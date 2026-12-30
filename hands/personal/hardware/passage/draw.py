@@ -1,6 +1,6 @@
 """Cuts through the sliced index as the check sees it. Writes preview.png, about 25 s.
 
-From cad/personal:  python -m hardware.passage.draw [--plates FOLDER]
+From hands/personal:  python -m hardware.passage.draw [--plates FOLDER]
 """
 
 import argparse

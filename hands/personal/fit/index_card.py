@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 from digits.digit import pose_digit
 
 SOURCE = ROOT / "digits/bench"
-PDF = ROOT.parents[1] / "output/pdf/index_bench.pdf"
+PDF = ROOT / "output/pdf/index_bench.pdf"
 COAL, GREEN, LIGHT, RUST, GREY = map(
     HexColor, ("#1e3033", "#186451", "#e3efeb", "#b54e2b", "#4c6265")
 )

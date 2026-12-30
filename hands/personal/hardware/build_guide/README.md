@@ -25,7 +25,7 @@ Print at 100 percent and check the 20 mm bar on page 2.
 
 ## Rebuild
 
-From `cad/personal`, with the project's Python and `pymupdf` for the checks
+From `hands/personal`, with the project's Python and `pymupdf` for the checks
 
 ```sh
 python hardware/build_guide/guide.py        # writes the PDF, rendered on the CPU

@@ -1,6 +1,6 @@
 """Shape the pads and write pads.json, changes.json and stl/. About 10 s.
 
-    /Users/molin/AmazingHand/.venv/bin/python pads.py && python templates.py && python check.py
+    python pads.py && python templates.py && python check.py
 
 A pad is a flat foam cut-out taped to one face of one link. Its underside follows the face (and the edge bevel,
 which soft foam drapes over). Its top is one gently crowned surface, as high as the approved outline allows.

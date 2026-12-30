@@ -27,7 +27,7 @@ def out():
     tries = [Path(p) for p in [os.environ.get("HAND_OUT")] if p] + [HERE / "out"]
     git = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=HERE, capture_output=True, text=True)
     if git.returncode == 0:
-        tries.append(Path(git.stdout.strip()).parent / "cad/personal/out")
+        tries.append(Path(git.stdout.strip()).parent / "hands/personal/out")
     for p in tries:
         if (p / "hardware/meshes/palm_10.npz").exists():
             return p

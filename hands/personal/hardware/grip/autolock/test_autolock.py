@@ -1,4 +1,4 @@
-"""cd cad/personal && HAND_OUT=/path/to/out python -m pytest -q hardware/grip/autolock"""
+"""cd hands/personal && HAND_OUT=/path/to/out python -m pytest -q hardware/grip/autolock"""
 
 import json
 

@@ -1,6 +1,6 @@
 """Bend the approved slim skin into the bottle grip and write it for Blender.
 
-Run from cad/personal: python -m hardware.grip.render.pose --cache <path to out>
+Run from hands/personal: python -m hardware.grip.render.pose --cache <path to out>
 Scene frame: +Z up (against gravity), +X towards the fingers, bottle centre at 0.
 """
 

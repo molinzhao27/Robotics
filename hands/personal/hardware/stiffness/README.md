@@ -21,4 +21,4 @@ Print the [rail comparison](../rail_test/README.md) before the palm. Use its loa
 
 ## Reproduce
 
-In `cad/personal/hardware/stiffness` run `python screen.py` for the full set. The mesh hash must match the active palm. [fe.py](fe.py) implements the elasticity calculation and [network.py](network.py) gives a secondary beam estimate.
+In `hands/personal/hardware/stiffness` run `python screen.py` for the full set. The mesh hash must match the active palm. [fe.py](fe.py) implements the elasticity calculation and [network.py](network.py) gives a secondary beam estimate.

@@ -1,4 +1,4 @@
-"""Make a freestanding hand with ten tendon inputs. Run from cad/personal.
+"""Make a freestanding hand with ten tendon inputs. Run from hands/personal.
 
 python -m hardware.build              # rebuild bases, palm, STLs, STEP and reports
 python -m hardware.build --cached     # reuse base BREP files during truss design

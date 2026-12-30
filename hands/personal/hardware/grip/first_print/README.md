@@ -105,10 +105,10 @@ With the lock backed out 2½ turns, add the spread line and spread elastic throu
 
 ## Rebuild
 
-From `cad/personal`. `HAND_OUT` is an existing build cache and is only read.
+From `hands/personal`. `HAND_OUT` is an existing build cache and is only read.
 
 ```sh
-export HAND_OUT=/path/to/cad/personal/out
+export HAND_OUT=/path/to/hands/personal/out
 python -m hardware.grip.first_print.build      # stl/, manifest.json, 10 s
 python -m hardware.grip.first_print.check      # report.json, 30 s
 python -m hardware.grip.first_print.slicing    # plates/, slicing.json, 1 min, macOS with Anycubic Slicer Next

@@ -1,6 +1,6 @@
 """Fit, travel, access and lock checks on the files in changes.json. Rigid nominal CAD, no loads.
 
-    cd cad/personal && HAND_OUT=/path/to/out python -m hardware.grip.knuckles.check     # about 90 s in two processes, writes report.json
+    cd hands/personal && HAND_OUT=/path/to/out python -m hardware.grip.knuckles.check     # about 90 s in two processes, writes report.json
 """
 
 import json

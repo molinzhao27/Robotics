@@ -1,4 +1,4 @@
-"""Turn readings into travel, friction and joint angles. From cad/personal:
+"""Turn readings into travel, friction and joint angles. From hands/personal:
 
     python -m hardware.pose_gauge.reduce pulls my_pulls.csv    # copy of pulls_template.csv
     python -m hardware.pose_gauge.reduce photo my_photo.csv    # copy of photo_template.csv, pixels from any image viewer

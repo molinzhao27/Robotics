@@ -1,6 +1,6 @@
 """Run each grip test suite with isolated imports, without launching the viewer.
 
-From cad/personal run python -m hardware.grip.verify [kit study ...]. Heavy
+From hands/personal run python -m hardware.grip.verify [kit study ...]. Heavy
 slicing, the multi-minute sensitivity sweeps, and firmware have separate checks.
 """
 

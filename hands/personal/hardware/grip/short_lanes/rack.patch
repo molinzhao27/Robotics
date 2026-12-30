@@ -1,6 +1,6 @@
-diff -ru a/cad/personal/hardware/grip/power/design.json b/cad/personal/hardware/grip/power/design.json
---- a/cad/personal/hardware/grip/power/design.json	2026-12-29 22:18:10
-+++ b/cad/personal/hardware/grip/power/design.json	2026-12-29 22:22:45
+diff -ru a/hands/personal/hardware/grip/power/design.json b/hands/personal/hardware/grip/power/design.json
+--- a/hands/personal/hardware/grip/power/design.json	2026-12-29 22:18:10
++++ b/hands/personal/hardware/grip/power/design.json	2026-12-29 22:22:45
 @@ -7,7 +7,7 @@
      "MG996R": {"stall_a_6v": 2.5, "stall_a_6v_other_source": 1.4, "stall_kgcm": {"4.8": 9.0, "6.0": 11.0}, "idle_a": 0.01, "v": [4.8, 6.0],
                 "drum_mm": 14.0, "lead_awg": 26, "lead_m": 0.30, "mass_g": 55.0},
@@ -10,9 +10,9 @@ diff -ru a/cad/personal/hardware/grip/power/design.json b/cad/personal/hardware/
    },
    "radius_allowance_mm": 0.15,
    "hold_factor": 2.0,
-diff -ru a/cad/personal/hardware/grip/rack/build.py b/cad/personal/hardware/grip/rack/build.py
---- a/cad/personal/hardware/grip/rack/build.py	2026-12-29 22:18:10
-+++ b/cad/personal/hardware/grip/rack/build.py	2026-12-29 22:22:45
+diff -ru a/hands/personal/hardware/grip/rack/build.py b/hands/personal/hardware/grip/rack/build.py
+--- a/hands/personal/hardware/grip/rack/build.py	2026-12-29 22:18:10
++++ b/hands/personal/hardware/grip/rack/build.py	2026-12-29 22:22:45
 @@ -2,6 +2,7 @@
  
  import csv
@@ -85,9 +85,9 @@ diff -ru a/cad/personal/hardware/grip/rack/build.py b/cad/personal/hardware/grip
          power_board=dict({k: list(v) for k, v in r.POWER.items()}, note="reserved space, mounting holes belong to ../power", sled_rear_edge_y_run=r.SLED_Y[0]),
          beam_slots=dict(rows_y=[*r.A_ROWS, *r.B_ROWS, *r.C_ROWS], screw_centres_from_lane_x=[[-r.SLOT_X[1], -r.SLOT_X[0]], list(r.SLOT_X)], width=r.M3),
          ports=[{k: (list(v) if isinstance(v, tuple) else round(v, 2) if isinstance(v, float) else v) for k, v in p.items()} for p in r.ports()],
-diff -ru a/cad/personal/hardware/grip/rack/check.py b/cad/personal/hardware/grip/rack/check.py
---- a/cad/personal/hardware/grip/rack/check.py	2026-12-29 22:18:10
-+++ b/cad/personal/hardware/grip/rack/check.py	2026-12-29 22:22:45
+diff -ru a/hands/personal/hardware/grip/rack/check.py b/hands/personal/hardware/grip/rack/check.py
+--- a/hands/personal/hardware/grip/rack/check.py	2026-12-29 22:18:10
++++ b/hands/personal/hardware/grip/rack/check.py	2026-12-29 22:22:45
 @@ -74,7 +74,11 @@
      items = [(n, s, bb(s)) for n, s in items]
      for q in r.LANES:
@@ -142,9 +142,9 @@ diff -ru a/cad/personal/hardware/grip/rack/check.py b/cad/personal/hardware/grip
      rows["MG996R torque at 13.8 N, kgf cm"] = round(P * 1.415 / 9.80665, 2)
      rows["dead wrap leaves this share of the pull on the knot, friction 0.12"] = round(exp(-0.12 * radians(r.PRE_DEG)), 2)
      return rows
-diff -ru a/cad/personal/hardware/grip/rack/rack.py b/cad/personal/hardware/grip/rack/rack.py
---- a/cad/personal/hardware/grip/rack/rack.py	2026-12-29 22:18:10
-+++ b/cad/personal/hardware/grip/rack/rack.py	2026-12-29 22:22:45
+diff -ru a/hands/personal/hardware/grip/rack/rack.py b/hands/personal/hardware/grip/rack/rack.py
+--- a/hands/personal/hardware/grip/rack/rack.py	2026-12-29 22:18:10
++++ b/hands/personal/hardware/grip/rack/rack.py	2026-12-29 22:22:45
 @@ -1,4 +1,4 @@
 -"""Printed desk drive rack for the bottle grip: 4 x MG996R (14 mm) and 6 x MG90S (5 mm). CadQuery, mm.
 +"""Printed desk drive rack for the bottle grip: 4 x MG996R (14 mm) and 6 x MG90S (6.75 mm). CadQuery, mm.

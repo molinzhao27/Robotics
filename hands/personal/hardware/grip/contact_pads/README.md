@@ -85,11 +85,11 @@ python check.py --with ../glove/changes.json --with wrap_changes.json --with OTH
 ## Rebuild
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
+PY=python
 $PY -B pads.py && $PY -B wrap.py && $PY -B templates.py && $PY -B check.py && $PY -B contacts.py && $PY -B preview.py   # about a minute
 $PY -B -m pytest -q -p no:cacheprovider test_pads.py
 ```
 
-`wrap.py` reads the glove package. Needs the built meshes: `HAND_CACHE`, else `cad/personal/out`, else the main checkout, read only.
+`wrap.py` reads the glove package. Needs the built meshes: `HAND_CACHE`, else `hands/personal/out`, else the main checkout, read only.
 
 **Not modelled:** friction, sideways pull on the tape, glove tension and wrinkles, foam creep, bottle dents, and how evenly the fingers share load.

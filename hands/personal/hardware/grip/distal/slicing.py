@@ -1,6 +1,6 @@
 """Slice the four links for the Kobra X and push a line through the sliced tunnels.
 
-From cad/personal:  python -m hardware.grip.distal.slicing     # macOS, Anycubic Slicer Next
+From hands/personal:  python -m hardware.grip.distal.slicing     # macOS, Anycubic Slicer Next
 Same PETG settings and passage test as the hand. Writes plate.3mf (no G-code) and slicing.json.
 """
 

@@ -1,6 +1,6 @@
 """Slice the personal hand for a Kobra X (0.4 mm nozzle) with the real Anycubic Slicer Next CLI and check the result.
 
-Run from anywhere:  .venv/bin/python cad/personal/printing/check_slicing.py [--save-3mf]
+Run from anywhere:  .venv/bin/python hands/personal/printing/check_slicing.py [--save-3mf]
 
 Writes report.json. G-code exists only in a temporary folder that is deleted. The slicer runs in macOS sandbox-exec
 with networking denied and an empty data folder, so it cannot reach a printer or read saved accounts.

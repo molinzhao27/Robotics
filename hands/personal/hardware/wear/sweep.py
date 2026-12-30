@@ -1,4 +1,4 @@
-"""Full-range contact sweep of all ten hand-side lines. Run from cad/personal.
+"""Full-range contact sweep of all ten hand-side lines. Run from hands/personal.
 
 python -m hardware.wear.sweep            # about 40 s, writes report.json
 python -m hardware.wear.sweep index      # one digit, prints only

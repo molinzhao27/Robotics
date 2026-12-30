@@ -1,6 +1,6 @@
 """Write the assist-line parts, their merge list and the machine-readable paths.
 
-From cad/personal:  python -m hardware.assist.build [--cache FOLDER]
+From hands/personal:  python -m hardware.assist.build [--cache FOLDER]
 
 --cache is the out/hardware folder of a finished hand build. It is only read. Without it the
 folder comes from HAND_CACHE, this checkout, or the main checkout of this worktree.
@@ -35,7 +35,7 @@ def cache_folder(given=None):
     git = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"],
                          cwd=HERE, capture_output=True, text=True)
     if git.returncode == 0:
-        options.append(Path(git.stdout.strip()).parent / "cad/personal/out/hardware")
+        options.append(Path(git.stdout.strip()).parent / "hands/personal/out/hardware")
     for f in options:
         if f and (Path(f) / "parts/palm_10.brep").exists():
             return Path(f)

@@ -1,4 +1,4 @@
-"""Check the two trials against the finished palm, then slice their plates. Run from cad/personal:
+"""Check the two trials against the finished palm, then slice their plates. Run from hands/personal:
 
     python -m hardware.trials.check           # CAD only, under 1 min, writes nothing
     python -m hardware.trials.check --slice   # adds the Kobra X slicer, writes report.json and plates/*.3mf

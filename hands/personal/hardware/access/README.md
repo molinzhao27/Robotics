@@ -3,7 +3,7 @@
 **The hand can be built as drawn, in the order below.** Nothing is permanently blocked, but some steps only work in one order and four screws need a long driver. Checked on the 67 solids in `assembly/hand_10.step` (current STEP hash in [audit.json](audit.json)), with palm, truss, neighbouring fingers and lines present. **CAD only: nothing has been printed or assembled.**
 
 ```sh
-cd cad/personal && python -m hardware.access.audit    # about 40 s the first time, exits 1 on a failure, -v lists every row
+cd hands/personal && python -m hardware.access.audit    # about 40 s the first time, exits 1 on a failure, -v lists every row
 ```
 
 ## What will stop a builder

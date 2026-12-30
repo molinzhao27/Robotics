@@ -68,7 +68,7 @@ Another grip part that changes the fork, the heel's thumb side or the index line
 
 ## Rebuild
 
-From `cad/personal`. A worktree without `out/` reads the main checkout's cache, or set `HAND_OUT`.
+From `hands/personal`. A worktree without `out/` reads the main checkout's cache, or set `HAND_OUT`.
 
 ```sh
 python -m hardware.grip.thumb.build        # parts, about 20 s

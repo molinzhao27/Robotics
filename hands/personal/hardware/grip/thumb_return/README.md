@@ -118,7 +118,7 @@ Not edited here, but out of date if the test passes: "about 2 N" per strand in [
 ## Files
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
+PY=python
 $PY tune.py          # report.json, window.png, 2 s
 $PY replay.py        # replay.json, 5 s
 $PY grip_check.py    # grip_check.json, 10 s

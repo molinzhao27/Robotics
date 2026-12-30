@@ -30,7 +30,7 @@ A single flexor can have almost the same length for a straighter knuckle and a m
 
 ## Reproduce
 
-Use the project Python in `cad/personal` after [generating the solid models](../REBUILD.md).
+Use the project Python in `hands/personal` after [generating the solid models](../REBUILD.md).
 
 ```sh
 python hardware/dynamics/links.py

@@ -1,4 +1,4 @@
-"""python -m pytest -q hardware/grip/reconcile   (from cad/personal, about 20 s)"""
+"""python -m pytest -q hardware/grip/reconcile   (from hands/personal, about 20 s)"""
 
 import copy
 

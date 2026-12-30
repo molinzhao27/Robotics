@@ -156,7 +156,7 @@ These files are outside this folder and are not changed: drop D6 from [order](..
 ## Files
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python     # run in this folder
+PY=python     # run in this folder
 $PY model.py                                     # report.json
 $PY link.py                                      # stl/, step/, parts.json
 $PY check.py                                     # check.json, fit and stops

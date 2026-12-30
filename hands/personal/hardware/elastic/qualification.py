@@ -1,6 +1,6 @@
 """Build an exact section-test plate and check returns against a printed specimen.
 
-No servo connection. Use from cad/personal with the project Python:
+No servo connection. Use from hands/personal with the project Python:
     python hardware/elastic/qualification.py --slice
     python hardware/elastic/qualification.py my_coupons.csv
 """

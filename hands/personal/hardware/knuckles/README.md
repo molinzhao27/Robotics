@@ -5,7 +5,7 @@ base frame's dorsal axis. One braided line pulls it outward, an elastic cord bri
 **Checked in CAD only. Nothing has been printed, loaded or cycled.**
 
 ```sh
-cd cad/personal && python -m hardware.knuckles.check   # about 1 min; rewrites report.json and hardware.json
+cd hands/personal && python -m hardware.knuckles.check   # about 1 min; rewrites report.json and hardware.json
 ```
 
 ## How it works

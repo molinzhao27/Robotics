@@ -1,6 +1,6 @@
 """Reconcile what the staged 3MF projects print with what one hand and its ten-drive desk need. Reads only.
 
-    python -m hardware.grip.reconcile.check          # from cad/personal, about 15 s. Exit 1 on an error
+    python -m hardware.grip.reconcile.check          # from hands/personal, about 15 s. Exit 1 on an error
 
 Errors are contradictions between files. Open items are real shortages, extras or traps that the lists leave to the builder.
 """

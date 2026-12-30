@@ -37,7 +37,7 @@ python -m hardware.pose_gauge.reduce photo my_photo.csv    # copy photo_template
 
 ## Rebuild
 
-After rebuilding the hand and running `python -m hardware.wear.travel`, from `cad/personal` with the project's Python (about 15 s each):
+After rebuilding the hand and running `python -m hardware.wear.travel`, from `hands/personal` with the project's Python (about 15 s each):
 
 ```sh
 python -m hardware.pose_gauge.gauge         # PDF, SVG, gauge.json, preview.png

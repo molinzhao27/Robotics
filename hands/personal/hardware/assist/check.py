@@ -1,6 +1,6 @@
 """Check the assist parts and lines on the merged hand. Writes report.json.
 
-From cad/personal, after hardware.assist.build:  python -m hardware.assist.check [--steps 16] [--cache FOLDER]
+From hands/personal, after hardware.assist.build:  python -m hardware.assist.check [--steps 16] [--cache FOLDER]
 
 Everything is read back from changes.json and the STLs. Rigid overlap and the ten main lines use the
 same test as hardware.check. The assist lines touch plastic on purpose (tongue, lip), so they are

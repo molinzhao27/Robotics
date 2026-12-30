@@ -1,6 +1,6 @@
 """Where the four assist lines run, in any pose. Millimetres and degrees, no CAD kernel.
 
-    from hardware.assist.geometry import Assist      # cad/personal on sys.path
+    from hardware.assist.geometry import Assist      # hands/personal on sys.path
     a = Assist()
     a.routes(pose)      # {"index_assist": (N, 3) points, ...} in the hand frame, sheath stop to knot
     a.state(pose)       # length, MCP arm, spread arm and disc contact of each line

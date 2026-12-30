@@ -19,7 +19,7 @@ import build_drive as b
 import drive as d
 
 DATA = json.loads((d.HERE / "drive.json").read_text())
-HAND = json.loads((d.REPO / "cad/personal/assembly/hardware.json").read_text())
+HAND = json.loads((d.REPO / "hands/personal/assembly/hardware.json").read_text())
 NAMES = sorted(DATA["parts"])
 
 

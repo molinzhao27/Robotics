@@ -8,8 +8,8 @@ The full photographed spread is not reachable together with that fist.
 from hardware.thumb_span.module import build   # same keys as hardware.thumb.module.build
 ```
 ```sh
-.venv/bin/python cad/personal/hardware/thumb_span/check.py   # 12 checks, about 50 s, writes report.json
-.venv/bin/python cad/personal/hardware/thumb_span/study.py   # the axis table below, about 10 s
+.venv/bin/python hands/personal/hardware/thumb_span/check.py   # 12 checks, about 50 s, writes report.json
+.venv/bin/python hands/personal/hardware/thumb_span/study.py   # the axis table below, about 10 s
 ```
 
 ## Result

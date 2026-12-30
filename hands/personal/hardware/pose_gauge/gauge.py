@@ -1,4 +1,4 @@
-"""Draw the pose card, line scale and data sheet for the hand-pulled index trial. From cad/personal:
+"""Draw the pose card, line scale and data sheet for the hand-pulled index trial. From hands/personal:
 
     python -m hardware.pose_gauge.gauge       # about 15 s: pose_gauge.pdf, pose_card.svg, gauge.json
 

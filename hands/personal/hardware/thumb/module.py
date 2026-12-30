@@ -1,6 +1,6 @@
 """Thumb opposition hinge at the CMC. Millimetres and degrees, hand frame at rest (q = 0).
 
-    from hardware.thumb.module import build      # cad/personal on sys.path
+    from hardware.thumb.module import build      # hands/personal on sys.path
     part = build("thumb")
 
 Joint frame J used for all dimensions below: origin at the hinge centre, +Y along the first

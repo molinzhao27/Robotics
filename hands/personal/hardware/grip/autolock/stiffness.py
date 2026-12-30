@@ -1,6 +1,6 @@
 """How far a finger is pushed open at 100 N mm with the strut set. Linear elastic screen, not a strength test.
 
-    cd cad/personal && export HAND_OUT=/path/to/out ASSIST=/path/to/hardware/assist
+    cd hands/personal && export HAND_OUT=/path/to/out ASSIST=/path/to/hardware/assist
     python -m hardware.grip.autolock.stiffness     # about 1 min, writes stiffness.json
 
 Same voxel elements and PETG assumptions as ../knuckles/stiffness.py. The palm takes the strut's push on the

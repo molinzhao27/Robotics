@@ -57,7 +57,7 @@ Clashes inside one module are left to that module's own checks. The rack's STLs 
 
 ## Run
 
-From `cad/personal`, with the project's Python:
+From `hands/personal`, with the project's Python:
 
 ```sh
 python -m hardware.desk_fit.fit                          # about 1 min, writes report.json, exit code 1 on a failure

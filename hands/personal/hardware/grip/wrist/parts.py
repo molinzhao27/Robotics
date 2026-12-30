@@ -20,7 +20,7 @@ import cadquery as cq
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE.parents[2]), str(HERE)]  # cad/personal
+sys.path[:0] = [str(HERE.parents[2]), str(HERE)]  # hands/personal
 import route as r  # noqa: E402
 from hardware.bench import bench as b  # noqa: E402
 

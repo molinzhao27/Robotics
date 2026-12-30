@@ -1,6 +1,6 @@
 """Draw preview.png from the STLs: the assembled knuckle trial at a desk edge, and the thumb heel.
 
-Run from cad/personal after trials.py:  python -m hardware.trials.preview
+Run from hands/personal after trials.py:  python -m hardware.trials.preview
 """
 
 import json

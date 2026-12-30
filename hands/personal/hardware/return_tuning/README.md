@@ -3,7 +3,7 @@
 The elastic straightens the finger, so the curve needs a steady pull on the flexor. This jig supplies that pull at the
 desk end, measures it, and lets go in one move. **Designed, checked in CAD and sliced. Nothing is printed, loaded or measured.**
 
-[Print the 1:1 alignment guide](../../../../output/pdf/jig_alignment.pdf) at actual size. Check its 50 mm bar with a ruler before lining up the index.
+[Print the 1:1 alignment guide](../../output/pdf/jig_alignment.pdf) at actual size. Check its 50 mm bar with a ruler before lining up the index.
 
 ![top view](drawing.svg)
 

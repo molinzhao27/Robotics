@@ -1,6 +1,6 @@
 """Spreading knuckles for the four long fingers (CadQuery, mm).
 
-    from hardware.knuckles.module import build      # cad/personal on sys.path
+    from hardware.knuckles.module import build      # hands/personal on sys.path
     k = build("index")                              # see README.md for the returned dict
 
 Each knuckle is one printed clevis, fused to the palm at `root`, and one printed finger base that

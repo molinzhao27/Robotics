@@ -1,6 +1,6 @@
 """Checks of the gang release against the real couplers, springs, shelf and sheaths. Rigid CAD bodies, no physics.
 
-From cad/personal:  python -m pytest -q hardware/relief/test_relief.py
+From hands/personal:  python -m pytest -q hardware/relief/test_relief.py
 Collisions use manifold3d on meshes of the CAD solids.
 """
 

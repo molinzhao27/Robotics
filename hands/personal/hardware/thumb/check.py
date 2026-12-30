@@ -1,6 +1,6 @@
 """Geometry, line and fist checks of the thumb opposition hinge. About a minute.
 
-    .venv/bin/python cad/personal/hardware/thumb/check.py [--stl DIR]
+    .venv/bin/python hands/personal/hardware/thumb/check.py [--stl DIR]
 """
 
 import argparse

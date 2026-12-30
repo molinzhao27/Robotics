@@ -30,4 +30,4 @@ Use **Anycubic Slicer Next → Open project** with the Kobra X 0.4 mm profile. C
 
 ## Rebuild the offline pack
 
-From `cad/personal` with the project environment and Pandoc available, run `python -m hardware.grip.delivery.plan` and `python -m hardware.grip.delivery.build`. The builder takes the current tracked files in this hand revision and the separately exported `out/Right-hand.html`. The packaged pages and assembly work offline. Supplier links and references to the earlier design open online. Unzip the folder before opening `Start.html`.
+From `hands/personal`, make the offline viewer with `python3 hardware/viewer/portable.py --installed`. With the project environment and Pandoc available, run `python -m hardware.grip.delivery.plan` and `python -m hardware.grip.delivery.build`. The builder takes the current tracked files in this hand revision and the separately exported `out/Right-hand.html`. The packaged pages and assembly work offline. Supplier links and references to the earlier design open online. Unzip the folder before opening `Start.html`.

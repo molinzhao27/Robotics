@@ -1,6 +1,6 @@
 """Cross-module fit of the whole remote bench: rack, spread springs, couplers, gang release, shelf, board, combs, stand.
 
-From cad/personal:  python -m hardware.desk_fit.fit      about 1 min, writes report.json, exit code 1 if a check fails
+From hands/personal:  python -m hardware.desk_fit.fit      about 1 min, writes report.json, exit code 1 if a check fails
 
 Rigid nominal CAD. Rack frame, mm, z = 0 on the board. Pairs inside one module are left to that module's own checks.
 """

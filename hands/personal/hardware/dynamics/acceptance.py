@@ -1,6 +1,6 @@
 """Static repeatability and axis separation experiments using ten pull-only inputs.
 
-Run with python hardware/dynamics/acceptance.py from cad/personal. Loads the
+Run with python hardware/dynamics/acceptance.py from hands/personal. Loads the
 as-sliced mass groups. Command units are virtual spring displacements in the
 model, NOT servo commands. No object, fabric, collision response or capstan
 friction. The measured calibration required for a real hand is still unknown.

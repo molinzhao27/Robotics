@@ -1,6 +1,6 @@
 """Replay the *resulting* MuJoCo joint motion against the 67 CAD bodies.
 
-Run from cad/personal after balance.py. The sampled input is a virtual spring
+Run from hands/personal after balance.py. The sampled input is a virtual spring
 displacement, never a servo setpoint. The simulated joints have compliant
 limits. Test the actual positions, including any simulated stop overtravel.
 """

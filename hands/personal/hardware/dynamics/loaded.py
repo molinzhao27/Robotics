@@ -1,6 +1,6 @@
 """Quasi-static screen of a tensioned finger, including guide-edge contact.
 
-Run directly from cad/personal. Complements the independent MuJoCo forward
+Run directly from hands/personal. Complements the independent MuJoCo forward
 model. One measured or assumed setting per digit, only one long flexor,
 the real mass distribution and a separate elastic return span at each pin.
 Side axis held at the specified angle. No motor commands are generated.

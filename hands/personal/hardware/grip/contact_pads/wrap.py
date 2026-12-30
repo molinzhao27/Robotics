@@ -6,7 +6,6 @@ Only that wrap clashes. wrap_thumb and both patches stay as they are. Being a cu
 clearance the glove package measured for the old one.
 """
 import json
-from pathlib import Path
 
 import manifold3d as m3
 import numpy as np
@@ -16,7 +15,7 @@ from shapely.geometry import LineString, MultiPoint, Polygon
 
 from geometry import FILM, HERE, KIN, from_pad, plain, rigid, signed, to_pad
 
-GLOVE = next(p for p in (HERE.parent / "glove", Path("/Users/molin/AmazingHand/cad/personal/hardware/grip/glove")) if (p / "fillers.json").exists())
+GLOVE = HERE.parent / "glove"
 B, PAD, ROOM = 1, "pad_index_proximal", 0.7
 
 

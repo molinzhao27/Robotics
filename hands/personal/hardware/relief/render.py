@@ -1,4 +1,4 @@
-"""Pictures for the README, straight from the CAD.   From cad/personal:  python -m hardware.relief.render"""
+"""Pictures for the README, straight from the CAD.   From hands/personal:  python -m hardware.relief.render"""
 
 import sys
 

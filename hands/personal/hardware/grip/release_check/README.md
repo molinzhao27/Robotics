@@ -76,7 +76,7 @@ You need a scale with 10 g steps, a 500 g weight, and J0 and all servo plugs dis
 7. Pull slowly to the first-pull limit, let go and feel both pulleys. Then pull to the stop. Enter `peak_g` and the force of the fingertip on a scale, and run it again.
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
+PY=python
 $PY sheets.py check my_drives.csv my_outputs.csv --card my_card.csv [--magnet my_pulls.csv]
 ```
 

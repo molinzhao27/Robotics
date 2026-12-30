@@ -62,7 +62,7 @@ J0 and all servo plugs disconnected, eye protection on, soft pad below, electron
 4. Run the cap check, plan a stop at or below its number, then run the usual sheet check. Both must pass.
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
+PY=python
 $PY links.py check my_card.csv my_outputs.csv
 $PY ../release_check/sheets.py check my_drives.csv my_outputs.csv --card my_card.csv
 ```

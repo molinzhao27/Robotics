@@ -1,6 +1,6 @@
 """Fit the 65 mm cylinder and cache the glove and tendon geometry for each pose.
 
-Run from cad/personal after generating the slim skin and hand mesh cache. The
+Run from hands/personal after generating the slim skin and hand mesh cache. The
 cached samples are enough for the statics and dynamics, even on a clean clone.
 No fitted pose or line tension is a hardware command.
 """

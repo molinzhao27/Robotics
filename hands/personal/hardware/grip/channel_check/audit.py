@@ -1,6 +1,6 @@
 """Do the three delivered hand plates leave every line route open, with whole walls round them?
 
-    cd cad/personal && python -m hardware.grip.channel_check.audit     # macOS, Anycubic Slicer Next, about 1 min
+    cd hands/personal && python -m hardware.grip.channel_check.audit     # macOS, Anycubic Slicer Next, about 1 min
 
 Slices ../kit/plates/*.3mf again exactly as saved (no network, empty settings folder), turns every bead back
 into plastic with ../../passage and measures all routes of the fourteen lines and the elastics. Then it looks at

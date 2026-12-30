@@ -1,4 +1,4 @@
-"""python -m pytest -q hardware/grip/refill   (from cad/personal). Reads the saved plates, runs no slicer."""
+"""python -m pytest -q hardware/grip/refill   (from hands/personal). Reads the saved plates, runs no slicer."""
 
 import copy
 import json

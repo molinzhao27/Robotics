@@ -1,4 +1,4 @@
-"""Quick tests, about 15 s: python -m pytest hardware/grip/thumb/test_seat.py -q   (from cad/personal)
+"""Quick tests, about 15 s: python -m pytest hardware/grip/thumb/test_seat.py -q   (from hands/personal)
 
 The long sweeps are in check.py. These make sure its report belongs to the files on disk.
 """

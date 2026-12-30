@@ -1,4 +1,4 @@
-"""Two small PETG trials cut from the finished ten-line palm. Run from cad/personal:
+"""Two small PETG trials cut from the finished ten-line palm. Run from hands/personal:
 
     python -m hardware.trials.trials        # about 10 s: STL, STEP and manifest.json
 

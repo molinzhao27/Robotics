@@ -23,7 +23,7 @@ PERSONAL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PERSONAL))
 from rig import NAMES, Hand  # noqa: E402
 
-PDF = PERSONAL.parents[1] / "output/pdf/right_hand_fit.pdf"
+PDF = PERSONAL / "output/pdf/right_hand_fit.pdf"
 INK, SOFT, SKIN, ACCENT = map(HexColor, ("#1d2b31", "#66757b", "#eaf0ef", "#b9501c"))
 
 # Page positions in mm from the lower left corner.

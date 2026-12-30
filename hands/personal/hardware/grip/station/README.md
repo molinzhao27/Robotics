@@ -100,8 +100,8 @@ Stand at the thumb side of the desk. Lever and bottle are about half a metre apa
 ## Rebuild
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
-export HAND_OUT=/Users/molin/AmazingHand/cad/personal/out    # read only
+PY=python
+export HAND_OUT="$(cd ../../.. && pwd)/out"    # read only
 $PY station.py --step && $PY noload.py
 $PY check_station.py                  # 30 s, four processes
 $PY -m pytest -q test_station.py      # planted faults, 15 s

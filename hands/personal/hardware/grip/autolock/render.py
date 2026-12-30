@@ -1,6 +1,6 @@
 """preview.png: palm side of the hand, and cuts through the index strut when set and raised.
 
-    cd cad/personal && HAND_OUT=/path/to/out python -m hardware.grip.autolock.render
+    cd hands/personal && HAND_OUT=/path/to/out python -m hardware.grip.autolock.render
 """
 
 import numpy as np

@@ -111,8 +111,8 @@ Write into a copy of [readings.csv](readings.csv). For any slip or hold row, rec
 ## Rebuild
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
-export HAND_OUT=/Users/molin/AmazingHand/cad/personal/out    # read only
+PY=python
+export HAND_OUT="$(cd ../../.. && pwd)/out"    # read only
 $PY fixture.py && $PY loads.py && $PY check.py    # check: about 15 s, four processes
 $PY -m pytest -q test_fixture.py                  # planted faults
 $PY draw.py

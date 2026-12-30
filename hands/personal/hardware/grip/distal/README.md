@@ -54,7 +54,7 @@ Only the middle finger reaches 0.70. The pin sets the limit for the others: goin
 
 ## Rebuild
 
-From `cad/personal`. macOS and Anycubic Slicer Next are needed for the slicing step only.
+From `hands/personal`. macOS and Anycubic Slicer Next are needed for the slicing step only.
 
 ```sh
 python -m hardware.grip.distal.build

@@ -102,8 +102,8 @@ Stop for a sticking slide, whitening, a fuzzy line, a tube leaving its block or 
 ## Rebuild
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
-export HAND_OUT=/Users/molin/AmazingHand/cad/personal/out    # read only
+PY=python
+export HAND_OUT="$(cd ../../.. && pwd)/out"    # read only
 $PY upright.py --step && $PY pulls.py
 $PY check_upright.py                  # about 15 s, three processes
 $PY -m pytest -q test_upright.py      # planted faults, 5 s

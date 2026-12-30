@@ -6,11 +6,11 @@ One extra joint at the thumb CMC. Pulling its line swings the thumb out so it ca
 it back to the grip position. **CAD only: nothing here has been printed, loaded or cycled.**
 
 ```python
-from hardware.thumb.module import build   # cad/personal on sys.path
+from hardware.thumb.module import build   # hands/personal on sys.path
 part = build("thumb")                     # solids and points in the hand frame at rest, q = 0
 ```
 ```sh
-.venv/bin/python cad/personal/hardware/thumb/check.py [--stl DIR]   # about 50 s, exits 1 on a failure
+.venv/bin/python hands/personal/hardware/thumb/check.py [--stl DIR]   # about 50 s, exits 1 on a failure
 ```
 
 ## Result

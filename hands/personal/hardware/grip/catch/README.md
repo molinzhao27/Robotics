@@ -85,8 +85,8 @@ Copy [readings.csv](readings.csv) and fill it in as you go. Keep fingers out fro
 ## Rebuild
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
-export HAND_OUT=/Users/molin/AmazingHand/cad/personal/out    # read only
+PY=python
+export HAND_OUT="$(cd ../../.. && pwd)/out"    # read only
 $PY catch.py && $PY judge.py && $PY check_catch.py    # tables, blank card, report. About 20 s
 $PY draw_catch.py
 $PY -m pytest -q test_catch.py                        # planted faults

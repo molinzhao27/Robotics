@@ -1,4 +1,4 @@
-"""Planted faults: the checks in fit.py must see them. From cad/personal: python -m pytest -q hardware/desk_fit/test_fit.py   (about 15 s)"""
+"""Planted faults: the checks in fit.py must see them. From hands/personal: python -m pytest -q hardware/desk_fit/test_fit.py   (about 15 s)"""
 
 import json
 from functools import cache

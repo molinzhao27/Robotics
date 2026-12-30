@@ -113,7 +113,7 @@ Copy [setup_template.csv](setup_template.csv), fill it in and run `python card.p
 ## Rebuild and check
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python     # run in this folder
+PY=python     # run in this folder
 $PY equalizer.py     # stl/, step/, interface.json
 $PY check.py         # clearances, tolerances, travel.csv, report.json, two processes
 $PY simulate.py      # simulation.csv, motion.png

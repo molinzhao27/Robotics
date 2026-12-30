@@ -1,6 +1,6 @@
 """preview.png: the changed parts from the back of the hand, and a cut through the index lock.
 
-    cd cad/personal && HAND_OUT=/path/to/out python -m hardware.grip.knuckles.render
+    cd hands/personal && HAND_OUT=/path/to/out python -m hardware.grip.knuckles.render
 """
 
 import numpy as np

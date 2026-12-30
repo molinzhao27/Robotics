@@ -68,7 +68,7 @@ screw holes. The brim is taken as peeled off. "Fits" means a stiff round line of
 ## Run
 
 ```sh
-cd cad/personal                                         # repo Python environment, Anycubic Slicer Next installed
+cd hands/personal                                         # repo Python environment, Anycubic Slicer Next installed
 python -m hardware.passage.check                        # 1 min with saved projects, report.json
 python -m pytest -q hardware/passage/test_passage.py    # 20 s
 python -m hardware.passage.draw                         # preview.png

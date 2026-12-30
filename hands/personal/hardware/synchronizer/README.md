@@ -175,7 +175,7 @@ $PY study.py    # statics, MuJoCo cross-check, results.json, about 15 s
 $PY cad.py      # parts, collision checks, cad.json, about 20 s
 $PY render.py   # both pictures, after the other two
 
-cd ../.. && export PYTHONPATH=.                            # the other fingers, from cad/personal
+cd ../.. && export PYTHONPATH=.                            # the other fingers, from hands/personal
 $PY hardware/synchronizer/fingers.py                       # stl/ and step/, about 15 s, or name one finger
 $PY hardware/synchronizer/check_fingers.py                 # fit, fingers.json, about 1 min
 $PY hardware/synchronizer/check_fingers.py --slice         # fingers_slicing.json, about 20 s, can run alongside

@@ -1,6 +1,6 @@
 """Prepare the ten-line hand's PETG plates using Anycubic Slicer Next.
 
-From cad/personal: python -m hardware.printing.kobra [one_plate ...]
+From hands/personal: python -m hardware.printing.kobra [one_plate ...]
 Uses the network-disabled slicer. No printer connection or G-code in the output.
 """
 

@@ -1,4 +1,4 @@
-"""Draw hand_assembly.pdf. Run from cad/personal with the project's Python.
+"""Draw hand_assembly.pdf. Run from hands/personal with the project's Python.
 
     python hardware/build_guide/guide.py
 """

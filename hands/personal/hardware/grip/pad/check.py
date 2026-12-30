@@ -1,6 +1,6 @@
 """Measure the built pad against the hand, its fourteen lines, its motion and the bottle.
 
-    HAND_CACHE=/path/to/cad/personal/out python check.py [options]     # about a minute on two cores
+    HAND_CACHE=/path/to/hands/personal/out python check.py [options]     # about a minute on two cores
 
     --lines new.json   replaces or adds line routes: {"index_assist": [[x, y, z], ...], ...} in rest mm,
                        or {"poses": {"grip": {...}, "fist": {...}}} for routes that move with the hand

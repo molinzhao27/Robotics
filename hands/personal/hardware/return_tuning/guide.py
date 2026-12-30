@@ -19,7 +19,7 @@ from fit.index_card import projection
 from digits.digit import pose_digit
 from mechanism import dimensions
 
-PDF = ROOT.parents[1] / "output/pdf/jig_alignment.pdf"
+PDF = ROOT / "output/pdf/jig_alignment.pdf"
 ink, green, pale, copper, muted, grey = map(
     HexColor, ("#1c3036", "#12654e", "#e2f1e9", "#b84924", "#445e63", "#dbe3e3")
 )

@@ -87,10 +87,10 @@ The 0.3 mm, 75 % and 0.15 mm limits are my choices, set before any data. Do not 
 
 ## Rebuild
 
-From `cad/personal`. `HAND_OUT` is an existing build cache and is only read.
+From `hands/personal`. `HAND_OUT` is an existing build cache and is only read.
 
 ```sh
-export HAND_OUT=/path/to/cad/personal/out
+export HAND_OUT=/path/to/hands/personal/out
 python -m hardware.grip.lip_trial.build              # stl/, manifest.json, 10 s
 python -m hardware.grip.lip_trial.study walls &      # walls.json, 25 s, macOS with Anycubic Slicer Next
 python -m hardware.grip.lip_trial.study pull; wait   # pull.json, plate/, 80 s

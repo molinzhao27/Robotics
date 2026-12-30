@@ -94,7 +94,7 @@ Same drum travel, fingertip error in mm at rest / fist, worst finger:
 ## Tests
 
 ```sh
-# from cad/personal, about 25 s if the five parts run at the same time
+# from hands/personal, about 25 s if the five parts run at the same time
 for k in index middle ring little whole; do timeout 110 python -m pytest -q hardware/grip/returns/test_returns.py -k $k & done; wait
 ```
 

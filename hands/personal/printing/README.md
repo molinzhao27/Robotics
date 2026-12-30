@@ -3,8 +3,8 @@
 Slices the committed STLs with the real Anycubic Slicer Next CLI and checks the G-code. **Nothing here has been printed.**
 Times and weights are the slicer's estimates.
 
-    .venv/bin/python cad/personal/printing/check_slicing.py              # writes report.json, about 40 s
-    .venv/bin/python cad/personal/printing/check_slicing.py --save-3mf   # also keeps the arranged projects in plates/
+    .venv/bin/python hands/personal/printing/check_slicing.py              # writes report.json, about 40 s
+    .venv/bin/python hands/personal/printing/check_slicing.py --save-3mf   # also keeps the arranged projects in plates/
 
 It needs macOS, Anycubic Slicer Next in `/Applications`, and `trimesh`, `shapely` and `networkx`. Each slicer call stops after
 240 s, has no network access and uses an empty settings folder. G-code is deleted with the temporary folder.

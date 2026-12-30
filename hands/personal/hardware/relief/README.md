@@ -89,7 +89,7 @@ Servos off and lines slack.
 
 ## Rebuild and check
 
-From `cad/personal`, with the project's Python:
+From `hands/personal`, with the project's Python:
 
 ```sh
 python -m hardware.relief.relief            # stl/, step/, relief.json

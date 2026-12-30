@@ -1,6 +1,6 @@
 """Quick checks on the delivered files, about 20 s. check.py and stiffness.py hold the long ones.
 
-    cd cad/personal && HAND_OUT=/path/to/out python -m pytest -q hardware/grip/knuckles
+    cd hands/personal && HAND_OUT=/path/to/out python -m pytest -q hardware/grip/knuckles
 """
 
 import json

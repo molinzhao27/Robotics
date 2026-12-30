@@ -1,6 +1,6 @@
 """Checks of the wide-span thumb hinge against the real palm, lines, poses and finger cores.
 
-    .venv/bin/python cad/personal/hardware/thumb_span/check.py     # under a minute, exits 1 on a failure
+    .venv/bin/python hands/personal/hardware/thumb_span/check.py     # under a minute, exits 1 on a failure
 
 Builds only into thumb_span/out (ignored by git) and writes report.json here.
 """

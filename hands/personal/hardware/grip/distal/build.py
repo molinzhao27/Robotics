@@ -1,6 +1,6 @@
 """Export the four links: STEP and STL at rest in the hand frame, print STL, changes.json.
 
-From cad/personal:  python -m hardware.grip.distal.build
+From hands/personal:  python -m hardware.grip.distal.build
 """
 
 import json

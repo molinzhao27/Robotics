@@ -1,6 +1,6 @@
 """The current hand with changes.json applied, for the checks here. Reads the build cache, never writes it.
 
-HAND_OUT names the cache when it is not cad/personal/out.
+HAND_OUT names the cache when it is not hands/personal/out.
 """
 
 import json

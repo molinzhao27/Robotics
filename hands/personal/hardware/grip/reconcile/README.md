@@ -38,7 +38,7 @@ A small servo that needs more than 1 mm of shim takes two M2Ã—10 in place of M2Ã
 
 ## Run the check
 
-From `cad/personal`:
+From `hands/personal`:
 
 ```sh
 python -m hardware.grip.reconcile.check          # about 15 s, exit 1 if files disagree

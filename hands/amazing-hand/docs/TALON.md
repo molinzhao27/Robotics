@@ -1,8 +1,8 @@
 # Earlier Talon study with five pairs of palm servos
 
-For the 199 mm version with an open palm, see the [personal hand](../cad/personal/README.md) and [removable adapter](../cad/personal/wrist/README.md). The dimensions, loads, pads and firmware settings below apply only to the earlier servo hand.
+For the 199 mm version with an open palm, see the [personal hand](../../personal/README.md) and [removable adapter](../../personal/wrist/README.md). The dimensions, loads, pads and firmware settings below apply only to the earlier servo hand.
 
-Feasibility study for the five-digit right hand. No adapter CAD or hardware qualification yet.
+Feasibility study for the five-digit right hand on [Deskarm Talon](../../../arms/deskarm/README.md). No adapter CAD or hardware qualification yet.
 
 Keep Talon's pitch and roll, remove the J6 hook drive and claw, and replace the standalone hand's powered wrist and forearm with a short removable palm mount. This loses independent sideways wrist bend. Keep a desktop stand with the same mount for testing. The current hand scene weighs 979 g including its forearm. The r_wrist_interface subtree alone weighs 467 g. Weigh the wired assembly before finalizing the arm.
 

@@ -21,8 +21,8 @@ from hardware.poses import presets
 
 
 def _cache():
-    """Built meshes are not in git. A worktree borrows them, read only, from the main checkout."""
-    for p in (os.environ.get("HAND_CACHE"), CAD / "out", "/Users/molin/AmazingHand/cad/personal/out"):
+    """Built meshes are not in git. Set HAND_CACHE to borrow another build's out directory read-only."""
+    for p in (os.environ.get("HAND_CACHE"), CAD / "out"):
         if p and (Path(p) / "hardware/skin_rest.npz").exists():
             return Path(p)
     raise SystemExit("Set HAND_CACHE to the folder holding slim.npz and hardware/skin_*.npz (see hardware/REBUILD.md)")

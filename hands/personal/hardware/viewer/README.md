@@ -10,9 +10,16 @@ A local preview of the 14-cord hand and earlier 10-cord reference. It sends noth
 
 Links: `pose=rest|straight|spread|curl|point|fist|bottle`, `mode=joints|pulls`, `layer=glove|liner|bare`, `view=studio|palm|back|side`, `bench=1|full`. `layer=knit` still opens the glove. The default is the glove without a stand. Bench links open on the mechanism, and `bench=full` on the ten pulls.
 
-From `cad/personal`, after the [rebuild](../REBUILD.md):
+## Open the saved hand
+
+From `hands/personal`, run `python3 hardware/viewer/portable.py --installed` and open `out/Right-hand.html` in a recent browser. This uses just Python's standard library and the [checked-in viewer data](../../../../simulation/deskworld/web/). It verifies the two geometry files against the page before embedding them. No CAD build or server is needed.
+
+## Refresh the viewer
+
+From `hands/personal`, after the [rebuild](../REBUILD.md)
 
 ```sh
+WEB=../../simulation/deskworld/web
 python -m hardware.viewer.pack
 python -m hardware.viewer.validate
 python -m hardware.viewer.pack --reuse --web "$WEB"

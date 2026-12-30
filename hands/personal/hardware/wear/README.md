@@ -27,7 +27,7 @@ Thread the actual 0.5 mm line. Start lightly and check that the fixture is secur
 
 ## Reproduce
 
-From `cad/personal` after [the hand build](../REBUILD.md), run the following.
+From `hands/personal` after [the hand build](../REBUILD.md), run the following.
 
 ```sh
 python -m hardware.wear.sweep

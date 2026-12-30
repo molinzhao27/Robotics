@@ -1,6 +1,6 @@
 """Do the sliced beads leave the ten lines' tunnels open?  Kobra X, real toolpaths, nothing printed.
 
-From cad/personal:  python -m hardware.passage.check [--plates FOLDER] [plate ...]      about 1 min, writes report.json
+From hands/personal:  python -m hardware.passage.check [--plates FOLDER] [plate ...]      about 1 min, writes report.json
 
 Slices the projects of hardware/printing/plates again in a temporary folder (offline, see printing/check_slicing.py),
 rebuilds the plastic from every bead and pushes a round line through each tunnel. If a project is not there, it is

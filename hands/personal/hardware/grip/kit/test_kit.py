@@ -1,4 +1,4 @@
-"""Integration checks for the revised hand, run from cad/personal."""
+"""Integration checks for the revised hand, run from hands/personal."""
 
 import json
 import zipfile

@@ -1,4 +1,4 @@
-"""Checks of the coupled-drive returns. From cad/personal:
+"""Checks of the coupled-drive returns. From hands/personal:
 
     timeout 170 python -m pytest -q hardware/grip/returns/test_returns.py            about a minute
     ... -k index        one finger. The four fingers and -k whole can run at the same time

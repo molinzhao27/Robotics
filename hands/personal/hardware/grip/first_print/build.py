@@ -1,6 +1,6 @@
 """Cut the first unpowered index trial out of the integrated hand. Millimetres.
 
-    cd cad/personal && export HAND_OUT=/path/to/out      # existing build cache, only read
+    cd hands/personal && export HAND_OUT=/path/to/out      # existing build cache, only read
     python -m hardware.grip.first_print.build            # stl/, manifest.json, about 10 s
 
 Every joint, tunnel and wall comes from grip/kit/assembly.py make(). New here are only the clamp

@@ -1,7 +1,7 @@
 {
  "status": "CAD geometry only. Nothing measured.",
  "sources_sha256": {
-  "hardware/thumb/module.py": "15ab4f3d28bb729f1e0241c5c468782510ef663c55c17fca4174fe323ea32ed1",
+  "hardware/thumb/module.py": "d4e71247a6f2bb2f58971f7f9b7f6f0168ee4d772e9515a8d1f98f99729db1f0",
   "hardware/interfaces.json": "dbf04c5f5674f0ba376022f0dc8e92262b79e7928e740cc67dccb96b2a86bc15",
   "hardware/dynamics/links.json": "da915cdc7da451602ebdb9ed88584755bb0bd94016b6056bcfa16f85204812ad",
   "hardware/grip/kit/print/palm_14.stl": "31f73a33bc3775004cdd09b124b2be179d4748c27c79910a3e535ba8e307838a",

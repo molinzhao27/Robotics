@@ -1,6 +1,6 @@
 """Fit the palm contour and the pad outline to the cached hand. Writes fit.json, which build.py turns into CAD.
 
-    HAND_CACHE=/path/to/cad/personal/out python fit.py      # about 45 s on two cores
+    HAND_CACHE=/path/to/hands/personal/out python fit.py      # about 45 s on two cores
 """
 import json
 from concurrent.futures import ThreadPoolExecutor

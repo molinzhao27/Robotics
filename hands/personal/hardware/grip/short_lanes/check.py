@@ -26,7 +26,7 @@ CHANGED = ("small_drum", "small_guard", "small_cradle")
 
 def patched_copy(root):
     """Copy what the rack needs and apply the patch, unless it is already in."""
-    here = root / "cad/personal"
+    here = root / "hands/personal"
     for n in NEEDS:
         src, dst = PERSONAL / n, here / n
         dst.parent.mkdir(parents=True, exist_ok=True)

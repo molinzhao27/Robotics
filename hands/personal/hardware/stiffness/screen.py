@@ -1,6 +1,6 @@
 """Structural screening of the printed ten-line palm. CAD only, linear elastic.
 
-    cd cad/personal/hardware/stiffness && python screen.py      # rewrites results.json
+    cd hands/personal/hardware/stiffness && python screen.py      # rewrites results.json
 
 Every number scales: deflection with load / modulus, stress with load.
 """

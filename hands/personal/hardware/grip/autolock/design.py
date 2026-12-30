@@ -1,6 +1,6 @@
 """Self-setting spread lock for the four long fingers (CadQuery, mm).
 
-    cd cad/personal && python -m hardware.grip.autolock.design     # rewrites stl/, step/, changes.json
+    cd hands/personal && python -m hardware.grip.autolock.design     # rewrites stl/, step/, changes.json
 
 Frame of ../../knuckles/module.py: u outward, v toward the fingertip from the spread dowel, z toward the
 back of the hand. A strut hinged in the outer lug fills the gap between that lug and the clevis wall, so

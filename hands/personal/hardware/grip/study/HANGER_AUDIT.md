@@ -105,7 +105,7 @@ Placement matters: starting the bottle **1 mm further from the palm fails at 2.0
 
 ## Reproduce
 
-Save as `out/audit/repro.py` in `cad/personal`, then run `PYTHONPATH=. timeout 200 /Users/molin/AmazingHand/.venv/bin/python out/audit/repro.py`. It takes about 40 s with six workers and changes no project files.
+Save as `out/audit/repro.py` in `hands/personal`, then run `PYTHONPATH=. timeout 200 python out/audit/repro.py`. It takes about 40 s with six workers and changes no project files.
 
 ```python
 import sys, numpy as np

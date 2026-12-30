@@ -1,6 +1,6 @@
 """Split the committed hand_10.step into checked per-part meshes (cache only, git-ignored).
 
-    python -m hardware.access.parts_cache       # from cad/personal, once per new STEP
+    python -m hardware.access.parts_cache       # from hands/personal, once per new STEP
 
 The audit reads the STEP, not the generator, so it sees what would really be printed.
 """

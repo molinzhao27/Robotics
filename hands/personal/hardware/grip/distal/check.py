@@ -1,6 +1,6 @@
 """Leverage, travel, collisions, line contact and access of the four new fingertip links.
 
-From cad/personal:
+From hands/personal:
   python -m hardware.grip.distal.check                      # everything, two processes
   python -m hardware.grip.distal.check leverage line        # some stages, kept in a temporary folder
   python -m hardware.grip.distal.check --join               # then write report.json and travel.json

@@ -1,6 +1,6 @@
 """Cross-check the saved hand, board and print files. No slicer, network or devices.
 
-From cad/personal: python -m hardware.verify [--cad] [--tests] [--package]
+From hands/personal: python -m hardware.verify [--cad] [--tests] [--package]
 A successful check means a consistent design package, never a working mechanism.
 """
 

@@ -1,4 +1,4 @@
-"""python -m pytest -q hardware/grip/channel_check      from cad/personal, about 30 s, half of it one real slice"""
+"""python -m pytest -q hardware/grip/channel_check      from hands/personal, about 30 s, half of it one real slice"""
 
 import json
 import re

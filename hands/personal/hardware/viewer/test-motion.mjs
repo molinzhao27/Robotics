@@ -5,7 +5,12 @@ import assert from 'node:assert/strict'
 const T=await import(pathToFileURL(resolve(process.argv[2],'vendor/three.module.js')))
 const motion=readFileSync(new URL('motion.js',import.meta.url),'utf8')
 const {mechanism}=await import('data:text/javascript;base64,'+Buffer.from(motion+'\nexport {mechanism}').toString('base64'))
-const data=JSON.parse(readFileSync(new URL('../../out/hardware/viewer/hardware.json',import.meta.url),'utf8'))
+// Test the installed hand and bench against independent Python poses.
+const web=resolve(process.argv[2])
+const page=readFileSync(resolve(web,'hardware.html'),'utf8')
+const spec=page.match(/^const spec=(.+);$/m)
+assert.ok(spec,'Expected serialized hand data in hardware.html')
+const data=JSON.parse(spec[1])
 const rig=mechanism(T,data)
 console.log('Largest numerical disagreement, mm or matrix coefficient',rig.check())
 const installed=mechanism(T,{...data,...data.kit})
@@ -15,8 +20,8 @@ assert.equal(Object.keys(data.kit.cables.rest).length,14)
 console.log('14-line preset error',installed.check())
 const deskSource=readFileSync(new URL('remote.js',import.meta.url),'utf8')
 const {remoteBench}=await import('data:text/javascript;base64,'+Buffer.from(deskSource+'\nexport {remoteBench}').toString('base64'))
-const desk=JSON.parse(readFileSync(new URL('../../out/hardware/viewer/hand-bench.json',import.meta.url),'utf8'))
-const buf=readFileSync(new URL('../../out/hardware/viewer/hand-bench.bin',import.meta.url))
+const desk=data.bench
+const buf=readFileSync(resolve(web,'hand-bench.bin'))
 const remote=remoteBench(T,desk,buf.buffer.slice(buf.byteOffset,buf.byteOffset+buf.byteLength),(v,f)=>{
   const g=new T.BufferGeometry()
   g.setAttribute('position',new T.BufferAttribute(v,3))
@@ -82,7 +87,7 @@ if(!Number.isFinite(offset+rimError)||offset>.02||rimError>.0001){
 const load=(file,...names)=>import('data:text/javascript;base64,'+Buffer.from(readFileSync(new URL(file,import.meta.url),'utf8')+`\nexport {${names}}`).toString('base64'))
 const {fittedGlove}=await load('glove.js','fittedGlove')
 const {waterBottle}=await load('bottle.js','waterBottle')
-const raw=readFileSync(new URL('../../out/hardware/viewer/hardware.bin',import.meta.url))
+const raw=readFileSync(resolve(web,'hardware.bin'))
 const bin=raw.buffer.slice(raw.byteOffset,raw.byteOffset+raw.length)
 const fits={}
 for(const [k,p] of Object.entries(data.skins)){

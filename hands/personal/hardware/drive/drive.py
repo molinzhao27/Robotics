@@ -13,7 +13,7 @@ import cadquery as cq
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[3]
-MESHES = REPO / "Demo/AHSimulation/AHSimulation/AH_Right_5F_3S_Wrist/mjcf/assets"
+MESHES = REPO / "hands/amazing-hand/Demo/AHSimulation/AHSimulation/AH_Right_5F_3S_Wrist/mjcf/assets"
 
 # ---- SCS0009: Feetech specification A/0 (2020-11-23), agrees with scs0009.stl
 CASE_W, CASE_FRONT, CASE_BACK = 12.1, 5.95, 17.35  # body width; body ends in front of / behind the output axis

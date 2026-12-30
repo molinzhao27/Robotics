@@ -3,9 +3,9 @@
 # Extra arguments go to render.py, for example --samples 32 --scale 40 --out out
 set -eu
 here=$(cd "$(dirname "$0")" && pwd)
-PYTHON=${PYTHON:-/Users/molin/AmazingHand/.venv/bin/python}
+PYTHON=${PYTHON:-"$here/../../../../../.venv/bin/python"}
 BLENDER=${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender}
-CACHE=${CACHE:-/Users/molin/AmazingHand/cad/personal/out}
+CACHE=${CACHE:-"$here/../../../out"}
 export OMP_NUM_THREADS=2
 cd "$here/../../.."
 timeout 120 "$PYTHON" -m hardware.grip.render.pose --cache "$CACHE"

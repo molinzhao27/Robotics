@@ -1,6 +1,6 @@
 """How far a finger turns sideways at 100 N mm, before and after. Linear elastic screen, not a strength test.
 
-    cd cad/personal && export HAND_OUT=/path/to/out
+    cd hands/personal && export HAND_OUT=/path/to/out
     python -m hardware.grip.knuckles.stiffness           # about 1 min, two processes, writes stiffness.json
     python -m hardware.grip.knuckles.stiffness --fine    # about 5 min, adds the finer-mesh comparison
 

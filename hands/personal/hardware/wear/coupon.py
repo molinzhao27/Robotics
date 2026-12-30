@@ -1,4 +1,4 @@
-"""Two small wear pieces: the drawn mouth beside the rounded one. Run from cad/personal.
+"""Two small wear pieces: the drawn mouth beside the rounded one. Run from hands/personal.
 
 python -m hardware.wear.coupon       # a few seconds, writes wear/stl and coupon.step
 

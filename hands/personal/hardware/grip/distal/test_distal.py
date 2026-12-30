@@ -1,4 +1,4 @@
-"""python -m pytest -q hardware/grip/distal/test_distal.py      from cad/personal, under a minute"""
+"""python -m pytest -q hardware/grip/distal/test_distal.py      from hands/personal, under a minute"""
 
 import hashlib
 import json

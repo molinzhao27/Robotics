@@ -1,6 +1,6 @@
 """Combine installed supply lists. Money is integer cents, whole packs, US sourcing.
 
-Run from cad/personal with python -m hardware.grip.order.build
+Run from hands/personal with python -m hardware.grip.order.build
 """
 
 import csv

@@ -1,6 +1,6 @@
 """Can a person build the ten-line hand? Dowels, tools, part insertion and lines, neighbours present.
 
-    cd cad/personal && python -m hardware.access.audit      # about 20 s, exits 1 on a failed check
+    cd hands/personal && python -m hardware.access.audit      # about 20 s, exits 1 on a failed check
 
 Reads assembly/hand_10.step (67 solids), writes audit.json. A row fails only if the documented build
 order in README.md cannot be done; `note` rows are limits the builder has to work around.

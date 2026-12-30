@@ -1,6 +1,6 @@
 """Controls for the bead model: known holes, a broken tunnel and a really sliced blockage. About 20 s.
 
-From cad/personal:  python -m pytest -q hardware/passage/test_passage.py
+From hands/personal:  python -m pytest -q hardware/passage/test_passage.py
 """
 
 import json

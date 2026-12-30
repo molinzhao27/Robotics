@@ -1,6 +1,6 @@
 """Motion, clearance, assembly and print checks on the real knuckle solids.
 
-    cd cad/personal && python -m hardware.knuckles.check          # about 40 s; writes report.json, hardware.json
+    cd hands/personal && python -m hardware.knuckles.check          # about 40 s; writes report.json, hardware.json
 
 Everything is measured on meshes of the exported shapes in the world frame, through the public
 build() dict, and not from the numbers the CAD was drawn with. Exits non-zero on any failure.

@@ -1,4 +1,4 @@
-"""Check the sheet against the trial parts and the poses. From cad/personal, about 15 s, writes report.json:
+"""Check the sheet against the trial parts and the poses. From hands/personal, about 15 s, writes report.json:
 
     python -m hardware.pose_gauge.test_gauge
 """

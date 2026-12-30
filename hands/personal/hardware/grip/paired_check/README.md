@@ -44,10 +44,10 @@ The last row only shows that the model can pass when the pull is high enough.
 
 ## Run
 
-From `cad/personal`, about 30 s. Rewrites `result.json`.
+From `hands/personal`, about 30 s. Rewrites `result.json`.
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
+PY=python
 timeout 300 $PY -m hardware.grip.paired_check.paired
 timeout 200 $PY -m pytest -q hardware/grip/paired_check
 ```

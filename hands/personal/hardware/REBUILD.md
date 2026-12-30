@@ -4,6 +4,8 @@
 
 Start with the unpowered finger trial. The white glove fits over the open frame and foam pads. The [powered bottle grip](grip/study/README.md) is still experimental. Keep the earlier parts and wiring below separate.
 
+To reproduce the current reports on a fresh checkout, use the [saved hand geometry](../reference/README.md). The [offline viewer](viewer/README.md) can run without CAD dependencies.
+
 ## Earlier ten-line design
 
 [First physical test](START.md) · [Hand overview](README.md) · [One continuous line](lane/README.md)
@@ -16,9 +18,9 @@ From the repository or extracted full package root, use CPython 3.12 and the pin
 
 ```sh
 uv venv --python 3.12 .venv
-uv pip install --python .venv/bin/python -r cad/personal/requirements.txt
+uv pip install --python .venv/bin/python -r hands/personal/requirements.txt
 source .venv/bin/activate
-cd cad/personal
+cd hands/personal
 python -m hardware.verify
 python -m hardware.verify --cad --tests
 python hardware/build_guide/check.py
@@ -30,7 +32,7 @@ The quick check compares hashes, pose and collision reports, DXF, drill and cut 
 
 ## After a geometry change
 
-Use a working copy. Builders overwrite their own reports and CAD. Retain the current [profile](../profile.json), baseline skin in `models/rest.stl` and the approved hand dimensions unless deliberately refitting. The source photos are unnecessary. Run these commands from `cad/personal` in the environment above. Use a fresh `out` directory for a geometry change. The archived STLs and STEP assemblies do not depend on the cache.
+Use a working copy. Builders overwrite their own reports and CAD. Retain the current [profile](../profile.json), baseline skin in `models/rest.stl` and the approved hand dimensions unless deliberately refitting. The source photos are unnecessary. Run these commands from `hands/personal` in the environment above. Use a fresh `out` directory for a geometry change. The archived STLs and STEP assemblies do not depend on the cache.
 
 ```sh
 python surface.py --variant slim
@@ -87,6 +89,7 @@ python -m hardware.viewer.validate
 To install the static hand page into an **existing** Deskworld build, set `WEB` to its web directory. It must contain the existing `look.js` and the Three.js vendor files and license. The full archive includes a portable page for viewing without this step.
 
 ```sh
+WEB=../../simulation/deskworld/web
 python -m hardware.viewer.pack --reuse --web "$WEB"
 node hardware/viewer/test-motion.mjs "$WEB"
 python hardware/viewer/portable.py --web "$WEB"

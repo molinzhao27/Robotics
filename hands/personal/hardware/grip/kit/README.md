@@ -41,7 +41,7 @@ Using the slicer's PETG estimates less support and brim, the rigid printed parts
 
 ## Regeneration
 
-From `cad/personal`, run the modules with the project Python. The first two checks of the installed hardware use the current geometry in this folder and the revision files in its neighbours.
+From `hands/personal`, run the modules with the project Python. The first two checks of the installed hardware use the current geometry in this folder and the revision files in its neighbours.
 
 ```sh
 python -m hardware.grip.kit.assembly

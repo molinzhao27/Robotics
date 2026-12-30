@@ -65,7 +65,7 @@ Open a project, check printer, PETG and plate type, slice, and look through the 
 ## Rebuild
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
+PY=python
 $PY plates.py                  # everything, about 70 s
 $PY plates.py 01 02            # only these projects
 $PY -m pytest test_plates.py   # about 5 s. Fails if the rack STLs have changed since

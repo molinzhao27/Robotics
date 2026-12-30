@@ -66,7 +66,7 @@ Buy: 4 × M3×4 cone-point set screw (ISO 4027 / DIN 914), 1.5 mm hex key.
 does not matter. All are in assembled rest position, mm. `*_splay_lock_seated.stl` shows the locked position.
 
 ```sh
-cd cad/personal && export HAND_OUT=/path/to/out      # existing build cache, only read
+cd hands/personal && export HAND_OUT=/path/to/out      # existing build cache, only read
 python -m hardware.grip.knuckles.design              # stl/, step/, changes.json, 10 s
 python -m hardware.grip.knuckles.check               # report.json, 1 to 2 min
 python -m hardware.grip.knuckles.stiffness           # stiffness.json, 1 min; then again with --fine, about 5 min

@@ -1,6 +1,6 @@
 """The current hand with changes.json here, and optionally the assist lines, applied. Reads the build cache only.
 
-HAND_OUT names the cache when it is not cad/personal/out. ASSIST names the folder of hardware/assist
+HAND_OUT names the cache when it is not hands/personal/out. ASSIST names the folder of hardware/assist
 when it is not in this checkout. Without it the checks run on the hand without assist lines.
 """
 

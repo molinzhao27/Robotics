@@ -71,7 +71,7 @@ The common 0.3 mm wire type is about twice as stiff and leaves too little margin
 the screws, their holes and their bases. Struts are drawn set. For a spread pose, turn each strut 16° about its pin.
 
 ```sh
-cd cad/personal && export HAND_OUT=/path/to/out ASSIST=/path/to/hardware/assist
+cd hands/personal && export HAND_OUT=/path/to/out ASSIST=/path/to/hardware/assist
 python -m hardware.grip.autolock.design       # stl/, step/, changes.json, 10 s
 python -m hardware.grip.autolock.check        # report.json, about 1 min
 python -m hardware.grip.autolock.stiffness    # stiffness.json, 30 s

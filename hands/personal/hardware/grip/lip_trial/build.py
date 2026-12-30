@@ -1,6 +1,6 @@
 """Throwaway knuckle ends of the four proximal links, two sabotaged controls, and trial versions of the slot wall. Millimetres.
 
-    cd cad/personal && export HAND_OUT=/path/to/out     # existing cache, only read
+    cd hands/personal && export HAND_OUT=/path/to/out     # existing cache, only read
     python -m hardware.grip.lip_trial.build             # stl/, manifest.json, about 10 s
 
 Every solid is cut from the installed links in grip/kit/assembly.py. Nothing in the hand is changed. The STLs stand

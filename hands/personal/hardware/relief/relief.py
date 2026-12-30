@@ -1,6 +1,6 @@
 """Manual gang release: one push bar over the ten magnetic couplers, latched at the released end. CadQuery, mm.
 
-From cad/personal:  python -m hardware.relief.relief      writes stl/, step/, relief.json
+From hands/personal:  python -m hardware.relief.relief      writes stl/, step/, relief.json
 
 Rack frame of ../layout: x across the lanes, +y towards the hand. Here z = 0 is the TOP OF THE SHELF.
 Rails are drawn in their own X: 0 on the pillar screw, positive away from the couplers.

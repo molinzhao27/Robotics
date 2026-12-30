@@ -1,6 +1,6 @@
 """Lock, release, return, fit and full-hand checks on the files in changes.json. Rigid nominal CAD, no loads.
 
-    cd cad/personal && export HAND_OUT=/path/to/out ASSIST=/path/to/hardware/assist
+    cd hands/personal && export HAND_OUT=/path/to/out ASSIST=/path/to/hardware/assist
     python -m hardware.grip.autolock.check     # four processes, writes report.json
 """
 

@@ -1,6 +1,6 @@
 """first_print.pdf: one US Letter page to print, pull and log the lip coupon. Millimetres in, points out.
 
-    cd cad/personal && python -m hardware.grip.first_card.card      # about 3 s, no HAND_OUT needed
+    cd hands/personal && python -m hardware.grip.first_card.card      # about 3 s, no HAND_OUT needed
 
 Both parts and the slicer settings are read from first_print/plates/1_lip_coupon.3mf. The cord routes
 come from hardware/assist/geometry.py and are checked against that mesh before anything is drawn.

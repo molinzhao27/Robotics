@@ -1,5 +1,5 @@
 """Geometry shared by the ten-axis hand, STEP export and the visualizer.
-Run as a module from cad/personal. All angles are degrees, distances mm.
+Run as a module from hands/personal. All angles are degrees, distances mm.
 An entry in a pose is [sideways angle, tab angle, PIP, DIP] or [swing, MCP, IP].
 The bend values trace one intended path per digit; only one tendon drives them.
 """

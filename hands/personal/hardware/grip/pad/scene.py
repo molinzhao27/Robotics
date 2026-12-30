@@ -1,7 +1,7 @@
 """Hand, bottle and motion shared by the pad builder and its checks. Read only.
 
 Code and committed STLs come from this checkout. The large part and skin meshes come
-from the build cache: cad/personal/out, or HAND_CACHE when this is a bare worktree.
+from the build cache: hands/personal/out, or HAND_CACHE when this is a bare worktree.
 """
 import json
 import os
@@ -29,7 +29,7 @@ from hardware.poses import ROUTES, presets, route  # noqa: E402
 
 BUILD = frames.BUILD
 if not (BUILD / "meshes").is_dir():
-    raise SystemExit(f"No part cache in {CACHE}. Set HAND_CACHE to a built cad/personal/out")
+    raise SystemExit(f"No part cache in {CACHE}. Set HAND_CACHE to a built hands/personal/out")
 TARGET = json.loads((HERE.parent / "target.json").read_text())
 KIN = Kinematics()
 LINES = json.loads((CAD / "hardware/assembly/guide_paths.json").read_text())

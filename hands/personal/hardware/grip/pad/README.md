@@ -44,7 +44,7 @@ Green: PETG core, 12.1 g sliced. Yellow: EVA face, about 2 g. Blue: 65 mm bottle
 ## Use the clearance check
 
 ```sh
-export HAND_CACHE=/path/to/built/cad/personal/out
+export HAND_CACHE=/path/to/built/hands/personal/out
 python check.py                                    # writes report.json
 python check.py --changes ../knuckles/changes.json # repeat for each package, prints only
 python check.py --lines my_routes.json             # {"index_assist": [[x, y, z], ...]} in rest mm

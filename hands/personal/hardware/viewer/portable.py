@@ -16,6 +16,7 @@ from pathlib import Path
 DIR = Path(__file__).resolve().parent
 OUT = DIR.parents[1] / "out"
 PACK = OUT / "hardware/viewer"
+WEB = DIR.parents[3] / "simulation/deskworld/web"
 # Joined in this order into one module, for the installed and the portable page.
 MODULES = ("motion.js", "remote.js", "glove.js", "bottle.js", "studio.js")
 
@@ -59,7 +60,20 @@ for(const url of [orbitUrl,moduleUrl,coreUrl])URL.revokeObjectURL(url)
 """
 
 
-def build(web, destination):
+def installed_scene(web):
+    """Read just the serialized model, without executing the installed page."""
+    page = (web / "hardware.html").read_text()
+    _, marker, data = page.partition("\nconst spec=")
+    if not marker:
+        raise ValueError("Missing hand data in hardware.html")
+    spec, end = json.JSONDecoder().raw_decode(data)
+    if not data.startswith(";", end):
+        raise ValueError("Unexpected hand data in hardware.html")
+    bench = spec.pop("bench")
+    return {"hardware": spec, "hand-bench": bench}
+
+
+def build(web, destination, *, installed=False):
     vendor = web / "vendor"
     payload = []
     for key, name in (
@@ -71,15 +85,17 @@ def build(web, destination):
     license_text = (vendor / "LICENSE").read_text()
     if "Copyright" not in license_text or "three" not in license_text.lower():
         raise ValueError("Need the matching Three.js license")
-    scene = {}
-    for name in ("hardware", "hand-bench"):
-        data = (PACK / f"{name}.bin").read_bytes()
-        info = json.loads((PACK / f"{name}.json").read_text())
+    source = web if installed else PACK
+    scene = installed_scene(web) if installed else {
+        name: json.loads((source / f"{name}.json").read_text())
+        for name in ("hardware", "hand-bench")
+    }
+    for name, info in scene.items():
+        data = (source / f"{name}.bin").read_bytes()
         if len(data) != info["length"] or not hashlib.sha256(
             data
         ).hexdigest().startswith(info["revision"]):
             raise ValueError(f"Stale data for {name}")
-        scene[name] = info
         payload.append(data_block(name, data))
     spec = scene["hardware"] | {"bench": scene["hand-bench"]}
     app = scripts()
@@ -144,13 +160,15 @@ window.addEventListener('unhandledrejection',function(e){
     )
     if any(t in page for t in ["/Users/", "127.0.0.1", "/home/", "/private/", "/tmp/"]):
         raise ValueError("Unexpected local reference")
+    destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(page)
     print("Portable viewer", destination.name, destination.stat().st_size)
 
 
 if __name__ == "__main__":
     ap = ArgumentParser(description=__doc__)
-    ap.add_argument("--web", type=Path, required=True)
+    ap.add_argument("--web", type=Path, default=WEB)
+    ap.add_argument("--installed", action="store_true", help="use the checked-in Deskworld hand instead of a local packing run")
     ap.add_argument("--out", type=Path, default=OUT / "Right-hand.html")
     args = ap.parse_args()
-    build(args.web, args.out)
+    build(args.web, args.out, installed=args.installed)

@@ -1,6 +1,6 @@
 """Slice the gang release with the hand's own Kobra X PETG settings. G-code is thrown away.
 
-From cad/personal:  python -m hardware.relief.check_slicing     writes slicing.json, projects go to plates/ (not in git)
+From hands/personal:  python -m hardware.relief.check_slicing     writes slicing.json, projects go to plates/ (not in git)
 """
 
 import json

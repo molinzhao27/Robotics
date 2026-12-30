@@ -56,7 +56,7 @@ The screen requires 30 s unsupported, at most 2 mm centre travel, at most 5° ti
 
 ## Reproduce headlessly
 
-From `cad/personal`, using the project environment. No graphical viewer or hardware connection is needed. Use the checked-in geometries unless doing a full rebuild. The optional insert CAD and slice require the parts cache and Anycubic Slicer Next.
+From `hands/personal`, using the project environment. No graphical viewer or hardware connection is needed. Use the checked-in geometries unless doing a full rebuild. The optional insert CAD and slice require the parts cache and Anycubic Slicer Next.
 
 ```sh
 python -m hardware.grip.verify study

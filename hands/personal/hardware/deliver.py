@@ -49,7 +49,7 @@ def start(full):
     <a href="@/bom.csv">Staged parts list</a> · <a href="@/assembly/hand_10.step">Hand STEP</a> ·
     <a href="@/layout/ten_line_bench.glb">Bench GLB</a></p>
     <p><a href="@/lane/README.md">Unpowered cable test</a> · <a href="@/liner/pads_letter.pdf">Foam patterns</a> ·
-    <a href="cad/personal/glove/out/glove_letter.pdf">Glove pattern</a> · <a href="@/REBUILD.md">Rebuild</a></p>
+    <a href="hands/personal/glove/out/glove_letter.pdf">Glove pattern</a> · <a href="@/REBUILD.md">Rebuild</a></p>
     <p>The full-wrap estimate for the middle finger exceeds the release budget. Measure the pull before considering motors.
     Alternate parts are separate experiments. Avoid printing the whole archive.</p>"""
     )
@@ -116,11 +116,13 @@ def project(plates):
     names = {
         n
         for n in tracked
-        if n.startswith((BASE + "/", "cad/personal/glove/"))
+        if n.startswith((BASE + "/", "hands/personal/glove/"))
+        # The 14-line revision ships separately and has a different plate list.
+        and not n.startswith(BASE + "/grip/")
         and not n.endswith("/.gitignore")
     }
     names.update(
-        "cad/personal/" + n
+        "hands/personal/" + n
         for n in (
             "requirements.txt",
             "profile.json",
@@ -147,9 +149,9 @@ def project(plates):
             "models/spread.stl",
         )
     )
-    names.update(("LICENSE", "output/pdf/jig_alignment.pdf"))
+    names.add("hands/personal/output/pdf/jig_alignment.pdf")
     names.update(
-        "Demo/AHSimulation/AHSimulation/AH_Right_5F_3S_Wrist/mjcf/assets/" + n + ".stl"
+        "hands/amazing-hand/Demo/AHSimulation/AHSimulation/AH_Right_5F_3S_Wrist/mjcf/assets/" + n + ".stl"
         for n in ("custom_servo_horn", "scs0009")
     )
     if missing := names - tracked:
@@ -159,9 +161,10 @@ def project(plates):
             "The set of tracked print projects differs from the verified set"
         )
     items = {n: REPO / n for n in names}
-    items["cad/personal/README.md"] = (
+    items["hands/personal/README.md"] = (
         b"See [the ten-line hand](hardware/README.md). The earlier five-line build is excluded from this archive.\n"
     )
+    items["LICENSE"] = REPO / "hands/LICENSE"
     items["Right-hand.html"] = OUT / "Right-hand.html"
     return items
 
@@ -212,7 +215,7 @@ def write_archive(dest, items):
 def package(plates):
     OUT.mkdir(exist_ok=True)
     small = {"hardware/" + n: H / n for n in TRIAL}
-    small["LICENSE"] = REPO / "LICENSE"
+    small["LICENSE"] = REPO / "hands/LICENSE"
     with TemporaryDirectory(dir=OUT) as folder:
         created = []
         checks = ""

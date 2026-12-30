@@ -1,4 +1,4 @@
-"""Write the seat parts. Run from cad/personal: python -m hardware.grip.thumb.build   (about 20 s)
+"""Write the seat parts. Run from hands/personal: python -m hardware.grip.thumb.build   (about 20 s)
 
     stl/     rest frame of the hand, mm, for the integrator. palm_10_with_seat is the merged result
     print/   the two prints, standing as they should be printed

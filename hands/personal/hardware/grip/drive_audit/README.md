@@ -2,7 +2,7 @@
 
 **Offline only.** The wiring list and controller now agree on the ten commands, two power banks and G2RL relay. The shipped calibration table is empty. The dry firmware cannot drive the output pins. No device was connected.
 
-From `cad/personal` run `python hardware/grip/drive_audit/audit.py --strict`. The check compiles [the actual controller](../control/firmware/main/controller.cpp) twice, for [shutdown checks](probe.cpp) and the [timing test](../control/host/plan.cpp). It uses fictitious travel limits and an artificial clock.
+From `hands/personal` run `python hardware/grip/drive_audit/audit.py --strict`. The check compiles [the actual controller](../control/firmware/main/controller.cpp) twice, for [shutdown checks](probe.cpp) and the [timing test](../control/host/plan.cpp). It uses fictitious travel limits and an artificial clock.
 
 ## Five corrections
 

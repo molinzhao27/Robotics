@@ -72,9 +72,9 @@ For both PWM sizes assume 150° of actual positional sweep, discard 4° at each 
 From the repository root, with the personal CAD Python environment installed, run the checks below. The budget builder reads local snapshots only. Run it without `--check` after updating [price inputs](parts.csv). Catalog references in that file are line numbers in [shopping.csv](../shopping.csv), counting the header. The generated [estimate](estimate.csv) resolves them to full URLs and extended prices.
 
 ```sh
-.venv/bin/python cad/personal/shopping/build.py --check
-.venv/bin/python cad/personal/shopping/budget/build.py --check
-(cd cad/personal && ../../.venv/bin/python -m hardware.verify --tests)
+.venv/bin/python hands/personal/shopping/build.py --check
+.venv/bin/python hands/personal/shopping/budget/build.py --check
+(cd hands/personal && ../../.venv/bin/python -m hardware.verify --tests)
 ```
 
 A pass confirms the files and calculations agree. It does not qualify the motors, wiring or hardware.

@@ -21,7 +21,7 @@ from scipy import sparse as sp
 from scipy.sparse.linalg import splu
 
 HERE = Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE.parents[1])]  # cad/personal, as for the other hardware modules
+sys.path[:0] = [str(HERE.parents[1])]  # hands/personal, as for the other hardware modules
 P = importlib.import_module("hardware.layout.paths")
 
 OD, ID, LINE = P.od, 1.0, 0.5  # LINE as in bench/bench.py

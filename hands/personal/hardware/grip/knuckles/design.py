@@ -1,6 +1,6 @@
 """Spread lock and clevis ties for the full-bottle grip (CadQuery, mm).
 
-    cd cad/personal && python -m hardware.grip.knuckles.design     # rewrites stl/, step/, changes.json
+    cd hands/personal && python -m hardware.grip.knuckles.design     # rewrites stl/, step/, changes.json
 
 Two additions to ../../knuckles/module.py, whose frame is used here: u outward, v toward the
 fingertip from the spread dowel, z toward the back of the hand.

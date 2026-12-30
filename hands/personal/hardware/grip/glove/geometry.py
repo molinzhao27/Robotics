@@ -1,7 +1,7 @@
 """Read the released hand and measure it the way a thin tight film would touch it.
 
 Nothing here writes outside this folder. The released part meshes come from the read-only build cache:
-    --cache DIR, or GLOVE_CACHE, or cad/personal/out, or the main checkout beside this worktree.
+    --cache DIR, or GLOVE_CACHE, or hands/personal/out, or the main checkout beside this worktree.
 Hand frame, mm: X to the little finger, Y to the fingertips, Z to the back, wrist face at Y = 0.
 """
 import twocores  # noqa: F401  isort: skip
@@ -36,7 +36,7 @@ def cache_dir():
     git = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=HERE,
                          capture_output=True, text=True, timeout=10)
     if git.returncode == 0:
-        tries.append(Path(git.stdout.strip()).parent / "cad/personal/out/hardware")
+        tries.append(Path(git.stdout.strip()).parent / "hands/personal/out/hardware")
     for p in tries:
         if (p / "meshes/palm_10.npz").exists():
             return p

@@ -105,8 +105,8 @@ The turned hand cannot use this tube fan, because tubes would collide. Do not ti
 `HAND_OUT` points at a checkout that has the part cache. It is only read.
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python
-export HAND_OUT=/Users/molin/AmazingHand/cad/personal/out
+PY=python
+export HAND_OUT="$(cd ../../.. && pwd)/out"
 $PY fit.py && $PY static.py          # tables, drawings, interface
 $PY check_fit.py                     # report.json, about 45 s, three processes
 $PY -m pytest -q test_fit.py         # planted faults, about 20 s

@@ -21,7 +21,7 @@ Kobra X, 0.4 mm nozzle, PETG, 0.16 mm layers, 4 walls, 40 %, 3 mm brim, no suppo
 ## Choose widths and print
 
 ```sh
-PY=/Users/molin/AmazingHand/.venv/bin/python     # run in this folder
+PY=python     # run in this folder
 $PY refill.py pick --tongue 1.8 --grams 1010 985 1030      # example readings. Prints the make commands to use
 $PY refill.py make --assist 2.0 --main 1.4                 # slices that plate, a few seconds
 $PY refill.py make --spread 4.15 4.15 3.8 3.8              # index, middle, ring, little
@@ -37,4 +37,4 @@ $PY refill.py check                                        # exit 1 if a saved p
 
 ## Checked
 
-Every tongue in the saved 3MF is measured, so a wrong width under a right name is caught. Tests also plant wrong widths, missing copies and bad choices. From `cad/personal`: `python -m pytest -q hardware/grip/refill`.
+Every tongue in the saved 3MF is measured, so a wrong width under a right name is caught. Tests also plant wrong widths, missing copies and bad choices. From `hands/personal`: `python -m pytest -q hardware/grip/refill`.

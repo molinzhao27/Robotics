@@ -78,7 +78,7 @@ that supports come out cleanly, the 3 x 10 mm dowel fits and the thumb swings.
 
 ## Rebuild
 
-From `cad/personal`, with the project's Python environment:
+From `hands/personal`, with the project's Python environment:
 
 ```sh
 python -m hardware.trials.trials          # STL, trials.step, manifest.json

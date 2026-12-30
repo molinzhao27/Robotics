@@ -12,8 +12,8 @@ Joins the personal tendon hand to the deskarm Talon roll stage. It keeps 12_roll
 | `stl/` | Same parts and a palm trial block, in print orientation |
 
 ```bash
-PY=/path/to/deskarm/.venv/bin/python
-$PY -B make_wrist.py && $PY -B check_wrist.py /path/to/deskarm
+# From hands/personal/wrist with the hand environment active
+python -B make_wrist.py && python -B check_wrist.py ../../../arms/deskarm
 ```
 
 ## Frame

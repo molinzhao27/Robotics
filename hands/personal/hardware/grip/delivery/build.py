@@ -20,7 +20,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 from .plan import ROOT, HERE, plan
 
 OUT = ROOT.parents[1] / "out"
-BASE = "https://github.com/molinzhao27/AmazingHand/tree/main/"
+BASE = "https://github.com/molinzhao27/Robotics/tree/main/"
 PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{}</title>
 <style>
 *{{box-sizing:border-box}}body{{margin:0 auto;color:#14322e;max-width:940px;font:16px/1.58 system-ui,sans-serif;padding:clamp(16px,4vw,48px);overflow-wrap:anywhere}}a{{color:#126451;text-underline-offset:3px}}img,svg{{max-width:100%;max-height:75vh;height:auto}}h1,h2,h3{{line-height:1.18;letter-spacing:-.02em}}h2{{margin-top:1.7em}}nav{{padding-bottom:16px;border-bottom:1px solid #bed1c4}}table,pre{{display:block;max-width:100%;overflow:auto;background:#f2f6f3;font-size:14px;border-collapse:collapse}}pre{{padding:12px}}td,th{{min-width:100px;border-bottom:1px solid #dee6e1;text-align:left;padding:9px}}td:last-child{{min-width:160px}}code{{font-size:.92em}}th{{background:#dcebe5}}

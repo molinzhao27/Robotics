@@ -1,32 +1,10 @@
-# Ten-motion right hand
+# AmazingHand
 
-**[Current 199 mm right hand · 14 cords and ten motions](cad/personal/hardware/grip/README.md)** · [First print card](cad/personal/hardware/grip/first_card/first_print.pdf) · [Parts and US prices](cad/personal/hardware/grip/order/README.md) · [Print sequence](cad/personal/hardware/grip/delivery/README.md)
+The [public fork](https://github.com/molinzhao27/AmazingHand) contains the original Pollen Robotics files and the five-finger redesign. Run the examples in this section from `hands/amazing-hand`.
 
-Start with the unpowered finger trial. The white glove fits over the open frame and foam pads. The [powered bottle grip](cad/personal/hardware/grip/study/README.md) is still experimental. Keep the earlier parts and wiring below separate.
+For the 199 mm tendon hand, see [Personal right hand](../personal/README.md). For the arm and simulator, see [Robotics](../../README.md).
 
-<img src="cad/personal/hardware/grip/render/hero.png" width="405" alt="Fitted pose of the right hand in a white glove around a bottle">
-
-## Earlier ten-line design
-
-[Start with the index](cad/personal/hardware/START.md) · [Assembly PDF](cad/personal/hardware/build_guide/hand_assembly.pdf) · [Hardware and tests](cad/personal/hardware/README.md) · [Parts](cad/personal/hardware/bom.csv) · [3D bench](cad/personal/hardware/layout/ten_line_bench.glb)
-
-![Open palm frame and white glove](cad/personal/hardware/renders/pair.png)
-
-The current 199 mm design is a stand-alone, unpowered hand prototype. Each of the four long fingers bends and spreads independently. The thumb bends and opposes for an outside-thumb fist. Ten cable drives stay off the hand. Start with the three small Kobra X projects and a spring scale before ordering drives.
-
-[Lower-cost electronics and desk drive study](cad/personal/shopping/budget/README.md) · [Adjust the parts budget](cad/personal/shopping/budget/index.html)
-
-## Earlier five-pull hand on Talon
-
-A 199 mm right hand with an open palm frame, an adjustable finger profile and a removable white glove. The short adapter keeps Talon’s pitch and roll. The arm is shown clamped to the **right** edge of the desk.
-
-[Design and build notes](cad/personal/README.md) · [Life-size fit guide](output/pdf/right_hand_fit.pdf) · [First finger](cad/personal/digits/README.md) · [White glove](cad/personal/glove/README.md)
-
-![Right-side Talon with the personalized hand](cad/personal/renders/talon_right.png)
-
-The glove is a target silhouette. The mechanism has been modeled and sliced. A printed, tensioned finger is the next physical check.
-
-## Previous design with five pairs of palm servos
+## Five-finger design with palm servos
 
 This fork adds a pinky to the stock hand and rebuilds it around slim, styled 3-phalanx fingers and a powered 2-DOF wrist. The final version is the right hand `AH_Right_5F_3S_Wrist`.
 
@@ -50,7 +28,7 @@ python -m mujoco.viewer --mjcf=Demo/AHSimulation/AHSimulation/AH_Right_5F_3S_Wri
 
 The other `AH_*_5F*` models are earlier steps. The build scripts still use `AH_Right_5F`, `AH_Right_5F_Slim` and `AH_Right_5F_3S` as inputs to the final one.
 
-Everything below is the upstream Pollen Robotics README.
+The [upstream README](https://github.com/pollen-robotics/AmazingHand) follows, including the original licensing and attribution.
 
 ---
 
@@ -89,7 +67,7 @@ Amazing Hand is:
 - low-cost (<200€)
 - open-source
 
-[AmazingHand_Overview](/docs/AmazingHand_Overview.pdf)
+[AmazingHand_Overview](docs/AmazingHand_Overview.pdf)
 
 ![Hand Overview](assets/Hand_Overview.jpg)
 Each finger is driven by a parallel mechanism. 
@@ -140,8 +118,8 @@ Details for custom 3D printed parts are here:
 ![3Dparts](assets/3Dparts.jpg)
 
 Here is a guide explaining how to print all the needed custom parts:
-[=> 3D Printing Guide](/docs/AmazingHand_3DprintingTips.pdf)
-![3DPrint_example](/assets/3DPrint.jpg) 
+[=> 3D Printing Guide](docs/AmazingHand_3DprintingTips.pdf)
+![3DPrint_example](assets/3DPrint.jpg)
 
 
 
@@ -150,20 +128,20 @@ STL and Steps files can be found [here](https://github.com/pollen-robotics/Amazi
 
 Note that fingers are the same if you want to build a left hand, but some parts are symmetrical. Specific right hand parts are preceded by an "R", and other left hand parts by an "L".
 
-![Heart](/assets/Heart.jpg)
+![Heart](assets/Heart.jpg)
 
 Everyone can access the Onshape document too:   
 [Link Onshape](https://cad.onshape.com/documents/430ff184cf3dd9557aaff2be/w/e3658b7152c139971d22c688/e/bd399bf1860732c6c6a2ee45?renderMode=0&uiState=6867fd3ef773466d059edf0c)  
 
 Note that predefined positions are available in the "named position" tooling, with corresponding servo angles
 
-![Onshape&Named_Pos](/assets/Named_Pos.jpg)  
+![Onshape&Named_Pos](assets/Named_Pos.jpg)
 
 ## Assembly Guide
 
 Assembly guide for the Amazing Hand in combination with standard components in the BOM is here:  
-[=> Assembly Guide](/docs/AmazingHand_Assembly.pdf)  
-![Assembly_example](/assets/Assembly.jpg)  
+[=> Assembly Guide](docs/AmazingHand_Assembly.pdf)
+![Assembly_example](assets/Assembly.jpg)
 
 You will need a simple program / script to calibrate each finger, available here:
 - With Python & Waveshare serial bus driver: [here](https://github.com/pollen-robotics/AmazingHand/tree/main/PythonExample)
@@ -259,14 +237,14 @@ Thanks to Betatester777 !
 
 - ### Amazing hand with SG90 servos + force control setup 🔥
 
-![Force_control](/assets/Force_control.jpg)
-![Force_control_setup](/assets/Force_control_setup.jpg)
+![Force_control](assets/Force_control.jpg)
+![Force_control_setup](assets/Force_control_setup.jpg)
 
 GitHub with code: (https://github.com/joanbox24/AmazingHand-with-sg90-servo-force-control)
 
 - ### Amazing hand interface for SO-Arm 🔥
 
-![SoHand](/assets/SoHand.jpg)
+![SoHand](assets/SoHand.jpg)
 
 STL or Step file can be found [here](https://github.com/pollen-robotics/AmazingHand/tree/main/cad)
 Or directly on onshape workspace, folder "community update"
@@ -292,7 +270,7 @@ You can reach public discord channel here :
 [Discord AmazingHand](https://discord.com/channels/519098054377340948/1395021147346698300)
 
 Or 
-[Contact me or Pollen Robotics](/docs/contact.md)
+[Contact me or Pollen Robotics](docs/contact.md)
 
 ## Thank you
 Huge thanks to those who have contributed to this project so far:

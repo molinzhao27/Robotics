@@ -70,7 +70,7 @@ Every drawn layer of all 22 parts is searched for plastic narrower than 0.62 mm.
 ## Run
 
 ```sh
-cd cad/personal                                                # macOS, Anycubic Slicer Next, repo Python
+cd hands/personal                                                # macOS, Anycubic Slicer Next, repo Python
 python -m hardware.grip.channel_check.audit                    # 1 min, report.json, exit 1 on a problem
 python -m pytest -q hardware/grip/channel_check                # 20 s
 python -m hardware.grip.kit.plates --reuse palm_14             # rebuilds the palm project, 1 min

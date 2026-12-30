@@ -60,7 +60,7 @@ The [check](check.py) reads the parts back from `changes.json` and tests 176 pos
 
 ## Rebuild
 
-From `cad/personal`, with a finished hand build in `out/hardware`, or its folder in `HAND_CACHE`:
+From `hands/personal`, with a finished hand build in `out/hardware`, or its folder in `HAND_CACHE`:
 
 ```sh
 python -m hardware.assist.build     # about 20 s

@@ -4,7 +4,7 @@
     python plates.py 01 02           only these plates: writes their .3mf, leaves report.json alone
 
 Reads ../rack/stl and ../rack/rack.json and changes neither. Uses the presets, network-off sandbox and temporary folders
-of cad/personal/printing/check_slicing.py. One slicer call at a time, each stopped after 240 s. G-code is thrown away.
+of hands/personal/printing/check_slicing.py. One slicer call at a time, each stopped after 240 s. G-code is thrown away.
 """
 
 import hashlib

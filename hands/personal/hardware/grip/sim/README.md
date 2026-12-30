@@ -3,7 +3,7 @@
 Double-click [Open_Hand.command](../../../Open_Hand.command) in Finder on the project Mac. It opens one window, exits when closed and installs no background job. Other machines can use CPython 3.12 and the [pinned environment](../../../requirements.txt).
 
 ```sh
-cd cad/personal
+cd hands/personal
 python -m hardware.grip.sim.studio                  # relaxed white hand
 python -m hardware.grip.sim.studio --bare --pose spread
 python -m hardware.grip.sim.studio --pose bottle

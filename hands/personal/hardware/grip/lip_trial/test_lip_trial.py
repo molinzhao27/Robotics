@@ -1,4 +1,4 @@
-"""python -m pytest -q hardware/grip/lip_trial      from cad/personal with HAND_OUT set, about 20 s"""
+"""python -m pytest -q hardware/grip/lip_trial      from hands/personal with HAND_OUT set, about 20 s"""
 
 import csv
 import json

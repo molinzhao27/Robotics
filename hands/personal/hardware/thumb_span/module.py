@@ -1,6 +1,6 @@
 """Study variant of the thumb hinge that also swings back to an open spread.
 
-    from hardware.thumb_span.module import build     # cad/personal on sys.path
+    from hardware.thumb_span.module import build     # hands/personal on sys.path
     part = build("thumb")                            # same keys as hardware.thumb.module.build
 
 Same solids, pin, hardware and line order as hardware/thumb. Only the axis and the stops

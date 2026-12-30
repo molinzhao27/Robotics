@@ -1,6 +1,6 @@
 """Which hinge axis gives both the open spread and the outside fist. About 20 s, prints a table.
 
-    .venv/bin/python cad/personal/hardware/thumb_span/study.py
+    .venv/bin/python hands/personal/hardware/thumb_span/study.py
 
 Every row keeps the rest pose exactly. One line bends the thumb, so the fist uses the coupled
 bends of poses.opposition(). Outline gaps come from the tapered finger outlines, not the cores.

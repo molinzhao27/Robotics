@@ -1,5 +1,5 @@
 """One housing at the actual index or middle cable station. mm, no motor.
-Run python -m hardware.lane.riser from cad/personal.
+Run python -m hardware.lane.riser from hands/personal.
 """
 
 import csv
