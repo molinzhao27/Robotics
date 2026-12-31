@@ -91,7 +91,9 @@ Keep it disconnected and unpowered, and keep practice pilots on printed `G1`/dum
 python oem.py --log measurements.csv
 ```
 
-`ok` needs the whole uncertainty range inside the limit. Blank readings, missing uncertainty or coarse tools leave the result **incomplete**. Limits marked *our screen* cover dimensions with no published tolerance.
+Use one log per motor. Enter the same nonblank `sample_id` on every `sample` row with readings. Mixed or missing IDs stop the check before it reports any dimensions.
+
+`ok` needs the whole uncertainty range inside the limit. Blank readings, missing uncertainty or coarse tools leave the result **incomplete**. Limits marked *our screen* cover dimensions with no published tolerance. A dimensional mismatch exits with code 1. Even if all other dimensions pass, Q9 stays on hold and the calculator exits with code 2.
 
 ## Rebuild and check
 

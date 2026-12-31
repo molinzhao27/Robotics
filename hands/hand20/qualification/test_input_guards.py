@@ -61,6 +61,21 @@ class InputGuardTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             play.analyze_rows([], screen_high_deg=math.inf)
 
+    def test_tilt_requires_the_corresponding_dummy_plane(self):
+        dummy = [row('rigid_dummy', i, 0.) for i in range(1, 6)]
+        sample = [row('j1506', i, .005) for i in range(1, 6)]
+        rotated = [replace(r, plane_deg=90.) for r in sample]
+        with self.assertRaisesRegex(ValueError, "plane_deg"):
+            play.analyze_rows(dummy + rotated)
+        with self.assertRaisesRegex(ValueError, "plane_deg"):
+            play.analyze_tilt_mode("tilt_y", [replace(dummy[0], plane_deg=90.), *dummy[1:]], sample)
+        z_rows = [replace(r, mode="tilt_z", plane_deg=90.) for r in dummy + sample]
+        with self.assertRaisesRegex(ValueError, "plane_deg"):
+            play.analyze_rows([replace(z_rows[0], plane_deg=0.), *z_rows[1:]])
+        modes = play.analyze_rows(dummy + sample + z_rows)["modes"]
+        for mode in ("tilt_y", "tilt_z"):
+            self.assertEqual(modes[mode]["verdict"], "within_screen")
+
     def test_metrology_requires_five_valid_trials_and_resolution(self):
         dummy = [row('rigid_dummy', i, 0.) for i in range(1,6)]
         sample = [row('j1506', i, .005) for i in range(1,6)]

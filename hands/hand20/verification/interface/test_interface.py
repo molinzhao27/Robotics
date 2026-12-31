@@ -206,11 +206,12 @@ def test_original_exports_stay_valid():
     assert "hardware fit unverified" in result.stdout
 
 
-def fill(tmp_path, readings, bound="0.002"):
+def fill(tmp_path, readings, bound="0.002", *, sample_ids=None):
     with open(KIT / "measurements.csv", newline="") as f:
         rows = list(csv.DictReader(f))
     for r in rows:
         if r["part_or_interface"] == "sample" and r["quantity"] in readings:
+            r["sample_id"] = (sample_ids or {}).get(r["quantity"], "A")
             r["reading_1"], r["absolute_bound"] = str(readings[r["quantity"]]), bound
     path = tmp_path / "log.csv"
     with open(path, "w", newline="") as f:
@@ -221,16 +222,30 @@ def fill(tmp_path, readings, bound="0.002"):
 
 
 GOOD = {f["log"]: f["nominal"] for f in oem.OEM["features"].values()} | {
+    "front section": 4.965, "shoulder to rear seam": 14.8,
     "barrel OD": 15.995, "output face OD": 13.3975, "output projection": 0.09, "output thread depth": 2.0}
 
 
 def test_measurement_log(tmp_path):
     assert run("oem.py", "--log", KIT / "measurements.csv").returncode == 2  # blank is never a pass
-    assert run("oem.py", "--log", fill(tmp_path, GOOD)).returncode == 0
-    assert run("oem.py", "--log", fill(tmp_path, GOOD, "")).returncode == 2
-    assert run("oem.py", "--log", fill(tmp_path, GOOD, "0.05")).returncode == 2  # tool too coarse
-    for wrong in ({"barrel OD": 15.0}, {"near ear station": 5.3}, {"output thread depth": 2.4}):
+    for depth in ("", 2.0, 2.4):
+        result = run("oem.py", "--log", fill(tmp_path, GOOD | {"output thread depth": depth}))
+        assert result.returncode == 2 and "Other listed dimensions pass" in result.stdout
+        assert "Q9 HOLD" in result.stdout
+    for bound in ("", "0.05"):
+        result = run("oem.py", "--log", fill(tmp_path, GOOD, bound))
+        assert result.returncode == 2 and "INCOMPLETE" in result.stdout
+    for wrong in ({"barrel OD": 15.0}, {"near ear station": 5.3},
+                  {"front section": 5.01}, {"shoulder to rear seam": 15.0}):
         assert run("oem.py", "--log", fill(tmp_path, GOOD | wrong)).returncode == 1
+
+
+@pytest.mark.parametrize("sample_id", ["B", "  "])
+def test_measurement_log_requires_one_identified_sample(tmp_path, sample_id):
+    path = fill(tmp_path, GOOD, sample_ids={"front section": sample_id, "shoulder to rear seam": sample_id})
+    result = run("oem.py", "--log", path)
+    assert result.returncode == 2 and "sample_id" in result.stderr
+    assert not result.stdout
 
 
 # Tool access and centring

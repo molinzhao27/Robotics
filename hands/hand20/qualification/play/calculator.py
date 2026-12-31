@@ -26,6 +26,7 @@ DEFAULT_SCREEN_LOW_DEG = 0.05
 DEFAULT_SCREEN_HIGH_DEG = 0.09
 MIN_REPEATS = 5
 K_COVERAGE = 2.0
+TILT_PLANES = {"tilt_y": 0., "tilt_z": 90.}
 
 
 @dataclass(frozen=True)
@@ -54,12 +55,15 @@ class Row:
             raise ValueError("Measurement readings and uncertainties must be finite")
         if self.stage not in ("rigid_dummy", "j1506"):
             raise ValueError(f"Invalid stage '{self.stage}'; expected 'rigid_dummy' or 'j1506'")
-        if self.mode not in ("tilt_y", "tilt_z", "axial"):
+        if self.mode != "axial" and self.mode not in TILT_PLANES:
             raise ValueError(f"Invalid mode '{self.mode}'; expected 'tilt_y', 'tilt_z', or 'axial'")
         if self.mode == "axial":
             if self.lever_arm_mm < 0.0:
                 raise ValueError("lever_arm_mm must be >= 0 for axial mode")
         else:
+            if self.plane_deg != TILT_PLANES[self.mode]:
+                raise ValueError(f"{self.mode} requires plane_deg={TILT_PLANES[self.mode]:g} "
+                                 f"for both dummy and sample, got {self.plane_deg}")
             if self.lever_arm_mm <= 0.0:
                 raise ValueError(f"lever_arm_mm must be > 0 for {self.mode}, got {self.lever_arm_mm}")
         if self.lever_arm_u_mm < 0.0 or self.ind_res_mm <= 0.0 or self.ind_mpe_mm < 0.0:
@@ -133,7 +137,7 @@ def analyze_tilt_mode(
     screen_high_deg: float = DEFAULT_SCREEN_HIGH_DEG,
 ) -> dict:
     """Evaluate one tilt mode (tilt_y or tilt_z) with mandatory rigid_dummy qualification."""
-    if mode not in ("tilt_y", "tilt_z"):
+    if mode not in TILT_PLANES:
         raise ValueError("Invalid tilt mode")
     _validate_mode_rows(mode, dummy_rows, sample_rows)
     _validate_screen(screen_low_deg, screen_high_deg)
@@ -329,7 +333,7 @@ def analyze_rows(
     _validate_rows(rows)
     _validate_screen(screen_low_deg, screen_high_deg)
     results = {}
-    for mode in ("tilt_y", "tilt_z"):
+    for mode in TILT_PLANES:
         d = [r for r in rows if r.stage == "rigid_dummy" and r.mode == mode]
         s = [r for r in rows if r.stage == "j1506" and r.mode == mode]
         if d or s:
@@ -355,8 +359,11 @@ def main() -> None:
     parser.add_argument("--json", action="store_true", help="Emit JSON output")
     args = parser.parse_args()
 
-    rows = load_csv(args.csv)
-    report = analyze_rows(rows, args.screen_low, args.screen_high)
+    try:
+        rows = load_csv(args.csv)
+        report = analyze_rows(rows, args.screen_low, args.screen_high)
+    except ValueError as exc:
+        parser.error(str(exc))
     if args.json:
         print(json.dumps(report, indent=2, allow_nan=False))
         return

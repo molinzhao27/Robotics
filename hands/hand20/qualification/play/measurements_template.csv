@@ -1,7 +1,8 @@
 # HAND20 J1506 Passive Axial-Tilt, Free-Play & Repeatability Measurement Log (BLANK TEMPLATE)
 # Units: mm and degrees. Do NOT fabricate numbers.
 # Complete >= 5 repeats with stage=rigid_dummy FIRST to qualify setup repeatability before testing stage=j1506.
-# modes: tilt_y (indicator at Y=+60 mm), tilt_z (motor rotated 90 deg, indicator at Y=+60 mm), axial (Y=0 mm).
+# For both dummy and sample use plane_deg=0 for tilt_y and plane_deg=90 for tilt_z (indicator at Y=+60 mm).
+# For axial mode place the indicator at Y=0 mm.
 # out_pos_mm / case_pos_mm: simultaneous output-bar & stator-reference-bar readings under gentle + touch.
 # out_neg_mm / case_neg_mm: simultaneous output-bar & stator-reference-bar readings under gentle - touch.
 stage,mode,trial_id,plane_deg,lever_arm_mm,lever_arm_u_mm,ind_res_mm,ind_mpe_mm,out_pos_mm,case_pos_mm,out_neg_mm,case_neg_mm,touch_note

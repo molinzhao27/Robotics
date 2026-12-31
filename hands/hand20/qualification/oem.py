@@ -92,19 +92,30 @@ def text(result):
 
 
 def log(path):
-    """Read every sample row. Blank rows and missing bounds stay unresolved."""
+    """Screen one identified motor. Blank rows and missing bounds stay unresolved."""
     features = sample_features()
     names = {f["log"]: k for k, f in features.items()}
     seen, rows = set(), []
+    sample_id = None
     with open(path, newline="") as handle:
         for row in csv.DictReader(handle):
+            if row["part_or_interface"] != "sample":
+                continue
+            readings = [row[f"reading_{i}"].strip() for i in (1, 2, 3)]
+            if any(readings):
+                current = (row.get("sample_id") or "").strip()
+                if not current:
+                    raise ValueError(f"{row['quantity']}: sample_id required for recorded motor readings")
+                if sample_id is not None and current != sample_id:
+                    raise ValueError("Mixed sample_id values: use one measurement log per motor")
+                sample_id = current
             name = names.get(row["quantity"])
-            if row["part_or_interface"] != "sample" or name is None:
+            if name is None:
                 continue
             seen.add(name)
             if row["unit"] != "mm":
                 raise ValueError(f"{row['quantity']}: use mm")
-            values = [float(row[f"reading_{i}"]) for i in (1, 2, 3) if row[f"reading_{i}"].strip()]
+            values = [float(value) for value in readings if value]
             if name == "output_thread_depth":
                 # A recorded observation is not thread clearance or permission.
                 rows.extend(judge(name, v) for v in (values or [None]))
@@ -132,7 +143,10 @@ def main():
         result = profile(json.loads(args.profile.read_text()))
         print(text(result))
         return int(bool(result["mismatched"]))
-    rows = log(args.log)
+    try:
+        rows = log(args.log)
+    except ValueError as exc:
+        parser.error(str(exc))
     for r in rows:
         if r["result"] == "hold":
             value = f"{r['basis']}; cap {r['engagement_cap_mm']:.2f} mm"
