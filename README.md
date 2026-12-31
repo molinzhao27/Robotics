@@ -2,18 +2,36 @@
 
 My robot hands, desk-mounted arms and the MuJoCo simulator I use to test them.
 
-[Personal hand](#personal-right-hand) · [Talon](#deskarm-talon-v1) · [AmazingHand](#amazinghand) · [Deskworld](#deskworld) · [Run locally](#run-locally)
+[HAND20](#hand20) · [Personal hand](#personal-right-hand) · [Talon](#deskarm-talon-v1) · [AmazingHand](#amazinghand) · [Deskworld](#deskworld) · [Run locally](#run-locally)
+
+## HAND20
+
+<p>
+  <img src="hands/hand20/docs/renders/hero.jpg" width="49%" alt="HAND20 in the hero pose with the ring and little fingers curled toward the palm">
+  <img src="hands/hand20/docs/renders/round-ok.jpg" width="49%" alt="HAND20 forming an OK sign with the thumb and index finger">
+</p>
+
+HAND20 has **20 independently driven joints**, four per digit. These renders show the 416-part CAD model with its soft fingertip pads and exposed motors. The OK sign is a display pose. Hardware testing hasn’t started.
+
+<p>
+  <img src="hands/hand20/docs/renders/palm.jpg" width="49%" alt="Open HAND20 palm with the thumb extended and the finger drives exposed">
+  <img src="hands/hand20/docs/renders/palm-cutaway.jpg" width="49%" alt="The same palm in cutaway, showing the support ribs, wiring and circuit board">
+</p>
+
+The palm shell is part of the frame. The cutaway on the right reveals the ribs, wiring and circuit board beneath it.
+
+[Design](hands/hand20/) · [CAD](hands/hand20/slim/) · [Viewer](hands/hand20/viewer/) · [Motion checks](hands/hand20/docs/working-program.md)
 
 ## Personal right hand
 
 <p>
-  <img src="hands/personal/renders/film_hero.png" width="49%" alt="Relaxed right hand in a smooth white glove, viewed from the thumb side">
-  <img src="hands/personal/hardware/grip/render/profile.png" width="49%" alt="A fitted pose of the white glove around a disposable water bottle">
+  <img src="hands/personal/hardware/grip/render/bare-rest.jpg" width="49%" alt="Relaxed right hand with white finger links and tendons visible through the open palm frame">
+  <img src="hands/personal/hardware/grip/render/bare-bottle.jpg" width="49%" alt="Exposed finger links wrapped around a water bottle in the target grip">
 </p>
 
 This **199 mm right hand** follows the proportions and resting curl of my own hand. The design uses 14 tendons and ten desk-mounted motors. The bottle shows the target grip. Hardware testing starts with one unpowered finger.
 
-[Design](hands/personal/) · [Hardware](hands/personal/hardware/grip/) · [First print](hands/personal/hardware/grip/first_card/first_print.pdf) · [Parts](hands/personal/hardware/grip/order/) · [Motion studio](hands/personal/hardware/viewer/)
+[Design](hands/personal/) · [Palm view](hands/personal/hardware/grip/render/bare-palm.jpg) · [Hardware](hands/personal/hardware/grip/) · [First print](hands/personal/hardware/grip/first_card/first_print.pdf) · [Parts](hands/personal/hardware/grip/order/) · [Motion studio](hands/personal/hardware/viewer/)
 
 ## Deskarm Talon V1
 

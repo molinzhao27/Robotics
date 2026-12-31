@@ -1,6 +1,18 @@
 # HAND20
 
+<p>
+  <img src="docs/renders/hero.jpg" width="49%" alt="HAND20 in the hero pose with the ring and little fingers curled toward the palm">
+  <img src="docs/renders/round-ok.jpg" width="49%" alt="HAND20 forming an OK sign with the thumb and index finger">
+</p>
+
 A right-hand mechanical design with 20 independently driven joints and removable white cover options. The sole active design is **HAND20 R120 L8** (thumb MCP seat rolled `-120°` with a `+8°` palmar lift at the CMC carrier, keeping the same four thumb axes), with the **416-part working hand** as the primary assembly and a separate unpowered 23-part passive hand for initial cold-fit checks. **No physical hardware is available and nothing has been printed, bought, measured, or powered yet.** See [STATUS.md](STATUS.md) and [docs/verification.md](docs/verification.md) for active holds and verification scope.
+
+<p>
+  <img src="docs/renders/palm.jpg" width="49%" alt="Open HAND20 palm with the thumb extended and the finger drives exposed">
+  <img src="docs/renders/palm-cutaway.jpg" width="49%" alt="The same palm in cutaway, showing the support ribs, wiring and circuit board">
+</p>
+
+The palm shell is part of the frame. The cutaway on the right reveals the ribs, wiring and circuit board beneath it.
 
 ## Start here
 

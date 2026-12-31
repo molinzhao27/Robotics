@@ -5,8 +5,9 @@
 Start with the unpowered finger trial. The white glove fits over the open frame and foam pads. The [powered bottle grip](hardware/grip/study/README.md) is still experimental. Keep the earlier parts and wiring below separate.
 
 <p>
-  <img src="renders/film_hero.png" width="37%" alt="Natural resting curl with the smooth white glove">
-  <img src="hardware/grip/render/profile.png" width="37%" alt="Gloved hand in the target bottle pose">
+  <img src="hardware/grip/render/bare-rest.jpg" width="32%" alt="Relaxed right hand with white finger links and tendons visible through the open palm frame">
+  <img src="hardware/grip/render/bare-bottle.jpg" width="32%" alt="Exposed finger links wrapped around a water bottle in the target grip">
+  <img src="hardware/grip/render/bare-palm.jpg" width="32%" alt="Open personal hand showing the teal palm, thumb linkage and tendons at the knuckles">
 </p>
 
 [Reproduce the checks](reference/README.md) · [Motion studio](hardware/viewer/README.md) · [19-joint MuJoCo model](hardware/grip/sim/README.md) · [Life-size fit guide](output/pdf/right_hand_fit.pdf)
