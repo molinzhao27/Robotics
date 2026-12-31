@@ -1,0 +1,66 @@
+{
+  "angles_deg": [
+    0,
+    -5,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95
+  ],
+  "boolean_pairs": 1536,
+  "interference_limit_mm3": 1e-06,
+  "contacts_verified": [
+    [
+      "body",
+      "seat"
+    ],
+    [
+      "body",
+      "cup"
+    ],
+    [
+      "rotor",
+      "cup"
+    ],
+    [
+      "rotor",
+      "adapter"
+    ],
+    [
+      "adapter",
+      "arm"
+    ],
+    [
+      "screw",
+      "body"
+    ],
+    [
+      "locknut",
+      "rotor"
+    ]
+  ],
+  "axis": "-X",
+  "physical_test": false,
+  "fit_mm": {
+    "bore": 3.3,
+    "pocket_af": 5.8,
+    "cup_id": 14.2,
+    "pin_hole": 1.9
+  },
+  "solids": 17
+}

@@ -1,0 +1,4072 @@
+{
+ "release_step_sha256": "4faeb2a7ca02d1a9c8d3922c8bc5e75ad8a928055255dd9f6c907e55775f6bce",
+ "sources_sha256": {
+  "limiter.py": "4175b9ff36b16360a92723b8532be099fa2e3ebd457983e9e46398488004ca78",
+  "room.json": "a468f42f4a14c6a489e710fec9e9c16342a3e0dc3527534cb0b98763a0eb0120",
+  "release.py": "9523038e9c231751a6e0246efca0c60518950e421da5549b4e2e30a38125fb40",
+  "check.py": "86876a4a4f40d3ff014ad88ace10b75b276a445ffd6d7bfbe5b4914b393d72de",
+  "skin.py": "bb322d85fca777732fc90f876c18235a14a3ec231e2caefd8de51063e4ea3581",
+  "strength.py": "a589b24c52c4e43d2de30be9384f63d7b1bba8b28920e4a81a5f58869d728ad0",
+  "wires.py": "e56f0cdfa5e2de14bf2c97927f7a895f4676d24b517d308a317ef9571c529316",
+  "bounds.py": "ab09536764696233235e5e7dabfcdb9dd22dd55a438bb0c16c5b1bca2fa947b7",
+  "feasibility.py": "b001843283774ad0467fa4fdf37586179ece4d33b86d190ecb2eb219d4687742",
+  "rig.py": "b9ddd1fd40b6ca27c92512284d2d2ee1be7d1c1a4f4527f3d26dae5c82d4499f",
+  "export.py": "602a9981de3fa02705eb5f9a2e9eabf921e70af33b379241327eda8a1a96219e"
+ },
+ "bench": {
+  "index_mcp": {
+   "limits_deg": [
+    -5,
+    95
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 108.42,
+     "past_limit_deg": 13.42,
+     "pairs": [
+      "index_mcp_link/index_spread_yoke"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "index_mcp_link/limit_index_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -8.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "index_mcp_link/limit_index_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.216,
+    "at_deg": -5.0,
+    "pair": "limit_index_mcp_arch/index_mcp_link",
+    "poses": 101
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "index_mcp_link/limit_index_mcp_arch"
+     ]
+    },
+    "running_gap_mm": 0.216
+   }
+  },
+  "index_pip": {
+   "limits_deg": [
+    0,
+    110
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 126.0,
+     "past_limit_deg": 16.0,
+     "pairs": [
+      "index_pip_cheek/index_mcp_cheek",
+      "index_pip_link/index_mcp_link"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "index_pip_link/limit_index_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 112.73,
+     "past_limit_deg": 2.73,
+     "pairs": [
+      "index_pip_link/limit_index_pip_bar"
+     ]
+    }
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "index_pip_link/limit_index_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 113.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "index_pip_link/limit_index_pip_bar"
+     ]
+    }
+   },
+   "running_gap_mm": {
+    "gap": 0.177,
+    "at_deg": 0.0,
+    "pair": "limit_index_pip_arch/index_pip_link",
+    "poses": 111
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "index_pip_link/limit_index_pip_arch"
+     ]
+    },
+    "running_gap_mm": 0.177
+   }
+  },
+  "index_dip": {
+   "limits_deg": [
+    0,
+    80
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 104.74,
+     "past_limit_deg": 24.74,
+     "pairs": [
+      "index_dip_link/index_pip_link"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.28,
+     "past_limit_deg": 2.28,
+     "pairs": [
+      "index_dip_link/limit_index_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "index_dip_link/limit_index_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.165,
+    "at_deg": 0.0,
+    "pair": "limit_index_dip_arch/index_dip_link",
+    "poses": 81
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.28,
+     "past_limit_deg": 2.28,
+     "pairs": [
+      "index_dip_link/limit_index_dip_arch"
+     ]
+    },
+    "running_gap_mm": 0.165
+   }
+  },
+  "middle_mcp": {
+   "limits_deg": [
+    -5,
+    95
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 108.42,
+     "past_limit_deg": 13.42,
+     "pairs": [
+      "middle_mcp_link/middle_spread_yoke"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "middle_mcp_link/limit_middle_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -8.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "middle_mcp_link/limit_middle_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.216,
+    "at_deg": -5.0,
+    "pair": "limit_middle_mcp_arch/middle_mcp_link",
+    "poses": 101
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "middle_mcp_link/limit_middle_mcp_arch"
+     ]
+    },
+    "running_gap_mm": 0.216
+   }
+  },
+  "middle_pip": {
+   "limits_deg": [
+    0,
+    110
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 126.0,
+     "past_limit_deg": 16.0,
+     "pairs": [
+      "middle_pip_cheek/middle_mcp_link",
+      "middle_pip_cheek/middle_mcp_cheek",
+      "middle_pip_link/middle_mcp_link",
+      "middle_pip_link/middle_mcp_cheek"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "middle_pip_link/limit_middle_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 112.73,
+     "past_limit_deg": 2.73,
+     "pairs": [
+      "middle_pip_link/limit_middle_pip_bar"
+     ]
+    }
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "middle_pip_link/limit_middle_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 113.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "middle_pip_link/limit_middle_pip_bar"
+     ]
+    }
+   },
+   "running_gap_mm": {
+    "gap": 0.177,
+    "at_deg": 0.0,
+    "pair": "limit_middle_pip_arch/middle_pip_link",
+    "poses": 111
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "middle_pip_link/limit_middle_pip_arch"
+     ]
+    },
+    "running_gap_mm": 0.177
+   }
+  },
+  "middle_dip": {
+   "limits_deg": [
+    0,
+    80
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 104.74,
+     "past_limit_deg": 24.74,
+     "pairs": [
+      "middle_dip_link/middle_pip_link"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.28,
+     "past_limit_deg": 2.28,
+     "pairs": [
+      "middle_dip_link/limit_middle_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "middle_dip_link/limit_middle_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.165,
+    "at_deg": 0.0,
+    "pair": "limit_middle_dip_arch/middle_dip_link",
+    "poses": 81
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.28,
+     "past_limit_deg": 2.28,
+     "pairs": [
+      "middle_dip_link/limit_middle_dip_arch"
+     ]
+    },
+    "running_gap_mm": 0.165
+   }
+  },
+  "ring_mcp": {
+   "limits_deg": [
+    -5,
+    95
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 108.42,
+     "past_limit_deg": 13.42,
+     "pairs": [
+      "ring_mcp_link/ring_spread_yoke"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "ring_mcp_link/limit_ring_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -8.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "ring_mcp_link/limit_ring_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.216,
+    "at_deg": -5.0,
+    "pair": "limit_ring_mcp_arch/ring_mcp_link",
+    "poses": 101
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "ring_mcp_link/limit_ring_mcp_arch"
+     ]
+    },
+    "running_gap_mm": 0.216
+   }
+  },
+  "ring_pip": {
+   "limits_deg": [
+    0,
+    110
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 126.0,
+     "past_limit_deg": 16.0,
+     "pairs": [
+      "ring_pip_cheek/ring_mcp_link",
+      "ring_pip_cheek/ring_mcp_cheek",
+      "ring_pip_link/ring_mcp_link",
+      "ring_pip_link/ring_mcp_cheek"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "ring_pip_link/limit_ring_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 112.73,
+     "past_limit_deg": 2.73,
+     "pairs": [
+      "ring_pip_link/limit_ring_pip_bar"
+     ]
+    }
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "ring_pip_link/limit_ring_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 113.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "ring_pip_link/limit_ring_pip_bar"
+     ]
+    }
+   },
+   "running_gap_mm": {
+    "gap": 0.177,
+    "at_deg": 0.0,
+    "pair": "limit_ring_pip_arch/ring_pip_link",
+    "poses": 111
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "ring_pip_link/limit_ring_pip_arch"
+     ]
+    },
+    "running_gap_mm": 0.177
+   }
+  },
+  "ring_dip": {
+   "limits_deg": [
+    0,
+    80
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 104.74,
+     "past_limit_deg": 24.74,
+     "pairs": [
+      "ring_dip_link/ring_pip_link"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.28,
+     "past_limit_deg": 2.28,
+     "pairs": [
+      "ring_dip_link/limit_ring_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "ring_dip_link/limit_ring_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.165,
+    "at_deg": 0.0,
+    "pair": "limit_ring_dip_arch/ring_dip_link",
+    "poses": 81
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.28,
+     "past_limit_deg": 2.28,
+     "pairs": [
+      "ring_dip_link/limit_ring_dip_arch"
+     ]
+    },
+    "running_gap_mm": 0.165
+   }
+  },
+  "little_mcp": {
+   "limits_deg": [
+    -5,
+    95
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 108.42,
+     "past_limit_deg": 13.42,
+     "pairs": [
+      "little_mcp_link/little_spread_yoke"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "little_mcp_link/limit_little_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -8.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "little_mcp_link/limit_little_mcp_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.216,
+    "at_deg": -5.0,
+    "pair": "limit_little_mcp_arch/little_mcp_link",
+    "poses": 101
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -7.42,
+     "past_limit_deg": 2.42,
+     "pairs": [
+      "little_mcp_link/limit_little_mcp_arch"
+     ]
+    },
+    "running_gap_mm": 0.216
+   }
+  },
+  "little_pip": {
+   "limits_deg": [
+    0,
+    110
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 124.0,
+     "past_limit_deg": 14.0,
+     "pairs": [
+      "little_pip_link/little_mcp_link"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "little_pip_link/limit_little_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 112.73,
+     "past_limit_deg": 2.73,
+     "pairs": [
+      "little_pip_link/limit_little_pip_bar"
+     ]
+    }
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "little_pip_link/limit_little_pip_arch"
+     ]
+    },
+    "bend": {
+     "angle_deg": 113.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "little_pip_link/limit_little_pip_bar"
+     ]
+    }
+   },
+   "running_gap_mm": {
+    "gap": 0.177,
+    "at_deg": 0.0,
+    "pair": "limit_little_pip_arch/little_pip_link",
+    "poses": 111
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.32,
+     "past_limit_deg": 2.32,
+     "pairs": [
+      "little_pip_link/limit_little_pip_arch"
+     ]
+    },
+    "running_gap_mm": 0.177
+   }
+  },
+  "little_dip": {
+   "limits_deg": [
+    0,
+    80
+   ],
+   "without": {
+    "back": null,
+    "bend": {
+     "angle_deg": 108.34,
+     "past_limit_deg": 28.34,
+     "pairs": [
+      "little_dip_link/little_pip_link"
+     ]
+    }
+   },
+   "as_drawn": {
+    "back": {
+     "angle_deg": -2.23,
+     "past_limit_deg": 2.23,
+     "pairs": [
+      "little_dip_link/limit_little_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "seated": {
+    "back": {
+     "angle_deg": -3.0,
+     "past_limit_deg": 3.0,
+     "pairs": [
+      "little_dip_link/limit_little_dip_arch"
+     ]
+    },
+    "bend": null
+   },
+   "running_gap_mm": {
+    "gap": 0.153,
+    "at_deg": 0.0,
+    "pair": "limit_little_dip_arch/little_dip_link",
+    "poses": 81
+   },
+   "arch_one_pitch_out": {
+    "stop": {
+     "angle_deg": -2.23,
+     "past_limit_deg": 2.23,
+     "pairs": [
+      "little_dip_link/limit_little_dip_arch"
+     ]
+    },
+    "running_gap_mm": 0.153
+   }
+  }
+ },
+ "rest": {
+  "pairs_checked": 109,
+  "overlaps": {},
+  "modelled_thread_mm3": 1.56687,
+  "touching": [
+   "limit_index_dip_arch/drive_index_dip_stator",
+   "limit_index_dip_screw/drive_index_dip_stator",
+   "limit_index_dip_screw/index_pip_link",
+   "limit_index_mcp_arch/drive_index_mcp_stator",
+   "limit_index_mcp_screw/drive_index_mcp_stator",
+   "limit_index_mcp_screw/index_spread_yoke",
+   "limit_index_pip_arch/drive_index_pip_stator",
+   "limit_index_pip_screw/drive_index_pip_stator",
+   "limit_index_pip_screw/index_mcp_link",
+   "limit_little_dip_arch/drive_little_dip_stator",
+   "limit_little_dip_screw/drive_little_dip_stator",
+   "limit_little_dip_screw/little_pip_link",
+   "limit_little_mcp_arch/drive_little_mcp_stator",
+   "limit_little_mcp_screw/drive_little_mcp_stator",
+   "limit_little_mcp_screw/little_spread_yoke",
+   "limit_little_pip_arch/drive_little_pip_stator",
+   "limit_little_pip_screw/drive_little_pip_stator",
+   "limit_little_pip_screw/little_mcp_link",
+   "limit_middle_dip_arch/drive_middle_dip_stator",
+   "limit_middle_dip_screw/drive_middle_dip_stator",
+   "limit_middle_dip_screw/middle_pip_link",
+   "limit_middle_mcp_arch/drive_middle_mcp_stator",
+   "limit_middle_mcp_screw/drive_middle_mcp_stator",
+   "limit_middle_mcp_screw/middle_spread_yoke",
+   "limit_middle_pip_arch/drive_middle_pip_stator",
+   "limit_middle_pip_screw/drive_middle_pip_stator",
+   "limit_middle_pip_screw/middle_mcp_link",
+   "limit_ring_dip_arch/drive_ring_dip_stator",
+   "limit_ring_dip_screw/drive_ring_dip_stator",
+   "limit_ring_dip_screw/ring_pip_link",
+   "limit_ring_mcp_arch/drive_ring_mcp_stator",
+   "limit_ring_mcp_screw/drive_ring_mcp_stator",
+   "limit_ring_mcp_screw/ring_spread_yoke",
+   "limit_ring_pip_arch/drive_ring_pip_stator",
+   "limit_ring_pip_screw/drive_ring_pip_stator",
+   "limit_ring_pip_screw/ring_mcp_link"
+  ],
+  "smallest_gaps_mm": {
+   "limit_index_mcp_arch/index_spread_yoke": 0.05,
+   "limit_index_pip_arch/index_mcp_link": 0.05,
+   "limit_index_dip_arch/index_pip_link": 0.05,
+   "limit_middle_mcp_arch/middle_spread_yoke": 0.05,
+   "limit_middle_pip_arch/middle_mcp_link": 0.05,
+   "limit_middle_dip_arch/middle_pip_link": 0.05,
+   "limit_ring_mcp_arch/ring_spread_yoke": 0.05,
+   "limit_ring_pip_arch/ring_mcp_link": 0.05,
+   "limit_ring_dip_arch/ring_pip_link": 0.05,
+   "limit_little_mcp_arch/little_spread_yoke": 0.05,
+   "limit_little_pip_arch/little_mcp_link": 0.05,
+   "limit_little_dip_arch/little_pip_link": 0.05,
+   "limit_index_pip_bar/index_mcp_link": 0.05,
+   "limit_middle_pip_bar/middle_mcp_link": 0.05
+  },
+  "cheeks": {
+   "limit_index_mcp_cheek against release": {
+    "added_mm3": 0.0,
+    "removed_mm3": 16.731
+   },
+   "limit_middle_mcp_cheek against release": {
+    "added_mm3": 0.0,
+    "removed_mm3": 16.731
+   },
+   "limit_ring_mcp_cheek against release": {
+    "added_mm3": 0.0,
+    "removed_mm3": 16.731
+   },
+   "limit_little_mcp_cheek against release": {
+    "added_mm3": 0.0,
+    "removed_mm3": 16.676
+   }
+  }
+ },
+ "poses": {
+  "neutral": {
+   "nearest_other_link_mm": 0.153,
+   "pair": "limit_little_dip_arch/little_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "personal": {
+   "nearest_other_link_mm": 0.153,
+   "pair": "limit_little_dip_arch/little_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "spread": {
+   "nearest_other_link_mm": 0.153,
+   "pair": "limit_little_dip_arch/little_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "rest": {
+   "nearest_other_link_mm": 0.977,
+   "pair": "limit_index_dip_arch/index_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "pinch_index": {
+   "nearest_other_link_mm": 0.798,
+   "pair": "limit_middle_dip_arch/middle_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "pinch_middle": {
+   "nearest_other_link_mm": 0.798,
+   "pair": "limit_ring_dip_arch/ring_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "pinch_ring": {
+   "nearest_other_link_mm": 0.798,
+   "pair": "limit_middle_dip_arch/middle_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "pinch_little": {
+   "nearest_other_link_mm": 0.798,
+   "pair": "limit_middle_dip_arch/middle_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "fist": {
+   "nearest_other_link_mm": 1.378,
+   "pair": "limit_little_pip_arch/drive_little_pip_rotor",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "pinch": {
+   "nearest_other_link_mm": 0.798,
+   "pair": "limit_middle_dip_arch/middle_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "hero": {
+   "nearest_other_link_mm": 0.73,
+   "pair": "limit_index_dip_arch/index_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  },
+  "open": {
+   "nearest_other_link_mm": 0.153,
+   "pair": "limit_little_dip_arch/little_dip_link",
+   "nearest_wire_mm": 4.55,
+   "wire_pair": "limit_ring_pip_bar/loom_ring_pip"
+  }
+ },
+ "skin": {
+  "Seam neutral": {
+   "limit_index_pip_arch": -0.017,
+   "limit_middle_dip_arch": 0.015,
+   "limit_ring_pip_arch": 0.016,
+   "limit_little_dip_arch": 0.027,
+   "limit_index_dip_arch": 0.033,
+   "limit_middle_pip_arch": 0.058,
+   "limit_ring_dip_arch": 0.071,
+   "limit_little_pip_arch": 0.119,
+   "limit_index_pip_bar": 0.613,
+   "limit_ring_pip_bar": 0.708,
+   "limit_middle_pip_bar": 0.761,
+   "limit_little_pip_bar": 0.943,
+   "limit_middle_mcp_arch": 1.129,
+   "limit_index_mcp_arch": 1.224,
+   "limit_ring_mcp_arch": 1.315,
+   "limit_little_mcp_arch": 1.441
+  },
+  "Seam rest": {
+   "limit_little_dip_arch": 0.022,
+   "limit_little_pip_arch": 0.027,
+   "limit_middle_mcp_arch": 0.031,
+   "limit_index_mcp_arch": 0.078,
+   "limit_index_pip_arch": 0.081,
+   "limit_middle_pip_arch": 0.134,
+   "limit_ring_pip_arch": 0.15,
+   "limit_ring_dip_arch": 0.153,
+   "limit_index_dip_arch": 0.179,
+   "limit_middle_dip_arch": 0.214,
+   "limit_index_pip_bar": 0.425,
+   "limit_ring_pip_bar": 0.476,
+   "limit_little_mcp_arch": 0.491,
+   "limit_ring_mcp_arch": 0.497,
+   "limit_middle_pip_bar": 0.534,
+   "limit_little_pip_bar": 0.653
+  },
+  "Seam pinch_index": {
+   "limit_index_mcp_arch": -0.022,
+   "limit_middle_mcp_arch": 0.019,
+   "limit_index_pip_arch": 0.026,
+   "limit_little_pip_arch": 0.026,
+   "limit_index_dip_arch": 0.027,
+   "limit_little_dip_arch": 0.047,
+   "limit_ring_dip_arch": 0.075,
+   "limit_middle_pip_arch": 0.171,
+   "limit_middle_dip_arch": 0.191,
+   "limit_ring_pip_arch": 0.193,
+   "limit_index_pip_bar": 0.232,
+   "limit_middle_pip_bar": 0.442,
+   "limit_ring_pip_bar": 0.442,
+   "limit_little_mcp_arch": 0.514,
+   "limit_ring_mcp_arch": 0.645,
+   "limit_little_pip_bar": 0.905
+  },
+  "Pearl neutral": {
+   "limit_ring_pip_arch": 0.451,
+   "limit_ring_dip_arch": 0.543,
+   "limit_index_pip_arch": 0.545,
+   "limit_middle_dip_arch": 0.559,
+   "limit_little_pip_arch": 0.568,
+   "limit_middle_pip_arch": 0.569,
+   "limit_little_dip_arch": 0.578,
+   "limit_index_dip_arch": 0.584,
+   "limit_index_pip_bar": 1.263,
+   "limit_ring_pip_bar": 1.426,
+   "limit_middle_pip_bar": 1.448,
+   "limit_middle_mcp_arch": 1.616,
+   "limit_ring_mcp_arch": 1.955,
+   "limit_little_pip_bar": 2.283,
+   "limit_little_mcp_arch": 2.39,
+   "limit_index_mcp_arch": 2.683
+  },
+  "Pearl rest": {
+   "limit_middle_mcp_arch": 0.5,
+   "limit_ring_mcp_arch": 0.578,
+   "limit_ring_pip_arch": 0.683,
+   "limit_index_dip_arch": 0.691,
+   "limit_middle_dip_arch": 0.7,
+   "limit_ring_dip_arch": 0.711,
+   "limit_index_pip_arch": 0.74,
+   "limit_little_pip_arch": 0.756,
+   "limit_little_dip_arch": 0.78,
+   "limit_middle_pip_arch": 0.788,
+   "limit_index_mcp_arch": 0.959,
+   "limit_little_mcp_arch": 0.967,
+   "limit_index_pip_bar": 1.308,
+   "limit_middle_pip_bar": 1.576,
+   "limit_ring_pip_bar": 1.576,
+   "limit_little_pip_bar": 2.219
+  }
+ },
+ "rig": {
+  "without": {
+   "back": null,
+   "bend": {
+    "angle_deg": 126.0,
+    "past_limit_deg": 16.0,
+    "pairs": [
+     "limit_rig_lever/limit_rig_base",
+     "limit_rig_lever/limit_rig_cheek"
+    ]
+   }
+  },
+  "arch_fit": {
+   "as_drawn": {
+    "angle_deg": -2.32,
+    "past_limit_deg": 2.32,
+    "pairs": [
+     "limit_rig_lever/limit_rig_arch_fit"
+    ]
+   },
+   "seated": {
+    "angle_deg": -3.0,
+    "past_limit_deg": 3.0,
+    "pairs": [
+     "limit_rig_lever/limit_rig_arch_fit"
+    ]
+   }
+  },
+  "arch_push": {
+   "as_drawn": {
+    "angle_deg": -2.32,
+    "past_limit_deg": 2.32,
+    "pairs": [
+     "limit_rig_lever/limit_rig_arch_push"
+    ]
+   },
+   "seated": {
+    "angle_deg": -3.0,
+    "past_limit_deg": 3.0,
+    "pairs": [
+     "limit_rig_lever/limit_rig_arch_push"
+    ]
+   }
+  },
+  "bar": {
+   "as_drawn": {
+    "angle_deg": 112.73,
+    "past_limit_deg": 2.73,
+    "pairs": [
+     "limit_rig_lever/limit_rig_bar"
+    ]
+   },
+   "seated": {
+    "angle_deg": 113.0,
+    "past_limit_deg": 3.0,
+    "pairs": [
+     "limit_rig_lever/limit_rig_bar"
+    ]
+   }
+  },
+  "running_gap_mm": {
+   "gap": 0.1,
+   "at_deg": 11.0,
+   "part": "limit_rig_base"
+  },
+  "template": {
+   "check_back": {
+    "base": {
+     "gap_mm": 0.0,
+     "overlap_mm3": 0.0
+    },
+    "lever": {
+     "gap_mm": 0.0,
+     "overlap_mm3": 0.0
+    },
+    "arch_push": {
+     "gap_mm": 2.6746,
+     "overlap_mm3": 0.0
+    },
+    "cheek": {
+     "gap_mm": 5.2874,
+     "overlap_mm3": 0.0
+    }
+   },
+   "check_bend": {
+    "base": {
+     "gap_mm": 0.0,
+     "overlap_mm3": 0.0
+    },
+    "lever": {
+     "gap_mm": 0.0,
+     "overlap_mm3": 0.0
+    },
+    "arch_push": {
+     "gap_mm": 3.4251,
+     "overlap_mm3": 0.0
+    },
+    "cheek": {
+     "gap_mm": 5.3412,
+     "overlap_mm3": 0.0
+    }
+   }
+  },
+  "overlap_mm3": {
+   "base/cheek": 0.0,
+   "base/bar": 0.0,
+   "base/arch_fit": 0.0,
+   "cheek/bar": 0.0,
+   "cheek/arch_fit": 0.0,
+   "bar/arch_fit": 0.0,
+   "arch_push/base": 0.0
+  }
+ },
+ "strength": {
+  "middle_mcp": {
+   "torque_Nm": 0.9,
+   "dofs": 22995,
+   "volume_mm3": 130.77,
+   "torque_error": 0.0,
+   "balance_error": 1e-05,
+   "push_N": 143.6,
+   "push_at_xyz": [
+    3.4,
+    7.59,
+    7.4
+   ],
+   "sideways_over_push": 0.141,
+   "peak_mises_MPa": 729.7,
+   "peak_at": [
+    2.37,
+    -0.16,
+    8.08
+   ],
+   "scatter_MPa": 10.1,
+   "turn_deg": 0.711,
+   "crown_outward_mm": -0.001,
+   "left_to_motor_mm": 0.038,
+   "child_neck": {
+    "alloy": "17-4PH H900",
+    "sideways_bending_Nmm": 1030.3,
+    "scaled_peak_MPa": 722.7,
+    "yield_MPa": 1103.0
+   },
+   "first_yield_Nm": {
+    "arch_H900": 1.36,
+    "child_neck": 1.37
+   }
+  },
+  "middle_pip": {
+   "torque_Nm": 0.9,
+   "dofs": 22995,
+   "volume_mm3": 185.5,
+   "torque_error": 0.0,
+   "balance_error": 2e-05,
+   "push_N": 162.8,
+   "push_at_xyz": [
+    5.0,
+    8.25,
+    5.97
+   ],
+   "sideways_over_push": 0.052,
+   "peak_mises_MPa": 786.9,
+   "peak_at": [
+    2.8,
+    -0.4,
+    8.07
+   ],
+   "scatter_MPa": 5.0,
+   "turn_deg": 1.329,
+   "crown_outward_mm": 0.0,
+   "left_to_motor_mm": 0.039,
+   "child_neck": {
+    "alloy": "7075-T651",
+    "sideways_bending_Nmm": 907.4,
+    "scaled_peak_MPa": 678.9,
+    "yield_MPa": 372.0
+   },
+   "first_yield_Nm": {
+    "arch_H900": 1.26,
+    "child_neck": 0.49
+   }
+  },
+  "middle_dip": {
+   "torque_Nm": 0.9,
+   "dofs": 22995,
+   "volume_mm3": 169.2,
+   "torque_error": 0.0,
+   "balance_error": 2e-05,
+   "push_N": 169.8,
+   "push_at_xyz": [
+    4.8,
+    8.26,
+    5.74
+   ],
+   "sideways_over_push": 0.052,
+   "peak_mises_MPa": 955.8,
+   "peak_at": [
+    2.5,
+    -0.13,
+    8.08
+   ],
+   "scatter_MPa": 15.1,
+   "turn_deg": 1.774,
+   "crown_outward_mm": -0.0,
+   "left_to_motor_mm": 0.025,
+   "child_neck": {
+    "alloy": "7075-T651",
+    "sideways_bending_Nmm": 980.8,
+    "scaled_peak_MPa": 733.9,
+    "yield_MPa": 372.0
+   },
+   "first_yield_Nm": {
+    "arch_H900": 1.04,
+    "child_neck": 0.46
+   }
+  }
+ },
+ "strength_extra": {
+  "middle_mcp finer mesh": {
+   "torque_Nm": 0.9,
+   "dofs": 50925,
+   "peak_mises_MPa": 735.6,
+   "turn_deg": 0.726,
+   "left_to_motor_mm": 0.038
+  },
+  "middle_pip finer mesh": {
+   "torque_Nm": 0.9,
+   "dofs": 50925,
+   "peak_mises_MPa": 807.0,
+   "turn_deg": 1.343,
+   "left_to_motor_mm": 0.033
+  },
+  "middle_dip finer mesh": {
+   "torque_Nm": 0.9,
+   "dofs": 50925,
+   "peak_mises_MPa": 959.8,
+   "turn_deg": 1.787,
+   "left_to_motor_mm": 0.023
+  },
+  "printed arch_fit": {
+   "torque_Nm": 0.02,
+   "dofs": 22995,
+   "peak_mises_MPa": 17.0,
+   "turn_deg": 2.961,
+   "left_to_motor_mm": -0.178,
+   "first_yield_Nm": 0.041
+  },
+  "printed arch_push": {
+   "torque_Nm": 0.2,
+   "dofs": 22995,
+   "peak_mises_MPa": 12.8,
+   "turn_deg": 1.209,
+   "left_to_motor_mm": 0.01,
+   "first_yield_Nm": 0.547
+  }
+ },
+ "bounds": {
+  "assumed": {
+   "machined_face_mm": 0.05,
+   "printed_face_mm": 0.2,
+   "rotor_at_output_kg_m2": 0.0005
+  },
+  "middle_mcp": {
+   "arm_mm": 6.25,
+   "worst_case_deg": 1.37,
+   "earliest_touch_past_limit_deg": 1.05,
+   "latest_stop_at_rated_deg": 4.65,
+   "latest_stop_at_peak_deg": 5.09,
+   "moving_mass_g": 102.5,
+   "link_inertia_kg_m2": 0.000303,
+   "stop_stiffness_Nm_per_deg": 1.266,
+   "rpm_to_yield_arch_H900": {
+    "links_only": 87.6,
+    "with_assumed_rotor": 53.8
+   },
+   "rpm_to_yield_child_neck": {
+    "links_only": 88.3,
+    "with_assumed_rotor": 54.2
+   }
+  },
+  "middle_pip": {
+   "arm_mm": 5.52,
+   "worst_case_deg": 1.56,
+   "earliest_touch_past_limit_deg": 0.76,
+   "latest_stop_at_rated_deg": 5.07,
+   "latest_stop_at_peak_deg": 5.89,
+   "moving_mass_g": 39.5,
+   "link_inertia_kg_m2": 2.65e-05,
+   "stop_stiffness_Nm_per_deg": 0.677,
+   "rpm_to_yield_arch_H900": {
+    "links_only": 375.0,
+    "with_assumed_rotor": 84.2
+   },
+   "rpm_to_yield_child_neck": {
+    "links_only": 145.8,
+    "with_assumed_rotor": 32.7
+   },
+   "bar": {
+    "torque_Nm": 0.9,
+    "land_mm2": 14.81,
+    "arm_mm": 11.21,
+    "force_N": 80.3,
+    "mean_pressure_MPa": 5.42,
+    "worst_case_deg": 1.53,
+    "touch_past_limit_deg": [
+     1.2,
+     4.53
+    ]
+   }
+  },
+  "middle_dip": {
+   "arm_mm": 5.29,
+   "worst_case_deg": 1.62,
+   "earliest_touch_past_limit_deg": 0.66,
+   "latest_stop_at_rated_deg": 5.31,
+   "latest_stop_at_peak_deg": 6.4,
+   "moving_mass_g": 6.3,
+   "link_inertia_kg_m2": 5.35e-07,
+   "stop_stiffness_Nm_per_deg": 0.507,
+   "rpm_to_yield_arch_H900": {
+    "links_only": 2517.2,
+    "with_assumed_rotor": 82.3
+   },
+   "rpm_to_yield_child_neck": {
+    "links_only": 1113.4,
+    "with_assumed_rotor": 36.4
+   }
+  }
+ },
+ "wires": {
+  "spare_length": {
+   "index_spread": {
+    "back": 0.043,
+    "bend": 0.069
+   },
+   "index_mcp": {
+    "back": 0.016,
+    "bend": 0.139
+   },
+   "index_pip": {
+    "back": 0.07,
+    "bend": 0.28
+   },
+   "middle_spread": {
+    "back": 0.037,
+    "bend": 0.069
+   },
+   "middle_mcp": {
+    "back": 0.015,
+    "bend": 0.129
+   },
+   "middle_pip": {
+    "back": 0.066,
+    "bend": 0.267
+   },
+   "ring_spread": {
+    "back": 0.037,
+    "bend": 0.07
+   },
+   "ring_mcp": {
+    "back": 0.016,
+    "bend": 0.14
+   },
+   "ring_pip": {
+    "back": 0.069,
+    "bend": 0.278
+   },
+   "little_spread": {
+    "back": 0.033,
+    "bend": 0.078
+   },
+   "little_mcp": {
+    "back": 0.02,
+    "bend": 0.201
+   },
+   "little_pip": {
+    "back": 0.075,
+    "bend": 0.297
+   },
+   "thumb_opposition": {
+    "back": 0.228,
+    "bend": 0.252
+   },
+   "thumb_cmc": {
+    "back": 0.045,
+    "bend": 0.181
+   },
+   "thumb_mcp": {
+    "back": 0.032,
+    "bend": 0.122
+   }
+  },
+  "past_limit": {
+   "index_spread back": [
+    [
+     -15.0,
+     9.845
+    ],
+    [
+     -18.0,
+     9.255
+    ],
+    [
+     -21.0,
+     8.728
+    ],
+    [
+     -24.0,
+     8.247
+    ],
+    [
+     -27.0,
+     7.766
+    ],
+    [
+     -30.0,
+     7.341
+    ],
+    [
+     -33.0,
+     6.964
+    ],
+    [
+     -36.0,
+     6.605
+    ],
+    [
+     -39.0,
+     6.281
+    ],
+    [
+     -42.0,
+     5.956
+    ],
+    [
+     -45.0,
+     5.674
+    ]
+   ],
+   "index_spread bend": [
+    [
+     2.0,
+     12.141
+    ],
+    [
+     5.0,
+     11.616
+    ],
+    [
+     8.0,
+     10.961
+    ],
+    [
+     11.0,
+     10.041
+    ],
+    [
+     14.0,
+     9.359
+    ],
+    [
+     17.0,
+     8.756
+    ],
+    [
+     20.0,
+     8.186
+    ],
+    [
+     23.0,
+     7.484
+    ],
+    [
+     26.0,
+     6.801
+    ],
+    [
+     29.0,
+     6.337
+    ],
+    [
+     32.0,
+     6.172
+    ]
+   ],
+   "index_mcp back": [
+    [
+     -5.0,
+     13.683
+    ],
+    [
+     -8.0,
+     13.285
+    ],
+    [
+     -11.0,
+     12.916
+    ],
+    [
+     -14.0,
+     12.501
+    ],
+    [
+     -17.0,
+     12.106
+    ],
+    [
+     -20.0,
+     11.802
+    ],
+    [
+     -23.0,
+     11.744
+    ],
+    [
+     -26.0,
+     9.74
+    ],
+    [
+     -29.0,
+     8.291
+    ],
+    [
+     -32.0,
+     7.242
+    ],
+    [
+     -35.0,
+     6.489
+    ]
+   ],
+   "index_mcp bend": [
+    [
+     95.0,
+     10.795
+    ],
+    [
+     98.0,
+     9.524
+    ],
+    [
+     101.0,
+     8.442
+    ],
+    [
+     104.0,
+     7.252
+    ],
+    [
+     107.0,
+     6.299
+    ],
+    [
+     110.0,
+     5.731
+    ],
+    [
+     113.0,
+     5.437
+    ],
+    [
+     116.0,
+     4.999
+    ],
+    [
+     119.0,
+     4.561
+    ],
+    [
+     122.0,
+     4.118
+    ],
+    [
+     125.0,
+     3.919
+    ]
+   ],
+   "index_pip back": [
+    [
+     0.0,
+     8.068
+    ],
+    [
+     -3.0,
+     7.874
+    ],
+    [
+     -6.0,
+     7.684
+    ],
+    [
+     -9.0,
+     7.499
+    ],
+    [
+     -12.0,
+     7.318
+    ],
+    [
+     -15.0,
+     7.143
+    ],
+    [
+     -18.0,
+     6.974
+    ],
+    [
+     -21.0,
+     6.81
+    ],
+    [
+     -24.0,
+     6.65
+    ],
+    [
+     -27.0,
+     6.5
+    ],
+    [
+     -30.0,
+     6.337
+    ]
+   ],
+   "index_pip bend": [
+    [
+     110.0,
+     8.103
+    ],
+    [
+     113.0,
+     7.591
+    ],
+    [
+     116.0,
+     6.774
+    ],
+    [
+     119.0,
+     5.897
+    ],
+    [
+     122.0,
+     6.021
+    ],
+    [
+     125.0,
+     5.666
+    ],
+    [
+     128.0,
+     5.298
+    ],
+    [
+     131.0,
+     4.968
+    ],
+    [
+     134.0,
+     4.645
+    ],
+    [
+     137.0,
+     4.274
+    ],
+    [
+     140.0,
+     3.81
+    ]
+   ],
+   "middle_spread back": [
+    [
+     -7.0,
+     11.536
+    ],
+    [
+     -10.0,
+     10.923
+    ],
+    [
+     -13.0,
+     10.222
+    ],
+    [
+     -16.0,
+     9.577
+    ],
+    [
+     -19.0,
+     9.006
+    ],
+    [
+     -22.0,
+     8.482
+    ],
+    [
+     -25.0,
+     8.106
+    ],
+    [
+     -28.0,
+     7.632
+    ],
+    [
+     -31.0,
+     7.227
+    ],
+    [
+     -34.0,
+     6.848
+    ],
+    [
+     -37.0,
+     6.506
+    ]
+   ],
+   "middle_spread bend": [
+    [
+     7.0,
+     13.269
+    ],
+    [
+     10.0,
+     12.749
+    ],
+    [
+     13.0,
+     11.744
+    ],
+    [
+     16.0,
+     10.813
+    ],
+    [
+     19.0,
+     9.794
+    ],
+    [
+     22.0,
+     9.036
+    ],
+    [
+     25.0,
+     8.097
+    ],
+    [
+     28.0,
+     7.348
+    ],
+    [
+     31.0,
+     6.693
+    ],
+    [
+     34.0,
+     6.211
+    ],
+    [
+     37.0,
+     5.828
+    ]
+   ],
+   "middle_mcp back": [
+    [
+     -5.0,
+     15.294
+    ],
+    [
+     -8.0,
+     14.831
+    ],
+    [
+     -11.0,
+     14.362
+    ],
+    [
+     -14.0,
+     13.886
+    ],
+    [
+     -17.0,
+     13.332
+    ],
+    [
+     -20.0,
+     13.396
+    ],
+    [
+     -23.0,
+     10.832
+    ],
+    [
+     -26.0,
+     8.728
+    ],
+    [
+     -29.0,
+     7.819
+    ],
+    [
+     -32.0,
+     6.92
+    ],
+    [
+     -35.0,
+     6.228
+    ]
+   ],
+   "middle_mcp bend": [
+    [
+     95.0,
+     10.679
+    ],
+    [
+     98.0,
+     9.305
+    ],
+    [
+     101.0,
+     7.916
+    ],
+    [
+     104.0,
+     6.795
+    ],
+    [
+     107.0,
+     6.021
+    ],
+    [
+     110.0,
+     5.472
+    ],
+    [
+     113.0,
+     5.169
+    ],
+    [
+     116.0,
+     4.928
+    ],
+    [
+     119.0,
+     4.598
+    ],
+    [
+     122.0,
+     4.432
+    ],
+    [
+     125.0,
+     4.281
+    ]
+   ],
+   "middle_pip back": [
+    [
+     0.0,
+     8.363
+    ],
+    [
+     -3.0,
+     8.214
+    ],
+    [
+     -6.0,
+     8.072
+    ],
+    [
+     -9.0,
+     7.937
+    ],
+    [
+     -12.0,
+     7.808
+    ],
+    [
+     -15.0,
+     7.685
+    ],
+    [
+     -18.0,
+     7.568
+    ],
+    [
+     -21.0,
+     7.402
+    ],
+    [
+     -24.0,
+     7.223
+    ],
+    [
+     -27.0,
+     7.049
+    ],
+    [
+     -30.0,
+     6.869
+    ]
+   ],
+   "middle_pip bend": [
+    [
+     110.0,
+     7.717
+    ],
+    [
+     113.0,
+     7.35
+    ],
+    [
+     116.0,
+     6.6
+    ],
+    [
+     119.0,
+     6.002
+    ],
+    [
+     122.0,
+     6.158
+    ],
+    [
+     125.0,
+     5.744
+    ],
+    [
+     128.0,
+     5.431
+    ],
+    [
+     131.0,
+     5.086
+    ],
+    [
+     134.0,
+     4.783
+    ],
+    [
+     137.0,
+     4.385
+    ],
+    [
+     140.0,
+     3.989
+    ]
+   ],
+   "ring_spread back": [
+    [
+     -7.0,
+     11.535
+    ],
+    [
+     -10.0,
+     10.924
+    ],
+    [
+     -13.0,
+     10.222
+    ],
+    [
+     -16.0,
+     9.578
+    ],
+    [
+     -19.0,
+     9.006
+    ],
+    [
+     -22.0,
+     8.482
+    ],
+    [
+     -25.0,
+     8.106
+    ],
+    [
+     -28.0,
+     7.632
+    ],
+    [
+     -31.0,
+     7.227
+    ],
+    [
+     -34.0,
+     6.848
+    ],
+    [
+     -37.0,
+     6.506
+    ]
+   ],
+   "ring_spread bend": [
+    [
+     8.0,
+     13.07
+    ],
+    [
+     11.0,
+     12.352
+    ],
+    [
+     14.0,
+     11.37
+    ],
+    [
+     17.0,
+     10.358
+    ],
+    [
+     20.0,
+     9.587
+    ],
+    [
+     23.0,
+     8.731
+    ],
+    [
+     26.0,
+     7.905
+    ],
+    [
+     29.0,
+     7.106
+    ],
+    [
+     32.0,
+     6.528
+    ],
+    [
+     35.0,
+     6.081
+    ],
+    [
+     38.0,
+     5.811
+    ]
+   ],
+   "ring_mcp back": [
+    [
+     -5.0,
+     13.569
+    ],
+    [
+     -8.0,
+     13.176
+    ],
+    [
+     -11.0,
+     12.813
+    ],
+    [
+     -14.0,
+     12.398
+    ],
+    [
+     -17.0,
+     12.001
+    ],
+    [
+     -20.0,
+     11.687
+    ],
+    [
+     -23.0,
+     11.632
+    ],
+    [
+     -26.0,
+     9.854
+    ],
+    [
+     -29.0,
+     8.297
+    ],
+    [
+     -32.0,
+     7.271
+    ],
+    [
+     -35.0,
+     6.529
+    ]
+   ],
+   "ring_mcp bend": [
+    [
+     95.0,
+     10.566
+    ],
+    [
+     98.0,
+     9.348
+    ],
+    [
+     101.0,
+     8.497
+    ],
+    [
+     104.0,
+     7.314
+    ],
+    [
+     107.0,
+     6.328
+    ],
+    [
+     110.0,
+     5.889
+    ],
+    [
+     113.0,
+     5.488
+    ],
+    [
+     116.0,
+     5.034
+    ],
+    [
+     119.0,
+     4.578
+    ],
+    [
+     122.0,
+     4.203
+    ],
+    [
+     125.0,
+     3.867
+    ]
+   ],
+   "ring_pip back": [
+    [
+     0.0,
+     8.152
+    ],
+    [
+     -3.0,
+     7.955
+    ],
+    [
+     -6.0,
+     7.763
+    ],
+    [
+     -9.0,
+     7.576
+    ],
+    [
+     -12.0,
+     7.394
+    ],
+    [
+     -15.0,
+     7.217
+    ],
+    [
+     -18.0,
+     7.047
+    ],
+    [
+     -21.0,
+     6.881
+    ],
+    [
+     -24.0,
+     6.719
+    ],
+    [
+     -27.0,
+     6.563
+    ],
+    [
+     -30.0,
+     6.401
+    ]
+   ],
+   "ring_pip bend": [
+    [
+     110.0,
+     8.075
+    ],
+    [
+     113.0,
+     7.591
+    ],
+    [
+     116.0,
+     6.754
+    ],
+    [
+     119.0,
+     5.972
+    ],
+    [
+     122.0,
+     6.093
+    ],
+    [
+     125.0,
+     5.678
+    ],
+    [
+     128.0,
+     5.312
+    ],
+    [
+     131.0,
+     4.963
+    ],
+    [
+     134.0,
+     4.642
+    ],
+    [
+     137.0,
+     4.229
+    ],
+    [
+     140.0,
+     3.992
+    ]
+   ],
+   "little_spread back": [
+    [
+     -3.0,
+     12.37
+    ],
+    [
+     -6.0,
+     11.692
+    ],
+    [
+     -9.0,
+     11.14
+    ],
+    [
+     -12.0,
+     10.391
+    ],
+    [
+     -15.0,
+     9.856
+    ],
+    [
+     -18.0,
+     9.273
+    ],
+    [
+     -21.0,
+     8.752
+    ],
+    [
+     -24.0,
+     8.256
+    ],
+    [
+     -27.0,
+     7.795
+    ],
+    [
+     -30.0,
+     7.37
+    ],
+    [
+     -33.0,
+     6.984
+    ]
+   ],
+   "little_spread bend": [
+    [
+     16.0,
+     12.035
+    ],
+    [
+     19.0,
+     10.99
+    ],
+    [
+     22.0,
+     9.868
+    ],
+    [
+     25.0,
+     8.681
+    ],
+    [
+     28.0,
+     7.876
+    ],
+    [
+     31.0,
+     7.271
+    ],
+    [
+     34.0,
+     6.498
+    ],
+    [
+     37.0,
+     5.934
+    ],
+    [
+     40.0,
+     5.63
+    ],
+    [
+     43.0,
+     5.173
+    ],
+    [
+     46.0,
+     4.759
+    ]
+   ],
+   "little_mcp back": [
+    [
+     -5.0,
+     8.193
+    ],
+    [
+     -8.0,
+     7.985
+    ],
+    [
+     -11.0,
+     7.777
+    ],
+    [
+     -14.0,
+     7.58
+    ],
+    [
+     -17.0,
+     7.388
+    ],
+    [
+     -20.0,
+     7.183
+    ],
+    [
+     -23.0,
+     6.987
+    ],
+    [
+     -26.0,
+     6.797
+    ],
+    [
+     -29.0,
+     6.59
+    ],
+    [
+     -32.0,
+     6.341
+    ],
+    [
+     -35.0,
+     6.283
+    ]
+   ],
+   "little_mcp bend": [
+    [
+     95.0,
+     8.274
+    ],
+    [
+     98.0,
+     7.963
+    ],
+    [
+     101.0,
+     7.457
+    ],
+    [
+     104.0,
+     7.032
+    ],
+    [
+     107.0,
+     6.54
+    ],
+    [
+     110.0,
+     5.894
+    ],
+    [
+     113.0,
+     5.52
+    ],
+    [
+     116.0,
+     5.207
+    ],
+    [
+     119.0,
+     4.879
+    ],
+    [
+     122.0,
+     4.375
+    ],
+    [
+     125.0,
+     4.064
+    ]
+   ],
+   "little_pip back": [
+    [
+     0.0,
+     7.184
+    ],
+    [
+     -3.0,
+     7.018
+    ],
+    [
+     -6.0,
+     6.858
+    ],
+    [
+     -9.0,
+     6.693
+    ],
+    [
+     -12.0,
+     6.542
+    ],
+    [
+     -15.0,
+     6.387
+    ],
+    [
+     -18.0,
+     6.233
+    ],
+    [
+     -21.0,
+     6.087
+    ],
+    [
+     -24.0,
+     5.929
+    ],
+    [
+     -27.0,
+     5.783
+    ],
+    [
+     -30.0,
+     5.659
+    ]
+   ],
+   "little_pip bend": [
+    [
+     110.0,
+     7.635
+    ],
+    [
+     113.0,
+     7.215
+    ],
+    [
+     116.0,
+     6.654
+    ],
+    [
+     119.0,
+     5.659
+    ],
+    [
+     122.0,
+     5.345
+    ],
+    [
+     125.0,
+     5.381
+    ],
+    [
+     128.0,
+     4.957
+    ],
+    [
+     131.0,
+     4.618
+    ],
+    [
+     134.0,
+     4.313
+    ],
+    [
+     137.0,
+     4.094
+    ],
+    [
+     140.0,
+     3.753
+    ]
+   ],
+   "thumb_opposition back": [
+    [
+     -20.0,
+     8.345
+    ],
+    [
+     -23.0,
+     8.537
+    ],
+    [
+     -26.0,
+     8.591
+    ],
+    [
+     -29.0,
+     8.132
+    ],
+    [
+     -32.0,
+     7.58
+    ],
+    [
+     -35.0,
+     7.516
+    ],
+    [
+     -38.0,
+     7.348
+    ],
+    [
+     -41.0,
+     7.195
+    ],
+    [
+     -44.0,
+     6.602
+    ],
+    [
+     -47.0,
+     6.44
+    ],
+    [
+     -50.0,
+     6.29
+    ]
+   ],
+   "thumb_opposition bend": [
+    [
+     85.0,
+     5.816
+    ],
+    [
+     88.0,
+     5.095
+    ],
+    [
+     91.0,
+     4.279
+    ],
+    [
+     94.0,
+     3.674
+    ],
+    [
+     97.0,
+     3.286
+    ],
+    [
+     100.0,
+     2.976
+    ],
+    [
+     103.0,
+     2.958
+    ],
+    [
+     106.0,
+     2.712
+    ],
+    [
+     109.0,
+     2.774
+    ],
+    [
+     112.0,
+     3.041
+    ],
+    [
+     115.0,
+     3.039
+    ]
+   ],
+   "thumb_cmc back": [
+    [
+     -15.0,
+     9.566
+    ],
+    [
+     -18.0,
+     9.121
+    ],
+    [
+     -21.0,
+     8.924
+    ],
+    [
+     -24.0,
+     8.591
+    ],
+    [
+     -27.0,
+     5.854
+    ],
+    [
+     -30.0,
+     5.951
+    ],
+    [
+     -33.0,
+     4.741
+    ],
+    [
+     -36.0,
+     3.944
+    ],
+    [
+     -39.0,
+     2.807
+    ],
+    [
+     -42.0,
+     2.281
+    ],
+    [
+     -45.0,
+     1.832
+    ]
+   ],
+   "thumb_cmc bend": [
+    [
+     65.0,
+     5.362
+    ],
+    [
+     68.0,
+     5.104
+    ],
+    [
+     71.0,
+     4.784
+    ],
+    [
+     74.0,
+     4.463
+    ],
+    [
+     77.0,
+     4.186
+    ],
+    [
+     80.0,
+     3.942
+    ],
+    [
+     83.0,
+     3.699
+    ],
+    [
+     86.0,
+     3.512
+    ],
+    [
+     89.0,
+     3.292
+    ],
+    [
+     92.0,
+     3.072
+    ],
+    [
+     95.0,
+     2.877
+    ]
+   ],
+   "thumb_mcp back": [
+    [
+     0.0,
+     7.993
+    ],
+    [
+     -3.0,
+     7.736
+    ],
+    [
+     -6.0,
+     7.495
+    ],
+    [
+     -9.0,
+     7.271
+    ],
+    [
+     -12.0,
+     7.04
+    ],
+    [
+     -15.0,
+     6.826
+    ],
+    [
+     -18.0,
+     6.616
+    ],
+    [
+     -21.0,
+     6.423
+    ],
+    [
+     -24.0,
+     6.233
+    ],
+    [
+     -27.0,
+     6.048
+    ],
+    [
+     -30.0,
+     5.852
+    ]
+   ],
+   "thumb_mcp bend": [
+    [
+     75.0,
+     9.603
+    ],
+    [
+     78.0,
+     8.249
+    ],
+    [
+     81.0,
+     6.916
+    ],
+    [
+     84.0,
+     5.741
+    ],
+    [
+     87.0,
+     5.095
+    ],
+    [
+     90.0,
+     4.963
+    ],
+    [
+     93.0,
+     4.334
+    ],
+    [
+     96.0,
+     3.694
+    ],
+    [
+     99.0,
+     3.317
+    ],
+    [
+     102.0,
+     3.346
+    ],
+    [
+     105.0,
+     3.209
+    ]
+   ]
+  }
+ },
+ "hits": {
+  "index_spread": {
+   "back": {
+    "angle_deg": -56.61,
+    "past_limit_deg": 41.61,
+    "pairs": [
+     "drive_index_pip_stator/thumb_ip_pad"
+    ]
+   },
+   "bend": {
+    "angle_deg": 2.43,
+    "past_limit_deg": 0.43,
+    "pairs": [
+     "index_dip_link/drive_middle_dip_stator"
+    ]
+   }
+  },
+  "middle_spread": {
+   "back": {
+    "angle_deg": -2.48,
+    "past_limit_deg": -4.52,
+    "pairs": [
+     "drive_middle_dip_contacts/index_dip_link",
+     "drive_middle_dip_stator/index_dip_link"
+    ]
+   },
+   "bend": {
+    "angle_deg": 3.46,
+    "past_limit_deg": -3.54,
+    "pairs": [
+     "middle_dip_link/drive_ring_dip_stator"
+    ]
+   }
+  },
+  "ring_spread": {
+   "back": {
+    "angle_deg": -3.35,
+    "past_limit_deg": -3.65,
+    "pairs": [
+     "drive_ring_dip_stator/middle_dip_link"
+    ]
+   },
+   "bend": {
+    "angle_deg": 2.25,
+    "past_limit_deg": -5.75,
+    "pairs": [
+     "ring_pip_link/drive_little_dip_stator"
+    ]
+   }
+  },
+  "little_spread": {
+   "back": {
+    "angle_deg": -2.0,
+    "past_limit_deg": -1.0,
+    "pairs": [
+     "drive_little_dip_stator/ring_pip_link"
+    ]
+   },
+   "bend": null
+  },
+  "thumb_opposition": {
+   "back": null,
+   "bend": {
+    "angle_deg": 109.34,
+    "past_limit_deg": 24.34,
+    "pairs": [
+     "thumb_opposition_yoke/palm_frame"
+    ]
+   }
+  },
+  "thumb_cmc": {
+   "back": null,
+   "bend": null
+  },
+  "thumb_mcp": {
+   "back": null,
+   "bend": {
+    "angle_deg": 101.36,
+    "past_limit_deg": 26.36,
+    "pairs": [
+     "thumb_mcp_yoke/thumb_cmc_yoke"
+    ]
+   }
+  },
+  "thumb_ip": {
+   "back": null,
+   "bend": {
+    "angle_deg": 121.32,
+    "past_limit_deg": 41.32,
+    "pairs": [
+     "thumb_ip_blade/thumb_mcp_yoke"
+    ]
+   }
+  }
+ },
+ "faces": {
+  "index_spread": {
+   "parent_metal": [
+    "palm_frame",
+    "palm_index_spread_seat",
+    "palm_little_spread_seat",
+    "palm_middle_spread_seat",
+    "palm_ring_spread_seat",
+    "palm_thumb_opposition_seat"
+   ],
+   "child_metal": [
+    "index_spread_yoke"
+   ],
+   "back": {
+    "limit_deg": -15,
+    "parent_cells": 225,
+    "child_cells": 322,
+    "facing_area_mm2": 27.8,
+    "facing_area_clear_of_ears_mm2": 24.2,
+    "gap_deg": [
+     97.0,
+     106.0
+    ],
+    "x_mm": [
+     -7.5,
+     1.5
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 2,
+    "parent_cells": 225,
+    "child_cells": 322,
+    "facing_area_mm2": 27.8,
+    "facing_area_clear_of_ears_mm2": 24.2,
+    "gap_deg": [
+     42.0,
+     113.0
+    ],
+    "x_mm": [
+     -7.5,
+     1.5
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   }
+  },
+  "index_mcp": {
+   "parent_metal": [
+    "index_spread_yoke"
+   ],
+   "child_metal": [
+    "index_mcp_link"
+   ],
+   "back": {
+    "limit_deg": -5,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     101.0,
+     107.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 95,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     15.0,
+     63.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "index_pip": {
+   "parent_metal": [
+    "index_mcp_link"
+   ],
+   "child_metal": [
+    "index_pip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 329,
+    "child_cells": 277,
+    "facing_area_mm2": 64.0,
+    "facing_area_clear_of_ears_mm2": 54.0,
+    "gap_deg": [
+     105.0,
+     118.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 110,
+    "parent_cells": 329,
+    "child_cells": 277,
+    "facing_area_mm2": 64.0,
+    "facing_area_clear_of_ears_mm2": 54.0,
+    "gap_deg": [
+     17.0,
+     17.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "index_dip": {
+   "parent_metal": [
+    "index_pip_link"
+   ],
+   "child_metal": [
+    "index_dip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 328,
+    "child_cells": 251,
+    "facing_area_mm2": 47.2,
+    "facing_area_clear_of_ears_mm2": 37.8,
+    "gap_deg": [
+     111.0,
+     137.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 80,
+    "parent_cells": 328,
+    "child_cells": 251,
+    "facing_area_mm2": 47.2,
+    "facing_area_clear_of_ears_mm2": 37.8,
+    "gap_deg": [
+     26.0,
+     53.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "middle_spread": {
+   "parent_metal": [
+    "palm_frame",
+    "palm_index_spread_seat",
+    "palm_little_spread_seat",
+    "palm_middle_spread_seat",
+    "palm_ring_spread_seat",
+    "palm_thumb_opposition_seat"
+   ],
+   "child_metal": [
+    "middle_spread_yoke"
+   ],
+   "back": {
+    "limit_deg": -7,
+    "parent_cells": 235,
+    "child_cells": 322,
+    "facing_area_mm2": 26.2,
+    "facing_area_clear_of_ears_mm2": 24.2,
+    "gap_deg": [
+     42.0,
+     109.0
+    ],
+    "x_mm": [
+     -7.5,
+     0.5
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 7,
+    "parent_cells": 235,
+    "child_cells": 322,
+    "facing_area_mm2": 26.2,
+    "facing_area_clear_of_ears_mm2": 24.2,
+    "gap_deg": [
+     46.0,
+     110.0
+    ],
+    "x_mm": [
+     -7.5,
+     0.5
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   }
+  },
+  "middle_mcp": {
+   "parent_metal": [
+    "middle_spread_yoke"
+   ],
+   "child_metal": [
+    "middle_mcp_link"
+   ],
+   "back": {
+    "limit_deg": -5,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     101.0,
+     107.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 95,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     15.0,
+     63.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "middle_pip": {
+   "parent_metal": [
+    "middle_mcp_link"
+   ],
+   "child_metal": [
+    "middle_pip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 329,
+    "child_cells": 282,
+    "facing_area_mm2": 65.2,
+    "facing_area_clear_of_ears_mm2": 55.2,
+    "gap_deg": [
+     105.0,
+     118.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 110,
+    "parent_cells": 329,
+    "child_cells": 282,
+    "facing_area_mm2": 65.2,
+    "facing_area_clear_of_ears_mm2": 55.2,
+    "gap_deg": [
+     17.0,
+     17.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "middle_dip": {
+   "parent_metal": [
+    "middle_pip_link"
+   ],
+   "child_metal": [
+    "middle_dip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 330,
+    "child_cells": 261,
+    "facing_area_mm2": 49.2,
+    "facing_area_clear_of_ears_mm2": 39.2,
+    "gap_deg": [
+     111.0,
+     140.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 80,
+    "parent_cells": 330,
+    "child_cells": 261,
+    "facing_area_mm2": 49.2,
+    "facing_area_clear_of_ears_mm2": 39.2,
+    "gap_deg": [
+     26.0,
+     53.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "ring_spread": {
+   "parent_metal": [
+    "palm_frame",
+    "palm_index_spread_seat",
+    "palm_little_spread_seat",
+    "palm_middle_spread_seat",
+    "palm_ring_spread_seat",
+    "palm_thumb_opposition_seat"
+   ],
+   "child_metal": [
+    "ring_spread_yoke"
+   ],
+   "back": {
+    "limit_deg": -7,
+    "parent_cells": 234,
+    "child_cells": 322,
+    "facing_area_mm2": 28.5,
+    "facing_area_clear_of_ears_mm2": 24.2,
+    "gap_deg": [
+     39.0,
+     103.0
+    ],
+    "x_mm": [
+     -7.5,
+     2.0
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 8,
+    "parent_cells": 234,
+    "child_cells": 322,
+    "facing_area_mm2": 28.5,
+    "facing_area_clear_of_ears_mm2": 24.2,
+    "gap_deg": [
+     64.0,
+     111.0
+    ],
+    "x_mm": [
+     -7.5,
+     2.0
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   }
+  },
+  "ring_mcp": {
+   "parent_metal": [
+    "ring_spread_yoke"
+   ],
+   "child_metal": [
+    "ring_mcp_link"
+   ],
+   "back": {
+    "limit_deg": -5,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     101.0,
+     107.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 95,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     15.0,
+     63.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "ring_pip": {
+   "parent_metal": [
+    "ring_mcp_link"
+   ],
+   "child_metal": [
+    "ring_pip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 329,
+    "child_cells": 278,
+    "facing_area_mm2": 64.2,
+    "facing_area_clear_of_ears_mm2": 54.2,
+    "gap_deg": [
+     105.0,
+     118.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 110,
+    "parent_cells": 329,
+    "child_cells": 278,
+    "facing_area_mm2": 64.2,
+    "facing_area_clear_of_ears_mm2": 54.2,
+    "gap_deg": [
+     17.0,
+     17.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "ring_dip": {
+   "parent_metal": [
+    "ring_pip_link"
+   ],
+   "child_metal": [
+    "ring_dip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 328,
+    "child_cells": 245,
+    "facing_area_mm2": 46.5,
+    "facing_area_clear_of_ears_mm2": 37.2,
+    "gap_deg": [
+     111.0,
+     137.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 80,
+    "parent_cells": 328,
+    "child_cells": 245,
+    "facing_area_mm2": 46.5,
+    "facing_area_clear_of_ears_mm2": 37.2,
+    "gap_deg": [
+     26.0,
+     53.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "little_spread": {
+   "parent_metal": [
+    "palm_frame",
+    "palm_index_spread_seat",
+    "palm_little_spread_seat",
+    "palm_middle_spread_seat",
+    "palm_ring_spread_seat",
+    "palm_thumb_opposition_seat"
+   ],
+   "child_metal": [
+    "little_spread_yoke"
+   ],
+   "back": {
+    "limit_deg": -3,
+    "parent_cells": 232,
+    "child_cells": 322,
+    "facing_area_mm2": 31.0,
+    "facing_area_clear_of_ears_mm2": 26.5,
+    "gap_deg": [
+     40.0,
+     77.0
+    ],
+    "x_mm": [
+     -7.5,
+     4.0
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 16,
+    "parent_cells": 232,
+    "child_cells": 322,
+    "facing_area_mm2": 31.0,
+    "facing_area_clear_of_ears_mm2": 26.5,
+    "gap_deg": [
+     96.0,
+     105.0
+    ],
+    "x_mm": [
+     -7.5,
+     4.0
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   }
+  },
+  "little_mcp": {
+   "parent_metal": [
+    "little_spread_yoke"
+   ],
+   "child_metal": [
+    "little_mcp_link"
+   ],
+   "back": {
+    "limit_deg": -5,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     101.0,
+     107.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 95,
+    "parent_cells": 395,
+    "child_cells": 282,
+    "facing_area_mm2": 44.2,
+    "facing_area_clear_of_ears_mm2": 34.2,
+    "gap_deg": [
+     15.0,
+     63.0
+    ],
+    "x_mm": [
+     -1.5,
+     6.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "little_pip": {
+   "parent_metal": [
+    "little_mcp_link"
+   ],
+   "child_metal": [
+    "little_pip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 326,
+    "child_cells": 250,
+    "facing_area_mm2": 57.0,
+    "facing_area_clear_of_ears_mm2": 47.0,
+    "gap_deg": [
+     105.0,
+     116.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 110,
+    "parent_cells": 326,
+    "child_cells": 250,
+    "facing_area_mm2": 57.0,
+    "facing_area_clear_of_ears_mm2": 47.0,
+    "gap_deg": [
+     17.0,
+     17.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "little_dip": {
+   "parent_metal": [
+    "little_pip_link"
+   ],
+   "child_metal": [
+    "little_dip_link"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 291,
+    "child_cells": 235,
+    "facing_area_mm2": 37.2,
+    "facing_area_clear_of_ears_mm2": 31.2,
+    "gap_deg": [
+     113.0,
+     130.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.25
+    ]
+   },
+   "bend": {
+    "limit_deg": 80,
+    "parent_cells": 291,
+    "child_cells": 235,
+    "facing_area_mm2": 37.2,
+    "facing_area_clear_of_ears_mm2": 31.2,
+    "gap_deg": [
+     30.0,
+     50.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.0
+    ],
+    "radius_mm": [
+     8.75,
+     15.25
+    ]
+   }
+  },
+  "thumb_opposition": {
+   "parent_metal": [
+    "palm_frame",
+    "palm_index_spread_seat",
+    "palm_little_spread_seat",
+    "palm_middle_spread_seat",
+    "palm_ring_spread_seat",
+    "palm_thumb_opposition_seat"
+   ],
+   "child_metal": [
+    "thumb_opposition_yoke"
+   ],
+   "back": {
+    "limit_deg": -20,
+    "parent_cells": 238,
+    "child_cells": 217,
+    "facing_area_mm2": 0.0
+   },
+   "bend": {
+    "limit_deg": 85,
+    "parent_cells": 238,
+    "child_cells": 217,
+    "facing_area_mm2": 0.0
+   }
+  },
+  "thumb_cmc": {
+   "parent_metal": [
+    "thumb_opposition_yoke"
+   ],
+   "child_metal": [
+    "thumb_cmc_yoke"
+   ],
+   "back": {
+    "limit_deg": -15,
+    "parent_cells": 315,
+    "child_cells": 342,
+    "facing_area_mm2": 50.8,
+    "facing_area_clear_of_ears_mm2": 40.8,
+    "gap_deg": [
+     106.0,
+     115.0
+    ],
+    "x_mm": [
+     -7.0,
+     6.5
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 65,
+    "parent_cells": 315,
+    "child_cells": 342,
+    "facing_area_mm2": 50.8,
+    "facing_area_clear_of_ears_mm2": 40.8,
+    "gap_deg": [
+     69.0,
+     85.0
+    ],
+    "x_mm": [
+     -7.0,
+     6.5
+    ],
+    "radius_mm": [
+     12.25,
+     15.75
+    ]
+   }
+  },
+  "thumb_mcp": {
+   "parent_metal": [
+    "thumb_cmc_yoke"
+   ],
+   "child_metal": [
+    "thumb_mcp_yoke"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 428,
+    "child_cells": 254,
+    "facing_area_mm2": 61.5,
+    "facing_area_clear_of_ears_mm2": 51.5,
+    "gap_deg": [
+     123.0,
+     165.5
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 75,
+    "parent_cells": 428,
+    "child_cells": 254,
+    "facing_area_mm2": 61.5,
+    "facing_area_clear_of_ears_mm2": 51.5,
+    "gap_deg": [
+     27.0,
+     36.0
+    ],
+    "x_mm": [
+     -1.5,
+     9.5
+    ],
+    "radius_mm": [
+     8.75,
+     15.75
+    ]
+   }
+  },
+  "thumb_ip": {
+   "parent_metal": [
+    "thumb_mcp_yoke"
+   ],
+   "child_metal": [
+    "thumb_ip_blade"
+   ],
+   "back": {
+    "limit_deg": 0,
+    "parent_cells": 285,
+    "child_cells": 237,
+    "facing_area_mm2": 37.5,
+    "facing_area_clear_of_ears_mm2": 27.5,
+    "gap_deg": [
+     123.0,
+     153.0
+    ],
+    "x_mm": [
+     -1.5,
+     7.5
+    ],
+    "radius_mm": [
+     9.75,
+     15.75
+    ]
+   },
+   "bend": {
+    "limit_deg": 80,
+    "parent_cells": 285,
+    "child_cells": 237,
+    "facing_area_mm2": 37.5,
+    "facing_area_clear_of_ears_mm2": 27.5,
+    "gap_deg": [
+     43.0,
+     67.0
+    ],
+    "x_mm": [
+     -1.5,
+     7.5
+    ],
+    "radius_mm": [
+     9.75,
+     15.75
+    ]
+   }
+  }
+ },
+ "palm": {
+  "80.0": {
+   "gap_mm": 4.609,
+   "yoke_point_local": [
+    1.1,
+    2.94,
+    21.0
+   ],
+   "arm_mm": 21.2
+  },
+  "85.0": {
+   "gap_mm": 4.059,
+   "yoke_point_local": [
+    1.1,
+    0.98,
+    19.81
+   ],
+   "arm_mm": 19.83
+  },
+  "87.0": {
+   "gap_mm": 3.86,
+   "yoke_point_local": [
+    1.1,
+    0.26,
+    19.36
+   ],
+   "arm_mm": 19.36
+  },
+  "88.0": {
+   "gap_mm": 3.765,
+   "yoke_point_local": [
+    1.1,
+    -0.08,
+    19.14
+   ],
+   "arm_mm": 19.14
+  },
+  "90.0": {
+   "gap_mm": 3.58,
+   "yoke_point_local": [
+    1.1,
+    -0.75,
+    18.71
+   ],
+   "arm_mm": 18.73
+  },
+  "95.0": {
+   "gap_mm": 2.879,
+   "yoke_point_local": [
+    2.33,
+    -3.5,
+    15.15
+   ],
+   "arm_mm": 15.55
+  }
+ },
+ "thumb_room": {
+  "thumb_cmc": {
+   "0-25": 21.16,
+   "30-55": 12.23,
+   "60-85": 12.05,
+   "90-115": 17.07,
+   "120-145": 23.81,
+   "150-175": 99.0,
+   "180-205": 15.62,
+   "210-235": 11.14,
+   "240-265": 10.07,
+   "270-295": 10.04,
+   "300-325": 11.3,
+   "330-355": 21.05
+  },
+  "thumb_mcp": {
+   "0-25": 18.84,
+   "30-55": 10.85,
+   "60-85": 9.07,
+   "90-115": 9.02,
+   "120-145": 10.12,
+   "150-175": 25.86,
+   "180-205": 26.22,
+   "210-235": 12.66,
+   "240-265": 9.81,
+   "270-295": 9.57,
+   "300-325": 10.39,
+   "330-355": 16.24
+  },
+  "thumb_ip": {
+   "0-25": 15.85,
+   "30-55": 10.5,
+   "60-85": 9.1,
+   "90-115": 9.08,
+   "120-145": 10.05,
+   "150-175": 15.92,
+   "180-205": 19.23,
+   "210-235": 10.67,
+   "240-265": 9.06,
+   "270-295": 9.06,
+   "300-325": 10.26,
+   "330-355": 15.53
+  },
+  "thumb_opposition": {
+   "0-25": 29.23,
+   "30-55": 23.56,
+   "60-85": 17.58,
+   "90-115": 16.63,
+   "120-145": 17.24,
+   "150-175": 28.46,
+   "180-205": 99.0,
+   "210-235": 10.34,
+   "240-265": 9.95,
+   "270-295": 10.31,
+   "300-325": 11.89,
+   "330-355": 19.27
+  }
+ },
+ "files": {
+  "release_step_sha256": "4faeb2a7ca02d1a9c8d3922c8bc5e75ad8a928055255dd9f6c907e55775f6bce",
+  "removed_from_release": [
+   "middle_dip_ear_screw_2",
+   "middle_mcp_cheek",
+   "middle_mcp_ear_screw_2",
+   "middle_pip_ear_screw_2"
+  ],
+  "middle_finger_release.step": {
+   "parts": 61,
+   "volume_error": 3.1e-08,
+   "moved_mm": 1.5e-07,
+   "sha256": "f73968ea3c8df90ddf39764bb66d88a44bf4cd97fa588c6792ca1c6945395a4c"
+  },
+  "middle_finger_trial.step": {
+   "parts": 65,
+   "volume_error": 3.1e-08,
+   "moved_mm": 1.8e-07,
+   "sha256": "7586fd7c7f8736a0a2feb4ce9ae6ae0fd5e6d61464b158f6a0f4a9e39c8a68f3"
+  },
+  "hand_trial.step": {
+   "parts": 416,
+   "volume_error": 6.1e-06,
+   "moved_mm": 3.4e-05,
+   "sha256": "3081bca48f94afdf216a61f21033e6836229c7c0f2ad182307f728b95ef55ce5"
+  },
+  "parts/limit_middle_mcp_arch.step": {
+   "parts": 1,
+   "volume_error": 3.8e-10,
+   "moved_mm": 3.1e-09,
+   "sha256": "3e86d170ac1f3c621ed54221e196930b176ec44602d6e342e7612ce39c8420b7",
+   "material": "17-4PH H900 stainless steel",
+   "volume_mm3": 123.49
+  },
+  "parts/limit_middle_pip_arch.step": {
+   "parts": 1,
+   "volume_error": 8.6e-10,
+   "moved_mm": 7.3e-09,
+   "sha256": "d318a1cfdb47dbbf866cea08ec1a2fb376ce9acc5a2560f0d1fa905529df32ba",
+   "material": "17-4PH H900 stainless steel",
+   "volume_mm3": 171.96
+  },
+  "parts/limit_middle_dip_arch.step": {
+   "parts": 1,
+   "volume_error": 2.1e-08,
+   "moved_mm": 1.8e-07,
+   "sha256": "8b60bd8149b81aacb76086e7dfb1f7b3c1ef90582a52a542e36e6e09a59efd75",
+   "material": "17-4PH H900 stainless steel",
+   "volume_mm3": 156.66
+  },
+  "parts/limit_middle_pip_bar.step": {
+   "parts": 1,
+   "volume_error": 1.2e-12,
+   "moved_mm": 3.2e-12,
+   "sha256": "ace171abd75ecc069cd355b75393b6990f9582f14390f517c891e9729b1a20c1",
+   "material": "PETG",
+   "volume_mm3": 161.66
+  },
+  "parts/limit_middle_mcp_cheek.step": {
+   "parts": 1,
+   "volume_error": 1.5e-09,
+   "moved_mm": 1.3e-08,
+   "sha256": "8107001fbf94eeaceaaa66d370e0c51b8df2b25520b2cb434d94d078d564213d",
+   "material": "PETG",
+   "volume_mm3": 3180.42
+  },
+  "rig/base": {
+   "parts": 1,
+   "volume_error": 6e-05,
+   "moved_mm": 3.6e-09,
+   "sha256": "de59949731702cb6ff0fda546795dc1bfb50082d946d82027776ee36217940f8",
+   "volume_mm3": 8925.2,
+   "stl_sha256": "2dfd32642757989a0a0453a3ca3f570f6bac32de52cacd503db94e659d984917",
+   "watertight": true,
+   "size_mm": [
+    18.9,
+    72.9,
+    11.2
+   ],
+   "bed_area_mm2": 1147.5,
+   "widest_unsupported_mm": 5.7,
+   "level_over_air_mm2": 24.28,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  },
+  "rig/lever": {
+   "parts": 1,
+   "volume_error": 1e-05,
+   "moved_mm": 1.3e-10,
+   "sha256": "fd78218c5bfb381d302ac46d4fac87873db304d65190153c509486136e30d789",
+   "volume_mm3": 6849.6,
+   "stl_sha256": "092fcf0662ca9c45d5f8b6b0ffb9e45aa8fdff8df0b507bc733799dadbf74279",
+   "watertight": true,
+   "size_mm": [
+    17.9,
+    69.3,
+    12.95
+   ],
+   "bed_area_mm2": 897.0,
+   "widest_unsupported_mm": 2.4,
+   "level_over_air_mm2": 0.82,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  },
+  "rig/cheek": {
+   "parts": 1,
+   "volume_error": 0.00017,
+   "moved_mm": 1.4e-08,
+   "sha256": "726de6297044ab0eae5dc5c4ad6b691f77ed552170d611ed5ba88a07ae1c66b0",
+   "volume_mm3": 3200.0,
+   "stl_sha256": "2f2362d0d740f31982eb2b08fe99614745ad7fa4f336f287d86d9efd327ec12e",
+   "watertight": true,
+   "size_mm": [
+    15.8,
+    33.42,
+    7.75
+   ],
+   "bed_area_mm2": 450.2,
+   "widest_unsupported_mm": 1.74,
+   "level_over_air_mm2": 4.29,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  },
+  "rig/bar": {
+   "parts": 1,
+   "volume_error": 0.00013,
+   "moved_mm": 3.2e-12,
+   "sha256": "7a8fd74f1c75ed5d7030b1f4e676db7fd69d9fdd638fa4e4ba1d37bea1affbda",
+   "volume_mm3": 161.7,
+   "stl_sha256": "d027b936e60ed7fbac12b7de0928d4a4a1e870f33c758d3adf8d7694da7b8d16",
+   "watertight": true,
+   "size_mm": [
+    4.28,
+    6.37,
+    13.1
+   ],
+   "bed_area_mm2": 16.5,
+   "widest_unsupported_mm": 1.89,
+   "level_over_air_mm2": 4.71,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  },
+  "rig/arch_fit": {
+   "parts": 1,
+   "volume_error": 0.00109,
+   "moved_mm": 7.3e-09,
+   "sha256": "c6f7cefe2d56dc3ffef2db13311d93832f16fb2415bd27888ae70c0c18ff1658",
+   "volume_mm3": 172.0,
+   "stl_sha256": "cc3466f8088d8f97dd3784e74860b6b8ce9a3c8e9b3c22d6ca7510b811c70f33",
+   "watertight": true,
+   "size_mm": [
+    5.92,
+    16.67,
+    5.5
+   ],
+   "bed_area_mm2": 24.9,
+   "widest_unsupported_mm": 0.0,
+   "level_over_air_mm2": 0.0,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  },
+  "rig/arch_push": {
+   "parts": 1,
+   "volume_error": 0.00047,
+   "moved_mm": 3.5e-12,
+   "sha256": "29df1763267345a820abf55d762d8be25c52ea1a9e790b061845f7e4262ef598",
+   "volume_mm3": 441.3,
+   "stl_sha256": "f4385c556d86406d7eaecb7a14032dca0a25fe4778f4e697dc56d07f102a87a7",
+   "watertight": true,
+   "size_mm": [
+    8.92,
+    16.67,
+    5.5
+   ],
+   "bed_area_mm2": 75.8,
+   "widest_unsupported_mm": 0.0,
+   "level_over_air_mm2": 0.0,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  },
+  "rig/check_back": {
+   "parts": 1,
+   "volume_error": 0.0,
+   "moved_mm": 5.2e-13,
+   "sha256": "84a1948bee5bc2493b4b9de931eb7a861a08c9033cfffddec5ea2580c340d178",
+   "volume_mm3": 3215.2,
+   "stl_sha256": "e22aa7235afb4b55f49df87dfc02ef2798d1b855654a02265fda995b0f22cc61",
+   "watertight": true,
+   "size_mm": [
+    14.0,
+    119.39,
+    3.0
+   ],
+   "bed_area_mm2": 1071.7,
+   "widest_unsupported_mm": 0.0,
+   "level_over_air_mm2": 0.0,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  },
+  "rig/check_bend": {
+   "parts": 1,
+   "volume_error": 0.0,
+   "moved_mm": 2.5e-12,
+   "sha256": "e347cdd2b9585be1753dab03bbe5e3a7bc1c8ed898bb74aabfa5b1abfac662c4",
+   "volume_mm3": 4212.4,
+   "stl_sha256": "e5e6eb31193d5494db92f7707734473d782dc85b21dded5e61d5b7b0e45fc011",
+   "watertight": true,
+   "size_mm": [
+    88.42,
+    85.81,
+    3.0
+   ],
+   "bed_area_mm2": 1404.1,
+   "widest_unsupported_mm": 0.0,
+   "level_over_air_mm2": 0.0,
+   "thin_slot_mm2": 0.0,
+   "bed_pieces": 1,
+   "air_starts": 0
+  }
+ }
+}

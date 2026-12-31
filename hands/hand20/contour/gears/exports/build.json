@@ -1,0 +1,582 @@
+{
+ "index_mcp": {
+  "pinion": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 205.33,
+   "bbox": [
+    -5.354,
+    5.354,
+    -9.53,
+    -3.28,
+    -5.354,
+    5.354
+   ]
+  },
+  "hub": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 154.06,
+   "bbox": [
+    -6.4,
+    6.4,
+    -11.2,
+    -8.97,
+    -6.4,
+    6.4
+   ]
+  },
+  "pinion_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 19.58,
+   "bbox": [
+    -6.4,
+    6.4,
+    -11.4,
+    -11.2,
+    -6.4,
+    6.4
+   ]
+  },
+  "rotor_screws": {
+   "valid": true,
+   "solids": 5,
+   "volume_mm3": 41.47,
+   "bbox": [
+    -5.617,
+    5.617,
+    -13.0,
+    -9.5,
+    -6.3,
+    3.75
+   ]
+  },
+  "centre_screw": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 23.09,
+   "bbox": [
+    -1.5,
+    1.5,
+    -10.7,
+    -4.1,
+    -1.5,
+    1.5
+   ]
+  },
+  "bearing": {
+   "valid": true,
+   "solids": 2,
+   "volume_mm3": 62.46,
+   "bbox": [
+    -5.0,
+    5.0,
+    -8.85,
+    -5.85,
+    -5.0,
+    5.0
+   ]
+  },
+  "joint_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 332.49,
+   "bbox": [
+    -8.2,
+    6.4,
+    -5.312,
+    2.8,
+    -5.312,
+    2.8
+   ]
+  },
+  "dowel": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 18.85,
+   "bbox": [
+    -2.6,
+    -0.6,
+    -1.0,
+    1.0,
+    -1.0,
+    5.0
+   ]
+  },
+  "gear_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 4.15,
+   "bbox": [
+    6.4,
+    6.6,
+    -3.0,
+    3.0,
+    -3.0,
+    3.0
+   ]
+  },
+  "pin_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 36.29,
+   "bbox": [
+    2.0,
+    8.8,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  },
+  "pin_wire": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 25.21,
+   "bbox": [
+    -9.5,
+    -4.6,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  }
+ },
+ "index_pip": {
+  "pinion": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 205.33,
+   "bbox": [
+    -5.354,
+    5.354,
+    -9.53,
+    -3.28,
+    -5.354,
+    5.354
+   ]
+  },
+  "hub": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 140.08,
+   "bbox": [
+    -6.4,
+    6.4,
+    -10.8,
+    -8.97,
+    -6.4,
+    6.4
+   ]
+  },
+  "pinion_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 19.58,
+   "bbox": [
+    -6.4,
+    6.4,
+    -11.0,
+    -10.8,
+    -6.4,
+    6.4
+   ]
+  },
+  "rotor_screws": {
+   "valid": true,
+   "solids": 5,
+   "volume_mm3": 41.47,
+   "bbox": [
+    -5.617,
+    5.617,
+    -12.6,
+    -9.1,
+    -6.3,
+    3.75
+   ]
+  },
+  "centre_screw": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 23.09,
+   "bbox": [
+    -1.5,
+    1.5,
+    -10.7,
+    -4.1,
+    -1.5,
+    1.5
+   ]
+  },
+  "bearing": {
+   "valid": true,
+   "solids": 2,
+   "volume_mm3": 62.46,
+   "bbox": [
+    -5.0,
+    5.0,
+    -8.85,
+    -5.85,
+    -5.0,
+    5.0
+   ]
+  },
+  "joint_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 337.54,
+   "bbox": [
+    -8.2,
+    6.4,
+    -5.312,
+    2.8,
+    -5.312,
+    2.8
+   ]
+  },
+  "dowel": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.71,
+   "bbox": [
+    -2.6,
+    -0.6,
+    -1.0,
+    1.0,
+    -1.0,
+    4.0
+   ]
+  },
+  "gear_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 4.15,
+   "bbox": [
+    6.4,
+    6.6,
+    -3.0,
+    3.0,
+    -3.0,
+    3.0
+   ]
+  },
+  "pin_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 36.29,
+   "bbox": [
+    2.0,
+    8.8,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  },
+  "pin_wire": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 25.21,
+   "bbox": [
+    -9.5,
+    -4.6,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  }
+ },
+ "little_mcp": {
+  "pinion": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 205.33,
+   "bbox": [
+    -5.354,
+    5.354,
+    -9.53,
+    -3.28,
+    -5.354,
+    5.354
+   ]
+  },
+  "hub": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 245.96,
+   "bbox": [
+    -6.4,
+    6.4,
+    -13.8,
+    -8.97,
+    -6.4,
+    6.4
+   ]
+  },
+  "pinion_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 19.58,
+   "bbox": [
+    -6.4,
+    6.4,
+    -14.0,
+    -13.8,
+    -6.4,
+    6.4
+   ]
+  },
+  "rotor_screws": {
+   "valid": true,
+   "solids": 5,
+   "volume_mm3": 41.47,
+   "bbox": [
+    -5.617,
+    5.617,
+    -15.6,
+    -12.1,
+    -6.3,
+    3.75
+   ]
+  },
+  "centre_screw": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 23.09,
+   "bbox": [
+    -1.5,
+    1.5,
+    -10.7,
+    -4.1,
+    -1.5,
+    1.5
+   ]
+  },
+  "bearing": {
+   "valid": true,
+   "solids": 2,
+   "volume_mm3": 62.46,
+   "bbox": [
+    -5.0,
+    5.0,
+    -8.85,
+    -5.85,
+    -5.0,
+    5.0
+   ]
+  },
+  "joint_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 332.49,
+   "bbox": [
+    -8.2,
+    6.4,
+    -5.312,
+    2.8,
+    -5.312,
+    2.8
+   ]
+  },
+  "dowel": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 18.85,
+   "bbox": [
+    -2.6,
+    -0.6,
+    -1.0,
+    1.0,
+    -1.0,
+    5.0
+   ]
+  },
+  "gear_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 4.15,
+   "bbox": [
+    6.4,
+    6.6,
+    -3.0,
+    3.0,
+    -3.0,
+    3.0
+   ]
+  },
+  "pin_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 36.29,
+   "bbox": [
+    2.0,
+    8.8,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  },
+  "pin_wire": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 25.21,
+   "bbox": [
+    -9.5,
+    -4.6,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  }
+ },
+ "little_pip": {
+  "pinion": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 195.21,
+   "bbox": [
+    -5.354,
+    5.354,
+    -9.03,
+    -3.28,
+    -5.354,
+    5.354
+   ]
+  },
+  "hub": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 136.94,
+   "bbox": [
+    -6.4,
+    6.4,
+    -10.2,
+    -8.47,
+    -6.4,
+    6.4
+   ]
+  },
+  "pinion_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 19.58,
+   "bbox": [
+    -6.4,
+    6.4,
+    -10.4,
+    -10.2,
+    -6.4,
+    6.4
+   ]
+  },
+  "rotor_screws": {
+   "valid": true,
+   "solids": 5,
+   "volume_mm3": 41.47,
+   "bbox": [
+    -5.617,
+    5.617,
+    -12.0,
+    -8.5,
+    -6.3,
+    3.75
+   ]
+  },
+  "centre_screw": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 23.09,
+   "bbox": [
+    -1.5,
+    1.5,
+    -10.2,
+    -3.6,
+    -1.5,
+    1.5
+   ]
+  },
+  "bearing": {
+   "valid": true,
+   "solids": 2,
+   "volume_mm3": 52.05,
+   "bbox": [
+    -5.0,
+    5.0,
+    -8.35,
+    -5.85,
+    -5.0,
+    5.0
+   ]
+  },
+  "joint_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 337.54,
+   "bbox": [
+    -8.2,
+    6.4,
+    -5.312,
+    2.8,
+    -5.312,
+    2.8
+   ]
+  },
+  "dowel": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.71,
+   "bbox": [
+    -2.6,
+    -0.6,
+    -1.0,
+    1.0,
+    -1.0,
+    4.0
+   ]
+  },
+  "gear_shim": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 4.15,
+   "bbox": [
+    6.4,
+    6.6,
+    -3.0,
+    3.0,
+    -3.0,
+    3.0
+   ]
+  },
+  "pin_gear": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 36.29,
+   "bbox": [
+    2.0,
+    8.8,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  },
+  "pin_wire": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 25.21,
+   "bbox": [
+    -9.5,
+    -4.6,
+    -1.5,
+    1.5,
+    -1.5,
+    1.5
+   ]
+  }
+ }
+}

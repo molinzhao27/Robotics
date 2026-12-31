@@ -1,0 +1,46 @@
+{
+  "note": "Half-bands in mm unless named otherwise. 'open' = what may arrive if a drawing says nothing better. 'held' = the inspection limits proposed in README.md. A screen is our assumption, not a published value.",
+  "sources": {
+    "J1506": "Mosrac outline J01506-00000 V1.0, https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.pdf. No general tolerance note, no published bearing tilt or runout, ear front (7.30) and ear thickness (1.50) untoleranced",
+    "J1506-STEP": "Vendor STEP in https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.zip, bezel lip R6.95. Internally named DQ1508",
+    "ISO4762": "ISO 4762:2004 / ISO 4759-1 Grade A js15 length table (planning stand-in only, NOT a vendor guarantee for special low-head screws). NBK SNZCXS-M1.6 and Misumi CBSST2-5 / Azuma SLH0205 publish no head or length tolerances (Measured-only)",
+    "SNZCXS": "NBK SNZCXS-M1.6-3/-4/-5 (single-source M1.6 ultra-low head, Ø2.4x0.5, T4, SUSXM7). Plain max torque 0.10 N.m; nylon-patch -ALK drops to 0.05 N.m and must NOT be used on rotor joints",
+    "CBSST2-5": "Misumi CBSST2-5 / Azuma Neji SLH0205 (A2-50 stainless, M2x5, Ø3.8x1.3, 1.3 hex, Measured-only, accept 4.80..5.10 mm under head)",
+    "ISO14581": "ISO 14581:2013 M2x6 countersunk (palm guard: dk actual 3.50..3.80, k max 1.20, l 5.76..6.24 Grade A js15; CAD sink Ø4.0x0.8 90 deg, GUARD_RECESS 0.10)",
+    "ISO273": "IS 1821:1987, Indian adoption of ISO 273, M1.6 holes 1.7 / 1.8 / 2.0 in H12 / H13 / H14, https://law.resource.org/pub/in/bis/S01/is.1821.1987.pdf",
+    "ISO965": "ISO 965-1 class 6g major diameter, M1.6x0.35 1.496..1.581, M2x0.4 1.886..1.981. Same M1.6 values as qualification/centring.py. Table not re-opened here",
+    "ISO2768": "ISO 2768-1 class m, 0.1 to 6 mm and 0.2 for 6 to 30 mm. From memory, table not re-opened here. Applies only if a drawing calls for it",
+    "ISO286": "ISO 286 H13 for 1 to 3 mm, +0.14 / 0. From memory, table not re-opened here",
+    "FDM": "Hubs dimensional accuracy guide, desktop FDM lower limit 0.5, industrial 0.2, https://www.hubs.com/knowledge-base/dimensional-accuracy-3d-printed-parts/",
+    "screen": "Our assumption. Replace with a measurement"
+  },
+  "bands": {
+    "projection_low":   {"open": 0.04, "held": 0.04, "source": "J1506", "what": "output face stands 0.06 to 0.105 over the fixed rim"},
+    "bezel_lip_radius": {"open": 0.05, "held": 0.05, "source": "screen", "what": "fixed lip R6.95, STEP nominal only"},
+    "ear_front":        {"open": 0.10, "held": 0.05, "source": "screen", "what": "output face to ear front 7.30, untoleranced on the drawing"},
+    "ear_thickness":    {"open": 0.10, "held": 0.05, "source": "screen", "what": "ear 1.50, untoleranced on the drawing"},
+    "seat_thickness":   {"open": 0.10, "held": 0.05, "source": "ISO2768", "what": "metal seat 2.50"},
+    "link_step":        {"open": 0.20, "held": 0.05, "source": "ISO2768", "what": "rotor land to inner step 6.90"},
+    "sleeve_radius":    {"open": 0.10, "held": 0.05, "source": "ISO2768", "what": "own-axis relief R8.5 and R12"},
+    "land_radius":      {"open": 0.10, "held": 0.0125, "source": "ISO2768", "what": "root land 13.14 diameter"},
+    "root_floor":       {"open": 0.10, "held": 0.05, "source": "ISO2768", "what": "metal under the rotor screw head 1.10"},
+    "hole_oversize":    {"open": 0.14, "held": 0.05, "source": "ISO286", "what": "clearance hole 1.80 diameter, plus side"},
+    "hole_position":    {"open": 0.05, "held": 0.025, "source": "screen", "what": "radius of the position zone, pattern to land"},
+    "motor_pcd":        {"open": 0.005, "held": 0.005, "source": "J1506", "what": "10.20 and 19.20 circles"},
+    "ear_protrusion":   {"open": null, "held": 0.05, "source": "ISO4762", "what": "screw tip past the ear front. Open value follows from screw, seat and ear"},
+    "print":            {"open": 0.50, "held": 0.20, "source": "FDM", "what": "any printed size. 0.2 must be shown by a coupon"},
+    "insert_position":  {"open": 0.30, "held": 0.10, "source": "screen", "what": "radius, heat-set insert to its own land"},
+    "axis_parallel_deg":{"open": 0.64, "held": 0.16, "source": "ISO2768", "what": "seat face to root land across one link, 0.20 or 0.05 over 17.8"},
+    "axis_step":        {"open": 0.40, "held": 0.15, "source": "ISO2768", "what": "sideways step per link and motor, land to seat plus ear position"},
+    "palm_lateral":     {"open": 0.50, "held": 0.10, "source": "FDM", "what": "base motor sideways. Held = measured after assembly and entered in the pose limiter"},
+    "palm_roll_deg":    {"open": 0.65, "held": 0.16, "source": "screen", "what": "base seat roll, 0.20 or 0.05 over the 17.5 wide land"},
+    "spread_zero_deg":  {"open": null, "held": 0.20, "source": "screen", "what": "spread zero error after calibration. Open value follows from hole float"},
+    "bend_zero_deg":    {"open": null, "held": 0.20, "source": "screen", "what": "bend zero error after calibration. Open value follows from hole float"}
+  },
+  "screws": {
+    "M1.6": {"major": [1.496, 1.581]}, "M2": {"major": [1.886, 1.981]},
+    "3": [2.80, 3.20], "4": [3.76, 4.24], "5": [4.76, 5.24], "6": [5.76, 6.24],
+    "accept": {"3": [2.80, 3.10], "4": [3.80, 4.10], "5": [4.80, 5.10]}
+  },
+  "reserve": {"metal": 0.10, "print": 0.15, "why": "Our choice of gap that must remain while moving, or free entry while fitting"}
+}

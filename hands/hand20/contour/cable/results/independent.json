@@ -1,0 +1,194 @@
+{
+ "index/D/neutral": {
+  "string_mm": 99.852,
+  "route_mm": 99.852,
+  "change_string": 0.0,
+  "change_route": 0.0,
+  "wrap_deg": {
+   "MCP": 0.7,
+   "PIP": 1.5,
+   "DIP": 33.6
+  },
+  "route_wrap": {
+   "D1": 0.7,
+   "D2": 1.8,
+   "D3": 33.5
+  }
+ },
+ "index/D/curl": {
+  "string_mm": 117.928,
+  "route_mm": 117.928,
+  "change_string": 18.076,
+  "change_route": 18.076,
+  "wrap_deg": {
+   "MCP": 40.5,
+   "PIP": 57.0,
+   "DIP": 64.7
+  },
+  "route_wrap": {
+   "D1": 40.7,
+   "D2": 56.8,
+   "D3": 64.5
+  }
+ },
+ "index/D/hook": {
+  "string_mm": 121.877,
+  "route_mm": 121.878,
+  "change_string": 22.026,
+  "change_route": 22.026,
+  "wrap_deg": {
+   "MCP": 0.9,
+   "PIP": 101.1,
+   "DIP": 93.9
+  },
+  "route_wrap": {
+   "D1": 0.7,
+   "D2": 101.8,
+   "D3": 93.5
+  }
+ },
+ "index/D/fist": {
+  "string_mm": 133.14,
+  "route_mm": 133.14,
+  "change_string": 33.288,
+  "change_route": 33.289,
+  "wrap_deg": {
+   "MCP": 73.4,
+   "PIP": 98.1,
+   "DIP": 97.8
+  },
+  "route_wrap": {
+   "D1": 73.7,
+   "D2": 97.8,
+   "D3": 97.5
+  }
+ },
+ "index/D/knuckle": {
+  "string_mm": 113.832,
+  "route_mm": 113.832,
+  "change_string": 13.98,
+  "change_route": 13.98,
+  "wrap_deg": {
+   "MCP": 90.5,
+   "PIP": 1.7,
+   "DIP": 33.3
+  },
+  "route_wrap": {
+   "D1": 90.7,
+   "D2": 1.8,
+   "D3": 33.5
+  }
+ },
+ "index/D/limit": {
+  "string_mm": 140.596,
+  "route_mm": 140.596,
+  "change_string": 40.744,
+  "change_route": 40.745,
+  "wrap_deg": {
+   "MCP": 96.7,
+   "PIP": 112.3,
+   "DIP": 113.3
+  },
+  "route_wrap": {
+   "D1": 95.7,
+   "D2": 111.8,
+   "D3": 113.5
+  }
+ },
+ "index/P/neutral": {
+  "string_mm": 218.474,
+  "route_mm": 218.478,
+  "change_string": 0.0,
+  "change_route": 0.0,
+  "wrap_deg": {
+   "MCP": 359.8,
+   "PIP": 360.7,
+   "DIP": 118.0
+  },
+  "route_wrap": {
+   "P1": 360.7,
+   "P2": 361.8,
+   "P3": 117.5
+  }
+ },
+ "index/P/curl": {
+  "string_mm": 200.399,
+  "route_mm": 200.402,
+  "change_string": -18.075,
+  "change_route": -18.076,
+  "wrap_deg": {
+   "MCP": 320.0,
+   "PIP": 306.2,
+   "DIP": 86.9
+  },
+  "route_wrap": {
+   "P1": 320.7,
+   "P2": 306.8,
+   "P3": 86.5
+  }
+ },
+ "index/P/hook": {
+  "string_mm": 196.449,
+  "route_mm": 196.452,
+  "change_string": -22.025,
+  "change_route": -22.026,
+  "wrap_deg": {
+   "MCP": 360.1,
+   "PIP": 262.5,
+   "DIP": 57.4
+  },
+  "route_wrap": {
+   "P1": 360.7,
+   "P2": 261.8,
+   "P3": 57.5
+  }
+ },
+ "index/P/fist": {
+  "string_mm": 185.187,
+  "route_mm": 185.19,
+  "change_string": -33.287,
+  "change_route": -33.289,
+  "wrap_deg": {
+   "MCP": 286.4,
+   "PIP": 265.9,
+   "DIP": 54.1
+  },
+  "route_wrap": {
+   "P1": 287.7,
+   "P2": 265.8,
+   "P3": 53.5
+  }
+ },
+ "index/P/knuckle": {
+  "string_mm": 204.495,
+  "route_mm": 204.498,
+  "change_string": -13.979,
+  "change_route": -13.98,
+  "wrap_deg": {
+   "MCP": 269.4,
+   "PIP": 361.2,
+   "DIP": 117.7
+  },
+  "route_wrap": {
+   "P1": 270.7,
+   "P2": 361.8,
+   "P3": 117.5
+  }
+ },
+ "index/P/limit": {
+  "string_mm": 177.732,
+  "route_mm": 177.734,
+  "change_string": -40.742,
+  "change_route": -40.745,
+  "wrap_deg": {
+   "MCP": 266.0,
+   "PIP": 252.5,
+   "DIP": 37.8
+  },
+  "route_wrap": {
+   "P1": 265.7,
+   "P2": 251.8,
+   "P3": 37.5
+  }
+ }
+}

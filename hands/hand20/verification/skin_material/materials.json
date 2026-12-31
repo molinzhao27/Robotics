@@ -1,0 +1,180 @@
+{
+  "schema": "hand20.skin_material_table.v3",
+  "note": "One authoritative internal source per item. Previous material76 outputs are obsolete pending geometry freeze. Zero physical validation claimed.",
+  "baselines_kept_separate": {
+    "bare_wired_mechanism_g": 844.5035,
+    "bare_source_id": "slim/loads/README.md (357 massed parts, 55 omitted reference envelopes)",
+    "harness_unmodeled_g_range": [9.0, 16.0],
+    "harness_source_id": "slim/loads/README.md & slim/wiring (100 wires, 4.196 m drawn length)"
+  },
+  "thickness_definitions": {
+    "equiv_thickness_2v_over_a_mm": "2*V/A geometric mean wall proxy of a closed solid; slightly understates normal wall thickness on thin double-sided sheets/nails because rim area adds to A.",
+    "actual_geometric_thickness_mm": "Normal face-to-face thickness in CAD (e.g. Seam 0.60/0.40 mm knit wall; Pearl 0.35-0.95 mm skin; 0.14 mm proud nail crown).",
+    "supplied_film_thickness_mm": "Purchased commercial sheet/film gauge (e.g. 0.14 mm film spec on Seam; nominal thin-film nails formed from hand20 qualified templates over Kobra-printed forms, NOT 0.4 mm FDM prints)."
+  },
+  "authoritative_materials": {
+    "petg_solid": {
+      "density_g_cm3": 1.23,
+      "printed_fill_factor_range": [0.85, 1.0],
+      "source_id": "engineering/loads/masses.py:DENSITIES['petg']",
+      "notes": "Rigid matte/satin white PETG shells, Plate nails, and openable PETG wrist collar (slim.assembly / qualification/cuff_release)."
+    },
+    "tpu_95a": {
+      "density_g_cm3": 1.15,
+      "density_upper_g_cm3": 1.21,
+      "printed_fill_factor_range": [0.85, 1.0],
+      "source_id": "engineering/loads/masses.py:DENSITIES['polyurethane']",
+      "notes": "Used for plate_thumb_ip_shell (NOT PETG), plate_palm_grip, Seam pads, and historical closed TPU fit-up rings (direct slim.*.build()). Direct-drive bypass only on Kobra X (kobra.md SRC-17/18)."
+    },
+    "thin_film_nail_polymer": {
+      "density_g_cm3_range": [1.20, 1.38],
+      "nominal_film_mm": 0.14,
+      "source_id": "engineering/loads/masses.py:DENSITIES['petg','pet sheet'];gloves/balanced/README.md;gloves/organic/README.md",
+      "notes": "Nominal thin-film nails (Seam 2V/A=0.118 mm, Pearl 2V/A=0.146-0.147 mm) are designed as formed satin film (PC/PETG/PET sheet 1.20-1.38 g/cm3) from hand20 qualified templates over Kobra-printed forms, NOT 0.4 mm FDM prints."
+    },
+    "distal_slip_cup_elastomer_40_60a": {
+      "density_g_cm3_range": [1.07, 1.15],
+      "shore_range": "40A-60A",
+      "tpu_95a_alternative_qualified": false,
+      "casting_mix_overhead_single_tip_ml_range": [3.0, 5.0],
+      "source_id": "slim/docs/mechanical_digits.md;slim/mechanical_digits.py:L587",
+      "notes": "Primary material for four distal finger slip cups (plate_*_dip_cup). Bead undercut 0.25 mm; TPU 95A print alternative is UNQUALIFIED."
+    },
+    "pt_silicone_dragon_skin_10": {
+      "density_g_cm3": 1.07,
+      "shore": "10A",
+      "tear_pli": 102,
+      "pigment_max_wt_pct": 3.0,
+      "casting_mix_overhead_full_hand_range": [1.20, 1.45],
+      "source_id": "docs/evidence/research/glove.md:S04,S06",
+      "notes": "Pearl Shore 10A silicone dip/cast target (SG 1.07); Silc Pig White strictly <=3.0 wt% of A+B (S06)."
+    },
+    "pt_silicone_ecoflex_00_50": {
+      "density_g_cm3": 1.07,
+      "shore": "00-50",
+      "tear_pli": 50,
+      "pigment_max_wt_pct": 3.0,
+      "source_id": "docs/evidence/research/glove.md:S05,S06",
+      "notes": "Lower tear resistance (50 vs 102 pli); avoid Ecoflex 00-10 (tacky cure, S05 p.1)."
+    },
+    "uncoated_warp_knit_pa_ea": {
+      "gsm_range": [164.0, 213.0],
+      "max_compressed_thickness_mm": 0.50,
+      "ease_circ": 0.94,
+      "ease_axial": 0.97,
+      "seam_lap_area_factor_range": [1.04, 1.12],
+      "vapor_permeable_uncoated": true,
+      "source_id": "docs/evidence/research/glove.md:S15,S16;gloves/balanced/patterns.py",
+      "notes": "Uncoated vapor-permeable PA/EA knit (Eurojersey Sensitive Classic 164 to Fit 213 g/m2); compressed thickness & ASTM D2594 recovery unverified."
+    },
+    "pearl_seamless_knit_liner": {
+      "gsm_range": [100.0, 150.0],
+      "max_compressed_thickness_mm": 0.25,
+      "silicone_volume_displacement_frac_range": [0.20, 0.40],
+      "source_id": "gloves/organic/README.md:sec2",
+      "notes": "Uncoated <=0.25 mm seamless knit liner embedded inside Pearl shell volume; shares volume with silicone (NEVER double-count)."
+    },
+    "coated_commercial_liner_ineligible": {
+      "wall_per_side_mm_range": [0.80, 0.84],
+      "slim_ring_little_neutral_gap_with_loom_mm": 1.55,
+      "source_id": "docs/evidence/research/glove.md:S02,S03;gloves/balanced/README.md",
+      "notes": "Ansell HyFlex 11-618 (0.80 mm) and SHOWA 381 (0.84 mm) consume 1.60-1.68 mm across facing fingers > 1.55 mm R-L gap (FAIL)."
+    },
+    "seam_014_film_and_tape": {
+      "supplied_film_thickness_mm": 0.14,
+      "areal_mass_g_m2_est": 165.0,
+      "seam_nail_and_pad_film_area_cm2_range": [8.0, 16.0],
+      "source_id": "docs/evidence/research/glove.md:S12;gloves/balanced/README.md",
+      "notes": "Respects existing 0.14 mm film spec on Seam nails/pads (plus optional 25-50 um Bemis 3415 off-hand seam tape)."
+    },
+    "bemis_3415_seam_film": {
+      "gsm_per_25um": 31.0,
+      "thickness_um_range": [25.0, 50.0],
+      "heat_press_c_range": [120.0, 130.0],
+      "source_id": "docs/evidence/research/glove.md:S14",
+      "notes": "Off-hand heat-bond only (exceeds PETG HDT 69-78 C in kobra.md)."
+    },
+    "sil_poxy_adhesive": {
+      "density_g_cm3": 1.12,
+      "bondline_mass_hand_g_range": [0.20, 0.60],
+      "source_id": "docs/evidence/research/glove.md:S07",
+      "notes": "RT moisture-cure silicone adhesive; 100 ppi peel is silicone-to-silicone only (no supplier credit for PETG/TPU/knit without coupon peel test)."
+    },
+    "dowsil_3145_rtv": {
+      "density_g_cm3": 1.10,
+      "cure_chemistry": "neutral_alkoxy",
+      "metal_safe": true,
+      "source_id": "docs/evidence/research/glove.md:S11",
+      "notes": "Non-corrosive RT silicone adhesive for 7075-T6 / 17-4PH; avoid acetoxy RTVs (S12b, S13b) near metal/electronics."
+    },
+    "tape_3m_9731_psa": {
+      "supplied_film_thickness_mm": 0.14,
+      "areal_mass_g_m2_est": 165.0,
+      "plate_panel_and_undernail_area_cm2_range": [35.0, 41.0],
+      "source_id": "docs/evidence/research/glove.md:S12;slim/docs/mechanical_digits.md",
+      "notes": "0.14 mm PSA on Plate phalanx/thumb lands (~28-32 cm2) + 5 undernail lands (~7-9 cm2). plate_palm & plate_palm_grip use NO tape. Peel on cured silicone not in TDS."
+    },
+    "cuff_unmodeled_cord_and_skirt": {
+      "elastic_cord_1mm_g_range": [0.15, 0.30],
+      "inner_skirt_bond_g_range": [0.15, 0.35],
+      "unmodeled_collar_fallback_g_range": [1.80, 3.20],
+      "source_id": "gloves/balanced/README.md:cuff_interface;gloves/organic/README.md:wrist_closure",
+      "notes": "When openable White PETG collar is modeled in slim.assembly, add only unmodeled 1 mm elastic cord + skirt (never double-count collar mass)."
+    },
+    "incremental_fastener_deltas": {
+      "m2x6_ss_each_g": 0.22,
+      "m2x8_ss_each_g": 0.27,
+      "plate_dorsal_m2x8_replaces_m2x6_qty": 4,
+      "plate_palmar_m2x6_reused_qty": 2,
+      "textile_cuff_m2x6_reused_qty": 2,
+      "source_id": "slim/mechanical_palm.py;slim/docs/mechanical.md:screws",
+      "notes": "4x ISO 14581 M2x8 REPLACE bare 4x M2x6 (+0.20 g incremental delta, NOT +1.08 g). 2x palmar/cuff M2x6 are unchanged from bare 844.5035 g (+0.00 g delta)."
+    }
+  },
+  "historical_tip_handouts": {
+    "cast57_unseated": {
+      "net_sleeve_mm3": 803.8,
+      "net_sleeve_ml": 0.80,
+      "channels_vents_ml": 0.22,
+      "total_fill_ml": 1.02,
+      "source": "print-library-v11/10-tip-mold-demo/guide-tip-mold-gap-chart-dry-check-demold-guide.html",
+      "status": "obsolete_stale_for_cast65_seated_mold"
+    },
+    "cast65_seated": {
+      "net_sleeve_mm3": 716.5,
+      "net_sleeve_ml": 0.72,
+      "channels_vents_ml": 0.22,
+      "total_fill_ml": 0.94,
+      "nail61_volume_mm3": 115.4,
+      "under_nail_min_wall_mm": 0.534,
+      "cuticle_bridge_mm": 0.65,
+      "source": "cast65/manifest.json",
+      "status": "obsolete_pre_nail_cup_widening_demo"
+    }
+  },
+  "expected_part_contracts": {
+    "plate_thumb_ip_shell": {"expected_category": "soft_thumb_cap_tpu", "forbidden_material_tokens": ["petg"]},
+    "plate_index_dip_cup": {"expected_category": "distal_slip_cup_cast_40_60a"},
+    "plate_middle_dip_cup": {"expected_category": "distal_slip_cup_cast_40_60a"},
+    "plate_ring_dip_cup": {"expected_category": "distal_slip_cup_cast_40_60a"},
+    "plate_little_dip_cup": {"expected_category": "distal_slip_cup_cast_40_60a"},
+    "plate_palm_grip": {"expected_category": "soft_pad_tpu"},
+    "plate_shield": {"expected_category": "rigid_shell_petg"},
+    "plate_palm": {"expected_category": "rigid_shell_petg"}
+  },
+  "required_parts_by_cover": {
+    "seam": ["balanced_glove", "balanced_index_nail", "balanced_middle_nail", "balanced_ring_nail", "balanced_little_nail", "balanced_thumb_nail"],
+    "pearl": ["organic_skin", "organic_nail_index", "organic_nail_middle", "organic_nail_ring", "organic_nail_little", "organic_nail_thumb"],
+    "plate": [
+      "plate_shield", "plate_palm", "plate_palm_grip",
+      "plate_index_dip_cup", "plate_middle_dip_cup", "plate_ring_dip_cup", "plate_little_dip_cup",
+      "plate_index_dip_nail", "plate_middle_dip_nail", "plate_ring_dip_nail", "plate_little_dip_nail",
+      "plate_thumb_ip_shell", "plate_thumb_ip_nail"
+    ]
+  },
+  "shell_guardrails": {
+    "max_thin_shell_equiv_thickness_mm": 4.0,
+    "min_positive_volume_mm3": 0.01,
+    "min_positive_area_mm2": 0.1
+  }
+}

@@ -1,0 +1,11 @@
+# HAND20 3D static FEA track (CPython 3.12, Linux x86_64 ONLY for full solves)
+# Rationale: engineering/fea/fem.py meshes STEP/B-rep with gmsh and solves
+# sparse symmetric systems with pypardiso (Intel MKL).
+# Packaging note: gmsh==5.0.0 has macOS arm64 wheels, but pypardiso depends on
+# Intel mkl / mkl-service which only publish x86_64 (manylinux/win_amd64) wheels.
+# Optional independent cross-check binary: CalculiX (`ccx`) on PATH.
+gmsh==5.0.0
+pypardiso>=0.4.6
+matplotlib==3.11.2
+numpy==2.5.5
+scipy==1.18.1

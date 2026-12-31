@@ -1,0 +1,514 @@
+{
+ "forces_N": {
+  "pretension": 25.0,
+  "motor_limit_delta_T": 29.16,
+  "rated_active_strand": 54.16,
+  "unlimited_stall_peak": 119.74,
+  "motor_limit_Nm": 0.277,
+  "drum_radius_mm": 9.5
+ },
+ "strand_lengths_mm": {
+  "index": 217.9,
+  "middle": 246.3,
+  "ring": 235.5,
+  "little": 173.9
+ },
+ "candidates": [
+  {
+   "id": "w_035_7x19_unverified",
+   "label": "0.35 mm Stranded Tungsten 6x19-WSC (7x19) [UNVERIFIED TARGET]",
+   "verified_sku": false,
+   "sku": "NONE (custom OEM RFQ only: Fort Wayne Metals / Strand / Asahi Intecc / Carl Stahl Sava)",
+   "d_mm": 0.35,
+   "construction": "7x19 (6x19-WSC) stranded",
+   "mbl_verified_N": null,
+   "mbl_est_N": 180.0,
+   "mbl_note": "No public stock-SKU MBL or supplier CBOS fatigue curve; 180 N is unverified catalog range floor.",
+   "wll_20pct_N": null,
+   "pct_mbl_at_rated_54N": 30.1,
+   "sf_at_rated_54N": 3.32,
+   "pct_mbl_at_stall_120N": 66.5,
+   "worst_moving_D_root_over_d": 29.86,
+   "supplier_Dd_min_abs": 18.0,
+   "supplier_Dd_min_pref": 24.0,
+   "passes_supplier_Dd_abs": true,
+   "passes_supplier_Dd_pref": true,
+   "worst_moving_sigma_b_MPa": 875.0,
+   "EA_kN": 16.21,
+   "middle_L_mm": 246.3,
+   "dip_compliance_deg_per_10N": 1.21,
+   "groove_r_req_mm": 0.185,
+   "lane_gap_at_060_pitch_mm": 0.25,
+   "termination": "Custom laser-sealed micro-hypotube / factory swage; cut ends birdcage immediately (cannot torch-fuse).",
+   "creep": "Negligible (W-K doped ASTM F288 Type 1A).",
+   "key_limits": [
+    "UNVERIFIED: zero public stock SKU MBL or CBOS fatigue curve at 0.35 mm.",
+    "DO NOT substitute solid 0.35 mm tungsten wire (sigma_b ~13,370 MPa -> immediate brittle fracture).",
+    "Custom OEM MOQ/lead-time; must pass bench static pull (T1) and reversing CBOS+R5.5 shoe test (T2) before freeze."
+   ],
+   "bends": {
+    "little_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 10.45,
+     "D_root_over_d": 29.86,
+     "sigma_b_MPa": 875.0
+    },
+    "mcp_dorsal_lip_sliding": {
+     "mode": "sliding_small_bend",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 30.29,
+     "sigma_b_MPa": 863.0
+    },
+    "spread_eyelet_lip_sliding": {
+     "mode": "sliding_spread",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 30.29,
+     "sigma_b_MPa": 863.0
+    },
+    "little_ear_shoe_sliding": {
+     "mode": "sliding_reversing",
+     "D_root_mm": 10.65,
+     "D_root_over_d": 30.43,
+     "sigma_b_MPa": 859.1
+    },
+    "dip_anchor_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 14.05,
+     "D_root_over_d": 40.14,
+     "sigma_b_MPa": 656.2
+    },
+    "index_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 17.45,
+     "D_root_over_d": 49.86,
+     "sigma_b_MPa": 530.9
+    },
+    "palm_drum_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 18.65,
+     "D_root_over_d": 53.29,
+     "sigma_b_MPa": 497.4
+    },
+    "tip_adjuster_guide_static": {
+     "mode": "static_adjust_only",
+     "D_root_mm": 7.65,
+     "D_root_over_d": 21.86,
+     "sigma_b_MPa": 1181.2
+    }
+   }
+  },
+  {
+   "id": "w_035_solid_disqualified",
+   "label": "0.35 mm Solid Tungsten Filament Wire [DISQUALIFIED \u2014 NOT INTERCHANGEABLE]",
+   "verified_sku": true,
+   "sku": "Generic W filament/EDM wire (DO NOT USE)",
+   "d_mm": 0.35,
+   "construction": "Solid monofilament",
+   "mbl_verified_N": null,
+   "mbl_est_N": 280.0,
+   "mbl_note": "High static UTS (~3000-4500 MPa) is irrelevant because first wrap over R=5.3-5.4 mm fractures the wire.",
+   "wll_20pct_N": null,
+   "pct_mbl_at_rated_54N": 19.3,
+   "sf_at_rated_54N": 5.17,
+   "pct_mbl_at_stall_120N": 42.8,
+   "worst_moving_D_root_over_d": 29.86,
+   "supplier_Dd_min_abs": null,
+   "supplier_Dd_min_pref": null,
+   "passes_supplier_Dd_abs": null,
+   "passes_supplier_Dd_pref": null,
+   "worst_moving_sigma_b_MPa": 13125.0,
+   "EA_kN": 38.97,
+   "middle_L_mm": 246.3,
+   "dip_compliance_deg_per_10N": 0.5,
+   "groove_r_req_mm": 0.185,
+   "lane_gap_at_060_pitch_mm": 0.25,
+   "termination": "Not applicable \u2014 fails in bending on first wrap.",
+   "creep": "Negligible.",
+   "key_limits": [
+    "DISQUALIFIED: outer-fiber bending stress sigma_b = E*(d/D_pitch) = 13,125 MPa on R=5.4 mm (~3x UTS) -> immediate brittle fracture.",
+    "Never treat solid tungsten wire as interchangeable with stranded tungsten cable."
+   ],
+   "bends": {
+    "little_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 10.45,
+     "D_root_over_d": 29.86,
+     "sigma_b_MPa": 13125.0
+    },
+    "mcp_dorsal_lip_sliding": {
+     "mode": "sliding_small_bend",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 30.29,
+     "sigma_b_MPa": 12945.2
+    },
+    "spread_eyelet_lip_sliding": {
+     "mode": "sliding_spread",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 30.29,
+     "sigma_b_MPa": 12945.2
+    },
+    "little_ear_shoe_sliding": {
+     "mode": "sliding_reversing",
+     "D_root_mm": 10.65,
+     "D_root_over_d": 30.43,
+     "sigma_b_MPa": 12886.4
+    },
+    "dip_anchor_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 14.05,
+     "D_root_over_d": 40.14,
+     "sigma_b_MPa": 9843.7
+    },
+    "index_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 17.45,
+     "D_root_over_d": 49.86,
+     "sigma_b_MPa": 7963.5
+    },
+    "palm_drum_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 18.65,
+     "D_root_over_d": 53.29,
+     "sigma_b_MPa": 7460.5
+    },
+    "tip_adjuster_guide_static": {
+     "mode": "static_adjust_only",
+     "D_root_mm": 7.65,
+     "D_root_over_d": 21.86,
+     "sigma_b_MPa": 17718.8
+    }
+   }
+  },
+  {
+   "id": "ss316_045_7x19",
+   "label": "0.45 mm 316 Stainless Steel 6x19-WSC (7x19) [VERIFIED STOCK SKU]",
+   "verified_sku": true,
+   "sku": "Carl Stahl SE000022 (145 N) / Strand CB-0018-719-CS (146.8 N)",
+   "d_mm": 0.45,
+   "construction": "7x19 (6x19-WSC) bare RRL",
+   "mbl_verified_N": 145.0,
+   "mbl_est_N": 145.0,
+   "mbl_note": "Independently cross-checked within 1.2% across two suppliers (Carl Stahl 145 N, Strand 146.8 N).",
+   "wll_20pct_N": 29.0,
+   "pct_mbl_at_rated_54N": 37.4,
+   "sf_at_rated_54N": 2.68,
+   "pct_mbl_at_stall_120N": 82.6,
+   "worst_moving_D_root_over_d": 23.0,
+   "supplier_Dd_min_abs": 18.0,
+   "supplier_Dd_min_pref": 24.0,
+   "passes_supplier_Dd_abs": true,
+   "passes_supplier_Dd_pref": false,
+   "worst_moving_sigma_b_MPa": 536.1,
+   "EA_kN": 9.19,
+   "middle_L_mm": 246.3,
+   "dip_compliance_deg_per_10N": 2.13,
+   "groove_r_req_mm": 0.24,
+   "lane_gap_at_060_pitch_mm": 0.15,
+   "termination": "Factory-swaged SS ball stop \u00d81.5 (Carl Stahl KU000016) or brass stop \u00d82.5x4.0 (NI000001); bare wire fits 0.60 mm lane pitch with 0.15 mm gap.",
+   "creep": "Negligible after constructional bedding-in.",
+   "key_limits": [
+    "Strength limit: 20% WLL = 29.0 N. At 54.2 N rated Contour load, runs at 37.4% MBL (2.68:1 SF) \u2014 below 5:1 dynamic WLL; requires firmware torque cap <=0.277 N*m (unlimited 0.90 N*m stall = 82.6% MBL, unsafe).",
+    "Bending limit: D_root/d = 23.0 on little MCP (R=5.4) and 23.6 on R=5.3 lip/eyelet \u2014 passes 18:1 CMA absolute min, sits just below 24-25:1 preferred min; lubrication required for cycle life (Summers 2010: >13x gain).",
+    "Envelope impact: requires GROOVE_R = 0.24 mm (vs 0.185 mm for 0.35 wire), leaving 0.12 mm groove-to-groove rib on 0.60 mm lane pitch and 0.15 mm bare wire gap; PA12-coated (0.61 mm OD) does NOT fit 0.60 mm lane pitch."
+   ],
+   "bends": {
+    "little_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 10.35,
+     "D_root_over_d": 23.0,
+     "sigma_b_MPa": 536.1
+    },
+    "mcp_dorsal_lip_sliding": {
+     "mode": "sliding_small_bend",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 23.56,
+     "sigma_b_MPa": 524.0
+    },
+    "spread_eyelet_lip_sliding": {
+     "mode": "sliding_spread",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 23.56,
+     "sigma_b_MPa": 524.0
+    },
+    "little_ear_shoe_sliding": {
+     "mode": "sliding_reversing",
+     "D_root_mm": 10.55,
+     "D_root_over_d": 23.44,
+     "sigma_b_MPa": 526.4
+    },
+    "dip_anchor_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 13.95,
+     "D_root_over_d": 31.0,
+     "sigma_b_MPa": 402.1
+    },
+    "index_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 17.35,
+     "D_root_over_d": 38.56,
+     "sigma_b_MPa": 325.3
+    },
+    "palm_drum_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 18.55,
+     "D_root_over_d": 41.22,
+     "sigma_b_MPa": 304.7
+    },
+    "tip_adjuster_guide_static": {
+     "mode": "static_adjust_only",
+     "D_root_mm": 7.55,
+     "D_root_over_d": 16.78,
+     "sigma_b_MPa": 723.8
+    }
+   }
+  },
+  {
+   "id": "ss304_0457_7x19",
+   "label": "0.457 mm (0.018\") 304 Stainless Steel 7x19 [VERIFIED STOCK SKU]",
+   "verified_sku": true,
+   "sku": "Strand Products CB-0018-719-CS (304 SS, 37 lbf = 164.6 N)",
+   "d_mm": 0.457,
+   "construction": "7x19 bare RRL",
+   "mbl_verified_N": 164.6,
+   "mbl_est_N": 164.6,
+   "mbl_note": "304 SS gives +13.5% MBL over 316 SS at same nominal 0.018\" size.",
+   "wll_20pct_N": 32.9,
+   "pct_mbl_at_rated_54N": 32.9,
+   "sf_at_rated_54N": 3.04,
+   "pct_mbl_at_stall_120N": 72.7,
+   "worst_moving_D_root_over_d": 22.63,
+   "supplier_Dd_min_abs": 18.0,
+   "supplier_Dd_min_pref": 24.0,
+   "passes_supplier_Dd_abs": true,
+   "passes_supplier_Dd_pref": false,
+   "worst_moving_sigma_b_MPa": 544.5,
+   "EA_kN": 9.19,
+   "middle_L_mm": 246.3,
+   "dip_compliance_deg_per_10N": 2.13,
+   "groove_r_req_mm": 0.245,
+   "lane_gap_at_060_pitch_mm": 0.143,
+   "termination": "Same factory micro-swage options as 0.45 mm 316 SS; verify 304 vs 316 on purchase order.",
+   "creep": "Negligible after constructional bedding-in.",
+   "key_limits": [
+    "Strength limit: 20% WLL = 32.9 N. At 54.2 N rated Contour load, runs at 32.9% MBL (3.04:1 SF); still requires strict firmware torque cap.",
+    "Bending limit: D_root/d = 22.6 on little MCP (R=5.4) \u2014 above 18:1 absolute min, slightly below 24-25:1 preferred min; requires cable lubrication.",
+    "Envelope impact: requires GROOVE_R = 0.245 mm; 0.143 mm bare wire gap between 0.60 mm lanes; uncoated only."
+   ],
+   "bends": {
+    "little_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 10.343,
+     "D_root_over_d": 22.63,
+     "sigma_b_MPa": 544.5
+    },
+    "mcp_dorsal_lip_sliding": {
+     "mode": "sliding_small_bend",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 23.19,
+     "sigma_b_MPa": 531.8
+    },
+    "spread_eyelet_lip_sliding": {
+     "mode": "sliding_spread",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 23.19,
+     "sigma_b_MPa": 531.8
+    },
+    "little_ear_shoe_sliding": {
+     "mode": "sliding_reversing",
+     "D_root_mm": 10.543,
+     "D_root_over_d": 23.07,
+     "sigma_b_MPa": 534.6
+    },
+    "dip_anchor_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 13.943,
+     "D_root_over_d": 30.51,
+     "sigma_b_MPa": 408.3
+    },
+    "index_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 17.343,
+     "D_root_over_d": 37.95,
+     "sigma_b_MPa": 330.3
+    },
+    "palm_drum_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 18.543,
+     "D_root_over_d": 40.58,
+     "sigma_b_MPa": 309.5
+    },
+    "tip_adjuster_guide_static": {
+     "mode": "static_adjust_only",
+     "D_root_mm": 7.543,
+     "D_root_over_d": 16.51,
+     "sigma_b_MPa": 735.0
+    }
+   }
+  },
+  {
+   "id": "vectran_0419_12str",
+   "label": "0.419 mm (0.0165\") Cortland Vectran 12-Strand Braid [VERIFIED STOCK SKU]",
+   "verified_sku": true,
+   "sku": "Cortland Vectran 12-Strand 0.0165\" (50 lbf spliced / 56 lbf ISO)",
+   "d_mm": 0.419,
+   "construction": "12-strand hollow LCP braid, clear PU coated",
+   "mbl_verified_N": 222.0,
+   "mbl_est_N": 222.0,
+   "mbl_note": "Published 222 N spliced / 249 N unspliced MBL; zero fiber creep (Cortland datasheet).",
+   "wll_20pct_N": 44.4,
+   "pct_mbl_at_rated_54N": 24.4,
+   "sf_at_rated_54N": 4.1,
+   "pct_mbl_at_stall_120N": 53.9,
+   "worst_moving_D_root_over_d": 24.78,
+   "supplier_Dd_min_abs": null,
+   "supplier_Dd_min_pref": null,
+   "passes_supplier_Dd_abs": null,
+   "passes_supplier_Dd_pref": null,
+   "worst_moving_sigma_b_MPa": null,
+   "EA_kN": 7.35,
+   "middle_L_mm": 246.3,
+   "dip_compliance_deg_per_10N": 2.67,
+   "groove_r_req_mm": 0.225,
+   "lane_gap_at_060_pitch_mm": 0.181,
+   "termination": "INCOMPATIBLE with bare metal swage crimp (slips under cyclic load, Summers 2010); 15-25 mm buried splice too long for fingertip/drum \u2014 requires redesigned capstan wrap (>=2-3 turns) + pinch clamp.",
+   "creep": "Zero fiber creep (LCP); significant initial constructional bedding-in stretch requires pre-cycling.",
+   "key_limits": [
+    "Strength: highest verified MBL in envelope (222 N spliced, 20% WLL = 44.4 N; 54.2 N rated = 24.4% MBL, 4.1:1 SF).",
+    "Abrasion & thermal limits: bare Vectran degrades from frictional wear over fixed sliding guides (little R5.5 shoe, R5.3 lip/eyelet) unless lubricated/PTFE-protected (Horigome 2018, Bridgwater 2012); internal heating above 149 C limits continuous high-speed cycling (intermittent hand grasps cool).",
+    "Termination & geometry limit: cannot drop into current \u00d81.3x2.6 swaged-stop pockets without capstan redesign; braid flattening under load can widen OD >15% toward the 0.181 mm lane gap (must verify under T5).",
+    "Stiffness limit: EA ~7.35 kN (~2.2x more compliant than 0.35 W, ~1.25x more compliant than 0.45 SS)."
+   ],
+   "bends": {
+    "little_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 10.381,
+     "D_root_over_d": 24.78,
+     "sigma_b_MPa": null
+    },
+    "mcp_dorsal_lip_sliding": {
+     "mode": "sliding_small_bend",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 25.3,
+     "sigma_b_MPa": null
+    },
+    "spread_eyelet_lip_sliding": {
+     "mode": "sliding_spread",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 25.3,
+     "sigma_b_MPa": null
+    },
+    "little_ear_shoe_sliding": {
+     "mode": "sliding_reversing",
+     "D_root_mm": 10.581,
+     "D_root_over_d": 25.25,
+     "sigma_b_MPa": null
+    },
+    "dip_anchor_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 13.981,
+     "D_root_over_d": 33.37,
+     "sigma_b_MPa": null
+    },
+    "index_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 17.381,
+     "D_root_over_d": 41.48,
+     "sigma_b_MPa": null
+    },
+    "palm_drum_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 18.581,
+     "D_root_over_d": 44.35,
+     "sigma_b_MPa": null
+    },
+    "tip_adjuster_guide_static": {
+     "mode": "static_adjust_only",
+     "D_root_mm": 7.581,
+     "D_root_over_d": 18.09,
+     "sigma_b_MPa": null
+    }
+   }
+  },
+  {
+   "id": "ss316_045_7x7_disqualified",
+   "label": "0.45 mm 316 Stainless Steel 6x7-WSC (7x7) [DISQUALIFIED D:d]",
+   "verified_sku": true,
+   "sku": "Carl Stahl SE000005 (151 N) / Strand CB-0018-707-CS (151.2 N)",
+   "d_mm": 0.45,
+   "construction": "7x7 (6x7-WSC) bare RRL",
+   "mbl_verified_N": 151.0,
+   "mbl_est_N": 151.0,
+   "mbl_note": "Verified MBL 151 N, but 7x7 construction violates minimum D:d on little MCP and R5.3 guides.",
+   "wll_20pct_N": 30.2,
+   "pct_mbl_at_rated_54N": 35.9,
+   "sf_at_rated_54N": 2.79,
+   "pct_mbl_at_stall_120N": 79.3,
+   "worst_moving_D_root_over_d": 23.0,
+   "supplier_Dd_min_abs": 30.0,
+   "supplier_Dd_min_pref": 42.0,
+   "passes_supplier_Dd_abs": false,
+   "passes_supplier_Dd_pref": false,
+   "worst_moving_sigma_b_MPa": 893.5,
+   "EA_kN": 8.64,
+   "middle_L_mm": 246.3,
+   "dip_compliance_deg_per_10N": 2.27,
+   "groove_r_req_mm": 0.24,
+   "lane_gap_at_060_pitch_mm": 0.15,
+   "termination": "Same as 0.45 mm 7x19.",
+   "creep": "Negligible.",
+   "key_limits": [
+    "DISQUALIFIED on R=5.3-5.4 mm: D_root/d = 23.0 violates 30:1 absolute min (42:1 preferred) for 7x7 wire rope."
+   ],
+   "bends": {
+    "little_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 10.35,
+     "D_root_over_d": 23.0,
+     "sigma_b_MPa": 893.5
+    },
+    "mcp_dorsal_lip_sliding": {
+     "mode": "sliding_small_bend",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 23.56,
+     "sigma_b_MPa": 873.3
+    },
+    "spread_eyelet_lip_sliding": {
+     "mode": "sliding_spread",
+     "D_root_mm": 10.6,
+     "D_root_over_d": 23.56,
+     "sigma_b_MPa": 873.3
+    },
+    "little_ear_shoe_sliding": {
+     "mode": "sliding_reversing",
+     "D_root_mm": 10.55,
+     "D_root_over_d": 23.44,
+     "sigma_b_MPa": 877.3
+    },
+    "dip_anchor_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 13.95,
+     "D_root_over_d": 31.0,
+     "sigma_b_MPa": 670.1
+    },
+    "index_mcp_wheel_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 17.35,
+     "D_root_over_d": 38.56,
+     "sigma_b_MPa": 542.1
+    },
+    "palm_drum_rolling": {
+     "mode": "rolling",
+     "D_root_mm": 18.55,
+     "D_root_over_d": 41.22,
+     "sigma_b_MPa": 507.9
+    },
+    "tip_adjuster_guide_static": {
+     "mode": "static_adjust_only",
+     "D_root_mm": 7.55,
+     "D_root_over_d": 16.78,
+     "sigma_b_MPa": 1206.2
+    }
+   }
+  }
+ ]
+}

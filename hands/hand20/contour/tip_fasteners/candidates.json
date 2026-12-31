@@ -1,0 +1,178 @@
+{
+  "schema": "contour.tip_fasteners.candidates.v3",
+  "scope_notice": "Candidate sizing and geometric audit only against final Opus fork CAD (b1809453 / 004dcacc). No physical qualification, tightening torque approval, or adhesive/threadlocker recipe is implied.",
+  "verified_iso_4762_envelope_mm": {
+    "standard": "DIN EN ISO 4762 / DIN 912 (Product Grade A)",
+    "thread_nominal": "M1.6 x 0.35 (coarse, full thread at l=3 mm)",
+    "length_nominal": 3.0,
+    "length_min": 2.80,
+    "length_max": 3.20,
+    "head_od_plain_max": 3.00,
+    "head_od_knurled_max": 3.14,
+    "head_od_min": 2.86,
+    "head_height_min": 1.46,
+    "head_height_max": 1.60,
+    "underhead_fillet_da_max": 2.00,
+    "bearing_face_dw_min": 2.72,
+    "shank_ds_min": 1.46,
+    "shank_ds_max": 1.60,
+    "hex_key_s_nominal": 1.50,
+    "hex_key_s_min": 1.52,
+    "hex_key_s_max": 1.58,
+    "hex_socket_depth_t_min": 0.70,
+    "hex_corner_e_min": 1.733,
+    "socket_wall_w_min": 0.55,
+    "verified_sources": [
+      {
+        "name": "Aramfix ISO 4762 / DIN 912 Datasheet PDF",
+        "url": "https://www.aramfix.com/content/files/i762caill/datasheet%20iso%204762.pdf",
+        "tested_status": "HTTP 200 (parsed in memory 2026-12-30)",
+        "verified_fields": ["P=0.35", "dk=2.86-3.00 plain / 3.14 grooved", "da_max=2.00", "ds=1.46-1.60", "e_min=1.733", "k=1.46-1.60", "s=1.50 (1.52-1.58)", "t_min=0.70", "dw_min=2.72", "w_min=0.55", "l=3 (2.80-3.20 full thread)"]
+      },
+      {
+        "name": "Fuller Fasteners ISO 4762 / 12474 Specifications",
+        "url": "https://fullerfasteners.com/tech/iso-4762-12474-specifications-hex-socket-cap-screws/",
+        "tested_status": "HTTP 200 (parsed 2026-12-30)",
+        "verified_fields": ["P=0.35", "dk=2.86-3.00 plain / 3.14 knurled", "da_max=2", "ds=1.46-1.6", "e_min=1.733", "k=1.46-1.6", "s=1.5 (1.52-1.58)", "t_min=0.7", "w_min=0.55"]
+      },
+      {
+        "name": "Fasten.it DIN EN ISO 4762:2004",
+        "url": "https://www.fasten.it/en/norms/norm/din_en_iso_4762",
+        "tested_status": "HTTP 200 (verified 2026-12-30)",
+        "verified_fields": ["DIN EN ISO 4762:2004 scope M1.6-M64 Product Grade A"]
+      }
+    ],
+    "unresolved_standard_fields": [
+      "Under-head incomplete thread runout (a_max) and ISO 4753 screw point chamfer are not printed on supplier pages; inspect on physical incoming lot."
+    ]
+  },
+  "joint_datums_opus_final_cad_mm": {
+    "source": "Independent OCCT STEP measurement of metal_{index,middle,ring,little}_{distal_fork,distal_tip,tip_screw}.step (identical across all 4 digits) and fit_test_little_{cap,block}.step",
+    "materials_bom": {
+      "distal_fork": "7075-T6 aluminum (assumed, 3+2-axis CNC)",
+      "distal_tip": "PA12-MJF (assumed); PETG for fit check only",
+      "tip_screw": "Stainless socket cap M1.6x3 (ISO 4762)"
+    },
+    "axis": "+Z (dorsal under-nail, service requires nail/glove cover removal or fold-back)",
+    "position_dip_local": {"x": 0.0, "y": 15.6},
+    "counterbore_dia": 3.30,
+    "counterbore_depth_by_digit": {"index": 2.3167, "middle": 2.3253, "ring": 2.3104, "little": 2.1253},
+    "tip_bearing_seat_z": 3.80,
+    "tip_bearing_seat_area_mm2": 4.7517,
+    "tip_clearance_hole_dia": 1.80,
+    "tip_clearance_top_break_45deg": 0.20,
+    "tip_clearance_mouth_dia": 2.20,
+    "bearing_floor_thickness": 1.10,
+    "fork_tang_top_z": 2.70,
+    "fork_top_lead_in_45deg": 0.20,
+    "fork_usable_thread_dia": 1.60,
+    "fork_usable_thread_depth": 2.20,
+    "fork_pilot_dia": 1.25,
+    "fork_flat_pilot_depth": 2.55,
+    "fit_test_block_printed_hole_dia": 1.35,
+    "fit_test_block_printed_hole_depth": 2.65,
+    "modeled_screw_head_top_z": 5.40,
+    "modeled_screw_fillet_cone_max_dia": 2.00,
+    "nominal_engagement": 1.90,
+    "near_tensioner_min_wall": 0.66,
+    "dorsal_cover_above_head": {"index": 2.004, "middle": 2.094, "ring": 1.930, "little": 1.615},
+    "swept_driver_clear_max_shaft_dia": 3.20,
+    "direct_solid_overlaps_mm3": {"tip_vs_fork": 0.0, "screw_vs_tip": 0.0, "screw_vs_fork": 0.0}
+  },
+  "candidates": [
+    {
+      "id": "aspen_a4_verified",
+      "supplier": "Aspen Fasteners",
+      "part_number": "ME242-016035X3-001000",
+      "material": "A4 Stainless Steel",
+      "finish": "Uncoated",
+      "standard": "DIN 912 / ISO 4762",
+      "primary_url": "https://www.aspenfasteners.com/m1-6-0-35-x-3mm-din-912-iso-4762-metric-hex-socket-head-cap-screws-a4-stainless-steel/",
+      "verification_status": "HTTP_200_DIRECT_VERIFIED",
+      "verified_raw_specs": {
+        "diameter_nominal": "M1.6",
+        "pitch_mm": 0.35,
+        "shank_dia_mm": [1.46, 1.60],
+        "length_nominal_mm": 3.0,
+        "thread_length_nominal_mm": 3.0,
+        "drive_recess_size_mm": 1.5,
+        "drive_recess_width_mm": [1.52, 1.56],
+        "drive_recess_depth_mm": 0.7,
+        "head_dia_mm": [2.86, 3.0],
+        "head_height_mm": [1.46, 1.6]
+      },
+      "unresolved_measurements": [
+        "Length min/max (ISO 4762: 2.80-3.20 mm), plain vs knurled head OD, da_max, dw_min, and runout not printed on page; verify on incoming lot.",
+        "Origin listed as 'Origin Undefined'; verify MOQ and lot cert before procurement."
+      ]
+    },
+    {
+      "id": "aspen_12p9_verified",
+      "supplier": "Aspen Fasteners",
+      "part_number": "ME266-016035X3-00200",
+      "material": "Class 12.9 Alloy Steel",
+      "finish": "Plain",
+      "standard": "DIN 912 / ISO 4762",
+      "primary_url": "https://www.aspenfasteners.com/m1-6-0-35-x-3mm-din-912-iso-4762-metric-hex-socket-head-cap-screws-class-12-9-steel-plain/",
+      "verification_status": "HTTP_200_DIRECT_VERIFIED",
+      "verified_raw_specs": {
+        "diameter_nominal": "M1.6",
+        "pitch_mm": 0.35,
+        "shank_dia_mm": [1.46, 1.60],
+        "length_nominal_mm": 3.0,
+        "thread_length_nominal_mm": 3.0,
+        "drive_recess_size_mm": 1.5,
+        "drive_recess_width_mm": [1.52, 1.56],
+        "drive_recess_depth_mm": 0.7,
+        "head_dia_mm": [2.86, 3.0],
+        "head_height_mm": [1.46, 1.6]
+      },
+      "unresolved_measurements": [
+        "Length min/max, plain vs knurled head OD, da_max, dw_min, and runout not printed on page.",
+        "Uncoated alloy steel corrosion and PA12/7075-T6 tightening torque are UNQUALIFIED."
+      ]
+    },
+    {
+      "id": "misumi_nbk_sns_steel",
+      "supplier": "MISUMI USA (NBK)",
+      "part_number": "SNS-M1.6X3",
+      "material": "Steel",
+      "standard": "NBK micro screw (verify ISO 4762 / JIS B 1176 conformity in browser)",
+      "primary_url": "https://us.misumi-ec.com/vona2/detail/221000236376/?HissuCode=SNS-M1.6X3",
+      "verification_status": "HTTP_200_JS_SHELL_PARTIAL",
+      "verified_raw_specs": {"part_code_present": "SNS-M1.6X3", "thread_nominal_present": "M1.6"},
+      "unresolved_measurements": [
+        "Full dimensional table (dk, k, s, t, l_tol, da_max, dw_min, material class, finish) is JS-rendered and NOT verified via static HTTP."
+      ]
+    },
+    {
+      "id": "misumi_nbk_snss_ss",
+      "supplier": "MISUMI USA (NBK)",
+      "part_number": "SNSS-M1.6X3",
+      "material": "Stainless Steel",
+      "standard": "NBK micro screw (verify ISO 4762 / JIS B 1176 conformity in browser)",
+      "primary_url": "https://us.misumi-ec.com/vona2/detail/221000348314/?HissuCode=SNSS-M1.6X3",
+      "verification_status": "HTTP_200_JS_SHELL_PARTIAL",
+      "verified_raw_specs": {"part_code_present": "SNSS-M1.6X3", "thread_nominal_present": "M1.6"},
+      "unresolved_measurements": [
+        "Full dimensional table (dk, k, s, t, l_tol, da_max, dw_min, stainless grade) is JS-rendered and NOT verified via static HTTP."
+      ]
+    },
+    {
+      "id": "accu_search_indexed_only",
+      "supplier": "Accu",
+      "part_number": "SSCF-M1.6-3-A2 / SSCF-M1.6-3-A4 / SSCF-M1.6-3-A2-BL",
+      "primary_url": "https://www.accu.co.uk/metric-cap-head-screws/3780-SSCF-M1-6-3-A2",
+      "alternate_urls": [
+        "https://www.accu.co.uk/metric-cap-head-screws/15870-SSCF-M1-6-3-A4",
+        "https://www.accu.co.uk/metric-cap-head-screws/152166-SSCF-M1-6-3-A2-BL"
+      ],
+      "verification_status": "HTTP_403_BOT_BLOCKED_SEARCH_INDEX_ONLY",
+      "verified_raw_specs": {},
+      "unresolved_measurements": [
+        "Direct HTTP GET returned HTTP 403 Forbidden; dimensions, MOQ, stock, and tolerances are UNVERIFIED via direct HTTP."
+      ]
+    }
+  ],
+  "torque_and_retention_hold": "HOLD — UNQUALIFIED. Clamping a 1.10 mm PA12-MJF bearing floor onto a blind M1.6 hole in 7075-T6 has no established tightening torque cap or threadlocker/adhesive recipe; physical coupon strip, creep, and compatibility tests are required."
+}

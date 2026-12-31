@@ -1,0 +1,112 @@
+{
+  "glb_dir": "glb",
+  "poses": {
+    "graceful": {
+      "total_glb_parts": 399,
+      "gear_parts": 80,
+      "mesh_phase_alignment": {
+        "index_mcp": {
+          "q_deg": 4.0,
+          "fcl_dist_mm": 0.0154,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        },
+        "index_pip": {
+          "q_deg": 6.0,
+          "fcl_dist_mm": 0.0157,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        },
+        "middle_mcp": {
+          "q_deg": 5.0,
+          "fcl_dist_mm": 0.0156,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        },
+        "middle_pip": {
+          "q_deg": 8.0,
+          "fcl_dist_mm": 0.0144,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        },
+        "ring_mcp": {
+          "q_deg": 62.0,
+          "fcl_dist_mm": 0.0144,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        },
+        "ring_pip": {
+          "q_deg": 86.0,
+          "fcl_dist_mm": 0.0143,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        },
+        "little_mcp": {
+          "q_deg": 66.0,
+          "fcl_dist_mm": 0.0137,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        },
+        "little_pip": {
+          "q_deg": 88.0,
+          "fcl_dist_mm": 0.014,
+          "fcl_collide": false,
+          "fcl_penetration_mm": 0.0,
+          "manifold_overlap_mm3": 0.0,
+          "phase_aligned": true
+        }
+      },
+      "phase_misaligned_joints": [],
+      "min_clearance_non_seat_mm": {
+        "wire_strands": [
+          0.949,
+          "gear_middle_mcp_hub",
+          "c03_middle_strand_P"
+        ],
+        "bridges": [
+          99.0,
+          "",
+          ""
+        ],
+        "carrier_body": [
+          1.75,
+          "gear_index_mcp_pinion_shim",
+          "metal_index_carrier_body"
+        ],
+        "lips_keepers_eyelets": [
+          6.008,
+          "gear_ring_pip_joint_gear",
+          "c03_ring_pip_keeper_pin"
+        ],
+        "blades_caps": [
+          0.15,
+          "gear_little_pip_rotor_screws",
+          "metal_little_pip_cap"
+        ],
+        "palm_linkage": [
+          99.0,
+          "",
+          ""
+        ]
+      },
+      "unintended_contacts_count": 0,
+      "unintended_contacts": [],
+      "intentional_seat_contacts_count": 48
+    }
+  },
+  "seconds": 3.4
+}

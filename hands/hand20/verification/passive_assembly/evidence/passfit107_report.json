@@ -1,0 +1,1328 @@
+{
+  "schema": "hand20.passfit107_hardware_tradeoff.v1",
+  "scope": "Independent hardware-length tradeoff (+0/+1/+2 mm), posed B-Rep tail clearance (poses62 + adduct_tight), nut-pocket recess, and assembly-sweep verification. No CAD edits, no undocumented standards, zero host/snapshot paths.",
+  "inputs_sha256": {
+    "assembly_with_hardware_step": "6002c23ffa004c8616a01f2031e164f35ff82a9c57f5e46ba37b7a7d097bce17"
+  },
+  "assumptions_explicit": [
+    "M3 coarse pitch = 0.50 mm; typical socket-screw chamfered lead-in tip = ~0.50-0.75 mm (1.0-1.5 incomplete pitches).",
+    "Worst-case stack loss modeled as -0.60 mm (-0.35 mm screw under-head length tolerance + 0.25 mm PETG FDM clevis stack growth).",
+    "Delivered STEP models all 22 locknuts at 4.00 mm height (DIN 985 M3 nominal max height); 3.80 mm body height is evaluated purely as a geometric parameter sensitivity without invoking any undocumented standard.",
+    "Poses evaluated directly on delivered 23 PETG B-Rep bodies via exact base100 slim.profile.frames FK (neutral, personal, spread, adduct_tight, rest, hero, pinch_index, fist).",
+    "No assurances of actual print success; physical hardware sorting and bench verification remain required."
+  ],
+  "summary_counts": {
+    "total_joints": 22,
+    "poses_evaluated": [
+      "neutral",
+      "personal",
+      "spread",
+      "rest",
+      "hero",
+      "pinch_index",
+      "pinch_middle",
+      "fist"
+    ],
+    "tail_collisions_lt_0_05mm_at_0mm": 0,
+    "tail_collisions_lt_0_05mm_at_plus1mm": 0,
+    "tail_collisions_lt_0_05mm_at_plus2mm": 0,
+    "tail_tight_lt_1_0mm_at_plus2mm": 6
+  },
+  "pocket_and_margin_audit": [
+    {
+      "joint": "index_dip",
+      "host_part": "index_3_middle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "index_mcp",
+      "host_part": "index_1_knuckle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "index_pip",
+      "host_part": "index_2_proximal",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "index_spread",
+      "host_part": "index_1_knuckle",
+      "nominal_shank_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 7.3,
+      "nut_recess_vs_outer_wall_mm": 3.3,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -3.1,
+      "tip_proud_of_petg_wall_plus1mm": -2.1,
+      "tip_proud_of_petg_wall_plus2mm": -1.1
+    },
+    {
+      "joint": "little_dip",
+      "host_part": "little_3_middle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "little_mcp",
+      "host_part": "little_1_knuckle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "little_pip",
+      "host_part": "little_2_proximal",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "little_spread",
+      "host_part": "little_1_knuckle",
+      "nominal_shank_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 7.3,
+      "nut_recess_vs_outer_wall_mm": 3.3,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -3.1,
+      "tip_proud_of_petg_wall_plus1mm": -2.1,
+      "tip_proud_of_petg_wall_plus2mm": -1.1
+    },
+    {
+      "joint": "middle_dip",
+      "host_part": "middle_3_middle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "middle_mcp",
+      "host_part": "middle_1_knuckle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "middle_pip",
+      "host_part": "middle_2_proximal",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "middle_spread",
+      "host_part": "middle_1_knuckle",
+      "nominal_shank_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.53,
+      "nut_recess_vs_outer_wall_mm": 2.53,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -2.33,
+      "tip_proud_of_petg_wall_plus1mm": -1.33,
+      "tip_proud_of_petg_wall_plus2mm": -0.33
+    },
+    {
+      "joint": "ring_dip",
+      "host_part": "ring_3_middle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "ring_mcp",
+      "host_part": "ring_1_knuckle",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "ring_pip",
+      "host_part": "ring_2_proximal",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "ring_spread",
+      "host_part": "ring_1_knuckle",
+      "nominal_shank_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 7.3,
+      "nut_recess_vs_outer_wall_mm": 3.3,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -3.1,
+      "tip_proud_of_petg_wall_plus1mm": -2.1,
+      "tip_proud_of_petg_wall_plus2mm": -1.1
+    },
+    {
+      "joint": "thumb_cmc",
+      "host_part": "thumb_2_cross",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "thumb_ip",
+      "host_part": "thumb_3_proximal",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "thumb_mcp",
+      "host_part": "thumb_2_cross",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.0,
+      "nut_recess_vs_outer_wall_mm": 2.0,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -1.8,
+      "tip_proud_of_petg_wall_plus1mm": -0.8,
+      "tip_proud_of_petg_wall_plus2mm": 0.2
+    },
+    {
+      "joint": "thumb_opposition",
+      "host_part": "thumb_1_base",
+      "nominal_shank_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 6.9,
+      "nut_recess_vs_outer_wall_mm": 2.9,
+      "eng_nom_0mm": 4.2,
+      "prot_nom_0mm_vs_4_0_nut": 0.2,
+      "prot_nom_0mm_vs_3_8_nut": 0.4,
+      "prot_plus1mm_vs_4_0_nut": 1.2,
+      "prot_plus2mm_vs_4_0_nut": 2.2,
+      "worst_case_eng_0mm": 3.6,
+      "worst_case_eng_plus1mm": 4.6,
+      "worst_case_eng_plus2mm": 5.6,
+      "tip_proud_of_petg_wall_0mm": -2.7,
+      "tip_proud_of_petg_wall_plus1mm": -1.7,
+      "tip_proud_of_petg_wall_plus2mm": -0.7
+    },
+    {
+      "joint": "wrist_a",
+      "host_part": "palm",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.6,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 4.4,
+      "nut_recess_vs_outer_wall_mm": 0.4,
+      "eng_nom_0mm": 4.4,
+      "prot_nom_0mm_vs_4_0_nut": 0.4,
+      "prot_nom_0mm_vs_3_8_nut": 0.6,
+      "prot_plus1mm_vs_4_0_nut": 1.4,
+      "prot_plus2mm_vs_4_0_nut": 2.4,
+      "worst_case_eng_0mm": 3.8,
+      "worst_case_eng_plus1mm": 4.8,
+      "worst_case_eng_plus2mm": 5.8,
+      "tip_proud_of_petg_wall_0mm": -0.0,
+      "tip_proud_of_petg_wall_plus1mm": 1.0,
+      "tip_proud_of_petg_wall_plus2mm": 2.0
+    },
+    {
+      "joint": "wrist_b",
+      "host_part": "palm",
+      "nominal_shank_mm": 16.0,
+      "grip_stack_mm": 11.6,
+      "nut_height_step_mm": 4.0,
+      "pocket_depth_mm": 4.4,
+      "nut_recess_vs_outer_wall_mm": 0.4,
+      "eng_nom_0mm": 4.4,
+      "prot_nom_0mm_vs_4_0_nut": 0.4,
+      "prot_nom_0mm_vs_3_8_nut": 0.6,
+      "prot_plus1mm_vs_4_0_nut": 1.4,
+      "prot_plus2mm_vs_4_0_nut": 2.4,
+      "worst_case_eng_0mm": 3.8,
+      "worst_case_eng_plus1mm": 4.8,
+      "worst_case_eng_plus2mm": 5.8,
+      "tip_proud_of_petg_wall_0mm": -0.0,
+      "tip_proud_of_petg_wall_plus1mm": 1.0,
+      "tip_proud_of_petg_wall_plus2mm": 2.0
+    }
+  ],
+  "posed_tail_clearance_worst_case": [
+    {
+      "joint": "index_dip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 3.153,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "middle_3_middle",
+      "min_clear_plus1mm_mm": 2.154,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "middle_3_middle",
+      "min_clear_plus2mm_mm": 1.154,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "middle_3_middle"
+    },
+    {
+      "joint": "index_mcp",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 2.648,
+      "worst_pose_0mm": "pinch_index",
+      "nearest_0mm": "middle_1_knuckle",
+      "min_clear_plus1mm_mm": 1.649,
+      "worst_pose_plus1mm": "pinch_index",
+      "nearest_plus1mm": "middle_1_knuckle",
+      "min_clear_plus2mm_mm": 0.649,
+      "worst_pose_plus2mm": "pinch_index",
+      "nearest_plus2mm": "middle_1_knuckle"
+    },
+    {
+      "joint": "index_pip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 3.897,
+      "worst_pose_0mm": "rest",
+      "nearest_0mm": "middle_2_proximal",
+      "min_clear_plus1mm_mm": 2.897,
+      "worst_pose_plus1mm": "rest",
+      "nearest_plus1mm": "middle_2_proximal",
+      "min_clear_plus2mm_mm": 1.898,
+      "worst_pose_plus2mm": "rest",
+      "nearest_plus2mm": "middle_2_proximal"
+    },
+    {
+      "joint": "index_spread",
+      "nominal_shank_mm": 12.0,
+      "min_clear_0mm_mm": 9.735,
+      "worst_pose_0mm": "pinch_index",
+      "nearest_0mm": "thumb_2_cross",
+      "min_clear_plus1mm_mm": 8.812,
+      "worst_pose_plus1mm": "pinch_index",
+      "nearest_plus1mm": "thumb_2_cross",
+      "min_clear_plus2mm_mm": 7.892,
+      "worst_pose_plus2mm": "pinch_index",
+      "nearest_plus2mm": "thumb_2_cross"
+    },
+    {
+      "joint": "little_dip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 3.02,
+      "worst_pose_0mm": "personal",
+      "nearest_0mm": "ring_2_proximal",
+      "min_clear_plus1mm_mm": 2.021,
+      "worst_pose_plus1mm": "personal",
+      "nearest_plus1mm": "ring_2_proximal",
+      "min_clear_plus2mm_mm": 1.022,
+      "worst_pose_plus2mm": "personal",
+      "nearest_plus2mm": "ring_2_proximal"
+    },
+    {
+      "joint": "little_mcp",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 2.79,
+      "worst_pose_0mm": "personal",
+      "nearest_0mm": "ring_1_knuckle",
+      "min_clear_plus1mm_mm": 1.791,
+      "worst_pose_plus1mm": "personal",
+      "nearest_plus1mm": "ring_1_knuckle",
+      "min_clear_plus2mm_mm": 0.791,
+      "worst_pose_plus2mm": "personal",
+      "nearest_plus2mm": "ring_1_knuckle"
+    },
+    {
+      "joint": "little_pip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 3.824,
+      "worst_pose_0mm": "personal",
+      "nearest_0mm": "ring_2_proximal",
+      "min_clear_plus1mm_mm": 2.825,
+      "worst_pose_plus1mm": "personal",
+      "nearest_plus1mm": "ring_2_proximal",
+      "min_clear_plus2mm_mm": 1.825,
+      "worst_pose_plus2mm": "personal",
+      "nearest_plus2mm": "ring_2_proximal"
+    },
+    {
+      "joint": "little_spread",
+      "nominal_shank_mm": 12.0,
+      "min_clear_0mm_mm": 13.538,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "ring_1_knuckle",
+      "min_clear_plus1mm_mm": 13.538,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "ring_1_knuckle",
+      "min_clear_plus2mm_mm": 13.538,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "ring_1_knuckle"
+    },
+    {
+      "joint": "middle_dip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 3.393,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "ring_3_middle",
+      "min_clear_plus1mm_mm": 2.394,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "ring_3_middle",
+      "min_clear_plus2mm_mm": 1.394,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "ring_3_middle"
+    },
+    {
+      "joint": "middle_mcp",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 2.868,
+      "worst_pose_0mm": "pinch_middle",
+      "nearest_0mm": "ring_1_knuckle",
+      "min_clear_plus1mm_mm": 1.868,
+      "worst_pose_plus1mm": "pinch_middle",
+      "nearest_plus1mm": "ring_1_knuckle",
+      "min_clear_plus2mm_mm": 0.868,
+      "worst_pose_plus2mm": "pinch_middle",
+      "nearest_plus2mm": "ring_1_knuckle"
+    },
+    {
+      "joint": "middle_pip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 4.809,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "ring_2_proximal",
+      "min_clear_plus1mm_mm": 3.869,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "ring_2_proximal",
+      "min_clear_plus2mm_mm": 2.939,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "ring_2_proximal"
+    },
+    {
+      "joint": "middle_spread",
+      "nominal_shank_mm": 12.0,
+      "min_clear_0mm_mm": 11.182,
+      "worst_pose_0mm": "pinch_index",
+      "nearest_0mm": "index_1_knuckle",
+      "min_clear_plus1mm_mm": 11.182,
+      "worst_pose_plus1mm": "pinch_index",
+      "nearest_plus1mm": "index_1_knuckle",
+      "min_clear_plus2mm_mm": 11.182,
+      "worst_pose_plus2mm": "pinch_index",
+      "nearest_plus2mm": "index_1_knuckle"
+    },
+    {
+      "joint": "ring_dip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 3.208,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "middle_3_middle",
+      "min_clear_plus1mm_mm": 2.209,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "middle_3_middle",
+      "min_clear_plus2mm_mm": 1.209,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "middle_3_middle"
+    },
+    {
+      "joint": "ring_mcp",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 2.892,
+      "worst_pose_0mm": "pinch_middle",
+      "nearest_0mm": "middle_1_knuckle",
+      "min_clear_plus1mm_mm": 1.893,
+      "worst_pose_plus1mm": "pinch_middle",
+      "nearest_plus1mm": "middle_1_knuckle",
+      "min_clear_plus2mm_mm": 0.893,
+      "worst_pose_plus2mm": "pinch_middle",
+      "nearest_plus2mm": "middle_1_knuckle"
+    },
+    {
+      "joint": "ring_pip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 4.078,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "middle_3_middle",
+      "min_clear_plus1mm_mm": 3.101,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "middle_3_middle",
+      "min_clear_plus2mm_mm": 2.136,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "middle_3_middle"
+    },
+    {
+      "joint": "ring_spread",
+      "nominal_shank_mm": 12.0,
+      "min_clear_0mm_mm": 12.185,
+      "worst_pose_0mm": "pinch_middle",
+      "nearest_0mm": "middle_1_knuckle",
+      "min_clear_plus1mm_mm": 12.185,
+      "worst_pose_plus1mm": "pinch_middle",
+      "nearest_plus1mm": "middle_1_knuckle",
+      "min_clear_plus2mm_mm": 12.184,
+      "worst_pose_plus2mm": "pinch_middle",
+      "nearest_plus2mm": "middle_1_knuckle"
+    },
+    {
+      "joint": "thumb_cmc",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 10.813,
+      "worst_pose_0mm": "rest",
+      "nearest_0mm": "palm",
+      "min_clear_plus1mm_mm": 10.813,
+      "worst_pose_plus1mm": "rest",
+      "nearest_plus1mm": "palm",
+      "min_clear_plus2mm_mm": 10.813,
+      "worst_pose_plus2mm": "rest",
+      "nearest_plus2mm": "palm"
+    },
+    {
+      "joint": "thumb_ip",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 4.874,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "passive_middle_tip",
+      "min_clear_plus1mm_mm": 4.011,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "passive_middle_tip",
+      "min_clear_plus2mm_mm": 3.164,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "passive_middle_tip"
+    },
+    {
+      "joint": "thumb_mcp",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 8.201,
+      "worst_pose_0mm": "hero",
+      "nearest_0mm": "index_1_knuckle",
+      "min_clear_plus1mm_mm": 7.245,
+      "worst_pose_plus1mm": "rest",
+      "nearest_plus1mm": "index_1_knuckle",
+      "min_clear_plus2mm_mm": 6.293,
+      "worst_pose_plus2mm": "rest",
+      "nearest_plus2mm": "index_1_knuckle"
+    },
+    {
+      "joint": "thumb_opposition",
+      "nominal_shank_mm": 12.0,
+      "min_clear_0mm_mm": 14.011,
+      "worst_pose_0mm": "fist",
+      "nearest_0mm": "thumb_2_cross",
+      "min_clear_plus1mm_mm": 13.783,
+      "worst_pose_plus1mm": "fist",
+      "nearest_plus1mm": "thumb_2_cross",
+      "min_clear_plus2mm_mm": 13.624,
+      "worst_pose_plus2mm": "fist",
+      "nearest_plus2mm": "thumb_2_cross"
+    },
+    {
+      "joint": "wrist_a",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 0.188,
+      "worst_pose_0mm": "neutral",
+      "nearest_0mm": "palm",
+      "min_clear_plus1mm_mm": 0.188,
+      "worst_pose_plus1mm": "neutral",
+      "nearest_plus1mm": "palm",
+      "min_clear_plus2mm_mm": 0.188,
+      "worst_pose_plus2mm": "neutral",
+      "nearest_plus2mm": "palm"
+    },
+    {
+      "joint": "wrist_b",
+      "nominal_shank_mm": 16.0,
+      "min_clear_0mm_mm": 0.188,
+      "worst_pose_0mm": "neutral",
+      "nearest_0mm": "palm",
+      "min_clear_plus1mm_mm": 0.188,
+      "worst_pose_plus1mm": "neutral",
+      "nearest_plus1mm": "palm",
+      "min_clear_plus2mm_mm": 0.188,
+      "worst_pose_plus2mm": "neutral",
+      "nearest_plus2mm": "palm"
+    }
+  ],
+  "pose_tight_breakdown": {
+    "neutral": {
+      "tight_lt_2mm_count": 14,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "little_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.801,
+          "nearest_part": "ring_1_knuckle"
+        },
+        {
+          "joint": "little_dip",
+          "delta_mm": 2,
+          "min_dist_mm": 1.087,
+          "nearest_part": "ring_2_proximal"
+        }
+      ]
+    },
+    "personal": {
+      "tight_lt_2mm_count": 13,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "little_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.791,
+          "nearest_part": "ring_1_knuckle"
+        },
+        {
+          "joint": "little_dip",
+          "delta_mm": 2,
+          "min_dist_mm": 1.022,
+          "nearest_part": "ring_2_proximal"
+        }
+      ]
+    },
+    "spread": {
+      "tight_lt_2mm_count": 6,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        }
+      ]
+    },
+    "rest": {
+      "tight_lt_2mm_count": 12,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "little_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.801,
+          "nearest_part": "ring_1_knuckle"
+        },
+        {
+          "joint": "index_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 1.133,
+          "nearest_part": "middle_1_knuckle"
+        }
+      ]
+    },
+    "hero": {
+      "tight_lt_2mm_count": 6,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        }
+      ]
+    },
+    "pinch_index": {
+      "tight_lt_2mm_count": 12,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "index_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.649,
+          "nearest_part": "middle_1_knuckle"
+        },
+        {
+          "joint": "little_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.801,
+          "nearest_part": "ring_1_knuckle"
+        }
+      ]
+    },
+    "pinch_middle": {
+      "tight_lt_2mm_count": 13,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "little_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.801,
+          "nearest_part": "ring_1_knuckle"
+        },
+        {
+          "joint": "middle_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.868,
+          "nearest_part": "ring_1_knuckle"
+        }
+      ]
+    },
+    "fist": {
+      "tight_lt_2mm_count": 14,
+      "worst_5": [
+        {
+          "joint": "wrist_a",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_a",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 0,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 1,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "wrist_b",
+          "delta_mm": 2,
+          "min_dist_mm": 0.188,
+          "nearest_part": "palm"
+        },
+        {
+          "joint": "little_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 0.801,
+          "nearest_part": "ring_1_knuckle"
+        },
+        {
+          "joint": "index_mcp",
+          "delta_mm": 2,
+          "min_dist_mm": 1.133,
+          "nearest_part": "middle_1_knuckle"
+        }
+      ]
+    }
+  },
+  "assembly_sweeps": {
+    "spread_and_opp_nut_sweeps": [
+      {
+        "joint": "index_spread",
+        "host_part": "index_1_knuckle",
+        "distal_part": "index_2_proximal",
+        "nut_exit_hits_distal_neutral_mm3": 0.0,
+        "nut_exit_hits_distal_flex65_mm3": 0.0,
+        "nut_exit_hits_palm_mm3": 0.0,
+        "nut_insert_from_palmar_open_after_mcp": true,
+        "nut_blocked_from_dorsal_by_host_mm3": 83.513
+      },
+      {
+        "joint": "middle_spread",
+        "host_part": "middle_1_knuckle",
+        "distal_part": "middle_2_proximal",
+        "nut_exit_hits_distal_neutral_mm3": 0.0,
+        "nut_exit_hits_distal_flex65_mm3": 0.0,
+        "nut_exit_hits_palm_mm3": 0.0,
+        "nut_insert_from_palmar_open_after_mcp": true,
+        "nut_blocked_from_dorsal_by_host_mm3": 83.513
+      },
+      {
+        "joint": "ring_spread",
+        "host_part": "ring_1_knuckle",
+        "distal_part": "ring_2_proximal",
+        "nut_exit_hits_distal_neutral_mm3": 0.0,
+        "nut_exit_hits_distal_flex65_mm3": 0.0,
+        "nut_exit_hits_palm_mm3": 0.0,
+        "nut_insert_from_palmar_open_after_mcp": true,
+        "nut_blocked_from_dorsal_by_host_mm3": 83.513
+      },
+      {
+        "joint": "little_spread",
+        "host_part": "little_1_knuckle",
+        "distal_part": "little_2_proximal",
+        "nut_exit_hits_distal_neutral_mm3": 0.0,
+        "nut_exit_hits_distal_flex65_mm3": 0.0,
+        "nut_exit_hits_palm_mm3": 0.0,
+        "nut_insert_from_palmar_open_after_mcp": true,
+        "nut_blocked_from_dorsal_by_host_mm3": 83.513
+      },
+      {
+        "joint": "thumb_opposition",
+        "host_part": "thumb_1_base",
+        "distal_part": "thumb_2_cross",
+        "nut_exit_hits_distal_neutral_mm3": 0.0,
+        "nut_exit_hits_distal_flex65_mm3": 0.0,
+        "nut_exit_hits_palm_mm3": 0.0,
+        "nut_insert_from_palmar_open_after_mcp": true,
+        "nut_blocked_from_dorsal_by_host_mm3": 86.042
+      }
+    ],
+    "digit_to_palm_slide_sweeps": [
+      {
+        "digit": "index",
+        "knuckle_part": "index_1_knuckle",
+        "palmar_axis_clear": true,
+        "palmar_axis_hits": [],
+        "distal_axis_clear": false,
+        "distal_axis_hits": [
+          {
+            "offset_mm": 1.0,
+            "palm_overlap_mm3": 13.896
+          },
+          {
+            "offset_mm": 3.0,
+            "palm_overlap_mm3": 18.105
+          }
+        ]
+      },
+      {
+        "digit": "middle",
+        "knuckle_part": "middle_1_knuckle",
+        "palmar_axis_clear": true,
+        "palmar_axis_hits": [],
+        "distal_axis_clear": false,
+        "distal_axis_hits": [
+          {
+            "offset_mm": 1.0,
+            "palm_overlap_mm3": 13.893
+          },
+          {
+            "offset_mm": 3.0,
+            "palm_overlap_mm3": 18.106
+          }
+        ]
+      },
+      {
+        "digit": "ring",
+        "knuckle_part": "ring_1_knuckle",
+        "palmar_axis_clear": true,
+        "palmar_axis_hits": [],
+        "distal_axis_clear": false,
+        "distal_axis_hits": [
+          {
+            "offset_mm": 1.0,
+            "palm_overlap_mm3": 13.875
+          },
+          {
+            "offset_mm": 3.0,
+            "palm_overlap_mm3": 18.113
+          }
+        ]
+      },
+      {
+        "digit": "little",
+        "knuckle_part": "little_1_knuckle",
+        "palmar_axis_clear": true,
+        "palmar_axis_hits": [],
+        "distal_axis_clear": false,
+        "distal_axis_hits": [
+          {
+            "offset_mm": 1.0,
+            "palm_overlap_mm3": 13.87
+          },
+          {
+            "offset_mm": 3.0,
+            "palm_overlap_mm3": 18.115
+          }
+        ]
+      },
+      {
+        "digit": "thumb",
+        "knuckle_part": "thumb_1_base",
+        "palmar_axis_clear": true,
+        "palmar_axis_hits": [],
+        "distal_axis_clear": false,
+        "distal_axis_hits": [
+          {
+            "offset_mm": 1.0,
+            "palm_overlap_mm3": 19.085
+          },
+          {
+            "offset_mm": 3.0,
+            "palm_overlap_mm3": 31.279
+          },
+          {
+            "offset_mm": 6.0,
+            "palm_overlap_mm3": 20.627
+          },
+          {
+            "offset_mm": 10.0,
+            "palm_overlap_mm3": 19.713
+          },
+          {
+            "offset_mm": 15.0,
+            "palm_overlap_mm3": 10.566
+          }
+        ]
+      }
+    ],
+    "wrist_slide_sweeps": [
+      {
+        "part": "true_cuff_wrist_distal",
+        "slide_minus_y_hits_palm": [],
+        "clear": true
+      },
+      {
+        "part": "true_cuff_wrist_proximal",
+        "slide_minus_y_hits_palm": [],
+        "clear": true
+      }
+    ]
+  }
+}

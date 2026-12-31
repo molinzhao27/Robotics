@@ -1,0 +1,511 @@
+{
+ "named_deg": {
+  "neutral": 0.0,
+  "personal": 10.35,
+  "spread": -5.39,
+  "rest": 6.01,
+  "pinch_index": 5.5,
+  "pinch_middle": 6.19,
+  "pinch_ring": 5.5,
+  "pinch_little": 10.65,
+  "fist": 29.62,
+  "pinch": 5.5,
+  "hero": 6.01,
+  "open": -5.39,
+  "reach": 10.0,
+  "hook": 15.0
+ },
+ "paths_deg": {
+  "open>contact_index": [
+   -5.39,
+   12.0
+  ],
+  "open+fan>contact_index+fan": [
+   -5.39,
+   12.0
+  ],
+  "open>contact_middle": [
+   -5.39,
+   12.0
+  ],
+  "open+fan>contact_middle+fan": [
+   -5.39,
+   12.0
+  ],
+  "open>contact_ring": [
+   -5.39,
+   25.0
+  ],
+  "open+fan>contact_ring+fan": [
+   -5.39,
+   25.0
+  ],
+  "open>contact_little": [
+   -5.39,
+   25.0
+  ],
+  "open+fan>contact_little+fan": [
+   -5.39,
+   25.0
+  ],
+  "open>fist": [
+   -5.39,
+   55.0
+  ],
+  "open+fan>fist+fan": [
+   -5.39,
+   55.0
+  ],
+  "personal>contact_index": [
+   5.5,
+   10.35
+  ],
+  "personal+fan>contact_index+fan": [
+   5.5,
+   10.35
+  ],
+  "personal>contact_middle": [
+   5.5,
+   10.35
+  ],
+  "personal+fan>contact_middle+fan": [
+   5.5,
+   10.35
+  ],
+  "personal>contact_ring": [
+   5.5,
+   10.35
+  ],
+  "personal+fan>contact_ring+fan": [
+   5.5,
+   10.35
+  ],
+  "personal>contact_little": [
+   10.35,
+   13.69
+  ],
+  "personal+fan>contact_little+fan": [
+   10.35,
+   13.69
+  ],
+  "personal>fist": [
+   10.35,
+   55.0
+  ],
+  "personal+fan>fist+fan": [
+   10.35,
+   55.0
+  ],
+  "rest>contact_index": [
+   5.5,
+   8.25
+  ],
+  "rest+fan>contact_index+fan": [
+   5.5,
+   8.25
+  ],
+  "rest>contact_middle": [
+   5.5,
+   12.0
+  ],
+  "rest+fan>contact_middle+fan": [
+   5.5,
+   12.0
+  ],
+  "rest>contact_ring": [
+   5.5,
+   12.0
+  ],
+  "rest+fan>contact_ring+fan": [
+   5.5,
+   12.0
+  ],
+  "rest>contact_little": [
+   6.01,
+   13.69
+  ],
+  "rest+fan>contact_little+fan": [
+   6.01,
+   13.69
+  ],
+  "rest>fist": [
+   6.01,
+   55.0
+  ],
+  "rest+fan>fist+fan": [
+   6.01,
+   40.0
+  ],
+  "contact_index>contact_middle": [
+   5.5,
+   8.25
+  ],
+  "contact_index+fan>contact_middle+fan": [
+   5.5,
+   8.25
+  ],
+  "contact_middle>contact_ring": [
+   5.5,
+   6.19
+  ],
+  "contact_middle+fan>contact_ring+fan": [
+   5.5,
+   6.19
+  ],
+  "contact_ring>contact_little": [
+   5.5,
+   13.69
+  ],
+  "contact_ring+fan>contact_little+fan": [
+   5.5,
+   13.69
+  ],
+  "contact_index>fist": [
+   5.5,
+   40.0
+  ],
+  "contact_index+fan>fist+fan": [
+   5.5,
+   55.0
+  ],
+  "contact_middle>fist": [
+   5.5,
+   40.0
+  ],
+  "contact_middle+fan>fist+fan": [
+   5.5,
+   40.0
+  ],
+  "open>rest": [
+   -5.39,
+   12.0
+  ],
+  "open+fan>rest+fan": [
+   -5.39,
+   12.0
+  ],
+  "open>hero": [
+   -5.39,
+   12.0
+  ],
+  "rest>hero": [
+   6.01,
+   6.01
+  ]
+ },
+ "pickups": {
+  "sphere": {
+   "file": "regrip158/out/plate_master58_sphere_winner.replay.json",
+   "sha256": "0f069b7129302f81f11394b29947f471b14bd7658c92f053eea8a8ed514e5c20",
+   "open_deg": 61.97,
+   "closed_deg": 54.228,
+   "simulated_least_deg": 55.553,
+   "simulated_most_deg": 62.104,
+   "most_after_first_contact_deg": 55.834,
+   "seconds_above_deg": {
+    "62.5": 0.0,
+    "61.5": 0.92,
+    "60": 1.06,
+    "55": 4.55,
+    "50": 4.55
+   }
+  },
+  "lateral": {
+   "file": "regrip158/out/plate_master58_lateral_winner.replay.json",
+   "sha256": "754ee6ad1f6f38fd83bbf41ea0778c0888b609612fc180239f50d3d5417ce106",
+   "open_deg": 26.961,
+   "closed_deg": 21.866,
+   "simulated_least_deg": 22.239,
+   "simulated_most_deg": 26.961,
+   "most_after_first_contact_deg": 25.462,
+   "seconds_above_deg": {
+    "62.5": 0.0,
+    "61.5": 0.0,
+    "60": 0.0,
+    "55": 0.0,
+    "50": 0.0
+   }
+  },
+  "card": {
+   "file": "cardbalance170/out/plate_master58_cardbalance170_winner.replay.json",
+   "sha256": "525faafce6f74d3eb8867949a01a9f9afc13f7b721b18dc5659226a4c65245c1",
+   "open_deg": 65.0,
+   "closed_deg": 59.428,
+   "simulated_least_deg": 59.844,
+   "simulated_most_deg": 65.001,
+   "most_after_first_contact_deg": 60.033,
+   "seconds_above_deg": {
+    "62.5": 1.06,
+    "61.5": 1.12,
+    "60": 4.19,
+    "55": 4.55,
+    "50": 4.55
+   },
+   "thumb_touch_deg": 59.96
+  }
+ },
+ "stored_grasps_deg": {
+  "grasps/cylinder": [
+   40.299,
+   25.765
+  ],
+  "grasps/lateral": [
+   24.951,
+   36.219
+  ],
+  "grasps/sphere": [
+   61.97,
+   54.228
+  ],
+  "grasps/sphere_side": [
+   36.148,
+   26.706
+  ],
+  "grasps_bare_retuned/cylinder": [
+   40.299,
+   25.765
+  ],
+  "grasps_bare_retuned/lateral": [
+   23.105,
+   19.245
+  ],
+  "grasps_bare_retuned/sphere": [
+   61.97,
+   54.228
+  ],
+  "grasps_bare_retuned/sphere_side": [
+   36.148,
+   26.706
+  ],
+  "grasps_pads/cylinder": [
+   10.603,
+   23.637
+  ],
+  "grasps_pads/lateral": [
+   26.961,
+   21.866
+  ],
+  "grasps_pads/sphere": [
+   46.376,
+   34.348
+  ],
+  "grasps_pads/sphere_side": [
+   55.986,
+   38.478
+  ],
+  "grasps_plate/cylinder": [
+   8.687,
+   22.935
+  ],
+  "grasps_plate/lateral": [
+   26.961,
+   21.866
+  ],
+  "grasps_plate/sphere": [
+   46.701,
+   33.59
+  ],
+  "grasps_plate/sphere_side": [
+   52.968,
+   27.566
+  ]
+ },
+ "refused": {
+  "65": {
+   "named": [],
+   "paths": [],
+   "pickup_open": [],
+   "pickup_closed": [],
+   "stored_grasps": []
+  },
+  "62.5": {
+   "named": [],
+   "paths": [],
+   "pickup_open": [
+    "card"
+   ],
+   "pickup_closed": [],
+   "stored_grasps": []
+  },
+  "61.5": {
+   "named": [],
+   "paths": [],
+   "pickup_open": [
+    "sphere",
+    "card"
+   ],
+   "pickup_closed": [],
+   "stored_grasps": [
+    "grasps/sphere",
+    "grasps_bare_retuned/sphere"
+   ]
+  },
+  "60": {
+   "named": [],
+   "paths": [],
+   "pickup_open": [
+    "sphere",
+    "card"
+   ],
+   "pickup_closed": [],
+   "stored_grasps": [
+    "grasps/sphere",
+    "grasps_bare_retuned/sphere"
+   ]
+  },
+  "55": {
+   "named": [],
+   "paths": [],
+   "pickup_open": [
+    "sphere",
+    "card"
+   ],
+   "pickup_closed": [
+    "card"
+   ],
+   "stored_grasps": [
+    "grasps/sphere",
+    "grasps_bare_retuned/sphere",
+    "grasps_pads/sphere_side"
+   ]
+  },
+  "50": {
+   "named": [],
+   "paths": [
+    "open>fist",
+    "open+fan>fist+fan",
+    "personal>fist",
+    "personal+fan>fist+fan",
+    "rest>fist",
+    "contact_index+fan>fist+fan"
+   ],
+   "pickup_open": [
+    "sphere",
+    "card"
+   ],
+   "pickup_closed": [
+    "sphere",
+    "card"
+   ],
+   "stored_grasps": [
+    "grasps/sphere",
+    "grasps_bare_retuned/sphere",
+    "grasps_pads/sphere_side",
+    "grasps_plate/sphere_side"
+   ]
+  }
+ },
+ "sighting": {
+  "edge_mm": 0.1,
+  "camera_off_axis_deg": 5.0,
+  "camera_mm": 150.0,
+  "flat_mm": {
+   "plate": 13.6,
+   "yoke": 13.7
+  },
+  "worst_deg": 2.2,
+  "likely_deg": 1.3
+ },
+ "reserve": {
+  "65": {
+   "to_65_deg": 0.0,
+   "to_65_mm": 0.0,
+   "used_mm": {
+    "finding_the_angle": 0.253,
+    "feeler_window": 0.15,
+    "groove": 0.058
+   },
+   "left_mm": -0.461,
+   "left_deg": -4.01
+  },
+  "62.5": {
+   "to_65_deg": 2.5,
+   "to_65_mm": 0.288,
+   "used_mm": {
+    "finding_the_angle": 0.253,
+    "feeler_window": 0.15,
+    "groove": 0.058
+   },
+   "left_mm": -0.173,
+   "left_deg": -1.51
+  },
+  "61.5": {
+   "to_65_deg": 3.5,
+   "to_65_mm": 0.403,
+   "used_mm": {
+    "finding_the_angle": 0.253,
+    "feeler_window": 0.15,
+    "groove": 0.058
+   },
+   "left_mm": -0.058,
+   "left_deg": -0.51
+  },
+  "60": {
+   "to_65_deg": 5.0,
+   "to_65_mm": 0.576,
+   "used_mm": {
+    "finding_the_angle": 0.253,
+    "feeler_window": 0.15,
+    "groove": 0.058
+   },
+   "left_mm": 0.115,
+   "left_deg": 0.99
+  },
+  "55": {
+   "to_65_deg": 10.0,
+   "to_65_mm": 1.152,
+   "used_mm": {
+    "finding_the_angle": 0.253,
+    "feeler_window": 0.15,
+    "groove": 0.058
+   },
+   "left_mm": 0.691,
+   "left_deg": 5.99
+  },
+  "50": {
+   "to_65_deg": 15.0,
+   "to_65_mm": 1.728,
+   "used_mm": {
+    "finding_the_angle": 0.253,
+    "feeler_window": 0.15,
+    "groove": 0.058
+   },
+   "left_mm": 1.266,
+   "left_deg": 10.99
+  }
+ },
+ "deg_per_0.01_mm": 0.087,
+ "mm_per_deg": 0.115,
+ "leaf_mm": {
+  "60": 0.668,
+  "61.5": 0.491,
+  "62.5": 0.376,
+  "65": 0.095
+ },
+ "wire_radius_mm": {
+  "walls": {
+   "55": 6.02,
+   "60": 5.66,
+   "61.5": 5.55,
+   "62.5": 5.51,
+   "65": 5.36
+  },
+  "free": {
+   "55": 6.57,
+   "60": 6.21,
+   "61.5": 6.09,
+   "62.5": 6.01,
+   "65": 5.81
+  }
+ },
+ "flats_seen": {
+  "0": {
+   "plate": 1.0,
+   "yoke": 1.0
+  },
+  "60": {
+   "plate": 1.0,
+   "yoke": 1.0
+  }
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "extends": "notes.json",
+ "disclaimer": "Concept study. Not built, not load tested, not cleared for use. Study values are not operating limits. To try it unpowered, check size on the 1:1 hand sheets, then print the PETG kit: seven Kobra X files including a fit gauge, plus two optional.",
+ "facts": [
+  [
+   "Reach",
+   "198 mm",
+   "wrist crease to middle fingertip"
+  ],
+  [
+   "Joints",
+   "20",
+   "each with its own 1:1 drive"
+  ],
+  [
+   "Drive",
+   "Mosrac J1506",
+   "Ø16 × 19.1 mm, 26 g, catalogue values"
+  ],
+  [
+   "Knuckle pitch",
+   "23.8, 24.2, 22.9 mm",
+   "thumb side to little finger"
+  ],
+  [
+   "Knuckle width",
+   "93.8 mm",
+   "hard parts, before covers"
+  ],
+  [
+   "Drives alone",
+   "520 g",
+   "20 × 26 g from the catalogue"
+  ]
+ ],
+ "stack": {
+  "near_mm": 0.4,
+  "cylinders": [
+   [
+    -11.25,
+    9.55,
+    8
+   ],
+   [
+    -1.75,
+    2.25,
+    11.2
+   ],
+   [
+    9.55,
+    11.2,
+    7.3
+   ]
+  ]
+ },
+ "risks": [
+  {
+   "id": "converge",
+   "title": "Spread angles depend on each other",
+   "body": "Bare fingers clear by about 1 mm when flat. Two fingers cannot both use their full spread toward each other. The Pose panel marks combinations where a 0.5 mm side gap is not certain. That broad screen can mark a pose that would fit, and it can miss a collision.",
+   "joints": [
+    "index_mcp",
+    "middle_mcp",
+    "ring_mcp",
+    "little_mcp"
+   ],
+   "view": "back"
+  },
+  {
+   "id": "curl",
+   "title": "The little finger cannot fold fully",
+   "body": "With its knuckle at 95°, its middle and end joints pass the check at about 80° and 63°, not 110° and 80°. Past that, the folded finger comes too close to its own spread drive.",
+   "joints": [
+    "little_spread",
+    "little_mcp",
+    "little_pip",
+    "little_dip"
+   ],
+   "view": "screws"
+  },
+  {
+   "id": "path",
+   "title": "Only selected moves are checked",
+   "body": "Checks cover selected 20-joint paths between named poses, not any command you choose. Most failed as straight moves. A checked path is still nominal geometry, with no tolerance or bending. Never send these angles to motors as commands.",
+   "groups": [
+    "drive"
+   ],
+   "view": "three"
+  },
+  {
+   "id": "tail",
+   "title": "Moving wires are not solved",
+   "body": "Slim leaves 1.7 mm behind each drive for four loose wires. A wire model shows they can touch a finger cheek even at nominal length, though the still CAD shows a gap. No motor back or wire has been measured, and bend life is unknown.",
+   "groups": [
+    "electronics",
+    "drive"
+   ],
+   "view": "wires"
+  },
+  {
+   "id": "bearing",
+   "title": "The output bearing is unrated",
+   "body": "The drawing gives no radial, axial or tilting load, and every link hangs from one output face.",
+   "joints": [
+    "index_spread",
+    "middle_spread",
+    "ring_spread",
+    "little_spread",
+    "thumb_opposition"
+   ],
+   "view": "screws"
+  },
+  {
+   "id": "thread",
+   "title": "A long output screw would hit the gears",
+   "body": "The supplier's 3D model shows the five output holes open into the gears. Use only screws measured at 2.8 to 3.1 mm under the head, for about 1.9 mm of thread.",
+   "groups": [
+    "transmission",
+    "drive"
+   ],
+   "view": "screws"
+  },
+  {
+   "id": "heat",
+   "title": "Heat and current are unsolved",
+   "body": "36 W in per drive holds only if the listed 1.5 A is 24 V supply current, which is unconfirmed. Loaded, idle and stall heat are unmeasured, so rated torque is unproven as continuous. A computed estimate for the still hand puts the windings about 15 K above room temperature at 0.24 W idle per drive, and about 50 K at 0.96 W. It is not a rating. Connectors stop at 75 °C including self-heating, and no drive derating curve was found. Powered use stays on hold until this is resolved.",
+   "groups": [
+    "drive"
+   ],
+   "view": "three"
+  },
+  {
+   "id": "bulk",
+   "title": "The drives set the width",
+   "body": "A bare drive is 19.1 mm long, so a finger joint cannot go below about 22.5 mm. Covers can only taper between joints and at the tip.",
+   "groups": [
+    "drive"
+   ],
+   "view": "back"
+  },
+  {
+   "id": "sample",
+   "title": "No drive has been measured",
+   "body": "Bought part sizes and motion limits are unmeasured, so fit rests on supplier drawings. Controller, encoder and backdrive behaviour are unconfirmed.",
+   "groups": [
+    "drive"
+   ],
+   "view": "three"
+  },
+  {
+   "id": "tips",
+   "title": "The soft fingertips are not proven parts",
+   "body": "The Plate tip covers and the thumb pad are drawn as castings of nominal Shore A 40. The polymer of the tip covers is not chosen. Grip, stretch, wear and how well they stay on are unmeasured. Drawn gaps assume the soft parts keep their shape.",
+   "groups": [
+    "mechanical"
+   ],
+   "view": "palm"
+  },
+  {
+   "id": "soft",
+   "title": "Soft covers are shapes, not simulations",
+   "body": "Each pose is drawn, not computed. Stretch, wrinkling and added joint drag are unknown. The white covers are being revised, so fit and coverage are not final.",
+   "groups": [
+    "balanced",
+    "organic"
+   ],
+   "view": "back"
+  }
+ ],
+ "start_pose": "open",
+ "start_poses": [
+  "hero",
+  "open"
+ ],
+ "poses": {
+  "hero": [
+   "Hero",
+   "Relaxed natural cascade with all five digits separated."
+  ],
+  "open": [
+   "Open",
+   "The fingers fan to the angles of a relaxed open hand."
+  ],
+  "neutral": [
+   "Flat"
+  ],
+  "personal": [
+   "Personal",
+   "Straight fingertips land about 0.2 mm from the personal hand, on paper."
+  ],
+  "spread": [
+   "Spread",
+   "Fingertips land within 1.5 mm of the personal hand's own spread, on paper."
+  ],
+  "rest": [
+   "Rest",
+   "Little fingertip lands 6 mm beside the personal hand, the others within 2.4 mm. Bent fingers keep the built-in fan."
+  ],
+  "pinch": [
+   "Pinch",
+   "The index pinch. On bare parts the thumb pad stays 2.40 mm off the fingertip. No grip is shown."
+  ],
+  "pinch_index": [
+   "Index pinch",
+   "Posed on the Plate tip covers. On bare parts the thumb pad stays 2.40 mm off the fingertip."
+  ],
+  "pinch_middle": [
+   "Middle pinch",
+   "Posed on the Plate tip covers. On bare parts the thumb pad stays 2.27 mm off the fingertip."
+  ],
+  "pinch_ring": [
+   "Ring pinch",
+   "Posed on the Plate tip covers. On bare parts the thumb pad stays 2.24 mm off the fingertip."
+  ],
+  "pinch_little": [
+   "Little pinch",
+   "A side pinch, posed on the Plate tip covers. On bare parts the thumb pad stays 2.70 mm off the fingertip."
+  ],
+  "fist": [
+   "Fist"
+  ]
+ }
+}

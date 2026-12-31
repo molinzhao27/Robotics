@@ -1,0 +1,123 @@
+{
+  "schema": "hand20.passive_guide.card.v4",
+  "revision": "r120l8",
+  "note": "The R120 L8 card counts the 82 placed solids, checks all 24 printable inputs and draws one separate cuff reference.",
+  "repo": {
+    "profile": [
+      "slim/architecture/profile.json",
+      "065c7ac18f44363fc9144e2e4ec0b74dd28e2f8f62b390d5ad4f671f95edc6c5"
+    ],
+    "skeleton_canonical": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+    "geometry": "05eed961e9b4912c52dc8ef9b14db0ea3211006c56e434b395e69845eb805504",
+    "generators": {
+      "slim_mockup_source_sha256": "7066e1a7a63f4386b7c509fa9b82ddff9a3cf9facdcb2c5778dd393ab66145ea",
+      "passive_tips_source_sha256": "b265a3addc41f12e5e66f7d1f21cc2979b993c6e7dffe4ceb14ca64f38f19030"
+    }
+  },
+  "printed": {
+    "palm": 1,
+    "links": 15,
+    "swept_tips": 5,
+    "wrist_halves": 2,
+    "hand": 23,
+    "stand": 0
+  },
+  "reference_only": [
+    "slim_cuff_tongue_dryfit"
+  ],
+  "fit_checks": [
+    "gauge",
+    "true_cuff_coupon_base",
+    "true_cuff_coupon_plug"
+  ],
+  "hardware": {
+    "note": "What the card tells you to use, for the unpowered hand only.",
+    "M3x18": {
+      "hinges": 15,
+      "wrist": 2,
+      "hand": 17
+    },
+    "M3x14": {
+      "digit_bases": 5,
+      "hand": 5
+    },
+    "washer": {
+      "hinges": 15,
+      "hand": 15,
+      "standard": "DIN 433 / ISO 7092 M3",
+      "id_mm": [
+        3.2,
+        3.38
+      ],
+      "od_mm": [
+        5.7,
+        6.0
+      ],
+      "t_mm": [
+        0.45,
+        0.55
+      ],
+      "drawn_mm": [
+        3.2,
+        6.0,
+        0.5
+      ]
+    },
+    "M3_locknut": {
+      "hand": 22
+    },
+    "stand_only": {
+      "M3x12": 4,
+      "M3_locknut": 4
+    }
+  },
+  "solids": {
+    "printed": 23,
+    "hardware": 59,
+    "hand": 82
+  },
+  "tail_limit_mm": {
+    "bare_joint": 0.25,
+    "covered_joint": 0.0,
+    "nominal": -0.3,
+    "head_nominal": -1.1
+  },
+  "tip_length_mm": {
+    "middle": 35.7,
+    "thumb": 34.4,
+    "index": 34.2,
+    "ring": 33.7,
+    "little": 31.5
+  },
+  "printed_stl_sha256": {
+    "palm": "12e9c866ce9f43e1b77434528538c0808a3930a31f7c84cfa09fe52ed72af908",
+    "index_1_knuckle": "fb72e72d097f3201244b84fd5c99342acbfad18640ea8e88eb1b42f0415f10d7",
+    "index_2_proximal": "f6f80991e5aa83ba66dd4df09e5bd7afc16785c5a70d8863ebc14c475bd7d67c",
+    "index_3_middle": "25587e70f5c368f1456732bc8886936cee9771b92433976939e54d331768810c",
+    "middle_1_knuckle": "af796c9172f9cb7efe8ef6ee2633ab6c243c9c26686c36d356bb79682d9e451d",
+    "middle_2_proximal": "294ce5dd417b67d74786877b50007f29e40cf2270881c8335e57b1d25e40196d",
+    "middle_3_middle": "3f77b8c9f1ddcc8ca7da59cc95f024267b8ab14a65e6cb4db89140ed41c322d0",
+    "ring_1_knuckle": "599d095caadfdc657d50bc295b3c070397c6d906934f09fc9d018d9496ce566f",
+    "ring_2_proximal": "beee91ed75cbdeab5264a4a98b79c5a57554f659506938a3aad3fb7ea2b232f3",
+    "ring_3_middle": "3c5c59c0e2431fb0c552f69737286c5861f2b949dd33c84ab870f46e0a05b83f",
+    "little_1_knuckle": "9002e2f20baba6a96ec27d1277ddf16087ad2a823c4e42d76eb6bf59fa4923ab",
+    "little_2_proximal": "7e3a7015f7e61ffa577c7c8863467a3aefba36e253653637875fc62a73207369",
+    "little_3_middle": "a3160d9bb23ed3381ff0fa4b6bca98881d0309ad7645cd0f9e096cb4edafa9ca",
+    "thumb_1_base": "3da97907f48208a2613322e31ef538debace0567ec434ef42e16858be13d1f1a",
+    "thumb_2_cross": "a623b26d8f32d4197fcfc9b92d19b6e4b45df511f9b069b9882f5062993de81f",
+    "thumb_3_proximal": "00f81d2187dce1b3709387f5de8e099200a8f2f956b38b23c728ad0d041d9068",
+    "passive_index_tip": "48b9eaef25611f67faa2564650207aaedc7bbcdea91dafd16a154e49b7fc6d78",
+    "passive_middle_tip": "ff6471b43ec9e5a5a367dc472d6b14fe605814627255bf154d1a3f9a42cbebf0",
+    "passive_ring_tip": "139a47fcb5956dc0bdc578acd5cb56355dcd5303a9a9a817fb4d3edd5fd9644e",
+    "passive_little_tip": "8f3e608aa04437fd9514d4d07c3e882cb122ac0096fca62ad30b6b2c97878ea9",
+    "passive_thumb_tip": "bc0061bce5f00c0d5b1b52b5fcbf7cc9e7e077c6a8c937444b0d15e1367617a8",
+    "true_cuff_wrist_proximal": "f1372fdaa5d6794c122de341fcf0e72038646fb0fb764600b82404423035fca4",
+    "true_cuff_wrist_distal": "0b9472406729fe7d7068801ca11fa4fd9be442531155adebb9975e2f12ece8dc",
+    "gauge": "81d9388d5d1e5cfa12d1d3b4486793337bc7148f48e3ceb7b81becce9f9becd9"
+  },
+  "changed_in_r120l8": [
+    "thumb_2_cross",
+    "passive_thumb_tip"
+  ],
+  "reslice_sha256": "c3148520654332d4812fc833a0abd81a39e2511d632f4a11e9830147257d7108"
+}

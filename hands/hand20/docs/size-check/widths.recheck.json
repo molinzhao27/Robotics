@@ -1,0 +1,28 @@
+{
+ "schema": "hand20.size-check.recheck.v1",
+ "widths_sha256": "cec92b5f1452f6a2613772b005505797de925dc6525b00c260a0f0588fd320df",
+ "robot_inputs": [
+  {
+   "variant": "mechanical",
+   "module": "all",
+   "parts_used": 298,
+   "manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f"
+  }
+ ],
+ "sources": {
+  "slim/mechanical_digits.py": "5c2eb741b17bad977dee1ee3d3519235d82067b2ca7d67bb84da693bebbb8926",
+  "slim/mechanical_shell.py": "4c12fca7c1a7b5321c25abe2d83ce22b73af5ae8227ad3e42a706fc474497716",
+  "slim/mechanical_sweep.py": "55dccb4d4a3aaac635f681ea67fe56426ac08d24a0f36aba5c4a394dc2346426",
+  "slim/tipshape.py": "47c2c1a54b5cd024d45f705bbd728973bf1223882a8c67f2f6efe17011fafa8e",
+  "slim/thumb.py": "c62b3e0c058dc9abf371126fabf0ef564e41d4e6a8c562e538b28abfc81c8817",
+  "slim/links.py": "539488ff04cd6fb7d588ec202f1d3fcd40f87a585988fb1b263b27aea136ec13",
+  "slim/fingers.py": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+  "slim/drives.py": "1c51624b771b71a59c751322eda80b73b784be348becb2dc121a656ac2041166",
+  "slim/mockup/cad.py": "b053ed8226d1e1188ce1bb7c5f5059fe75280082164dbb08d1314a22e3a1b44c",
+  "slim/mockup/fit.json": "b61e4ce4ebd32688e15a1d6f5d96935effca3885b7312e821123e3b5df0d11ae",
+  "slim/mockup/frames.py": "cc0c1f4cccd3bf116ab7b537cfbaac065a15351d8d8b029afa08fe301b9d2473",
+  "qualification/passive_tips/cad.py": "39ed68fa38c23c4031fe812df2ce61263b5469bb5b82590d7b007ff9e8fc11db",
+  "verification/fingertips/option_c.py": "48975bc3f2233b379b18e88d6d53276d919dd4b85a0bee63c3b475636657367d",
+  "verification/fingertips/data/option_c_reference.json": "a52f9bbc48f555a496c9ab199486f3c04675c7ee81d16acb1466140be5de5868"
+ }
+}

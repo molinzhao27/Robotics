@@ -1,0 +1,1604 @@
+{
+ "contract": "hand20.slim.v0.2",
+ "physical_test": false,
+ "profile_overlay": null,
+ "calibration_assumptions": {
+  "cal_zero_deg": 0.1,
+  "cal_lateral_mm": 0.05,
+  "note": "Deterministic worst-case bounds only. No synthetic probabilities, no hardware powering advice.",
+  "false_precision_note": "Report bench targets at 0.05 mm / 0.05 deg; sub-0.01 mm CAD deltas are masked by 0.05 feeler and unmeasured J1506 bearing play.",
+  "boundary_note": "Distinguishes mechanical tolerance, bearing play, and runout from hard physical stops and closed-loop actuator control."
+ },
+ "nominal_poses": {
+  "personal": {
+   "motion_warnings": [],
+   "tightest_pair": "ring-little",
+   "nominal_min_mm": 0.927,
+   "uncalibrated_held_min_mm": -1.444,
+   "calibrated_static_min_mm": 0.525,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 1.307,
+     "worst": -1.29
+    },
+    "middle-ring": {
+     "nominal": 1.641,
+     "worst": -0.956
+    },
+    "ring-little": {
+     "nominal": 0.927,
+     "worst": -1.444
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 1.307,
+     "worst": 0.864
+    },
+    "middle-ring": {
+     "nominal": 1.641,
+     "worst": 1.198
+    },
+    "ring-little": {
+     "nominal": 0.927,
+     "worst": 0.525
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.942,
+    "middle-ring": 6.945,
+    "ring-little": 6.041
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.431,
+    "middle-ring": 3.43,
+    "ring-little": 3.02
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 0.525,
+    "0.05_deg": 0.223,
+    "0.10_deg": -0.079,
+    "0.15_deg": -0.381
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.09,
+    "max_rock_deg_to_020_reserve": 0.05,
+    "max_spread_only_deg_before_contact": 0.31,
+    "max_per_finger_bench_sideways_mm": 0.46,
+    "max_per_finger_bench_with_020_reserve_mm": 0.36
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "closes"
+   }
+  },
+  "rest": {
+   "motion_warnings": [],
+   "tightest_pair": "ring-little",
+   "nominal_min_mm": 0.943,
+   "uncalibrated_held_min_mm": -1.478,
+   "calibrated_static_min_mm": 0.588,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 1.209,
+     "worst": -1.465
+    },
+    "middle-ring": {
+     "nominal": 1.672,
+     "worst": -1.0
+    },
+    "ring-little": {
+     "nominal": 0.943,
+     "worst": -1.478
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 1.209,
+     "worst": 0.81
+    },
+    "middle-ring": {
+     "nominal": 1.672,
+     "worst": 1.28
+    },
+    "ring-little": {
+     "nominal": 0.943,
+     "worst": 0.588
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.69,
+    "middle-ring": 6.661,
+    "ring-little": 5.749
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 2.997,
+    "middle-ring": 2.925,
+    "ring-little": 2.553
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 0.588,
+    "0.05_deg": 0.301,
+    "0.10_deg": 0.013,
+    "0.15_deg": -0.274
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.1,
+    "max_rock_deg_to_020_reserve": 0.07,
+    "max_spread_only_deg_before_contact": 0.37,
+    "max_per_finger_bench_sideways_mm": 0.47,
+    "max_per_finger_bench_with_020_reserve_mm": 0.37
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "fist": {
+   "motion_warnings": [],
+   "tightest_pair": "ring-little",
+   "nominal_min_mm": 0.862,
+   "uncalibrated_held_min_mm": -0.917,
+   "calibrated_static_min_mm": 0.656,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 1.141,
+     "worst": -0.835
+    },
+    "middle-ring": {
+     "nominal": 1.223,
+     "worst": -0.689
+    },
+    "ring-little": {
+     "nominal": 0.862,
+     "worst": -0.917
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 1.141,
+     "worst": 0.915
+    },
+    "middle-ring": {
+     "nominal": 1.223,
+     "worst": 1.055
+    },
+    "ring-little": {
+     "nominal": 0.862,
+     "worst": 0.656
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 4.643,
+    "middle-ring": 4.612,
+    "ring-little": 3.996
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 1.495,
+    "middle-ring": 1.219,
+    "ring-little": 1.185
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 0.656,
+    "0.05_deg": 0.501,
+    "0.10_deg": 0.315,
+    "0.15_deg": 0.112
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.16,
+    "max_rock_deg_to_020_reserve": 0.11,
+    "max_spread_only_deg_before_contact": 0.73,
+    "max_per_finger_bench_sideways_mm": 0.43,
+    "max_per_finger_bench_with_020_reserve_mm": 0.33
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "hero": {
+   "motion_warnings": [],
+   "tightest_pair": "index-middle",
+   "nominal_min_mm": 2.459,
+   "uncalibrated_held_min_mm": -0.202,
+   "calibrated_static_min_mm": 2.031,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 2.459,
+     "worst": -0.202
+    },
+    "middle-ring": {
+     "nominal": 2.588,
+     "worst": -0.063
+    },
+    "ring-little": {
+     "nominal": 2.618,
+     "worst": 0.276
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 2.459,
+     "worst": 2.031
+    },
+    "middle-ring": {
+     "nominal": 2.588,
+     "worst": 2.201
+    },
+    "ring-little": {
+     "nominal": 2.618,
+     "worst": 2.313
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.846,
+    "middle-ring": 6.634,
+    "ring-little": 5.476
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.283,
+    "middle-ring": 2.876,
+    "ring-little": 2.048
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.031,
+    "0.05_deg": 1.688,
+    "0.10_deg": 1.346,
+    "0.15_deg": 1.004
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.3,
+    "max_rock_deg_to_020_reserve": 0.27,
+    "max_spread_only_deg_before_contact": 0.75,
+    "max_per_finger_bench_sideways_mm": 1.23,
+    "max_per_finger_bench_with_020_reserve_mm": 1.13
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "open": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 3.017,
+   "uncalibrated_held_min_mm": 0.427,
+   "calibrated_static_min_mm": 2.575,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 3.027,
+     "worst": 0.44
+    },
+    "middle-ring": {
+     "nominal": 3.017,
+     "worst": 0.427
+    },
+    "ring-little": {
+     "nominal": 3.284,
+     "worst": 0.918
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 3.027,
+     "worst": 2.586
+    },
+    "middle-ring": {
+     "nominal": 3.017,
+     "worst": 2.575
+    },
+    "ring-little": {
+     "nominal": 3.284,
+     "worst": 2.883
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.916,
+    "middle-ring": 6.926,
+    "ring-little": 6.028
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.418,
+    "middle-ring": 3.421,
+    "ring-little": 3.013
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.575,
+    "0.05_deg": 2.229,
+    "0.10_deg": 1.883,
+    "0.15_deg": 1.536
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.37,
+    "max_rock_deg_to_020_reserve": 0.34,
+    "max_spread_only_deg_before_contact": 0.88,
+    "max_per_finger_bench_sideways_mm": 1.51,
+    "max_per_finger_bench_with_020_reserve_mm": 1.41
+   },
+   "verdict": {
+    "uncalibrated_held": "holds",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "spread": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 3.195,
+   "uncalibrated_held_min_mm": 0.606,
+   "calibrated_static_min_mm": 2.753,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 3.376,
+     "worst": 0.793
+    },
+    "middle-ring": {
+     "nominal": 3.195,
+     "worst": 0.606
+    },
+    "ring-little": {
+     "nominal": 4.194,
+     "worst": 1.845
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 3.376,
+     "worst": 2.935
+    },
+    "middle-ring": {
+     "nominal": 3.195,
+     "worst": 2.753
+    },
+    "ring-little": {
+     "nominal": 4.194,
+     "worst": 3.805
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.907,
+    "middle-ring": 6.923,
+    "ring-little": 6.013
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.413,
+    "middle-ring": 3.42,
+    "ring-little": 2.995
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.753,
+    "0.05_deg": 2.407,
+    "0.10_deg": 2.061,
+    "0.15_deg": 1.715
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.4,
+    "max_rock_deg_to_020_reserve": 0.37,
+    "max_spread_only_deg_before_contact": 0.93,
+    "max_per_finger_bench_sideways_mm": 1.6,
+    "max_per_finger_bench_with_020_reserve_mm": 1.5
+   },
+   "verdict": {
+    "uncalibrated_held": "holds",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "pinch_index": {
+   "motion_warnings": [],
+   "tightest_pair": "index-middle",
+   "nominal_min_mm": 0.614,
+   "uncalibrated_held_min_mm": -2.003,
+   "calibrated_static_min_mm": 0.231,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 0.614,
+     "worst": -2.003
+    },
+    "middle-ring": {
+     "nominal": 1.672,
+     "worst": -1.015
+    },
+    "ring-little": {
+     "nominal": 0.943,
+     "worst": -1.503
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 0.614,
+     "worst": 0.231
+    },
+    "middle-ring": {
+     "nominal": 1.672,
+     "worst": 1.251
+    },
+    "ring-little": {
+     "nominal": 0.943,
+     "worst": 0.561
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.509,
+    "middle-ring": 6.825,
+    "ring-little": 5.931
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 2.822,
+    "middle-ring": 3.206,
+    "ring-little": 2.822
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 0.231,
+    "0.05_deg": -0.094,
+    "0.10_deg": -0.42,
+    "0.15_deg": -0.745
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.04,
+    "max_rock_deg_to_020_reserve": 0.0,
+    "max_spread_only_deg_before_contact": 0.22,
+    "max_per_finger_bench_sideways_mm": 0.31,
+    "max_per_finger_bench_with_020_reserve_mm": 0.21
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "closes"
+   }
+  },
+  "pinch_middle": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 0.621,
+   "uncalibrated_held_min_mm": -1.933,
+   "calibrated_static_min_mm": 0.252,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 1.828,
+     "worst": -0.724
+    },
+    "middle-ring": {
+     "nominal": 0.621,
+     "worst": -1.933
+    },
+    "ring-little": {
+     "nominal": 0.943,
+     "worst": -1.503
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 1.828,
+     "worst": 1.459
+    },
+    "middle-ring": {
+     "nominal": 0.621,
+     "worst": 0.252
+    },
+    "ring-little": {
+     "nominal": 0.943,
+     "worst": 0.561
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.293,
+    "middle-ring": 6.301,
+    "ring-little": 5.931
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 2.691,
+    "middle-ring": 2.691,
+    "ring-little": 2.822
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 0.252,
+    "0.05_deg": -0.053,
+    "0.10_deg": -0.368,
+    "0.15_deg": -0.684
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.04,
+    "max_rock_deg_to_020_reserve": 0.01,
+    "max_spread_only_deg_before_contact": 0.23,
+    "max_per_finger_bench_sideways_mm": 0.31,
+    "max_per_finger_bench_with_020_reserve_mm": 0.21
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "closes"
+   }
+  },
+  "pinch_ring": {
+   "motion_warnings": [],
+   "tightest_pair": "ring-little",
+   "nominal_min_mm": 0.621,
+   "uncalibrated_held_min_mm": -1.71,
+   "calibrated_static_min_mm": 0.298,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 1.209,
+     "worst": -1.477
+    },
+    "middle-ring": {
+     "nominal": 1.826,
+     "worst": -0.746
+    },
+    "ring-little": {
+     "nominal": 0.621,
+     "worst": -1.71
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 1.209,
+     "worst": 0.789
+    },
+    "middle-ring": {
+     "nominal": 1.826,
+     "worst": 1.464
+    },
+    "ring-little": {
+     "nominal": 0.621,
+     "worst": 0.298
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.824,
+    "middle-ring": 6.407,
+    "ring-little": 5.513
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.208,
+    "middle-ring": 2.62,
+    "ring-little": 2.236
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 0.298,
+    "0.05_deg": 0.032,
+    "0.10_deg": -0.244,
+    "0.15_deg": -0.521
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.05,
+    "max_rock_deg_to_020_reserve": 0.02,
+    "max_spread_only_deg_before_contact": 0.28,
+    "max_per_finger_bench_sideways_mm": 0.31,
+    "max_per_finger_bench_with_020_reserve_mm": 0.21
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "closes"
+   }
+  },
+  "pinch_little": {
+   "motion_warnings": [],
+   "tightest_pair": "ring-little",
+   "nominal_min_mm": 0.566,
+   "uncalibrated_held_min_mm": -1.699,
+   "calibrated_static_min_mm": 0.243,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 1.209,
+     "worst": -1.477
+    },
+    "middle-ring": {
+     "nominal": 1.672,
+     "worst": -1.015
+    },
+    "ring-little": {
+     "nominal": 0.566,
+     "worst": -1.699
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 1.209,
+     "worst": 0.789
+    },
+    "middle-ring": {
+     "nominal": 1.672,
+     "worst": 1.251
+    },
+    "ring-little": {
+     "nominal": 0.566,
+     "worst": 0.243
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.824,
+    "middle-ring": 6.825,
+    "ring-little": 5.377
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.208,
+    "middle-ring": 3.206,
+    "ring-little": 2.226
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 0.243,
+    "0.05_deg": -0.003,
+    "0.10_deg": -0.273,
+    "0.15_deg": -0.543
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.05,
+    "max_rock_deg_to_020_reserve": 0.01,
+    "max_spread_only_deg_before_contact": 0.25,
+    "max_per_finger_bench_sideways_mm": 0.28,
+    "max_per_finger_bench_with_020_reserve_mm": 0.18
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "closes"
+   }
+  }
+ },
+ "robust_candidates": {
+  "personal_fanned": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 3.017,
+   "uncalibrated_held_min_mm": 0.427,
+   "calibrated_static_min_mm": 2.575,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 3.027,
+     "worst": 0.44
+    },
+    "middle-ring": {
+     "nominal": 3.017,
+     "worst": 0.427
+    },
+    "ring-little": {
+     "nominal": 3.284,
+     "worst": 0.918
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 3.027,
+     "worst": 2.586
+    },
+    "middle-ring": {
+     "nominal": 3.017,
+     "worst": 2.575
+    },
+    "ring-little": {
+     "nominal": 3.284,
+     "worst": 2.883
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.916,
+    "middle-ring": 6.926,
+    "ring-little": 6.028
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.418,
+    "middle-ring": 3.421,
+    "ring-little": 3.013
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.575,
+    "0.05_deg": 2.229,
+    "0.10_deg": 1.883,
+    "0.15_deg": 1.536
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.37,
+    "max_rock_deg_to_020_reserve": 0.34,
+    "max_spread_only_deg_before_contact": 0.88,
+    "max_per_finger_bench_sideways_mm": 1.51,
+    "max_per_finger_bench_with_020_reserve_mm": 1.41
+   },
+   "verdict": {
+    "uncalibrated_held": "holds",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "rest_fanned": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 3.017,
+   "uncalibrated_held_min_mm": 0.352,
+   "calibrated_static_min_mm": 2.626,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 3.027,
+     "worst": 0.363
+    },
+    "middle-ring": {
+     "nominal": 3.017,
+     "worst": 0.352
+    },
+    "ring-little": {
+     "nominal": 3.284,
+     "worst": 0.867
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 3.027,
+     "worst": 2.629
+    },
+    "middle-ring": {
+     "nominal": 3.017,
+     "worst": 2.626
+    },
+    "ring-little": {
+     "nominal": 3.284,
+     "worst": 2.929
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.664,
+    "middle-ring": 6.643,
+    "ring-little": 5.737
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 2.986,
+    "middle-ring": 2.917,
+    "ring-little": 2.548
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.626,
+    "0.05_deg": 2.294,
+    "0.10_deg": 1.961,
+    "0.15_deg": 1.629
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.39,
+    "max_rock_deg_to_020_reserve": 0.36,
+    "max_spread_only_deg_before_contact": 1.01,
+    "max_per_finger_bench_sideways_mm": 1.51,
+    "max_per_finger_bench_with_020_reserve_mm": 1.41
+   },
+   "verdict": {
+    "uncalibrated_held": "holds",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "fist_fanned": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 1.739,
+   "uncalibrated_held_min_mm": -0.165,
+   "calibrated_static_min_mm": 1.571,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 2.674,
+     "worst": 0.705
+    },
+    "middle-ring": {
+     "nominal": 1.739,
+     "worst": -0.165
+    },
+    "ring-little": {
+     "nominal": 2.184,
+     "worst": 0.41
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 2.674,
+     "worst": 2.462
+    },
+    "middle-ring": {
+     "nominal": 1.739,
+     "worst": 1.571
+    },
+    "ring-little": {
+     "nominal": 2.184,
+     "worst": 2.012
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 4.642,
+    "middle-ring": 4.59,
+    "ring-little": 4.016
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 1.343,
+    "middle-ring": 0.926,
+    "ring-little": 0.891
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 1.571,
+    "0.05_deg": 1.363,
+    "0.10_deg": 1.137,
+    "0.15_deg": 0.907
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.34,
+    "max_rock_deg_to_020_reserve": 0.3,
+    "max_spread_only_deg_before_contact": 1.88,
+    "max_per_finger_bench_sideways_mm": 0.87,
+    "max_per_finger_bench_with_020_reserve_mm": 0.77
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "pinch_index_parked": {
+   "motion_warnings": [],
+   "tightest_pair": "index-middle",
+   "nominal_min_mm": 2.399,
+   "uncalibrated_held_min_mm": -0.212,
+   "calibrated_static_min_mm": 2.018,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 2.399,
+     "worst": -0.212
+    },
+    "middle-ring": {
+     "nominal": 2.61,
+     "worst": -0.074
+    },
+    "ring-little": {
+     "nominal": 4.302,
+     "worst": 1.863
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 2.399,
+     "worst": 2.018
+    },
+    "middle-ring": {
+     "nominal": 2.61,
+     "worst": 2.19
+    },
+    "ring-little": {
+     "nominal": 4.302,
+     "worst": 3.921
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.496,
+    "middle-ring": 6.819,
+    "ring-little": 5.912
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 2.815,
+    "middle-ring": 3.203,
+    "ring-little": 2.813
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.018,
+    "0.05_deg": 1.693,
+    "0.10_deg": 1.368,
+    "0.15_deg": 1.043
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.31,
+    "max_rock_deg_to_020_reserve": 0.28,
+    "max_spread_only_deg_before_contact": 0.81,
+    "max_per_finger_bench_sideways_mm": 1.2,
+    "max_per_finger_bench_with_020_reserve_mm": 1.1
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "pinch_middle_parked": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 3.004,
+   "uncalibrated_held_min_mm": 0.456,
+   "calibrated_static_min_mm": 2.636,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 3.658,
+     "worst": 1.17
+    },
+    "middle-ring": {
+     "nominal": 3.004,
+     "worst": 0.456
+    },
+    "ring-little": {
+     "nominal": 3.588,
+     "worst": 1.147
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 3.658,
+     "worst": 3.29
+    },
+    "middle-ring": {
+     "nominal": 3.004,
+     "worst": 2.636
+    },
+    "ring-little": {
+     "nominal": 3.588,
+     "worst": 3.207
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.209,
+    "middle-ring": 6.288,
+    "ring-little": 5.92
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 2.628,
+    "middle-ring": 2.686,
+    "ring-little": 2.817
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.636,
+    "0.05_deg": 2.332,
+    "0.10_deg": 2.017,
+    "0.15_deg": 1.702
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.42,
+    "max_rock_deg_to_020_reserve": 0.39,
+    "max_spread_only_deg_before_contact": 1.12,
+    "max_per_finger_bench_sideways_mm": 1.5,
+    "max_per_finger_bench_with_020_reserve_mm": 1.4
+   },
+   "verdict": {
+    "uncalibrated_held": "holds",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "pinch_ring_parked": {
+   "motion_warnings": [],
+   "tightest_pair": "middle-ring",
+   "nominal_min_mm": 2.837,
+   "uncalibrated_held_min_mm": 0.193,
+   "calibrated_static_min_mm": 2.452,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 2.872,
+     "worst": 0.193
+    },
+    "middle-ring": {
+     "nominal": 2.837,
+     "worst": 0.27
+    },
+    "ring-little": {
+     "nominal": 3.623,
+     "worst": 1.299
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 2.872,
+     "worst": 2.452
+    },
+    "middle-ring": {
+     "nominal": 2.837,
+     "worst": 2.476
+    },
+    "ring-little": {
+     "nominal": 3.623,
+     "worst": 3.3
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.803,
+    "middle-ring": 6.393,
+    "ring-little": 5.496
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.199,
+    "middle-ring": 2.614,
+    "ring-little": 2.23
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 2.452,
+    "0.05_deg": 2.112,
+    "0.10_deg": 1.772,
+    "0.15_deg": 1.432
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.36,
+    "max_rock_deg_to_020_reserve": 0.33,
+    "max_spread_only_deg_before_contact": 0.9,
+    "max_per_finger_bench_sideways_mm": 1.42,
+    "max_per_finger_bench_with_020_reserve_mm": 1.32
+   },
+   "verdict": {
+    "uncalibrated_held": "holds",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  },
+  "pinch_little_parked": {
+   "motion_warnings": [],
+   "tightest_pair": "ring-little",
+   "nominal_min_mm": 1.984,
+   "uncalibrated_held_min_mm": -0.643,
+   "calibrated_static_min_mm": 1.621,
+   "pairs_held": {
+    "index-middle": {
+     "nominal": 3.32,
+     "worst": 0.675
+    },
+    "middle-ring": {
+     "nominal": 2.041,
+     "worst": -0.643
+    },
+    "ring-little": {
+     "nominal": 1.984,
+     "worst": -0.278
+    }
+   },
+   "pairs_calibrated_static": {
+    "index-middle": {
+     "nominal": 3.32,
+     "worst": 2.916
+    },
+    "middle-ring": {
+     "nominal": 2.041,
+     "worst": 1.621
+    },
+    "ring-little": {
+     "nominal": 1.984,
+     "worst": 1.664
+    }
+   },
+   "loss_mm_per_deg_all_joints": {
+    "index-middle": 6.778,
+    "middle-ring": 6.818,
+    "ring-little": 5.371
+   },
+   "spread_only_loss_mm_per_deg": {
+    "index-middle": 3.164,
+    "middle-ring": 3.203,
+    "ring-little": 2.221
+   },
+   "press_and_rock_min_mm": {
+    "0.00_deg": 1.621,
+    "0.05_deg": 1.28,
+    "0.10_deg": 0.939,
+    "0.15_deg": 0.598
+   },
+   "coupled_bounds": {
+    "max_rock_deg_before_contact": 0.24,
+    "max_rock_deg_to_020_reserve": 0.21,
+    "max_spread_only_deg_before_contact": 0.64,
+    "max_per_finger_bench_sideways_mm": 0.99,
+    "max_per_finger_bench_with_020_reserve_mm": 0.89
+   },
+   "verdict": {
+    "uncalibrated_held": "closes",
+    "calibrated_static": "holds",
+    "calibrated_plus_010_rock": "holds"
+   }
+  }
+ },
+ "robust_spread_conventions_deg": {
+  "personal_fanned": {
+   "index": -8.0,
+   "middle": -2.0,
+   "ring": 2.2,
+   "little": 6.9
+  },
+  "rest_fanned": {
+   "index": -8.0,
+   "middle": -2.0,
+   "ring": 2.2,
+   "little": 6.9
+  },
+  "fist_fanned": {
+   "index": -8.0,
+   "middle": -2.5,
+   "ring": 4.0,
+   "little": 10.0
+  },
+  "pinch_index_parked": {
+   "index": 1.21,
+   "middle": 5.6,
+   "ring": 8.0,
+   "little": 14.0
+  },
+  "pinch_middle_parked": {
+   "index": -6.0,
+   "middle": 2.18,
+   "ring": 6.0,
+   "little": 10.5
+  },
+  "pinch_ring_parked": {
+   "index": -9.0,
+   "middle": -3.5,
+   "ring": 0.44,
+   "little": 6.5
+  },
+  "pinch_little_parked": {
+   "index": -14.0,
+   "middle": -7.0,
+   "ring": -4.5,
+   "little": -0.53
+  }
+ },
+ "pinch_coupled_bounds": {
+  "pinch_index": {
+   "nominal_skin_tip_dist_mm": 12.94,
+   "combined_mm_per_deg": 8.18,
+   "cal_static_residual_mm": 0.82,
+   "max_deg_per_joint_for_1mm": 0.12,
+   "max_deg_per_joint_for_2mm_soft_tip": 0.24,
+   "max_deg_per_joint_for_3mm": 0.37
+  },
+  "pinch_middle": {
+   "nominal_skin_tip_dist_mm": 14.6,
+   "combined_mm_per_deg": 8.46,
+   "cal_static_residual_mm": 0.85,
+   "max_deg_per_joint_for_1mm": 0.12,
+   "max_deg_per_joint_for_2mm_soft_tip": 0.24,
+   "max_deg_per_joint_for_3mm": 0.35
+  },
+  "pinch_ring": {
+   "nominal_skin_tip_dist_mm": 15.62,
+   "combined_mm_per_deg": 8.44,
+   "cal_static_residual_mm": 0.84,
+   "max_deg_per_joint_for_1mm": 0.12,
+   "max_deg_per_joint_for_2mm_soft_tip": 0.24,
+   "max_deg_per_joint_for_3mm": 0.36
+  },
+  "pinch_little": {
+   "nominal_skin_tip_dist_mm": 13.69,
+   "combined_mm_per_deg": 7.86,
+   "cal_static_residual_mm": 0.79,
+   "max_deg_per_joint_for_1mm": 0.13,
+   "max_deg_per_joint_for_2mm_soft_tip": 0.25,
+   "max_deg_per_joint_for_3mm": 0.38
+  }
+ },
+ "spread_relief_sweep": {
+  "personal": [
+   {
+    "fan_scale": 0.0,
+    "spread_deg": [
+     -0.0,
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "nominal_min_mm": 0.943,
+    "uncalibrated_held_min_mm": -1.427,
+    "calibrated_static_min_mm": 0.541,
+    "max_rock_deg_before_contact": 0.09
+   },
+   {
+    "fan_scale": 0.25,
+    "spread_deg": [
+     -2.0,
+     -0.5,
+     0.55,
+     1.73
+    ],
+    "nominal_min_mm": 1.516,
+    "uncalibrated_held_min_mm": -0.9,
+    "calibrated_static_min_mm": 1.114,
+    "max_rock_deg_before_contact": 0.18
+   },
+   {
+    "fan_scale": 0.5,
+    "spread_deg": [
+     -4.0,
+     -1.0,
+     1.1,
+     3.45
+    ],
+    "nominal_min_mm": 2.149,
+    "uncalibrated_held_min_mm": -0.432,
+    "calibrated_static_min_mm": 1.719,
+    "max_rock_deg_before_contact": 0.25
+   },
+   {
+    "fan_scale": 0.75,
+    "spread_deg": [
+     -6.0,
+     -1.5,
+     1.65,
+     5.18
+    ],
+    "nominal_min_mm": 2.605,
+    "uncalibrated_held_min_mm": 0.014,
+    "calibrated_static_min_mm": 2.163,
+    "max_rock_deg_before_contact": 0.31
+   },
+   {
+    "fan_scale": 1.0,
+    "spread_deg": [
+     -8.0,
+     -2.0,
+     2.2,
+     6.9
+    ],
+    "nominal_min_mm": 3.017,
+    "uncalibrated_held_min_mm": 0.427,
+    "calibrated_static_min_mm": 2.575,
+    "max_rock_deg_before_contact": 0.37
+   }
+  ],
+  "fist": [
+   {
+    "fan_scale": 0.0,
+    "spread_deg": [
+     -0.0,
+     -0.0,
+     0.0,
+     0.0
+    ],
+    "nominal_min_mm": 0.862,
+    "uncalibrated_held_min_mm": -0.917,
+    "calibrated_static_min_mm": 0.656,
+    "max_rock_deg_before_contact": 0.16
+   },
+   {
+    "fan_scale": 0.25,
+    "spread_deg": [
+     -2.0,
+     -0.5,
+     0.55,
+     1.73
+    ],
+    "nominal_min_mm": 1.107,
+    "uncalibrated_held_min_mm": -0.672,
+    "calibrated_static_min_mm": 0.945,
+    "max_rock_deg_before_contact": 0.23
+   },
+   {
+    "fan_scale": 0.5,
+    "spread_deg": [
+     -4.0,
+     -1.0,
+     1.1,
+     3.45
+    ],
+    "nominal_min_mm": 1.366,
+    "uncalibrated_held_min_mm": -0.545,
+    "calibrated_static_min_mm": 1.202,
+    "max_rock_deg_before_contact": 0.26
+   },
+   {
+    "fan_scale": 0.75,
+    "spread_deg": [
+     -6.0,
+     -1.5,
+     1.65,
+     5.18
+    ],
+    "nominal_min_mm": 1.456,
+    "uncalibrated_held_min_mm": -0.453,
+    "calibrated_static_min_mm": 1.279,
+    "max_rock_deg_before_contact": 0.28
+   },
+   {
+    "fan_scale": 1.0,
+    "spread_deg": [
+     -8.0,
+     -2.0,
+     2.2,
+     6.9
+    ],
+    "nominal_min_mm": 1.569,
+    "uncalibrated_held_min_mm": -0.338,
+    "calibrated_static_min_mm": 1.386,
+    "max_rock_deg_before_contact": 0.3
+   }
+  ]
+ },
+ "sha256": {
+  "slim/profile.py": "75342809438f91b803f2d1d2dcfdea3019b5c0960a56439540e3a62f2f4b72c5",
+  "slim/architecture/profile.json": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+  "slim/architecture/stack.py": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+  "slim/links.py": "37832cfabc4f21163c1666b113fabc6e190fe1bbfa5881387af0237e30fe991b",
+  "slim/fingers.py": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+  "slim/thumb.py": "eee78cd630313518f26116e8dc1ac1b03476663ff2b1260f2a86078c0af762c6",
+  "slim/tipshape.py": "1ab8d26659feeea5e393a9d550dd67ce731a2813a3d4a844f15212b8e9c861c6",
+  "slim/palm.py": "eae92437ff705726647fa5c8ad3607ea4f4d21b66edf1ded0457d0060f9cf34b",
+  "slim/drives.py": "1c51624b771b71a59c751322eda80b73b784be348becb2dc121a656ac2041166",
+  "handcad/drives.py": "542ac70f84d1e4503eb406831fdfc1e4e039a79037cc2bc05a137744fd582756"
+ },
+ "brep_fk": {
+  "personal": {
+   "index-middle": {
+    "brep_mm": 3.028,
+    "outline_mm": 1.307,
+    "brep_minus_outline_mm": 1.721
+   },
+   "middle-ring": {
+    "brep_mm": 3.391,
+    "outline_mm": 1.641,
+    "brep_minus_outline_mm": 1.75
+   },
+   "ring-little": {
+    "brep_mm": 2.652,
+    "outline_mm": 0.927,
+    "brep_minus_outline_mm": 1.725
+   }
+  },
+  "rest": {
+   "index-middle": {
+    "brep_mm": 2.92,
+    "outline_mm": 1.209,
+    "brep_minus_outline_mm": 1.711
+   },
+   "middle-ring": {
+    "brep_mm": 3.418,
+    "outline_mm": 1.672,
+    "brep_minus_outline_mm": 1.746
+   },
+   "ring-little": {
+    "brep_mm": 2.665,
+    "outline_mm": 0.943,
+    "brep_minus_outline_mm": 1.721
+   }
+  },
+  "fist": {
+   "index-middle": {
+    "brep_mm": 2.851,
+    "outline_mm": 1.141,
+    "brep_minus_outline_mm": 1.711
+   },
+   "middle-ring": {
+    "brep_mm": 2.983,
+    "outline_mm": 1.223,
+    "brep_minus_outline_mm": 1.759
+   },
+   "ring-little": {
+    "brep_mm": 2.578,
+    "outline_mm": 0.862,
+    "brep_minus_outline_mm": 1.716
+   }
+  },
+  "pinch_index": {
+   "index-middle": {
+    "brep_mm": 2.328,
+    "outline_mm": 0.614,
+    "brep_minus_outline_mm": 1.714
+   },
+   "middle-ring": {
+    "brep_mm": 3.418,
+    "outline_mm": 1.672,
+    "brep_minus_outline_mm": 1.746
+   },
+   "ring-little": {
+    "brep_mm": 2.665,
+    "outline_mm": 0.943,
+    "brep_minus_outline_mm": 1.721
+   }
+  },
+  "pinch_middle": {
+   "index-middle": {
+    "brep_mm": 3.56,
+    "outline_mm": 1.828,
+    "brep_minus_outline_mm": 1.733
+   },
+   "middle-ring": {
+    "brep_mm": 2.472,
+    "outline_mm": 0.621,
+    "brep_minus_outline_mm": 1.851
+   },
+   "ring-little": {
+    "brep_mm": 2.665,
+    "outline_mm": 0.943,
+    "brep_minus_outline_mm": 1.721
+   }
+  },
+  "pinch_ring": {
+   "index-middle": {
+    "brep_mm": 2.92,
+    "outline_mm": 1.209,
+    "brep_minus_outline_mm": 1.711
+   },
+   "middle-ring": {
+    "brep_mm": 3.574,
+    "outline_mm": 1.826,
+    "brep_minus_outline_mm": 1.748
+   },
+   "ring-little": {
+    "brep_mm": 2.424,
+    "outline_mm": 0.621,
+    "brep_minus_outline_mm": 1.802
+   }
+  },
+  "pinch_little": {
+   "index-middle": {
+    "brep_mm": 2.92,
+    "outline_mm": 1.209,
+    "brep_minus_outline_mm": 1.711
+   },
+   "middle-ring": {
+    "brep_mm": 3.418,
+    "outline_mm": 1.672,
+    "brep_minus_outline_mm": 1.746
+   },
+   "ring-little": {
+    "brep_mm": 2.4,
+    "outline_mm": 0.566,
+    "brep_minus_outline_mm": 1.834
+   }
+  },
+  "personal_fanned": {
+   "index-middle": {
+    "brep_mm": 4.799,
+    "outline_mm": 3.027,
+    "brep_minus_outline_mm": 1.772
+   },
+   "middle-ring": {
+    "brep_mm": 4.806,
+    "outline_mm": 3.017,
+    "brep_minus_outline_mm": 1.789
+   },
+   "ring-little": {
+    "brep_mm": 5.058,
+    "outline_mm": 3.284,
+    "brep_minus_outline_mm": 1.774
+   }
+  },
+  "fist_fanned": {
+   "index-middle": {
+    "brep_mm": 4.443,
+    "outline_mm": 2.674,
+    "brep_minus_outline_mm": 1.77
+   },
+   "middle-ring": {
+    "brep_mm": 3.591,
+    "outline_mm": 1.739,
+    "brep_minus_outline_mm": 1.852
+   },
+   "ring-little": {
+    "brep_mm": 4.086,
+    "outline_mm": 2.184,
+    "brep_minus_outline_mm": 1.902
+   }
+  },
+  "pinch_index_parked": {
+   "index-middle": {
+    "brep_mm": 4.169,
+    "outline_mm": 2.399,
+    "brep_minus_outline_mm": 1.77
+   },
+   "middle-ring": {
+    "brep_mm": 4.377,
+    "outline_mm": 2.61,
+    "brep_minus_outline_mm": 1.766
+   },
+   "ring-little": {
+    "brep_mm": 6.103,
+    "outline_mm": 4.302,
+    "brep_minus_outline_mm": 1.802
+   }
+  },
+  "pinch_ring_parked": {
+   "index-middle": {
+    "brep_mm": 4.668,
+    "outline_mm": 2.872,
+    "brep_minus_outline_mm": 1.796
+   },
+   "middle-ring": {
+    "brep_mm": 4.639,
+    "outline_mm": 2.837,
+    "brep_minus_outline_mm": 1.803
+   },
+   "ring-little": {
+    "brep_mm": 5.431,
+    "outline_mm": 3.623,
+    "brep_minus_outline_mm": 1.808
+   }
+  },
+  "pinch_little_parked": {
+   "index-middle": {
+    "brep_mm": 5.168,
+    "outline_mm": 3.32,
+    "brep_minus_outline_mm": 1.848
+   },
+   "middle-ring": {
+    "brep_mm": 3.836,
+    "outline_mm": 2.041,
+    "brep_minus_outline_mm": 1.795
+   },
+   "ring-little": {
+    "brep_mm": 3.762,
+    "outline_mm": 1.984,
+    "brep_minus_outline_mm": 1.778
+   }
+  },
+  "hero": {
+   "index-middle": {
+    "brep_mm": 4.207,
+    "outline_mm": 2.459,
+    "brep_minus_outline_mm": 1.748
+   },
+   "middle-ring": {
+    "brep_mm": 4.38,
+    "outline_mm": 2.588,
+    "brep_minus_outline_mm": 1.791
+   },
+   "ring-little": {
+    "brep_mm": 4.389,
+    "outline_mm": 2.618,
+    "brep_minus_outline_mm": 1.771
+   }
+  },
+  "personal_inward_0.20deg": {
+   "index-middle": {
+    "brep_mm": 2.904,
+    "outline_mm": 1.175,
+    "brep_minus_outline_mm": 1.73
+   },
+   "middle-ring": {
+    "brep_mm": 3.521,
+    "outline_mm": 1.784,
+    "brep_minus_outline_mm": 1.737
+   },
+   "ring-little": {
+    "brep_mm": 2.337,
+    "outline_mm": 0.592,
+    "brep_minus_outline_mm": 1.746
+   }
+  },
+  "personal_inward_0.50deg": {
+   "index-middle": {
+    "brep_mm": 2.718,
+    "outline_mm": 1.008,
+    "brep_minus_outline_mm": 1.71
+   },
+   "middle-ring": {
+    "brep_mm": 3.717,
+    "outline_mm": 1.953,
+    "brep_minus_outline_mm": 1.765
+   },
+   "ring-little": {
+    "brep_mm": 1.495,
+    "outline_mm": -0.337,
+    "brep_minus_outline_mm": 1.832
+   }
+  },
+  "personal_inward_3.80deg_uncal_fault": {
+   "index-middle": {
+    "brep_mm": 0.0,
+    "outline_mm": -10.259,
+    "brep_minus_outline_mm": 10.259
+   },
+   "middle-ring": {
+    "brep_mm": 5.903,
+    "outline_mm": 3.936,
+    "brep_minus_outline_mm": 1.968
+   },
+   "ring-little": {
+    "brep_mm": 0.0,
+    "outline_mm": -9.635,
+    "brep_minus_outline_mm": 9.635
+   }
+  },
+  "personal_fanned_inward_0.50deg": {
+   "index-middle": {
+    "brep_mm": 4.5,
+    "outline_mm": 2.738,
+    "brep_minus_outline_mm": 1.761
+   },
+   "middle-ring": {
+    "brep_mm": 5.138,
+    "outline_mm": 3.334,
+    "brep_minus_outline_mm": 1.804
+   },
+   "ring-little": {
+    "brep_mm": 4.692,
+    "outline_mm": 2.933,
+    "brep_minus_outline_mm": 1.759
+   }
+  }
+ }
+}

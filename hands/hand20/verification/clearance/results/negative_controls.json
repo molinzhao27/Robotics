@@ -1,0 +1,80 @@
+{
+  "control_a_rigid_cheek_shift": {
+    "pair": [
+      "index_mcp_link",
+      "index_mcp_cheek"
+    ],
+    "shift_mm": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "method": "common",
+    "common_mm3": 494.6797,
+    "gap_mm": 0.0,
+    "fails_hard": true
+  },
+  "control_a2_little_dip_tip": {
+    "pair": [
+      "little_dip_link",
+      "little_dip_tip"
+    ],
+    "nominal_gap_mm": 0.2,
+    "nominal_common_mm3": 0.0,
+    "shifted_z_0_5mm_common_mm3": 10.0145,
+    "fails_hard_on_shift": true
+  },
+  "control_b_cylinder_clash": {
+    "pair": [
+      "drive_index_dip_stator",
+      "drive_middle_dip_stator"
+    ],
+    "method": "interior_proof",
+    "common_mm3": null,
+    "common_lower_mm3": 0.00011303436167145577,
+    "gap_mm": 0.0,
+    "fails_hard": true
+  },
+  "control_c_wire_hardware_clash": {
+    "pair": [
+      "palm_frame",
+      "loom_thumb_cmc"
+    ],
+    "pose": "fist",
+    "method": "common",
+    "common_mm3": 2.3525,
+    "gap_mm": 0.0,
+    "fails_review": true
+  },
+  "control_d_electronics_single_transform": {
+    "fist": {
+      "count": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    },
+    "pinch_index": {
+      "count": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    },
+    "pinch_middle": {
+      "count": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    },
+    "pinch_ring": {
+      "count": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    },
+    "pinch_little": {
+      "count": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    }
+  },
+  "control_e_thumb_cmc_rule": {
+    "old_flagged": 2,
+    "base95_flagged": 0
+  }
+}

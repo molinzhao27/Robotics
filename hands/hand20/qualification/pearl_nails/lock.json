@@ -1,0 +1,20 @@
+{
+ "revision": "31dbbd6ce9086a986abd2337900f90b7dbaf8034+b6514e3e",
+ "skeleton_sha256": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18",
+ "neutral": {
+  "organic_skin": "d0a26efb34d339879c0c2a28c3ee50d4bf312926a43b2fc46b71325f55e5e281",
+  "organic_nail_thumb": "2551b955aec1f8eb60617a376b90eed2c35696fba9e6baaa15fe50e17756c7af",
+  "organic_nail_index": "d6f2f2d1e5da1e1410f2d67ee26e9d0d60ac0bc3e6334778c6c10159c63eb61c",
+  "organic_nail_middle": "b4b5bd38f965d52e3816740b58da7d0ef401e5f1084dcb467781e54547791115",
+  "organic_nail_ring": "23961b350378b1cda98f72f3e161fcc0b246d93ece92b496b27b2e6c22230519",
+  "organic_nail_little": "ffd4b2f818c6bd2eb8587b9ddd0699fb3a208ec05633e74527861791ac2f5ddd"
+ },
+ "hero": {
+  "organic_skin": "8abfc34a1a9e29a7df624759b444ec036cb943c949b7fd8323f3c427302895b5",
+  "organic_nail_thumb": "867e11fceb45f5006c796a4466976af3cdbbdfe19850ad26a2ffb09d0d8ba010",
+  "organic_nail_index": "4b85ab94c788fed1835f6e39e34e889abbdbe16cc2107e5d593be03ccd326ef1",
+  "organic_nail_middle": "eca248c0c2bba63a26d62a99d042d609773ae75143ab2e630f5e3e0bf99905f4",
+  "organic_nail_ring": "07eb50b70a4673b2da2aab1b7eac2383d066998a2fc4018b421c835097787b92",
+  "organic_nail_little": "d95ae36ff57e187fbdb17259d8e9c939dcbd1120f2465c3b3e3a52eb95db49d0"
+ }
+}

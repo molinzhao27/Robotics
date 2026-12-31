@@ -1,0 +1,6179 @@
+{
+  "schema": "hand20.clearance.v1",
+  "status": "review",
+  "profile": "slim",
+  "units": {
+    "length": "mm",
+    "volume": "mm3",
+    "angles": "degree"
+  },
+  "continuous": false,
+  "findings": "findings.jsonl",
+  "unavailable_variants": {},
+  "unsupported": {},
+  "sources": {
+    "cadquery": "2.8.0",
+    "ocp": "7.9.3.1",
+    "numpy": "2.5.5",
+    "python": "3.12.3",
+    "sha256": {
+      "handcad.assembly": "6913a5b0f7352017559b3d5910039395afdcd1063210d87da7813701e63ac731",
+      "handcad.core": "7e6d4238e11323ef5d2c4ef527ff0e8028db6bcbf27e273bdd2bf73d0cd3c225",
+      "handcad.drives": "542ac70f84d1e4503eb406831fdfc1e4e039a79037cc2bc05a137744fd582756",
+      "handcad.skeleton": "bdbfe4004a11bee7151e5402e5d2f6d9ac75b09262222beab9b2707c84c68e20",
+      "slim.architecture": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "slim.architecture.stack": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+      "slim.assembly": "b2aa7cbad59e94284fdb253ffe26d643a0d19b4ebcda3863a434afa4150ce164",
+      "slim.drives": "1c51624b771b71a59c751322eda80b73b784be348becb2dc121a656ac2041166",
+      "slim.electronics": "143d6ff393bcb5917e03eecf5998293b67374f9ffd8501fd2600c0d664625217",
+      "slim.fingers": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+      "slim.links": "37832cfabc4f21163c1666b113fabc6e190fe1bbfa5881387af0237e30fe991b",
+      "slim.palm": "eae92437ff705726647fa5c8ad3607ea4f4d21b66edf1ded0457d0060f9cf34b",
+      "slim.profile": "75342809438f91b803f2d1d2dcfdea3019b5c0960a56439540e3a62f2f4b72c5",
+      "slim.thumb": "eee78cd630313518f26116e8dc1ac1b03476663ff2b1260f2a86078c0af762c6",
+      "slim.tipshape": "1ab8d26659feeea5e393a9d550dd67ce731a2813a3d4a844f15212b8e9c861c6",
+      "slim.wiring": "50a211aec2e6a67f98d231810bff00bae526a8b379fa03daa5018c94a75cb7c0",
+      "slim.wiring.feeds": "cd78beab47f6d9ef42717bbb407ed7fe7193a1166d22264a65add1cf891671db",
+      "slim.wiring.rod": "076c74ef3405347107a47e54e401cf8f8cab0dd8fdd4dc9536f1024ea54e0ef5",
+      "slim.wiring.routes": "56668dd852e50270cdb76f8c1702d61f141bad36824736dc4c635c1edc31d5f1",
+      "slim.wiring.shapes": "becc75ebcde39e043e2215d7fccc628dd519dde988c50e788928c98586c4703c",
+      "slim.wiring.simulate": "98866d7b926536dec17dd765676f3c6df6a982d36903f9c5e7af85f3c03c7ffe",
+      "clearance/__init__.py": "7681d1c3f17a98745b72f8db3d9e9ea884a7b9b863ff0cb4762f97f5090b0383",
+      "clearance/__main__.py": "46b29805bfba1aa4702774be95b4c0ec0d5d0c5c8c94509d7cab5295bd13c875",
+      "clearance/geometry.py": "76fb9a9d49b64119f79831039989ea69cd7b2a9700e998b9c442a169178aaf0c",
+      "clearance/model.py": "521b1e5f771e352b86dc23dfe81b21f93c92bd8fe8b5b3b24b4cd782b93c2b55",
+      "clearance/pairs.py": "647882609d0997b042394d7608a6b0cbeb849f8e1fa420fc8e2c65b5d8f453c1",
+      "clearance/staged_paths.py": "e2de586ae0949f9452d2a0854bd5233ae59663d69198e0a89859d8988956a5f9",
+      "clearance/test_clearance.py": "a94786d7c0e4fd2a92694c81e8f5c533f1bbbb38464421ebdd5cb108f2cb55ae",
+      "clearance/test_staged_paths.py": "bb1b9a2d1b6fda8a05db31e65e9924f845afac33aee624ab1903e3ae62e21310",
+      "skeleton.config": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18"
+    }
+  },
+  "profile_schema": "hand20.slim.v0.2",
+  "modules": {
+    "mechanism": [
+      "fingers",
+      "thumb",
+      "palm",
+      "drives",
+      "electronics"
+    ]
+  },
+  "limits": {
+    "rigid_mm": 0.4,
+    "cover_mm": 0.8,
+    "touch_mm": 1e-05,
+    "noise_mm3": 1e-06,
+    "near_mm": 0.0,
+    "slim_tip_slide_mm": 0.2
+  },
+  "target_roundoff_mm": 1e-09,
+  "spread_proxy_warning_deg": null,
+  "strip_gap_warning_mm": 0.5,
+  "spread_warnings": [],
+  "coupled_warnings": [],
+  "hardware_mismatches": [],
+  "coverage": {
+    "rf_via1": {
+      "mechanism": {
+        "pairs": 84666,
+        "broad_rejected": 82955,
+        "min_rejected_bound_mm": 0.4059897404007824,
+        "exact": 1711,
+        "counts": {
+          "info": 668,
+          "clear": 992,
+          "review": 51
+        },
+        "moving_rigid": {
+          "pairs": 60119,
+          "nearest_exact": {
+            "a": "drive_little_pip_stator",
+            "b": "little_pip_link",
+            "gap_mm": 0.39999999999999086
+          },
+          "rejected_bound_mm": 0.4059897404007824,
+          "minimum_gap_interval_mm": [
+            0.39999999999999086,
+            0.39999999999999086
+          ]
+        }
+      }
+    },
+    "cf_via1": {
+      "mechanism": {
+        "pairs": 84666,
+        "broad_rejected": 82996,
+        "min_rejected_bound_mm": 0.4006125122550653,
+        "exact": 1670,
+        "counts": {
+          "info": 667,
+          "clear": 951,
+          "review": 52
+        },
+        "moving_rigid": {
+          "pairs": 60119,
+          "nearest_exact": {
+            "a": "drive_little_pip_stator",
+            "b": "little_pip_link",
+            "gap_mm": 0.39999999999999014
+          },
+          "rejected_bound_mm": 0.4201014294093137,
+          "minimum_gap_interval_mm": [
+            0.39999999999999014,
+            0.39999999999999014
+          ]
+        }
+      }
+    },
+    "cf_via2": {
+      "mechanism": {
+        "pairs": 84666,
+        "broad_rejected": 82938,
+        "min_rejected_bound_mm": 0.4059897404007824,
+        "exact": 1728,
+        "counts": {
+          "info": 668,
+          "clear": 1009,
+          "review": 51
+        },
+        "moving_rigid": {
+          "pairs": 60119,
+          "nearest_exact": {
+            "a": "drive_little_pip_stator",
+            "b": "little_pip_link",
+            "gap_mm": 0.39999999999999086
+          },
+          "rejected_bound_mm": 0.4059897404007824,
+          "minimum_gap_interval_mm": [
+            0.39999999999999086,
+            0.39999999999999086
+          ]
+        }
+      }
+    }
+  },
+  "exact_jobs": 2930,
+  "mechanism_complete": true,
+  "selectors": {
+    "focus": [],
+    "against": []
+  },
+  "angles_deg": {
+    "rf_via1": {
+      "index_spread": 0.0,
+      "index_mcp": 59.0,
+      "index_pip": 94.0,
+      "index_dip": 61.0,
+      "middle_spread": 0.0,
+      "middle_mcp": 72.0,
+      "middle_pip": 96.0,
+      "middle_dip": 62.0,
+      "ring_spread": 0.0,
+      "ring_mcp": 76.0,
+      "ring_pip": 90.0,
+      "ring_dip": 55.0,
+      "little_spread": 0.0,
+      "little_mcp": 72.0,
+      "little_pip": 85.0,
+      "little_dip": 50.0,
+      "thumb_opposition": 47.19,
+      "thumb_cmc": 55.0,
+      "thumb_mcp": 58.68,
+      "thumb_ip": 0.0
+    },
+    "cf_via1": {
+      "index_spread": 1.2,
+      "index_mcp": 30.33,
+      "index_pip": 45.68,
+      "index_dip": 70.07,
+      "middle_spread": 0.0,
+      "middle_mcp": 15.0,
+      "middle_pip": 20.0,
+      "middle_dip": 10.0,
+      "ring_spread": 0.0,
+      "ring_mcp": 15.0,
+      "ring_pip": 20.0,
+      "ring_dip": 10.0,
+      "little_spread": 0.0,
+      "little_mcp": 15.0,
+      "little_pip": 20.0,
+      "little_dip": 10.0,
+      "thumb_opposition": 41.09,
+      "thumb_cmc": 40.0,
+      "thumb_mcp": 0.5,
+      "thumb_ip": 0.5
+    },
+    "cf_via2": {
+      "index_spread": 0.0,
+      "index_mcp": 59.0,
+      "index_pip": 94.0,
+      "index_dip": 61.0,
+      "middle_spread": 0.0,
+      "middle_mcp": 72.0,
+      "middle_pip": 96.0,
+      "middle_dip": 62.0,
+      "ring_spread": 0.0,
+      "ring_mcp": 76.0,
+      "ring_pip": 90.0,
+      "ring_dip": 55.0,
+      "little_spread": 0.0,
+      "little_mcp": 72.0,
+      "little_pip": 85.0,
+      "little_dip": 50.0,
+      "thumb_opposition": 44.14,
+      "thumb_cmc": 40.0,
+      "thumb_mcp": 58.68,
+      "thumb_ip": 0.0
+    }
+  },
+  "axes": {
+    "index_spread": {
+      "parent": "palm",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "limits_deg": [
+        -15,
+        2
+      ],
+      "sampled_deg": [
+        0.0,
+        1.2
+      ]
+    },
+    "index_mcp": {
+      "parent": "index_spread",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        -5,
+        95
+      ],
+      "sampled_deg": [
+        30.33,
+        59.0
+      ]
+    },
+    "index_pip": {
+      "parent": "index_mcp",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        110
+      ],
+      "sampled_deg": [
+        45.68,
+        94.0
+      ]
+    },
+    "index_dip": {
+      "parent": "index_pip",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        80
+      ],
+      "sampled_deg": [
+        61.0,
+        70.07
+      ]
+    },
+    "middle_spread": {
+      "parent": "palm",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "limits_deg": [
+        -7,
+        7
+      ],
+      "sampled_deg": [
+        0.0
+      ]
+    },
+    "middle_mcp": {
+      "parent": "middle_spread",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        -5,
+        95
+      ],
+      "sampled_deg": [
+        15.0,
+        72.0
+      ]
+    },
+    "middle_pip": {
+      "parent": "middle_mcp",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        110
+      ],
+      "sampled_deg": [
+        20.0,
+        96.0
+      ]
+    },
+    "middle_dip": {
+      "parent": "middle_pip",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        80
+      ],
+      "sampled_deg": [
+        10.0,
+        62.0
+      ]
+    },
+    "ring_spread": {
+      "parent": "palm",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "limits_deg": [
+        -7,
+        8
+      ],
+      "sampled_deg": [
+        0.0
+      ]
+    },
+    "ring_mcp": {
+      "parent": "ring_spread",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        -5,
+        95
+      ],
+      "sampled_deg": [
+        15.0,
+        76.0
+      ]
+    },
+    "ring_pip": {
+      "parent": "ring_mcp",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        110
+      ],
+      "sampled_deg": [
+        20.0,
+        90.0
+      ]
+    },
+    "ring_dip": {
+      "parent": "ring_pip",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        80
+      ],
+      "sampled_deg": [
+        10.0,
+        55.0
+      ]
+    },
+    "little_spread": {
+      "parent": "palm",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "limits_deg": [
+        -3,
+        16
+      ],
+      "sampled_deg": [
+        0.0
+      ]
+    },
+    "little_mcp": {
+      "parent": "little_spread",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        -5,
+        95
+      ],
+      "sampled_deg": [
+        15.0,
+        72.0
+      ]
+    },
+    "little_pip": {
+      "parent": "little_mcp",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        110
+      ],
+      "sampled_deg": [
+        20.0,
+        85.0
+      ]
+    },
+    "little_dip": {
+      "parent": "little_pip",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        80
+      ],
+      "sampled_deg": [
+        10.0,
+        50.0
+      ]
+    },
+    "thumb_opposition": {
+      "parent": "palm",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "limits_deg": [
+        -20,
+        85
+      ],
+      "sampled_deg": [
+        41.09,
+        44.14,
+        47.19
+      ]
+    },
+    "thumb_cmc": {
+      "parent": "thumb_opposition",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        -15,
+        65
+      ],
+      "sampled_deg": [
+        40.0,
+        55.0
+      ]
+    },
+    "thumb_mcp": {
+      "parent": "thumb_cmc",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        75
+      ],
+      "sampled_deg": [
+        0.5,
+        58.68
+      ]
+    },
+    "thumb_ip": {
+      "parent": "thumb_mcp",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "limits_deg": [
+        0,
+        80
+      ],
+      "sampled_deg": [
+        0.0,
+        0.5
+      ]
+    }
+  },
+  "parts": [
+    {
+      "name": "drive_index_dip_contacts",
+      "link": "index_pip",
+      "group": "drive",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_dip_rotor",
+      "link": "index_dip",
+      "group": "drive",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_dip_stator",
+      "link": "index_pip",
+      "group": "drive",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_mcp_contacts",
+      "link": "index_spread",
+      "group": "drive",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_mcp_rotor",
+      "link": "index_mcp",
+      "group": "drive",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_mcp_stator",
+      "link": "index_spread",
+      "group": "drive",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_pip_contacts",
+      "link": "index_mcp",
+      "group": "drive",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_pip_rotor",
+      "link": "index_pip",
+      "group": "drive",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_pip_stator",
+      "link": "index_mcp",
+      "group": "drive",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_spread_contacts",
+      "link": "palm",
+      "group": "drive",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_spread_rotor",
+      "link": "index_spread",
+      "group": "drive",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_index_spread_stator",
+      "link": "palm",
+      "group": "drive",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_dip_contacts",
+      "link": "little_pip",
+      "group": "drive",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_dip_rotor",
+      "link": "little_dip",
+      "group": "drive",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_dip_stator",
+      "link": "little_pip",
+      "group": "drive",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_mcp_contacts",
+      "link": "little_spread",
+      "group": "drive",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_mcp_rotor",
+      "link": "little_mcp",
+      "group": "drive",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_mcp_stator",
+      "link": "little_spread",
+      "group": "drive",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_pip_contacts",
+      "link": "little_mcp",
+      "group": "drive",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_pip_rotor",
+      "link": "little_pip",
+      "group": "drive",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_pip_stator",
+      "link": "little_mcp",
+      "group": "drive",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_spread_contacts",
+      "link": "palm",
+      "group": "drive",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_spread_rotor",
+      "link": "little_spread",
+      "group": "drive",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_little_spread_stator",
+      "link": "palm",
+      "group": "drive",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_dip_contacts",
+      "link": "middle_pip",
+      "group": "drive",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_dip_rotor",
+      "link": "middle_dip",
+      "group": "drive",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_dip_stator",
+      "link": "middle_pip",
+      "group": "drive",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_mcp_contacts",
+      "link": "middle_spread",
+      "group": "drive",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_mcp_rotor",
+      "link": "middle_mcp",
+      "group": "drive",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_mcp_stator",
+      "link": "middle_spread",
+      "group": "drive",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_pip_contacts",
+      "link": "middle_mcp",
+      "group": "drive",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_pip_rotor",
+      "link": "middle_pip",
+      "group": "drive",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_pip_stator",
+      "link": "middle_mcp",
+      "group": "drive",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_spread_contacts",
+      "link": "palm",
+      "group": "drive",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_spread_rotor",
+      "link": "middle_spread",
+      "group": "drive",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_middle_spread_stator",
+      "link": "palm",
+      "group": "drive",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_dip_contacts",
+      "link": "ring_pip",
+      "group": "drive",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_dip_rotor",
+      "link": "ring_dip",
+      "group": "drive",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_dip_stator",
+      "link": "ring_pip",
+      "group": "drive",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_mcp_contacts",
+      "link": "ring_spread",
+      "group": "drive",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_mcp_rotor",
+      "link": "ring_mcp",
+      "group": "drive",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_mcp_stator",
+      "link": "ring_spread",
+      "group": "drive",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_pip_contacts",
+      "link": "ring_mcp",
+      "group": "drive",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_pip_rotor",
+      "link": "ring_pip",
+      "group": "drive",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_pip_stator",
+      "link": "ring_mcp",
+      "group": "drive",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_spread_contacts",
+      "link": "palm",
+      "group": "drive",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_spread_rotor",
+      "link": "ring_spread",
+      "group": "drive",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_ring_spread_stator",
+      "link": "palm",
+      "group": "drive",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_cmc_contacts",
+      "link": "thumb_opposition",
+      "group": "drive",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_cmc_rotor",
+      "link": "thumb_cmc",
+      "group": "drive",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_cmc_stator",
+      "link": "thumb_opposition",
+      "group": "drive",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_ip_contacts",
+      "link": "thumb_mcp",
+      "group": "drive",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_ip_rotor",
+      "link": "thumb_ip",
+      "group": "drive",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_ip_stator",
+      "link": "thumb_mcp",
+      "group": "drive",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_mcp_contacts",
+      "link": "thumb_cmc",
+      "group": "drive",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_mcp_rotor",
+      "link": "thumb_mcp",
+      "group": "drive",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_mcp_stator",
+      "link": "thumb_cmc",
+      "group": "drive",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_opposition_contacts",
+      "link": "palm",
+      "group": "drive",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 0.6283185,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_opposition_rotor",
+      "link": "thumb_opposition",
+      "group": "drive",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 306.5505994,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "drive_thumb_opposition_stator",
+      "link": "palm",
+      "group": "drive",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 3488.5780833,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_ear_screw_1",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_ear_screw_2",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_ear_screw_3",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_ear_screw_4",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_link",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 685.5799627,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_rotor_screw_1",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_rotor_screw_2",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_rotor_screw_3",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_rotor_screw_4",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_rotor_screw_5",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_tip",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 754.2996631,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_tip_screw_1",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_dip_tip_screw_2",
+      "link": "index_dip",
+      "group": "finger",
+      "joint": "index_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_cheek",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 2786.9642374,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_cheek_screw_1",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_cheek_screw_2",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_ear_screw_1",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_ear_screw_2",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_ear_screw_3",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_ear_screw_4",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_link",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 3825.1780366,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_rotor_screw_1",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_rotor_screw_2",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_rotor_screw_3",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_rotor_screw_4",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_mcp_rotor_screw_5",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_cheek",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 556.3635803,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_cheek_screw_1",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_cheek_screw_2",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_ear_screw_1",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_ear_screw_2",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_ear_screw_3",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_ear_screw_4",
+      "link": "index_mcp",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_link",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1550.8397233,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_rotor_screw_1",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_rotor_screw_2",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_rotor_screw_3",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_rotor_screw_4",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_pip_rotor_screw_5",
+      "link": "index_pip",
+      "group": "finger",
+      "joint": "index_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_ear_screw_1",
+      "link": "palm",
+      "group": "palm",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_ear_screw_2",
+      "link": "palm",
+      "group": "palm",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_ear_screw_3",
+      "link": "palm",
+      "group": "palm",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_ear_screw_4",
+      "link": "palm",
+      "group": "palm",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_rotor_screw_1",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_rotor_screw_2",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_rotor_screw_3",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_rotor_screw_4",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_rotor_screw_5",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "index_spread_yoke",
+      "link": "index_spread",
+      "group": "finger",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1475.1374477,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j1",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j10",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j2",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j3",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j4",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j5",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j6",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j7",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j8",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "interposer_j9",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "reference",
+      "neutral_volume_mm3": 133.2,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_ear_screw_1",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_ear_screw_2",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_ear_screw_3",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_ear_screw_4",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_link",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 591.5593252,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_rotor_screw_1",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_rotor_screw_2",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_rotor_screw_3",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_rotor_screw_4",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_rotor_screw_5",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_tip",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 456.0796732,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_tip_screw_1",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_dip_tip_screw_2",
+      "link": "little_dip",
+      "group": "finger",
+      "joint": "little_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_cheek",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 1170.6610108,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_cheek_screw_1",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_cheek_screw_2",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_ear_screw_1",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_ear_screw_2",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_ear_screw_3",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_ear_screw_4",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_link",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 2539.2733983,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_rotor_screw_1",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_rotor_screw_2",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_rotor_screw_3",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_rotor_screw_4",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_mcp_rotor_screw_5",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_cheek",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 157.9543782,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_cheek_screw_1",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_cheek_screw_2",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_ear_screw_1",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_ear_screw_2",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_ear_screw_3",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_ear_screw_4",
+      "link": "little_mcp",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_link",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1103.288379,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_rotor_screw_1",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_rotor_screw_2",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_rotor_screw_3",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_rotor_screw_4",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_pip_rotor_screw_5",
+      "link": "little_pip",
+      "group": "finger",
+      "joint": "little_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_ear_screw_1",
+      "link": "palm",
+      "group": "palm",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_ear_screw_2",
+      "link": "palm",
+      "group": "palm",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_ear_screw_3",
+      "link": "palm",
+      "group": "palm",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_ear_screw_4",
+      "link": "palm",
+      "group": "palm",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_rotor_screw_1",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_rotor_screw_2",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_rotor_screw_3",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_rotor_screw_4",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_rotor_screw_5",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "little_spread_yoke",
+      "link": "little_spread",
+      "group": "finger",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1475.1374477,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_index_dip",
+      "link": "index_pip",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 48.1712892,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_index_mcp",
+      "link": "index_spread",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 40.4349675,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_index_pip",
+      "link": "index_mcp",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 67.5725228,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_index_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 71.702331,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_j1",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 50.5688501,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_j2",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 45.7363037,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_j3",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 44.3760924,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_j4",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 45.9273647,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_j5",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 50.9498194,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_little_dip",
+      "link": "little_pip",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 44.9508582,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_little_mcp",
+      "link": "little_spread",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 40.2933896,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_little_pip",
+      "link": "little_mcp",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 49.3190395,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_little_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 65.3954911,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_middle_dip",
+      "link": "middle_pip",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 50.7258765,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_middle_mcp",
+      "link": "middle_spread",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 40.3517005,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_middle_pip",
+      "link": "middle_mcp",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 72.3909745,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_middle_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 55.6923069,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_ring_dip",
+      "link": "ring_pip",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 48.4720313,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_ring_mcp",
+      "link": "ring_spread",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 40.3511977,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_ring_pip",
+      "link": "ring_mcp",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 67.2182451,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_ring_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 53.7978961,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_thumb_cmc",
+      "link": "thumb_opposition",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 56.137632,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_thumb_ip",
+      "link": "thumb_mcp",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 44.4692131,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_thumb_mcp",
+      "link": "thumb_cmc",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 48.7419163,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "loom_thumb_opposition",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 64.7102648,
+      "pose_mode": "posed_world",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_ear_screw_1",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_ear_screw_2",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_ear_screw_3",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_ear_screw_4",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_link",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 725.613447,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_rotor_screw_1",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_rotor_screw_2",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_rotor_screw_3",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_rotor_screw_4",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_rotor_screw_5",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_tip",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 923.0615527,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_tip_screw_1",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_dip_tip_screw_2",
+      "link": "middle_dip",
+      "group": "finger",
+      "joint": "middle_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_cheek",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 3197.1498969,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_cheek_screw_1",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_cheek_screw_2",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_ear_screw_1",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_ear_screw_2",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_ear_screw_3",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_ear_screw_4",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_link",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 4112.7933242,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_rotor_screw_1",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_rotor_screw_2",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_rotor_screw_3",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_rotor_screw_4",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_mcp_rotor_screw_5",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_cheek",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 800.0694197,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_cheek_screw_1",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_cheek_screw_2",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_ear_screw_1",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_ear_screw_2",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_ear_screw_3",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_ear_screw_4",
+      "link": "middle_mcp",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_link",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1911.5935556,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_rotor_screw_1",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_rotor_screw_2",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_rotor_screw_3",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_rotor_screw_4",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_pip_rotor_screw_5",
+      "link": "middle_pip",
+      "group": "finger",
+      "joint": "middle_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_ear_screw_1",
+      "link": "palm",
+      "group": "palm",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_ear_screw_2",
+      "link": "palm",
+      "group": "palm",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_ear_screw_3",
+      "link": "palm",
+      "group": "palm",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_ear_screw_4",
+      "link": "palm",
+      "group": "palm",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_rotor_screw_1",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_rotor_screw_2",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_rotor_screw_3",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_rotor_screw_4",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_rotor_screw_5",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "middle_spread_yoke",
+      "link": "middle_spread",
+      "group": "finger",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1475.1374477,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_arm_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 31.3373867,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_arm_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 31.3373867,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_arm_3_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 31.3373867,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_arm_4_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 31.3373867,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 29.4269495,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 29.4269495,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_3_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_3_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 29.4269495,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_4_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_4_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 29.4269495,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_insulator_1",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 7.5555303,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_insulator_2",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 7.5555303,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_insulator_3",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 7.5555303,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_board_insulator_4",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 7.5555303,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_cuff_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_cuff_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 26.6717728,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_cuff_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_cuff_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 26.6717728,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_frame",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 49898.4004556,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 3792.2277157,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 20.7957726,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 20.7957726,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_3_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_3_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 20.7957726,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_4_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_guard_4_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 20.7957726,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_index_spread_seat",
+      "link": "palm",
+      "group": "palm",
+      "joint": "index_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 571.7691512,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_index_spread_seat_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_index_spread_seat_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_index_spread_seat_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_index_spread_seat_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_little_spread_seat",
+      "link": "palm",
+      "group": "palm",
+      "joint": "little_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 571.7691512,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_little_spread_seat_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_little_spread_seat_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_little_spread_seat_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_little_spread_seat_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_middle_spread_seat",
+      "link": "palm",
+      "group": "palm",
+      "joint": "middle_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 571.7691512,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_middle_spread_seat_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_middle_spread_seat_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_middle_spread_seat_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_middle_spread_seat_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_ring_spread_seat",
+      "link": "palm",
+      "group": "palm",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 571.7691512,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_ring_spread_seat_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_ring_spread_seat_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_ring_spread_seat_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_ring_spread_seat_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_thumb_opposition_seat",
+      "link": "palm",
+      "group": "palm",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 571.7691512,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_thumb_opposition_seat_1_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_thumb_opposition_seat_1_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_thumb_opposition_seat_2_insert",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 19.6035382,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "palm_thumb_opposition_seat_2_screw",
+      "link": "palm",
+      "group": "palm",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 32.5685422,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_ear_screw_1",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_ear_screw_2",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_ear_screw_3",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_ear_screw_4",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_link",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 669.8280355,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_rotor_screw_1",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_rotor_screw_2",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_rotor_screw_3",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_rotor_screw_4",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_rotor_screw_5",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_tip",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 686.0587404,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_tip_screw_1",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_dip_tip_screw_2",
+      "link": "ring_dip",
+      "group": "finger",
+      "joint": "ring_dip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_cheek",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 2756.8202169,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_cheek_screw_1",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_cheek_screw_2",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_ear_screw_1",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_ear_screw_2",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_ear_screw_3",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_ear_screw_4",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_link",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 3804.0180012,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_rotor_screw_1",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_rotor_screw_2",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_rotor_screw_3",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_rotor_screw_4",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_mcp_rotor_screw_5",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_cheek",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 585.092501,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_cheek_screw_1",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_cheek_screw_2",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_ear_screw_1",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_ear_screw_2",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_ear_screw_3",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_ear_screw_4",
+      "link": "ring_mcp",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_link",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1593.1995515,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_rotor_screw_1",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_rotor_screw_2",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_rotor_screw_3",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_rotor_screw_4",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_pip_rotor_screw_5",
+      "link": "ring_pip",
+      "group": "finger",
+      "joint": "ring_pip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_ear_screw_1",
+      "link": "palm",
+      "group": "palm",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_ear_screw_2",
+      "link": "palm",
+      "group": "palm",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_ear_screw_3",
+      "link": "palm",
+      "group": "palm",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_ear_screw_4",
+      "link": "palm",
+      "group": "palm",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_rotor_screw_1",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_rotor_screw_2",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_rotor_screw_3",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_rotor_screw_4",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_rotor_screw_5",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "ring_spread_yoke",
+      "link": "ring_spread",
+      "group": "finger",
+      "joint": "ring_spread",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1475.1374477,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_index_dip",
+      "link": "index_pip",
+      "group": "electronics",
+      "joint": "index_dip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.2623216,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_index_mcp",
+      "link": "index_spread",
+      "group": "electronics",
+      "joint": "index_mcp",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2144377,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_index_pip",
+      "link": "index_mcp",
+      "group": "electronics",
+      "joint": "index_pip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.8981849,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_index_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": "index_spread",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2149285,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_little_dip",
+      "link": "little_pip",
+      "group": "electronics",
+      "joint": "little_dip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.2623216,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_little_mcp",
+      "link": "little_spread",
+      "group": "electronics",
+      "joint": "little_mcp",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2144377,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_little_pip",
+      "link": "little_mcp",
+      "group": "electronics",
+      "joint": "little_pip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.8981849,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_little_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": "little_spread",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2149285,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_middle_dip",
+      "link": "middle_pip",
+      "group": "electronics",
+      "joint": "middle_dip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.2623216,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_middle_mcp",
+      "link": "middle_spread",
+      "group": "electronics",
+      "joint": "middle_mcp",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2144377,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_middle_pip",
+      "link": "middle_mcp",
+      "group": "electronics",
+      "joint": "middle_pip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.8981849,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_middle_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": "middle_spread",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2149285,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_ring_dip",
+      "link": "ring_pip",
+      "group": "electronics",
+      "joint": "ring_dip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.2623216,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_ring_mcp",
+      "link": "ring_spread",
+      "group": "electronics",
+      "joint": "ring_mcp",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2144377,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_ring_pip",
+      "link": "ring_mcp",
+      "group": "electronics",
+      "joint": "ring_pip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.8981849,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_ring_spread",
+      "link": "palm",
+      "group": "electronics",
+      "joint": "ring_spread",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2149285,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_thumb_cmc",
+      "link": "thumb_opposition",
+      "group": "electronics",
+      "joint": "thumb_cmc",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2149285,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_thumb_ip",
+      "link": "thumb_mcp",
+      "group": "electronics",
+      "joint": "thumb_ip",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 96.0276275,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_thumb_mcp",
+      "link": "thumb_cmc",
+      "group": "electronics",
+      "joint": "thumb_mcp",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2149285,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "tap_thumb_opposition",
+      "link": "palm",
+      "group": "electronics",
+      "joint": "thumb_opposition",
+      "channel": "routing",
+      "process": "reference",
+      "neutral_volume_mm3": 97.2149285,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_ear_screw_1",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_ear_screw_2",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_ear_screw_3",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_ear_screw_4",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_rotor_screw_1",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_rotor_screw_2",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_rotor_screw_3",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_rotor_screw_4",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_rotor_screw_5",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_cmc_yoke",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_cmc",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1575.00904,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_blade",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 671.5690441,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_ear_screw_1",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_ear_screw_2",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_ear_screw_3",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_ear_screw_4",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_pad",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "soft",
+      "process": "cast",
+      "neutral_volume_mm3": 932.5350205,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_rotor_screw_1",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_rotor_screw_2",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_rotor_screw_3",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_rotor_screw_4",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_rotor_screw_5",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_tip",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "print",
+      "neutral_volume_mm3": 556.6020763,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_tip_screw_1",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 29.2823233,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_ip_tip_screw_2",
+      "link": "thumb_ip",
+      "group": "thumb",
+      "joint": "thumb_ip",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 29.2823233,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_ear_screw_1",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_ear_screw_2",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_ear_screw_3",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_ear_screw_4",
+      "link": "thumb_cmc",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_rotor_screw_1",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_rotor_screw_2",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_rotor_screw_3",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_rotor_screw_4",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_rotor_screw_5",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_mcp_yoke",
+      "link": "thumb_mcp",
+      "group": "thumb",
+      "joint": "thumb_mcp",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 2029.2344116,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_ear_screw_1",
+      "link": "palm",
+      "group": "palm",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_ear_screw_2",
+      "link": "palm",
+      "group": "palm",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_ear_screw_3",
+      "link": "palm",
+      "group": "palm",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_ear_screw_4",
+      "link": "palm",
+      "group": "palm",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 10.3044239,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_rotor_screw_1",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_rotor_screw_2",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_rotor_screw_3",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_rotor_screw_4",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_rotor_screw_5",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 8.2938046,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "thumb_opposition_yoke",
+      "link": "thumb_opposition",
+      "group": "thumb",
+      "joint": "thumb_opposition",
+      "channel": "rigid",
+      "process": "machine",
+      "neutral_volume_mm3": 1463.8065288,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "wrist_interposer",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "rigid",
+      "process": "buy",
+      "neutral_volume_mm3": 1634.2853116,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    },
+    {
+      "name": "wrist_loom_band",
+      "link": "palm",
+      "group": "electronics",
+      "joint": null,
+      "channel": "routing",
+      "process": "cast",
+      "neutral_volume_mm3": 72.2109023,
+      "pose_mode": "rigid",
+      "variants": [
+        "mechanism"
+      ]
+    }
+  ],
+  "counts": {
+    "hard": 0,
+    "review": 146,
+    "info": 713,
+    "clear": 2071,
+    "error": 0
+  },
+  "codes": {
+    "nominal_mate": 626,
+    "clear": 2071,
+    "motor_running_gap": 38,
+    "tongue_fit": 4,
+    "interference": 83,
+    "route_terminal": 41,
+    "running_clearance": 48,
+    "route_disconnect": 9,
+    "trace_overlap": 2,
+    "fixed_gap": 4,
+    "missing_mate": 1,
+    "flexible_fit": 3
+  },
+  "channels": {
+    "rigid": {
+      "info": 631,
+      "clear": 1214
+    },
+    "routing": {
+      "info": 81,
+      "clear": 844,
+      "review": 143
+    },
+    "soft": {
+      "clear": 14,
+      "review": 3,
+      "info": 1
+    }
+  },
+  "methods": {
+    "common+distance": 2661,
+    "distance": 184,
+    "common": 85
+  },
+  "cache_hits": 2559,
+  "records": 859,
+  "elapsed_s": 149.159,
+  "worst": {
+    "hard": [],
+    "review": [
+      {
+        "a": "loom_thumb_opposition",
+        "b": "tap_thumb_opposition",
+        "code": "interference",
+        "common_mm3": 0.04256217272095773,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_little_spread",
+        "b": "tap_little_spread",
+        "code": "interference",
+        "common_mm3": 0.012184089517435943,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j10",
+        "b": "loom_little_spread",
+        "code": "interference",
+        "common_mm3": 0.006975117466027401,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_thumb_mcp",
+        "b": "tap_thumb_mcp",
+        "code": "interference",
+        "common_mm3": 0.006578247620979197,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j9",
+        "b": "loom_ring_spread",
+        "code": "interference",
+        "common_mm3": 0.006392619487516878,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j7",
+        "b": "loom_index_spread",
+        "code": "interference",
+        "common_mm3": 0.0053444260260926794,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j6",
+        "b": "loom_thumb_opposition",
+        "code": "interference",
+        "common_mm3": 0.0036064953796910515,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_little_mcp",
+        "b": "tap_little_mcp",
+        "code": "interference",
+        "common_mm3": 0.0034999491421269396,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j4",
+        "b": "loom_j4",
+        "code": "interference",
+        "common_mm3": 0.0034037825157946016,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j2",
+        "b": "loom_j2",
+        "code": "interference",
+        "common_mm3": 0.003403772014664647,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j1",
+        "b": "loom_j1",
+        "code": "interference",
+        "common_mm3": 0.0031194139372338735,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j5",
+        "b": "loom_j5",
+        "code": "interference",
+        "common_mm3": 0.0031193167230757213,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_middle_mcp",
+        "b": "tap_middle_mcp",
+        "code": "interference",
+        "common_mm3": 0.002130185540437611,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_ring_mcp",
+        "b": "tap_ring_mcp",
+        "code": "interference",
+        "common_mm3": 0.0020843331367319863,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j8",
+        "b": "loom_middle_spread",
+        "code": "interference",
+        "common_mm3": 0.0020548728977980903,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_index_spread",
+        "b": "tap_index_spread",
+        "code": "interference",
+        "common_mm3": 0.0013703025966111998,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_thumb_ip",
+        "b": "tap_thumb_mcp",
+        "code": "interference",
+        "common_mm3": 0.0013414111298153597,
+        "gap_mm": 0.0,
+        "pose": "cf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "interposer_j3",
+        "b": "loom_j3",
+        "code": "interference",
+        "common_mm3": 0.0010210201411703737,
+        "gap_mm": 0.0,
+        "pose": "rf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_little_dip",
+        "b": "tap_little_pip",
+        "code": "interference",
+        "common_mm3": 0.0006135385612561691,
+        "gap_mm": 0.0,
+        "pose": "cf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      },
+      {
+        "a": "loom_thumb_ip",
+        "b": "tap_thumb_ip",
+        "code": "interference",
+        "common_mm3": 0.00042308080349182504,
+        "gap_mm": 0.0,
+        "pose": "cf_via1",
+        "variants": [
+          "mechanism"
+        ]
+      }
+    ],
+    "error": []
+  }
+}

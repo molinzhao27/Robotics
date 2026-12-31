@@ -1,0 +1,2533 @@
+{
+  "batch": "closure",
+  "scene": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+  "method": "166c4117d7058d1bfa3507548890986188dce09f4821f2969efbd5b555b07a59",
+  "hinge_sha256": "49a2c61666fc8158b3504413fd5ca4e279305b6cb4b2536741b4e9d3c1eee0f7",
+  "checks": {
+    "neutral>fold": {
+      "q0": {
+        "index_spread": 0.0,
+        "index_mcp": 0.0,
+        "index_pip": 0.0,
+        "index_dip": 0.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 0.0,
+        "middle_pip": 0.0,
+        "middle_dip": 0.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 0.0,
+        "ring_pip": 0.0,
+        "ring_dip": 0.0,
+        "little_spread": 0.0,
+        "little_mcp": 0.0,
+        "little_pip": 0.0,
+        "little_dip": 0.0,
+        "thumb_opposition": 0.0,
+        "thumb_cmc": 0.0,
+        "thumb_mcp": 0.0,
+        "thumb_ip": 0.0
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 0.0,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 0.0,
+        "thumb_ip": 0.0
+      },
+      "identifier": "23b41f47eeda75488104d402b88f99210773084bcd79a5019e073b606c6593af",
+      "pad": null,
+      "signed": {
+        "-1": {
+          "q": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              5.3,
+              9.4,
+              6.1,
+              0.0,
+              7.2,
+              9.6,
+              6.2,
+              0.0,
+              7.6,
+              9.0,
+              5.5,
+              0.0,
+              7.2,
+              8.5,
+              5.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              53.09999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": 1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 15.2856,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 15.2856,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 25.4979,
+                  "pair": [
+                    "index_spread_yoke",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 7
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 25.5007,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        },
+        "1": {
+          "q": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              5.8999999999999995,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              47.7,
+              84.6,
+              54.9,
+              0.0,
+              64.8,
+              86.4,
+              55.8,
+              0.0,
+              68.4,
+              81.0,
+              49.5,
+              0.0,
+              64.8,
+              76.5,
+              45.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": -1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 15.2856,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 16.5136,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 25.4934,
+                  "pair": [
+                    "index_spread_yoke",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 7
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 26.2522,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 3
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "synchronized": {
+        "verdict": "clear",
+        "reasons": [],
+        "legs": [
+          {
+            "state": "clear",
+            "cause": null,
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.6959,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 0.0
+              },
+              "rigid": {
+                "gap_mm": 1.6909,
+                "pair": [
+                  "index_mcp_link",
+                  "tap_middle_mcp"
+                ],
+                "t": 0.96875
+              }
+            },
+            "samples": 313
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": null,
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": true
+      }
+    },
+    "fold>fist": {
+      "q0": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 0.0,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 0.0,
+        "thumb_ip": 0.0
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 58.753597051579625,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 53.093492695842656,
+        "thumb_ip": 3.7422121488570237e-11
+      },
+      "identifier": "45978ab8ff54b365ee452af8ab11a66af824a1c49cb2474665f76c58f1ac6f64",
+      "pad": null,
+      "signed": {
+        "-1": {
+          "q": [
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              52.87823734642167,
+              58.99999999999999,
+              47.78414342625839,
+              3.3679909339713215e-11
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              58.753597051579625,
+              58.99999999999999,
+              53.093492695842656,
+              3.7422121488570237e-11
+            ]
+          ],
+          "reverse_sign": 1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "source": "same one-clock image",
+              "samples": 0,
+              "dwell": true
+            },
+            {
+              "state": "clear",
+              "source": "same one-clock image",
+              "samples": 0,
+              "dwell": false
+            },
+            {
+              "state": "clear",
+              "source": "same one-clock image",
+              "samples": 0,
+              "dwell": false
+            }
+          ]
+        },
+        "1": {
+          "q": [
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              5.875359705157963,
+              58.99999999999999,
+              5.309349269584265,
+              3.7422121488570235e-12
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              58.753597051579625,
+              58.99999999999999,
+              53.093492695842656,
+              3.7422121488570237e-11
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              58.753597051579625,
+              58.99999999999999,
+              53.093492695842656,
+              3.7422121488570237e-11
+            ]
+          ],
+          "reverse_sign": -1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "source": "same one-clock image",
+              "samples": 0,
+              "dwell": false
+            },
+            {
+              "state": "clear",
+              "source": "same one-clock image",
+              "samples": 0,
+              "dwell": false
+            },
+            {
+              "state": "clear",
+              "source": "same one-clock image",
+              "samples": 0,
+              "dwell": true
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "synchronized": {
+        "verdict": "clear",
+        "reasons": [],
+        "legs": [
+          {
+            "state": "clear",
+            "cause": null,
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.819,
+                "pair": [
+                  "loom_ring_mcp",
+                  "loom_ring_pip"
+                ],
+                "t": 0.5
+              },
+              "rigid": {
+                "gap_mm": 4.2572,
+                "pair": [
+                  "palm_frame",
+                  "thumb_cmc_yoke"
+                ],
+                "t": 0.09375
+              }
+            },
+            "samples": 33
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": null,
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": true
+      }
+    },
+    "open>fold": {
+      "q0": {
+        "index_spread": -8.0,
+        "index_mcp": 0.0,
+        "index_pip": 0.0,
+        "index_dip": 0.0,
+        "middle_spread": -2.0,
+        "middle_mcp": 0.0,
+        "middle_pip": 0.0,
+        "middle_dip": 0.0,
+        "ring_spread": 2.2,
+        "ring_mcp": 0.0,
+        "ring_pip": 0.0,
+        "ring_dip": 0.0,
+        "little_spread": 6.9,
+        "little_mcp": 0.0,
+        "little_pip": 0.0,
+        "little_dip": 0.0,
+        "thumb_opposition": -0.09170372785645932,
+        "thumb_cmc": 2.4172120231242538,
+        "thumb_mcp": 23.929102592116763,
+        "thumb_ip": 6.37440046210185
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 0.0,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 0.0,
+        "thumb_ip": 0.0
+      },
+      "identifier": "1f97421daad2725a945ff789bd7ad5e00972e92dcf6f3e8d02017fd06dd382bd",
+      "pad": null,
+      "signed": {
+        "-1": {
+          "q": [
+            [
+              -8.0,
+              0.0,
+              0.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0,
+              2.2,
+              0.0,
+              0.0,
+              0.0,
+              6.9,
+              0.0,
+              0.0,
+              0.0,
+              -0.09170372785645932,
+              2.4172120231242538,
+              23.929102592116763,
+              6.37440046210185
+            ],
+            [
+              -7.2,
+              5.3,
+              9.4,
+              6.1,
+              -1.8,
+              7.2,
+              9.6,
+              6.2,
+              1.98,
+              7.6,
+              9.0,
+              5.5,
+              6.21,
+              7.2,
+              8.5,
+              5.0,
+              -0.09170372785645932,
+              2.4172120231242538,
+              23.929102592116763,
+              6.37440046210185
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              -0.009170372785645932,
+              53.34172120231242,
+              2.392910259211676,
+              0.637440046210185
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": 1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 14.0567,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 14.2345,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 25.4956,
+                  "pair": [
+                    "index_spread_yoke",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 9
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 25.5388,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        },
+        "1": {
+          "q": [
+            [
+              -8.0,
+              0.0,
+              0.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0,
+              2.2,
+              0.0,
+              0.0,
+              0.0,
+              6.9,
+              0.0,
+              0.0,
+              0.0,
+              -0.09170372785645932,
+              2.4172120231242538,
+              23.929102592116763,
+              6.37440046210185
+            ],
+            [
+              -8.0,
+              0.0,
+              0.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0,
+              2.2,
+              0.0,
+              0.0,
+              0.0,
+              6.9,
+              0.0,
+              0.0,
+              0.0,
+              -0.08253335507081339,
+              8.075490820811828,
+              21.536192332905085,
+              5.736960415891664
+            ],
+            [
+              -0.8,
+              47.7,
+              84.6,
+              54.9,
+              -0.2,
+              64.8,
+              86.4,
+              55.8,
+              0.22000000000000003,
+              68.4,
+              81.0,
+              49.5,
+              0.6900000000000001,
+              64.8,
+              76.5,
+              45.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": -1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 14.0567,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 15.292,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 25.4966,
+                  "pair": [
+                    "index_spread_yoke",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 9
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 26.1473,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "synchronized": {
+        "verdict": "clear",
+        "reasons": [],
+        "legs": [
+          {
+            "state": "clear",
+            "cause": null,
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.6959,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 0.0
+              },
+              "rigid": {
+                "gap_mm": 1.7588,
+                "pair": [
+                  "index_mcp_link",
+                  "tap_middle_mcp"
+                ],
+                "t": 0.96875
+              }
+            },
+            "samples": 309
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": null,
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": true
+      }
+    },
+    "personal>fold": {
+      "q0": {
+        "index_spread": -0.14,
+        "index_mcp": 0.0,
+        "index_pip": 0.0,
+        "index_dip": 0.0,
+        "middle_spread": 0.17,
+        "middle_mcp": 0.0,
+        "middle_pip": 0.0,
+        "middle_dip": 0.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 0.0,
+        "ring_pip": 0.0,
+        "ring_dip": 0.0,
+        "little_spread": -0.09,
+        "little_mcp": 0.0,
+        "little_pip": 0.0,
+        "little_dip": 0.0,
+        "thumb_opposition": 26.498999323837275,
+        "thumb_cmc": 10.061170025286085,
+        "thumb_mcp": 12.337421808102121,
+        "thumb_ip": 1.8845212890994578
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 0.0,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 0.0,
+        "thumb_ip": 0.0
+      },
+      "identifier": "4ce8a068f127b8e0f06d5fb27db5429ff742983b172b095ee18b40586fbba979",
+      "pad": null,
+      "signed": {
+        "-1": {
+          "q": [
+            [
+              -0.14,
+              0.0,
+              0.0,
+              0.0,
+              0.17,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.09,
+              0.0,
+              0.0,
+              0.0,
+              26.498999323837275,
+              10.061170025286085,
+              12.337421808102121,
+              1.8845212890994578
+            ],
+            [
+              -0.12600000000000003,
+              5.3,
+              9.4,
+              6.1,
+              0.153,
+              7.2,
+              9.6,
+              6.2,
+              0.0,
+              7.6,
+              9.0,
+              5.5,
+              -0.08099999999999999,
+              7.2,
+              8.5,
+              5.0,
+              26.498999323837275,
+              10.061170025286085,
+              12.337421808102121,
+              1.8845212890994578
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              2.6498999323837276,
+              54.10611700252859,
+              1.233742180810212,
+              0.18845212890994578
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": 1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 3.1546,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 3.1557,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 23.3805,
+                  "pair": [
+                    "drive_index_spread_rotor",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 11
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 24.2001,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        },
+        "1": {
+          "q": [
+            [
+              -0.14,
+              0.0,
+              0.0,
+              0.0,
+              0.17,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.09,
+              0.0,
+              0.0,
+              0.0,
+              26.498999323837275,
+              10.061170025286085,
+              12.337421808102121,
+              1.8845212890994578
+            ],
+            [
+              -0.14,
+              0.0,
+              0.0,
+              0.0,
+              0.17,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.09,
+              0.0,
+              0.0,
+              0.0,
+              23.849099391453546,
+              14.955053022757477,
+              11.103679627291909,
+              1.6960691601895121
+            ],
+            [
+              -0.014000000000000002,
+              47.7,
+              84.6,
+              54.9,
+              0.017,
+              64.8,
+              86.4,
+              55.8,
+              0.0,
+              68.4,
+              81.0,
+              49.5,
+              -0.009,
+              64.8,
+              76.5,
+              45.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": -1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 3.1546,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 5.3312,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 23.2722,
+                  "pair": [
+                    "drive_index_spread_rotor",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 9
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 26.2504,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "synchronized": {
+        "verdict": "clear",
+        "reasons": [],
+        "legs": [
+          {
+            "state": "clear",
+            "cause": null,
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.6959,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 0.0
+              },
+              "rigid": {
+                "gap_mm": 1.5782,
+                "pair": [
+                  "ring_pip_link",
+                  "tap_little_dip"
+                ],
+                "t": 0.00391
+              }
+            },
+            "samples": 313
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": null,
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": true
+      }
+    },
+    "rest>fold": {
+      "q0": {
+        "index_spread": 0.0,
+        "index_mcp": 15.11,
+        "index_pip": 29.92,
+        "index_dip": 13.27,
+        "middle_spread": 0.0,
+        "middle_mcp": 18.99,
+        "middle_pip": 32.26,
+        "middle_dip": 14.53,
+        "ring_spread": 0.0,
+        "ring_mcp": 19.4,
+        "ring_pip": 32.89,
+        "ring_dip": 14.93,
+        "little_spread": 0.0,
+        "little_mcp": 14.96,
+        "little_pip": 38.32,
+        "little_dip": 20.23,
+        "thumb_opposition": 24.24006251658017,
+        "thumb_cmc": 16.48812979171903,
+        "thumb_mcp": 30.10987665496539,
+        "thumb_ip": 1.352139534683009e-14
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 0.0,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 0.0,
+        "thumb_ip": 0.0
+      },
+      "identifier": "9abab8a11d6f656d4841aa773fd8a2f8859e3fc259e80465dd2d22217eec3e05",
+      "pad": null,
+      "signed": {
+        "-1": {
+          "q": [
+            [
+              0.0,
+              15.11,
+              29.92,
+              13.27,
+              0.0,
+              18.99,
+              32.26,
+              14.53,
+              0.0,
+              19.4,
+              32.89,
+              14.93,
+              0.0,
+              14.96,
+              38.32,
+              20.23,
+              24.24006251658017,
+              16.48812979171903,
+              30.10987665496539,
+              1.352139534683009e-14
+            ],
+            [
+              0.0,
+              18.899,
+              36.328,
+              18.043,
+              0.0,
+              24.291,
+              38.634,
+              19.276999999999997,
+              0.0,
+              25.06,
+              38.601,
+              18.937,
+              0.0,
+              20.664,
+              42.988,
+              23.207,
+              24.24006251658017,
+              16.48812979171903,
+              30.10987665496539,
+              1.352139534683009e-14
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              2.424006251658017,
+              54.748812979171895,
+              3.010987665496539,
+              1.352139534683009e-15
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": 1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 5.6509,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 5.6509,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 23.3216,
+                  "pair": [
+                    "drive_index_spread_rotor",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 13
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 24.4118,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        },
+        "1": {
+          "q": [
+            [
+              0.0,
+              15.11,
+              29.92,
+              13.27,
+              0.0,
+              18.99,
+              32.26,
+              14.53,
+              0.0,
+              19.4,
+              32.89,
+              14.93,
+              0.0,
+              14.96,
+              38.32,
+              20.23,
+              24.24006251658017,
+              16.48812979171903,
+              30.10987665496539,
+              1.352139534683009e-14
+            ],
+            [
+              0.0,
+              15.11,
+              29.92,
+              13.27,
+              0.0,
+              18.99,
+              32.26,
+              14.53,
+              0.0,
+              19.4,
+              32.89,
+              14.93,
+              0.0,
+              14.96,
+              38.32,
+              20.23,
+              21.816056264922153,
+              20.739316812547123,
+              27.09888898946885,
+              1.216925581214708e-14
+            ],
+            [
+              0.0,
+              49.211,
+              87.592,
+              56.227,
+              0.0,
+              66.699,
+              89.626,
+              57.253,
+              0.0,
+              70.34,
+              84.289,
+              50.993,
+              0.0,
+              66.296,
+              80.33200000000001,
+              47.023,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              53.0,
+              94.0,
+              61.0,
+              0.0,
+              72.0,
+              96.0,
+              62.0,
+              0.0,
+              76.0,
+              90.0,
+              55.0,
+              0.0,
+              72.0,
+              85.0,
+              50.0,
+              0.0,
+              58.99999999999999,
+              0.0,
+              0.0
+            ]
+          ],
+          "reverse_sign": -1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 5.6509,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 7.6786,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 23.2507,
+                  "pair": [
+                    "drive_index_spread_rotor",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 9
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 26.2522,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 3
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "synchronized": {
+        "verdict": "clear",
+        "reasons": [],
+        "legs": [
+          {
+            "state": "clear",
+            "cause": null,
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.819,
+                "pair": [
+                  "loom_ring_mcp",
+                  "loom_ring_pip"
+                ],
+                "t": 1.0
+              },
+              "rigid": {
+                "gap_mm": 1.6909,
+                "pair": [
+                  "index_mcp_link",
+                  "tap_middle_mcp"
+                ],
+                "t": 0.9375
+              }
+            },
+            "samples": 257
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": null,
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": true
+      }
+    }
+  },
+  "controls": {
+    "neutral>fist": {
+      "q0": {
+        "index_spread": 0.0,
+        "index_mcp": 0.0,
+        "index_pip": 0.0,
+        "index_dip": 0.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 0.0,
+        "middle_pip": 0.0,
+        "middle_dip": 0.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 0.0,
+        "ring_pip": 0.0,
+        "ring_dip": 0.0,
+        "little_spread": 0.0,
+        "little_mcp": 0.0,
+        "little_pip": 0.0,
+        "little_dip": 0.0,
+        "thumb_opposition": 0.0,
+        "thumb_cmc": 0.0,
+        "thumb_mcp": 0.0,
+        "thumb_ip": 0.0
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 58.753597051579625,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 53.093492695842656,
+        "thumb_ip": 3.7422121488570237e-11
+      },
+      "guard": {
+        "verdict": "blocked",
+        "reasons": [
+          "leg 1: plate_middle_dip_cup and thumb_ip_pad touch at 0.750 of the way"
+        ],
+        "legs": [
+          {
+            "state": "blocked",
+            "cause": "contact",
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.6959,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 0.0
+              },
+              "rigid": {
+                "gap_mm": 0.0,
+                "pair": [
+                  "plate_middle_dip_cup",
+                  "thumb_ip_pad"
+                ],
+                "t": 0.75
+              }
+            },
+            "samples": 5,
+            "contact": {
+              "gap_mm": 0.0,
+              "pair": [
+                "plate_middle_dip_cup",
+                "thumb_ip_pad"
+              ],
+              "t": 0.75,
+              "kind": "rigid"
+            }
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": "contact",
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": false
+      }
+    },
+    "open>fist": {
+      "q0": {
+        "index_spread": -8.0,
+        "index_mcp": 0.0,
+        "index_pip": 0.0,
+        "index_dip": 0.0,
+        "middle_spread": -2.0,
+        "middle_mcp": 0.0,
+        "middle_pip": 0.0,
+        "middle_dip": 0.0,
+        "ring_spread": 2.2,
+        "ring_mcp": 0.0,
+        "ring_pip": 0.0,
+        "ring_dip": 0.0,
+        "little_spread": 6.9,
+        "little_mcp": 0.0,
+        "little_pip": 0.0,
+        "little_dip": 0.0,
+        "thumb_opposition": -0.09170372785645932,
+        "thumb_cmc": 2.4172120231242538,
+        "thumb_mcp": 23.929102592116763,
+        "thumb_ip": 6.37440046210185
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 58.753597051579625,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 53.093492695842656,
+        "thumb_ip": 3.7422121488570237e-11
+      },
+      "guard": {
+        "verdict": "blocked",
+        "reasons": [
+          "leg 1: middle_dip_tip and thumb_ip_tip touch at 0.750 of the way"
+        ],
+        "legs": [
+          {
+            "state": "blocked",
+            "cause": "contact",
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.6959,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 0.0
+              },
+              "rigid": {
+                "gap_mm": 0.0,
+                "pair": [
+                  "middle_dip_tip",
+                  "thumb_ip_tip"
+                ],
+                "t": 0.75
+              }
+            },
+            "samples": 5,
+            "contact": {
+              "gap_mm": 0.0,
+              "pair": [
+                "middle_dip_tip",
+                "thumb_ip_tip"
+              ],
+              "t": 0.75,
+              "kind": "rigid"
+            }
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": "contact",
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": false
+      }
+    },
+    "personal>fist": {
+      "q0": {
+        "index_spread": -0.14,
+        "index_mcp": 0.0,
+        "index_pip": 0.0,
+        "index_dip": 0.0,
+        "middle_spread": 0.17,
+        "middle_mcp": 0.0,
+        "middle_pip": 0.0,
+        "middle_dip": 0.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 0.0,
+        "ring_pip": 0.0,
+        "ring_dip": 0.0,
+        "little_spread": -0.09,
+        "little_mcp": 0.0,
+        "little_pip": 0.0,
+        "little_dip": 0.0,
+        "thumb_opposition": 26.498999323837275,
+        "thumb_cmc": 10.061170025286085,
+        "thumb_mcp": 12.337421808102121,
+        "thumb_ip": 1.8845212890994578
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 58.753597051579625,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 53.093492695842656,
+        "thumb_ip": 3.7422121488570237e-11
+      },
+      "guard": {
+        "verdict": "blocked",
+        "reasons": [
+          "leg 1: middle_dip_tip and thumb_ip_pad touch at 0.750 of the way"
+        ],
+        "legs": [
+          {
+            "state": "blocked",
+            "cause": "contact",
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.6959,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 0.0
+              },
+              "rigid": {
+                "gap_mm": 0.0,
+                "pair": [
+                  "middle_dip_tip",
+                  "thumb_ip_pad"
+                ],
+                "t": 0.75
+              }
+            },
+            "samples": 5,
+            "contact": {
+              "gap_mm": 0.0,
+              "pair": [
+                "middle_dip_tip",
+                "thumb_ip_pad"
+              ],
+              "t": 0.75,
+              "kind": "rigid"
+            }
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": "contact",
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": false
+      }
+    },
+    "rest>fist": {
+      "q0": {
+        "index_spread": 0.0,
+        "index_mcp": 15.11,
+        "index_pip": 29.92,
+        "index_dip": 13.27,
+        "middle_spread": 0.0,
+        "middle_mcp": 18.99,
+        "middle_pip": 32.26,
+        "middle_dip": 14.53,
+        "ring_spread": 0.0,
+        "ring_mcp": 19.4,
+        "ring_pip": 32.89,
+        "ring_dip": 14.93,
+        "little_spread": 0.0,
+        "little_mcp": 14.96,
+        "little_pip": 38.32,
+        "little_dip": 20.23,
+        "thumb_opposition": 24.24006251658017,
+        "thumb_cmc": 16.48812979171903,
+        "thumb_mcp": 30.10987665496539,
+        "thumb_ip": 1.352139534683009e-14
+      },
+      "q1": {
+        "index_spread": 0.0,
+        "index_mcp": 53.0,
+        "index_pip": 94.0,
+        "index_dip": 61.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 72.0,
+        "middle_pip": 96.0,
+        "middle_dip": 62.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 76.0,
+        "ring_pip": 90.0,
+        "ring_dip": 55.0,
+        "little_spread": 0.0,
+        "little_mcp": 72.0,
+        "little_pip": 85.0,
+        "little_dip": 50.0,
+        "thumb_opposition": 58.753597051579625,
+        "thumb_cmc": 58.99999999999999,
+        "thumb_mcp": 53.093492695842656,
+        "thumb_ip": 3.7422121488570237e-11
+      },
+      "guard": {
+        "verdict": "blocked",
+        "reasons": [
+          "leg 1: drive_thumb_ip_stator and middle_dip_tip touch at 0.750 of the way"
+        ],
+        "legs": [
+          {
+            "state": "blocked",
+            "cause": "contact",
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.819,
+                "pair": [
+                  "loom_ring_mcp",
+                  "loom_ring_pip"
+                ],
+                "t": 1.0
+              },
+              "rigid": {
+                "gap_mm": 0.0,
+                "pair": [
+                  "drive_thumb_ip_stator",
+                  "middle_dip_tip"
+                ],
+                "t": 0.75
+              }
+            },
+            "samples": 5,
+            "contact": {
+              "gap_mm": 0.0,
+              "pair": [
+                "drive_thumb_ip_stator",
+                "middle_dip_tip"
+              ],
+              "t": 0.75,
+              "kind": "rigid"
+            }
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": "contact",
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": false
+      }
+    }
+  }
+}

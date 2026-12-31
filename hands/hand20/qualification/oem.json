@@ -1,0 +1,35 @@
+{
+  "part": "Mosrac J1506, outline J01506-00000 V1.0, 2026-11-28",
+  "drawing": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.pdf",
+  "drawing_sha256": "0a5d18944022e5075d96b9d3a0c033bf63990f572025dd0f6e356516122e7dd1",
+  "step": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.zip",
+  "step_sha256": "2a90dc3420b6638193f092cee0d0e0f7db1235bea46f42d0ed7d9ae257e9f48c",
+  "accessed": "2026-12-30",
+  "status": "Published nominals only. No drive has been measured. STEP is internally named DQ1508, so the delivered revision is unconfirmed.",
+  "frame": "mm. +X output, X=0 mid length, +Z the station without an output screw, YZ seen from the output side with +Y right.",
+  "features": {
+    "barrel_diameter": {"nominal": 16.0, "band": [15.99, 16.0], "log": "barrel OD", "note": "0.010 mm band requires 0.001 mm micrometer"},
+    "length": {"nominal": 19.1, "band": null, "screen": 0.1, "log": "stack", "note": "Reference dimension, includes output projection; only published toleranced axial dims on J01506-00000 V1.0 are 5 +0/-0.07 (front section) and 14.8 +/-0.1 (fixed shoulder to rear seam)"},
+    "ear_near": {"nominal": 7.3, "band": null, "screen": 0.1, "log": "near ear station", "note": "Derived from output extremity: untoleranced 7.20 from fixed front housing shoulder plus 0.10 (+0.005/-0.040) output projection"},
+    "ear_far": {"nominal": 8.8, "band": null, "screen": 0.1, "log": "far ear station", "note": "Derived from output extremity: 7.20 shoulder datum + 1.50 ear + 0.10 output projection"},
+    "ear_span": {"nominal": 16.0, "band": null, "screen": 0.1, "log": "ear spans", "note": "Reference dimension across both flats"},
+    "ear_pcd": {"nominal": 19.2, "band": [19.19, 19.21], "log": "ear hole PCD"},
+    "output_pcd": {"nominal": 10.2, "band": [10.19, 10.21], "log": "output hole PCD"},
+    "output_diameter": {"nominal": 13.4, "band": [13.395, 13.4], "log": "output face OD", "note": "0.005 mm band requires 0.001 mm micrometer"},
+    "projection": {"nominal": 0.1, "band": [0.06, 0.105], "log": "output projection"},
+    "output_thread_depth": {"nominal": 2.2, "band": [0, 2.2], "log": "output thread depth", "note": "Conservative 2.20 MAX screw engagement design limit pending OEM Q9 (no published minimum; STEP is 2.40 open-through with no floor — NOT a confirmed bore floor or minimum usable thread depth)"}
+  },
+  "geometry": {
+    "ear_angles_deg": [45, 135, 225, 315],
+    "output_angles_deg": [30, 150, 210, 270, 330],
+    "blank_angle_deg": 90,
+    "ear_tip_centre": 6.627417,
+    "ear_tip_radius": 1.372583,
+    "ear_fillet_centre": [4.387574, 8.426085],
+    "ear_fillet_radius": 1.5,
+    "ear_hole_step": 1.25,
+    "centre_recess": [3.8, 0.6],
+    "flange_thickness_step": 2.4,
+    "note": "Angles are on the drawing. Ear curves, recess, Ø1.25 ear holes and flange thickness come from the STEP only. Its five output holes pass right through the flange."
+  }
+}

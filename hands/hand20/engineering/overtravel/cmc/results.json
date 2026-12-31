@@ -1,0 +1,955 @@
+{
+ "release_step_sha256": "4faeb2a7ca02d1a9c8d3922c8bc5e75ad8a928055255dd9f6c907e55775f6bce",
+ "sources_sha256": {
+  "clip.py": "a9e84da83d21d1570d4054f7ea16a53b591dfcd2f43146c947f72ce3508b7b80",
+  "room.json": "52ca396acb8bfb39bd2a54b7d1fe45f3a53e0a52e99e79e1225fd2aa86cb260a",
+  "common.py": "175758f8dadbc217aabd99f7bcf328f6ff8925ce2b0bde4c4120c19efacef687",
+  "check.py": "31cf298af138c1db87eb06d1d39a8c756e133b72e376492013d378052638e971",
+  "fabric.py": "564bed749a7aebb10385094b50682c4d03742eecf81c92cfede7358f8f2c3dcc",
+  "strength.py": "b81d0780fa73429bf0dba17708988ee282553043b9974c95a0f44fa830761a18",
+  "wires.py": "c3fe97e3ca76ff04e717c2bff52025dd44596b64bad3b914f7f983a05aea7732",
+  "bounds.py": "eaf53ecc9f54ab47e1e572aecad94bc005e619d943429d0d4a32e791bbe11ba3",
+  "export.py": "f3985fcd91d5e8ce0c8e8589c02a3596b22854b0c2e8ff4546159b909463112e"
+ },
+ "bench": {
+  "limits_deg": [
+   -15,
+   65
+  ],
+  "released": {
+   "back": null,
+   "bend": null
+  },
+  "back_clip": {
+   "as_drawn": {
+    "angle_deg": -16.82,
+    "past_limit_deg": 1.82,
+    "pairs": [
+     "thumb_cmc_yoke/cmc_back_clip"
+    ]
+   },
+   "seated": {
+    "angle_deg": -17.5,
+    "past_limit_deg": 2.5,
+    "pairs": [
+     "thumb_cmc_yoke/cmc_back_clip"
+    ]
+   },
+   "other_direction": null
+  },
+  "bend_clip": {
+   "as_drawn": {
+    "angle_deg": 66.8,
+    "past_limit_deg": 1.8,
+    "pairs": [
+     "thumb_cmc_yoke/cmc_bend_clip"
+    ]
+   },
+   "seated": {
+    "angle_deg": 67.5,
+    "past_limit_deg": 2.5,
+    "pairs": [
+     "thumb_cmc_yoke/cmc_bend_clip"
+    ]
+   },
+   "other_direction": null
+  },
+  "too_long_clip_touches": {
+   "back": {
+    "angle_deg": -13.35,
+    "past_limit_deg": -1.65,
+    "pairs": [
+     "thumb_cmc_yoke/cmc_back_clip"
+    ]
+   },
+   "bend": {
+    "angle_deg": 63.28,
+    "past_limit_deg": -1.72,
+    "pairs": [
+     "thumb_cmc_yoke/cmc_bend_clip"
+    ]
+   }
+  },
+  "deg_per_0.05_mm": {
+   "back": {
+    "y": 0.51,
+    "z": 0.16
+   },
+   "bend": {
+    "y": -0.2,
+    "z": -0.5
+   }
+  },
+  "running_gap_mm": {
+   "gap": 0.162,
+   "at_deg": 65.0,
+   "pair": "cmc_bend_clip/thumb_cmc_yoke"
+  }
+ },
+ "rest": {
+  "cmc_back_clip/drive_thumb_cmc_stator": {
+   "gap_mm": 0.12,
+   "overlap_mm3": 0.0
+  },
+  "cmc_back_clip/thumb_cmc_ear_screw_2": {
+   "gap_mm": 0.545,
+   "overlap_mm3": 0.0
+  },
+  "cmc_back_clip/thumb_cmc_yoke": {
+   "gap_mm": 0.2131,
+   "overlap_mm3": 0.0
+  },
+  "cmc_back_clip/thumb_opposition_yoke": {
+   "gap_mm": 0.05,
+   "overlap_mm3": 0.0
+  },
+  "cmc_back_clip/cmc_bend_clip": {
+   "gap_mm": 0.6,
+   "overlap_mm3": 0.0
+  },
+  "cmc_back_clip/cmc_back_pin": {
+   "gap_mm": 0.1318,
+   "overlap_mm3": 0.0
+  },
+  "cmc_bend_clip/drive_thumb_cmc_stator": {
+   "gap_mm": 0.12,
+   "overlap_mm3": 0.0
+  },
+  "cmc_bend_clip/thumb_cmc_ear_screw_3": {
+   "gap_mm": 0.3606,
+   "overlap_mm3": 0.0
+  },
+  "cmc_bend_clip/thumb_cmc_yoke": {
+   "gap_mm": 0.2131,
+   "overlap_mm3": 0.0
+  },
+  "cmc_bend_clip/thumb_opposition_yoke": {
+   "gap_mm": 0.05,
+   "overlap_mm3": 0.0
+  },
+  "cmc_bend_clip/cmc_bend_pin": {
+   "gap_mm": 0.1318,
+   "overlap_mm3": 0.0
+  },
+  "cmc_back_pin/drive_thumb_cmc_stator": {
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  "cmc_back_pin/thumb_opposition_yoke": {
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  "cmc_bend_pin/drive_thumb_cmc_stator": {
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  },
+  "cmc_bend_pin/thumb_opposition_yoke": {
+   "gap_mm": 0.0,
+   "overlap_mm3": 0.0
+  }
+ },
+ "poses": {
+  "named": {
+   "neutral": {
+    "cmc_deg": 0.0,
+    "gap_mm": 0.213,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 3.6,
+    "wire": "bend/loom_thumb_mcp"
+   },
+   "personal": {
+    "cmc_deg": 10.35,
+    "gap_mm": 0.2,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 3.25,
+    "wire": "back/loom_index_spread"
+   },
+   "spread": {
+    "cmc_deg": -5.39,
+    "gap_mm": 0.2,
+    "pair": "cmc_back_clip/thumb_cmc_yoke",
+    "wire_mm": 4.45,
+    "wire": "bend/loom_thumb_mcp"
+   },
+   "rest": {
+    "cmc_deg": 6.01,
+    "gap_mm": 0.202,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 3.93,
+    "wire": "bend/loom_thumb_mcp"
+   },
+   "pinch_index": {
+    "cmc_deg": 5.5,
+    "gap_mm": 0.2,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 2.19,
+    "wire": "back/loom_index_spread"
+   },
+   "pinch_middle": {
+    "cmc_deg": 6.19,
+    "gap_mm": 0.203,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 2.0,
+    "wire": "back/loom_index_spread"
+   },
+   "pinch_ring": {
+    "cmc_deg": 5.5,
+    "gap_mm": 0.2,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 3.04,
+    "wire": "back/loom_index_spread"
+   },
+   "pinch_little": {
+    "cmc_deg": 10.65,
+    "gap_mm": 0.201,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 3.93,
+    "wire": "back/loom_index_spread"
+   },
+   "fist": {
+    "cmc_deg": 29.62,
+    "gap_mm": 0.2,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 2.24,
+    "wire": "back/loom_index_spread"
+   },
+   "pinch": {
+    "cmc_deg": 5.5,
+    "gap_mm": 0.2,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 2.19,
+    "wire": "back/loom_index_spread"
+   },
+   "hero": {
+    "cmc_deg": 6.01,
+    "gap_mm": 0.202,
+    "pair": "cmc_bend_clip/thumb_cmc_yoke",
+    "wire_mm": 3.93,
+    "wire": "bend/loom_thumb_mcp"
+   },
+   "open": {
+    "cmc_deg": -5.39,
+    "gap_mm": 0.2,
+    "pair": "cmc_back_clip/thumb_cmc_yoke",
+    "wire_mm": 4.45,
+    "wire": "bend/loom_thumb_mcp"
+   }
+  },
+  "thumb_range": {
+   "poses": 144,
+   "smallest_gap_mm": 0.162,
+   "where": "cmc_bend_clip/thumb_cmc_yoke at 25/65/0",
+   "under_0.1": []
+  }
+ },
+ "fit": {
+  "back": {
+   "path": {
+    "65": {
+     "smallest_gap_mm": 0.05,
+     "against": "thumb_opposition_yoke at 1.75",
+     "wire_gap_mm": 0.93,
+     "wire": "back/loom_thumb_cmc"
+    },
+    "45": {
+     "smallest_gap_mm": 0.05,
+     "against": "thumb_opposition_yoke at 1.75",
+     "wire_gap_mm": 0.93,
+     "wire": "back/loom_thumb_cmc"
+    },
+    "20": {
+     "smallest_gap_mm": 0.05,
+     "against": "thumb_opposition_yoke at 1.75",
+     "wire_gap_mm": 0.93,
+     "wire": "back/loom_thumb_cmc"
+    },
+    "0": {
+     "smallest_gap_mm": 0.05,
+     "against": "thumb_opposition_yoke at 1.75",
+     "wire_gap_mm": 0.93,
+     "wire": "back/loom_thumb_cmc"
+    }
+   },
+   "driver": {
+    "-15": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": 4.211
+    },
+    "0": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": 5.717
+    },
+    "30": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": 7.468
+    },
+    "65": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": 7.653
+    }
+   }
+  },
+  "bend": {
+   "path": {
+    "-15": {
+     "smallest_gap_mm": 0.05,
+     "against": "thumb_opposition_yoke at 0",
+     "wire_gap_mm": 3.76,
+     "wire": "bend/loom_thumb_mcp"
+    },
+    "0": {
+     "smallest_gap_mm": 0.05,
+     "against": "thumb_opposition_yoke at 0",
+     "wire_gap_mm": 0.92,
+     "wire": "bend/loom_thumb_mcp"
+    },
+    "20": {
+     "smallest_gap_mm": 0.0,
+     "against": "thumb_cmc_yoke at 0.75",
+     "wire_gap_mm": -0.3,
+     "wire": "bend/loom_thumb_mcp"
+    }
+   },
+   "driver": {
+    "-15": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": 2.169
+    },
+    "0": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": 0.126
+    },
+    "30": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": -0.867
+    },
+    "65": {
+     "part_gap_mm": 0.359,
+     "part": "drive_thumb_cmc_stator",
+     "wire_gap_mm": 1.498
+    }
+   }
+  }
+ },
+ "fabric": {
+  "left_out_because_they_cut_the_released_motor": [
+   "Seam pinch_index"
+  ],
+  "Seam neutral": {
+   "back": {
+    "radial_gap_mm": 2.109,
+    "at_local": [
+     7.4,
+     4.3,
+     8.51
+    ]
+   },
+   "bend": {
+    "radial_gap_mm": 0.257,
+    "at_local": [
+     7.4,
+     -3.6,
+     -8.71
+    ]
+   }
+  },
+  "Seam rest": {
+   "back": {
+    "radial_gap_mm": 1.292,
+    "at_local": [
+     4.33,
+     7.47,
+     8.33
+    ]
+   },
+   "bend": {
+    "radial_gap_mm": 0.172,
+    "at_local": [
+     7.4,
+     -3.6,
+     -8.71
+    ]
+   }
+  },
+  "Pearl neutral": {
+   "back": {
+    "radial_gap_mm": 0.098,
+    "at_local": [
+     -2.07,
+     2.05,
+     9.95
+    ]
+   },
+   "bend": {
+    "radial_gap_mm": 0.363,
+    "at_local": [
+     -3.0,
+     3.58,
+     -9.83
+    ]
+   }
+  },
+  "Pearl rest": {
+   "back": {
+    "radial_gap_mm": 0.111,
+    "at_local": [
+     7.4,
+     0.79,
+     9.03
+    ]
+   },
+   "bend": {
+    "radial_gap_mm": -0.172,
+    "at_local": [
+     -0.6,
+     -5.0,
+     -9.4
+    ]
+   }
+  }
+ },
+ "strength_back": {
+  "torque_Nm": 0.9,
+  "mesh_mm": 0.5,
+  "dofs": 135810,
+  "smallest_quality": 0.066,
+  "volume_ratio": 0.9834,
+  "push_N": 137.4,
+  "push_at": [
+   4.73,
+   4.39,
+   8.25
+  ],
+  "balance_error": 1.6e-07,
+  "peak_mises_MPa": 681.0,
+  "peak_at": [
+   2.66,
+   6.09,
+   5.99
+  ],
+  "scatter_MPa": 204.8,
+  "p99_mises_MPa": 248.4,
+  "turn_deg": 0.317,
+  "left_to_motor_mm": 0.066,
+  "reactions": {
+   "near edge": {
+    "N": 41.3,
+    "at": [
+     0.62,
+     -1.68,
+     8.95
+    ]
+   },
+   "far edge": {
+    "N": 131.1,
+    "at": [
+     0.62,
+     8.95,
+     6.34
+    ]
+   },
+   "rear lip": {
+    "N": 234.5,
+    "at": [
+     -1.8,
+     8.76,
+     4.38
+    ]
+   },
+   "front lip": {
+    "N": 234.5,
+    "at": [
+     0.8,
+     6.46,
+     3.66
+    ]
+   }
+  },
+  "first_yield_Nm": 1.46
+ },
+ "strength_bend": {
+  "torque_Nm": 0.9,
+  "mesh_mm": 0.5,
+  "dofs": 122217,
+  "smallest_quality": 0.06,
+  "volume_ratio": 0.9758,
+  "push_N": 143.9,
+  "push_at": [
+   4.65,
+   -3.23,
+   8.55
+  ],
+  "balance_error": 5.6e-07,
+  "peak_mises_MPa": 842.7,
+  "peak_at": [
+   2.37,
+   4.26,
+   8.12
+  ],
+  "scatter_MPa": 53.3,
+  "p99_mises_MPa": 393.4,
+  "turn_deg": 0.928,
+  "left_to_motor_mm": 0.074,
+  "reactions": {
+   "near edge": {
+    "N": 133.0,
+    "at": [
+     0.62,
+     -4.06,
+     8.95
+    ]
+   },
+   "far edge": {
+    "N": 55.1,
+    "at": [
+     0.48,
+     8.95,
+     6.55
+    ]
+   },
+   "rear lip": {
+    "N": 198.9,
+    "at": [
+     -1.8,
+     6.63,
+     6.37
+    ]
+   },
+   "front lip": {
+    "N": 198.9,
+    "at": [
+     0.8,
+     5.47,
+     3.68
+    ]
+   }
+  },
+  "first_yield_Nm": 1.18
+ },
+ "strength_back_fine": {
+  "torque_Nm": 0.9,
+  "mesh_mm": 0.4,
+  "dofs": 265434,
+  "smallest_quality": 0.06,
+  "volume_ratio": 0.99,
+  "push_N": 138.2,
+  "push_at": [
+   4.87,
+   4.4,
+   8.21
+  ],
+  "balance_error": 2.4e-07,
+  "peak_mises_MPa": 493.3,
+  "peak_at": [
+   2.69,
+   6.29,
+   5.98
+  ],
+  "scatter_MPa": 221.3,
+  "p99_mises_MPa": 190.7,
+  "turn_deg": 0.253,
+  "left_to_motor_mm": 0.079,
+  "reactions": {
+   "near edge": {
+    "N": 41.6,
+    "at": [
+     0.49,
+     -1.35,
+     8.95
+    ]
+   },
+   "far edge": {
+    "N": 131.8,
+    "at": [
+     0.64,
+     8.95,
+     6.4
+    ]
+   },
+   "rear lip": {
+    "N": 423.9,
+    "at": [
+     -1.8,
+     5.14,
+     5.9
+    ]
+   },
+   "front lip": {
+    "N": 423.9,
+    "at": [
+     0.8,
+     3.82,
+     5.47
+    ]
+   }
+  },
+  "first_yield_Nm": 2.01
+ },
+ "strength_bend_fine": {
+  "torque_Nm": 0.9,
+  "mesh_mm": 0.4,
+  "dofs": 230649,
+  "smallest_quality": 0.064,
+  "volume_ratio": 0.9841,
+  "push_N": 139.9,
+  "push_at": [
+   4.69,
+   -3.39,
+   8.62
+  ],
+  "balance_error": 1e-06,
+  "peak_mises_MPa": 848.8,
+  "peak_at": [
+   2.19,
+   4.44,
+   8.12
+  ],
+  "scatter_MPa": 0.0,
+  "p99_mises_MPa": 364.7,
+  "turn_deg": 0.862,
+  "left_to_motor_mm": 0.079,
+  "reactions": {
+   "near edge": {
+    "N": 129.2,
+    "at": [
+     0.49,
+     -4.16,
+     8.95
+    ]
+   },
+   "far edge": {
+    "N": 53.5,
+    "at": [
+     0.6,
+     8.95,
+     6.76
+    ]
+   },
+   "rear lip": {
+    "N": 307.4,
+    "at": [
+     -1.8,
+     4.64,
+     6.99
+    ]
+   },
+   "front lip": {
+    "N": 307.4,
+    "at": [
+     0.8,
+     3.92,
+     5.23
+    ]
+   }
+  },
+  "first_yield_Nm": 1.17
+ },
+ "wires": {
+  "back": [
+   {
+    "deg": -15.0,
+    "radius_mm": 9.57,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 1.1e-05,
+    "residual": 1.5e-05
+   },
+   {
+    "deg": -16.25,
+    "radius_mm": 9.46,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 1.1e-05,
+    "residual": 8.1e-05
+   },
+   {
+    "deg": -17.5,
+    "radius_mm": 9.33,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 1.2e-05,
+    "residual": 6.8e-05
+   },
+   {
+    "deg": -18.5,
+    "radius_mm": 9.18,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 1.2e-05,
+    "residual": 4.8e-05
+   },
+   {
+    "deg": -19.5,
+    "radius_mm": 9.06,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 1.2e-05,
+    "residual": 9.2e-05
+   },
+   {
+    "deg": -20.5,
+    "radius_mm": 8.9,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 1.3e-05,
+    "residual": 8.5e-05
+   },
+   {
+    "deg": -25.0,
+    "radius_mm": 8.38,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 1.4e-05,
+    "residual": 4.7e-05
+   },
+   {
+    "deg": -30.0,
+    "radius_mm": 5.84,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.2e-05,
+    "residual": 8.6e-05
+   },
+   {
+    "deg": -37.5,
+    "radius_mm": 3.44,
+    "obstacle_gap_mm": -0.002,
+    "length_error": 0.00034,
+    "residual": 0.00031
+   },
+   {
+    "deg": -45.0,
+    "radius_mm": 1.72,
+    "obstacle_gap_mm": -0.027,
+    "length_error": 0.0045,
+    "residual": 0.031
+   }
+  ],
+  "bend": [
+   {
+    "deg": 65.0,
+    "radius_mm": 5.36,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.4e-05,
+    "residual": 9.9e-05
+   },
+   {
+    "deg": 66.25,
+    "radius_mm": 5.21,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.4e-05,
+    "residual": 3e-05
+   },
+   {
+    "deg": 67.5,
+    "radius_mm": 5.15,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.5e-05,
+    "residual": 5.7e-05
+   },
+   {
+    "deg": 68.5,
+    "radius_mm": 5.04,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.5e-05,
+    "residual": 7.6e-05
+   },
+   {
+    "deg": 69.5,
+    "radius_mm": 4.93,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.6e-05,
+    "residual": 8.7e-05
+   },
+   {
+    "deg": 70.5,
+    "radius_mm": 4.83,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.6e-05,
+    "residual": 7.2e-05
+   },
+   {
+    "deg": 71.5,
+    "radius_mm": 4.73,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.6e-05,
+    "residual": 7.7e-05
+   },
+   {
+    "deg": 75.0,
+    "radius_mm": 4.36,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 2.8e-05,
+    "residual": 9.5e-05
+   },
+   {
+    "deg": 80.0,
+    "radius_mm": 3.94,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 3.1e-05,
+    "residual": 7.5e-05
+   },
+   {
+    "deg": 87.5,
+    "radius_mm": 3.41,
+    "obstacle_gap_mm": -0.0,
+    "length_error": 3.8e-05,
+    "residual": 9.8e-05
+   },
+   {
+    "deg": 95.0,
+    "radius_mm": 2.88,
+    "obstacle_gap_mm": -0.001,
+    "length_error": 4.6e-05,
+    "residual": 0.0021
+   }
+  ]
+ },
+ "bounds": {
+  "assumed": {
+   "machined_face_mm": 0.05,
+   "faces": 3,
+   "rotor_at_output_kg_m2": 0.0005
+  },
+  "moving_mass_g": 78.3,
+  "link_inertia_kg_m2": 0.000128,
+  "back": {
+   "arm_mm": 6.55,
+   "faces_worst_deg": 1.31,
+   "faces_rss_deg": 0.76,
+   "tilt_deg": 0.23,
+   "lip_span_mm": 2.41,
+   "first_touch_past_limit_deg": {
+    "nominal": 1.82,
+    "rss": 1.06,
+    "worst": 0.51
+   },
+   "full_stop_past_limit_deg": {
+    "earliest": 1.19,
+    "nominal": 2.5,
+    "latest_at_rated": 4.17,
+    "latest_at_peak": 4.36
+   },
+   "wire_radius_mm": {
+    "at_limit": 9.57,
+    "nominal_stop": 9.33,
+    "latest_at_rated": 9.1,
+    "latest_at_peak": 9.08,
+    "30_past": 1.72
+   },
+   "stiffness_Nm_per_deg": 2.84,
+   "clip_first_yield_Nm": 1.46,
+   "links_only": {
+    "rpm_to_clip_yield": 96.6,
+    "rpm_to_0.90_Nm": 59.6,
+    "elastic_torque_at_200_rpm_Nm": 3.02
+   },
+   "with_assumed_rotor": {
+    "rpm_to_clip_yield": 43.6,
+    "rpm_to_0.90_Nm": 26.9,
+    "elastic_torque_at_200_rpm_Nm": 6.69
+   },
+   "extra_radial_load_on_motor_bearing_N": {
+    "rated": 53,
+    "peak": 137
+   }
+  },
+  "bend": {
+   "arm_mm": 6.25,
+   "faces_worst_deg": 1.37,
+   "faces_rss_deg": 0.79,
+   "tilt_deg": 0.24,
+   "lip_span_mm": 2.93,
+   "first_touch_past_limit_deg": {
+    "nominal": 1.8,
+    "rss": 1.01,
+    "worst": 0.43
+   },
+   "full_stop_past_limit_deg": {
+    "earliest": 1.13,
+    "nominal": 2.5,
+    "latest_at_rated": 4.47,
+    "latest_at_peak": 5.04
+   },
+   "wire_radius_mm": {
+    "at_limit": 5.36,
+    "nominal_stop": 5.15,
+    "latest_at_rated": 4.93,
+    "latest_at_peak": 4.88,
+    "30_past": 2.88
+   },
+   "stiffness_Nm_per_deg": 0.97,
+   "clip_first_yield_Nm": 1.18,
+   "links_only": {
+    "rpm_to_clip_yield": 133.6,
+    "rpm_to_0.90_Nm": 101.9,
+    "elastic_torque_at_200_rpm_Nm": 1.77
+   },
+   "with_assumed_rotor": {
+    "rpm_to_clip_yield": 60.3,
+    "rpm_to_0.90_Nm": 46.0,
+    "elastic_torque_at_200_rpm_Nm": 3.91
+   },
+   "extra_radial_load_on_motor_bearing_N": {
+    "rated": 56,
+    "peak": 144
+   }
+  }
+ },
+ "files": {
+  "release_step_sha256": "4faeb2a7ca02d1a9c8d3922c8bc5e75ad8a928055255dd9f6c907e55775f6bce",
+  "removed_from_release": [
+   "thumb_cmc_ear_screw_1",
+   "thumb_cmc_ear_screw_4"
+  ],
+  "added": [
+   "cmc_back_clip",
+   "cmc_bend_clip",
+   "cmc_back_pin",
+   "cmc_bend_pin"
+  ],
+  "thumb_release.step": {
+   "parts": 69,
+   "volume_error": 1e-12,
+   "moved_mm": 6.8e-12,
+   "sha256": "f635de26632b57448a4db02c5f7424d2a6b48dc879abee45598907a2724b9f20"
+  },
+  "thumb_cmc_trial.step": {
+   "parts": 71,
+   "volume_error": 1e-12,
+   "moved_mm": 7.8e-12,
+   "sha256": "786de8bd34e13bb06a7d801c78fef8f2f8347bb5ae96492ea86f1f61e440f1f5"
+  },
+  "hand_cmc_trial.step": {
+   "parts": 414,
+   "volume_error": 6.1e-06,
+   "moved_mm": 3.4e-05,
+   "sha256": "e8c94d757c4e82cce349b0e695a93713e6b3731ef0fd2fd3ee4ee76f118944c6"
+  },
+  "parts/cmc_back_clip.step": {
+   "parts": 1,
+   "volume_error": 1.2e-13,
+   "moved_mm": 2.8e-13,
+   "sha256": "bd8bdbdd3e6b1ee13163de974e3622394d64343cea6d53e9a4254c61ff2c2516",
+   "volume_mm3": 333.9,
+   "mass_g_at_7.8": 2.6,
+   "size_mm": [
+    10.4,
+    18.39,
+    10.5
+   ]
+  },
+  "parts/cmc_bend_clip.step": {
+   "parts": 1,
+   "volume_error": 4.8e-14,
+   "moved_mm": 1.1e-12,
+   "sha256": "34a533277cf46dbaa27d613d509b8b2ada98d05a214843e73b90646b19af7f96",
+   "volume_mm3": 296.8,
+   "mass_g_at_7.8": 2.31,
+   "size_mm": [
+    10.4,
+    20.14,
+    9.8
+   ]
+  }
+ }
+}

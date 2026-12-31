@@ -1,0 +1,211 @@
+{
+ "schema": "contour.spread_sign_regression.v0.1",
+ "status": "PASS",
+ "note": "Verifies nominal geometric spread compensation only; actual drift under friction, stretch, and load is unmeasured.",
+ "digits": {
+  "index": {
+   "cases": {
+    "spread_-16deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": -0.08265,
+      "delta_P_mm": 0.0827,
+      "D_minus_P_mm": -0.16535,
+      "nominal_geom_dip_drift_deg": -0.6579
+     },
+     "live_corrected": {
+      "theta_deg": -0.4987,
+      "delta_D_mm": 4e-05,
+      "delta_P_mm": 1e-05,
+      "D_minus_P_mm": 3e-05,
+      "nominal_geom_dip_drift_deg": 0.0001
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": 0.4987,
+      "delta_D_mm": -0.16534,
+      "delta_P_mm": 0.16539,
+      "D_minus_P_mm": -0.33073,
+      "nominal_geom_dip_drift_deg": -1.3159
+     }
+    },
+    "spread_+6deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": 0.03135,
+      "delta_P_mm": -0.03131,
+      "D_minus_P_mm": 0.06265,
+      "nominal_geom_dip_drift_deg": 0.2493
+     },
+     "live_corrected": {
+      "theta_deg": 0.1891,
+      "delta_D_mm": -1e-05,
+      "delta_P_mm": 5e-05,
+      "D_minus_P_mm": -6e-05,
+      "nominal_geom_dip_drift_deg": -0.0003
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": -0.1891,
+      "delta_D_mm": 0.06271,
+      "delta_P_mm": -0.06266,
+      "D_minus_P_mm": 0.12537,
+      "nominal_geom_dip_drift_deg": 0.4988
+     }
+    }
+   },
+   "coupled_corner_agreement_deg": 0.0
+  },
+  "middle": {
+   "cases": {
+    "spread_-9deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": -0.04676,
+      "delta_P_mm": 0.04676,
+      "D_minus_P_mm": -0.09352,
+      "nominal_geom_dip_drift_deg": -0.3721
+     },
+     "live_corrected": {
+      "theta_deg": -0.283,
+      "delta_D_mm": 0.00017,
+      "delta_P_mm": -0.00017,
+      "D_minus_P_mm": 0.00034,
+      "nominal_geom_dip_drift_deg": 0.0014
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": 0.283,
+      "delta_D_mm": -0.09369,
+      "delta_P_mm": 0.09369,
+      "D_minus_P_mm": -0.18738,
+      "nominal_geom_dip_drift_deg": -0.7456
+     }
+    },
+    "spread_+9deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": 0.04698,
+      "delta_P_mm": -0.04693,
+      "D_minus_P_mm": 0.09391,
+      "nominal_geom_dip_drift_deg": 0.3736
+     },
+     "live_corrected": {
+      "theta_deg": 0.283,
+      "delta_D_mm": 5e-05,
+      "delta_P_mm": 0.0,
+      "D_minus_P_mm": 5e-05,
+      "nominal_geom_dip_drift_deg": 0.0002
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": -0.283,
+      "delta_D_mm": 0.09391,
+      "delta_P_mm": -0.09386,
+      "D_minus_P_mm": 0.18777,
+      "nominal_geom_dip_drift_deg": 0.7471
+     }
+    }
+   },
+   "coupled_corner_agreement_deg": 0.0
+  },
+  "ring": {
+   "cases": {
+    "spread_-6deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": -0.03137,
+      "delta_P_mm": 0.03136,
+      "D_minus_P_mm": -0.06274,
+      "nominal_geom_dip_drift_deg": -0.2496
+     },
+     "live_corrected": {
+      "theta_deg": -0.1891,
+      "delta_D_mm": -1e-05,
+      "delta_P_mm": 1e-05,
+      "D_minus_P_mm": -2e-05,
+      "nominal_geom_dip_drift_deg": -0.0001
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": 0.1891,
+      "delta_D_mm": -0.06273,
+      "delta_P_mm": 0.06272,
+      "D_minus_P_mm": -0.12545,
+      "nominal_geom_dip_drift_deg": -0.4992
+     }
+    },
+    "spread_+12deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": 0.06223,
+      "delta_P_mm": -0.06213,
+      "D_minus_P_mm": 0.12436,
+      "nominal_geom_dip_drift_deg": 0.4948
+     },
+     "live_corrected": {
+      "theta_deg": 0.3762,
+      "delta_D_mm": -0.00014,
+      "delta_P_mm": 0.00024,
+      "D_minus_P_mm": -0.00038,
+      "nominal_geom_dip_drift_deg": -0.0015
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": -0.3762,
+      "delta_D_mm": 0.1246,
+      "delta_P_mm": -0.12451,
+      "D_minus_P_mm": 0.24911,
+      "nominal_geom_dip_drift_deg": 0.9912
+     }
+    }
+   },
+   "coupled_corner_agreement_deg": 0.0
+  },
+  "little": {
+   "cases": {
+    "spread_-3deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": 0.01567,
+      "delta_P_mm": -0.01569,
+      "D_minus_P_mm": 0.03136,
+      "nominal_geom_dip_drift_deg": 0.1248
+     },
+     "live_corrected": {
+      "theta_deg": 0.0947,
+      "delta_D_mm": -3e-05,
+      "delta_P_mm": 1e-05,
+      "D_minus_P_mm": -4e-05,
+      "nominal_geom_dip_drift_deg": -0.0002
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": -0.0947,
+      "delta_D_mm": 0.03137,
+      "delta_P_mm": -0.03139,
+      "D_minus_P_mm": 0.06276,
+      "nominal_geom_dip_drift_deg": 0.2497
+     }
+    },
+    "spread_+18deg": {
+     "uncompensated": {
+      "theta_deg": 0.0,
+      "delta_D_mm": -0.09253,
+      "delta_P_mm": 0.09283,
+      "D_minus_P_mm": -0.18535,
+      "nominal_geom_dip_drift_deg": -0.7375
+     },
+     "live_corrected": {
+      "theta_deg": -0.5591,
+      "delta_D_mm": 0.00018,
+      "delta_P_mm": 0.00012,
+      "D_minus_P_mm": 6e-05,
+      "nominal_geom_dip_drift_deg": 0.0002
+     },
+     "known_wrong_plus_control": {
+      "theta_deg": 0.5591,
+      "delta_D_mm": -0.18523,
+      "delta_P_mm": 0.18553,
+      "D_minus_P_mm": -0.37076,
+      "nominal_geom_dip_drift_deg": -1.4752
+     }
+    }
+   },
+   "coupled_corner_agreement_deg": 0.0
+  }
+ }
+}

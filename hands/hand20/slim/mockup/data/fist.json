@@ -1,0 +1,363 @@
+{
+ "schema": "hand20.mockup.fist.v1",
+ "source_sha256": "d73aa7af074587fc905ab4f84c4e8764977949ff74d59a5bb066e8f832b95b66",
+ "profile_sha256": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+ "skeleton_sha256": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18",
+ "kind": "Hand posing of the printed fit hand. Not motor commands.",
+ "waypoints": [
+  {
+   "step": "Curl the fingers, thumb out",
+   "pose": {
+    "index_mcp": 90.0,
+    "index_pip": 105.0,
+    "index_dip": 60.0,
+    "middle_mcp": 90.0,
+    "middle_pip": 105.0,
+    "middle_dip": 60.0,
+    "ring_mcp": 90.0,
+    "ring_pip": 105.0,
+    "ring_dip": 60.0,
+    "little_mcp": 80.0,
+    "little_pip": 95.0,
+    "little_dip": 55.0,
+    "thumb_opposition": 0.0,
+    "thumb_cmc": 0.0,
+    "thumb_mcp": 0.0,
+    "thumb_ip": 0.0
+   }
+  },
+  {
+   "step": "Swing the thumb forward",
+   "pose": {
+    "index_mcp": 90.0,
+    "index_pip": 105.0,
+    "index_dip": 60.0,
+    "middle_mcp": 90.0,
+    "middle_pip": 105.0,
+    "middle_dip": 60.0,
+    "ring_mcp": 90.0,
+    "ring_pip": 105.0,
+    "ring_dip": 60.0,
+    "little_mcp": 80.0,
+    "little_pip": 95.0,
+    "little_dip": 55.0,
+    "thumb_opposition": 0.0,
+    "thumb_cmc": 60.0,
+    "thumb_mcp": 0.0,
+    "thumb_ip": 0.0
+   }
+  },
+  {
+   "step": "Fold it over the fingers",
+   "pose": {
+    "index_mcp": 90.0,
+    "index_pip": 105.0,
+    "index_dip": 60.0,
+    "middle_mcp": 90.0,
+    "middle_pip": 105.0,
+    "middle_dip": 60.0,
+    "ring_mcp": 90.0,
+    "ring_pip": 105.0,
+    "ring_dip": 60.0,
+    "little_mcp": 80.0,
+    "little_pip": 95.0,
+    "little_dip": 55.0,
+    "thumb_opposition": 0.0,
+    "thumb_cmc": 60.0,
+    "thumb_mcp": 65.0,
+    "thumb_ip": 50.0
+   }
+  }
+ ],
+ "full": {
+  "final_hits": {},
+  "closest_mm": {
+   "index_3_middle x middle_3_middle": 0.78,
+   "middle_3_middle x ring_3_middle": 0.873,
+   "ring_3_middle x little_3_middle": 0.874
+  },
+  "near_fist": {
+   "tip_to_palm_gap_mm": {
+    "index": 8.07,
+    "middle": 5.71,
+    "ring": 6.29,
+    "little": 9.68
+   },
+   "thumb_to_fingers_gap_mm": 3.7,
+   "thumb_to_fingers_pair": "thumb_4_tip x index_3_middle"
+  },
+  "curl": {
+   "together": "clear",
+   "index first": "clear",
+   "little first": "clear"
+  },
+  "thumb": [
+   {
+    "step": "Swing the thumb forward",
+    "samples": 34,
+    "reached_percent": 100,
+    "least_gap_mm": 3.11,
+    "between": "thumb_2_cross x palm",
+    "own_thumb_hits": {}
+   },
+   {
+    "step": "Fold it over the fingers",
+    "samples": 40,
+    "reached_percent": 100,
+    "least_gap_mm": 3.42,
+    "between": "thumb_2_cross x palm",
+    "own_thumb_hits": {}
+   }
+  ],
+  "settle": {
+   "thumb_mcp_deg": 75.0,
+   "gap_mm": 0.33,
+   "touches": ""
+  },
+  "sloppy": {
+   "error_deg": 5.0,
+   "trials": 200,
+   "touching": 0,
+   "pairs": {}
+  }
+ },
+ "short": {
+  "final_hits": {},
+  "closest_mm": {
+   "index_3_middle x middle_3_middle": 0.78,
+   "middle_3_middle x ring_3_middle": 0.873,
+   "ring_3_middle x little_3_middle": 0.874
+  },
+  "near_fist": {
+   "tip_to_palm_gap_mm": {
+    "index": 10.0,
+    "middle": 7.7,
+    "ring": 8.27,
+    "little": 11.58
+   },
+   "thumb_to_fingers_gap_mm": 3.74,
+   "thumb_to_fingers_pair": "thumb_4_short x index_3_middle"
+  },
+  "curl": {
+   "together": "clear",
+   "index first": "clear",
+   "little first": "clear"
+  },
+  "thumb": [
+   {
+    "step": "Swing the thumb forward",
+    "samples": 34,
+    "reached_percent": 100,
+    "least_gap_mm": 3.11,
+    "between": "thumb_2_cross x palm",
+    "own_thumb_hits": {}
+   },
+   {
+    "step": "Fold it over the fingers",
+    "samples": 40,
+    "reached_percent": 100,
+    "least_gap_mm": 3.42,
+    "between": "thumb_2_cross x palm",
+    "own_thumb_hits": {}
+   }
+  ],
+  "settle": {
+   "thumb_mcp_deg": 75.0,
+   "gap_mm": 0.36,
+   "touches": ""
+  },
+  "sloppy": {
+   "error_deg": 5.0,
+   "trials": 200,
+   "touching": 0,
+   "pairs": {}
+  }
+ },
+ "reach_mm": {
+  "neutral": {
+   "index": {
+    "y_mm": 188.47,
+    "norm_mm": 191.11,
+    "short_y_mm": 186.47
+   },
+   "middle": {
+    "y_mm": 198.23,
+    "norm_mm": 198.33,
+    "short_y_mm": 196.23
+   },
+   "ring": {
+    "y_mm": 185.25,
+    "norm_mm": 186.43,
+    "short_y_mm": 183.25
+   },
+   "little": {
+    "y_mm": 154.49,
+    "norm_mm": 160.47,
+    "short_y_mm": 152.49
+   },
+   "thumb": {
+    "y_mm": 101.22,
+    "norm_mm": 147.02,
+    "short_y_mm": 99.69
+   }
+  },
+  "personal": {
+   "index": {
+    "y_mm": 188.46,
+    "norm_mm": 191.17,
+    "short_y_mm": 186.46
+   },
+   "middle": {
+    "y_mm": 198.22,
+    "norm_mm": 198.31,
+    "short_y_mm": 196.22
+   },
+   "ring": {
+    "y_mm": 185.24,
+    "norm_mm": 186.44,
+    "short_y_mm": 183.24
+   },
+   "little": {
+    "y_mm": 154.48,
+    "norm_mm": 160.48,
+    "short_y_mm": 152.49
+   },
+   "thumb": {
+    "y_mm": 116.35,
+    "norm_mm": 139.17,
+    "short_y_mm": 114.58
+   }
+  },
+  "spread": {
+   "index": {
+    "y_mm": 186.57,
+    "norm_mm": 193.93,
+    "short_y_mm": 184.61
+   },
+   "middle": {
+    "y_mm": 198.18,
+    "norm_mm": 198.59,
+    "short_y_mm": 196.18
+   },
+   "ring": {
+    "y_mm": 184.99,
+    "norm_mm": 186.66,
+    "short_y_mm": 182.99
+   },
+   "little": {
+    "y_mm": 152.42,
+    "norm_mm": 163.38,
+    "short_y_mm": 150.47
+   },
+   "thumb": {
+    "y_mm": 110.89,
+    "norm_mm": 142.0,
+    "short_y_mm": 109.01
+   }
+  },
+  "rest": {
+   "index": {
+    "y_mm": 166.13,
+    "norm_mm": 177.28,
+    "short_y_mm": 165.11
+   },
+   "middle": {
+    "y_mm": 167.79,
+    "norm_mm": 179.41,
+    "short_y_mm": 167.0
+   },
+   "ring": {
+    "y_mm": 155.87,
+    "norm_mm": 168.45,
+    "short_y_mm": 155.14
+   },
+   "little": {
+    "y_mm": 126.16,
+    "norm_mm": 143.52,
+    "short_y_mm": 125.66
+   },
+   "thumb": {
+    "y_mm": 114.6,
+    "norm_mm": 134.15,
+    "short_y_mm": 112.89
+   }
+  },
+  "hero": {
+   "index": {
+    "y_mm": 184.12,
+    "norm_mm": 190.41,
+    "short_y_mm": 182.33
+   },
+   "middle": {
+    "y_mm": 181.95,
+    "norm_mm": 188.36,
+    "short_y_mm": 180.67
+   },
+   "ring": {
+    "y_mm": 135.15,
+    "norm_mm": 154.54,
+    "short_y_mm": 135.29
+   },
+   "little": {
+    "y_mm": 91.12,
+    "norm_mm": 120.48,
+    "short_y_mm": 92.08
+   },
+   "thumb": {
+    "y_mm": 114.6,
+    "norm_mm": 134.15,
+    "short_y_mm": 112.89
+   }
+  }
+ },
+ "least_cmc_deg_by_opposition": {
+  "-20": -15.0,
+  "-15": -15.0,
+  "-10": -15.0,
+  "-5": -15.0,
+  "0": -15.0,
+  "5": -15.0,
+  "10": -15.0,
+  "15": -15.0,
+  "20": -12.5,
+  "25": -7.5,
+  "30": -5.0,
+  "35": -5.0,
+  "40": -7.5,
+  "45": -10.0,
+  "50": -12.5,
+  "55": -15.0,
+  "60": -15.0,
+  "65": -15.0,
+  "70": -15.0,
+  "75": -15.0,
+  "80": -15.0,
+  "85": -15.0
+ },
+ "pinch": {
+  "index": {
+   "gap_mm": 0.0,
+   "short_gap_mm": 0.0,
+   "closes_with_extra_ip_deg": 0.0,
+   "other_hits": {}
+  },
+  "middle": {
+   "gap_mm": 0.0,
+   "short_gap_mm": 0.0,
+   "closes_with_extra_ip_deg": 0.0,
+   "other_hits": {}
+  },
+  "ring": {
+   "gap_mm": 0.0,
+   "short_gap_mm": 0.0,
+   "closes_with_extra_ip_deg": 0.0,
+   "other_hits": {}
+  },
+  "little": {
+   "gap_mm": 0.42,
+   "short_gap_mm": 1.57,
+   "closes_with_extra_ip_deg": null
+  }
+ },
+ "least_margin_to_limit_deg": 5.0
+}

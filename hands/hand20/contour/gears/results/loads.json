@@ -1,0 +1,309 @@
+{
+ "claim_boundary": "Static hand calculations and bounding load estimates only. No ISO 10300 / AGMA 2003 fatigue, pitting, scuffing, or grease-wear life proof is claimed.",
+ "assumptions": [
+  "uniform load along the face for base Hertz/root numbers (K_Hbeta=1.5 shown separately for edge loading)",
+  "no dynamic, shock, reversing, or grease-boundary derating in base numbers",
+  "one tooth pair carries full torque (conservative static bound)",
+  "NSK MR106/MR106ZZ1 ratings from NSK E126h p.18: C_r=495 N, C_0r=218 N (NMB DDL-1060 stainless: 457/194 N)"
+ ],
+ "stock_gear_comparison": {
+  "KG_M50S_20_1103": {
+   "material": "S45C unhardened",
+   "geometry": "m0.5 z20 b=2.5, bore Ø3 H8, hub Ø8, mounting distance A=11.0 mm, full 360 deg ring",
+   "published_bending_Nm": [
+    0.143,
+    0.148
+   ],
+   "published_surface_rating": "none",
+   "substitutable_for_contour": false,
+   "reason": "3.7x below 0.55 N·m goal (2.4x below 0.35 N·m bench cap), unhardened, wrong bore (Ø3 vs Ø6/Ø5.6), wrong mounting distance (11.0 vs 5.85/6.40 mm), no sector relief"
+  },
+  "KHK_SM1_20_benchmark": {
+   "material": "S45C (2x larger m1.0 z20, b=5.0)",
+   "published_bending_Nm": 0.89,
+   "published_surface_unhardened_Nm": 0.084,
+   "published_surface_hardened_Nm": 0.37,
+   "basis": "JGMA 403/404, 100 rpm, >10^7 cycles, uniform load, 100 cSt @ 50C oil"
+  }
+ },
+ "index_mcp": {
+  "0.15": {
+   "face": 2.432,
+   "rm": 4.14,
+   "Ft": 36.2,
+   "Fr": 9.325,
+   "Fax": 9.325,
+   "F_side": 37.4,
+   "contact_MPa": 755.2,
+   "root_MPa": 171.7,
+   "root_thickness": 0.692,
+   "contact_with_KHb_1.5_MPa": 925,
+   "bearing_radial_N": [
+    37,
+    54
+   ],
+   "bearing_P0_N": [
+    37,
+    54
+   ],
+   "bearing_static_safety_NSK": [
+    4.0,
+    5.83
+   ],
+   "bearing_static_safety_NMB": [
+    3.56,
+    5.19
+   ],
+   "motor_output_if_bearing_were_a_pivot": {
+    "side_N": 17,
+    "thrust_N": 9
+   },
+   "motor_moment_if_it_holds_all_Nmm": 120,
+   "coupling": {
+    "separation_N": 39,
+    "tilt_equivalent_N": 129,
+    "preload_needed_N": 168,
+    "flank_MPa": 6.9
+   },
+   "dowel_force_N": 53.6,
+   "dowel_shear_MPa": 17,
+   "dowel_hub_bearing_7075_MPa": {
+    "mcp_2p2mm": 12,
+    "pip_1p2mm": 22
+   },
+   "pin_bearing_cheek_2p2_MPa": 4,
+   "pin_m2_tail_bending_if_unregistered_MPa": 187
+  },
+  "0.21": {
+   "face": 2.432,
+   "rm": 4.14,
+   "Ft": 50.7,
+   "Fr": 13.1,
+   "Fax": 13.1,
+   "F_side": 52.4,
+   "contact_MPa": 893.6,
+   "root_MPa": 240.3,
+   "root_thickness": 0.692,
+   "contact_with_KHb_1.5_MPa": 1094,
+   "bearing_radial_N": [
+    52,
+    76
+   ],
+   "bearing_P0_N": [
+    52,
+    76
+   ],
+   "bearing_static_safety_NSK": [
+    2.86,
+    4.16
+   ],
+   "bearing_static_safety_NMB": [
+    2.55,
+    3.7
+   ],
+   "motor_output_if_bearing_were_a_pivot": {
+    "side_N": 24,
+    "thrust_N": 13
+   },
+   "motor_moment_if_it_holds_all_Nmm": 168,
+   "coupling": {
+    "separation_N": 54,
+    "tilt_equivalent_N": 181,
+    "preload_needed_N": 236,
+    "flank_MPa": 9.7
+   },
+   "dowel_force_N": 75.0,
+   "dowel_shear_MPa": 24,
+   "dowel_hub_bearing_7075_MPa": {
+    "mcp_2p2mm": 17,
+    "pip_1p2mm": 31
+   },
+   "pin_bearing_cheek_2p2_MPa": 6,
+   "pin_m2_tail_bending_if_unregistered_MPa": 262
+  },
+  "0.35": {
+   "face": 2.432,
+   "rm": 4.14,
+   "Ft": 84.5,
+   "Fr": 21.8,
+   "Fax": 21.8,
+   "F_side": 87.3,
+   "contact_MPa": 1153.6,
+   "root_MPa": 400.6,
+   "root_thickness": 0.692,
+   "contact_with_KHb_1.5_MPa": 1413,
+   "bearing_radial_N": [
+    87,
+    127
+   ],
+   "bearing_P0_N": [
+    87,
+    127
+   ],
+   "bearing_static_safety_NSK": [
+    1.72,
+    2.5
+   ],
+   "bearing_static_safety_NMB": [
+    1.53,
+    2.22
+   ],
+   "motor_output_if_bearing_were_a_pivot": {
+    "side_N": 40,
+    "thrust_N": 22
+   },
+   "motor_moment_if_it_holds_all_Nmm": 280,
+   "coupling": {
+    "separation_N": 91,
+    "tilt_equivalent_N": 302,
+    "preload_needed_N": 393,
+    "flank_MPa": 16.1
+   },
+   "dowel_force_N": 125.0,
+   "dowel_shear_MPa": 40,
+   "dowel_hub_bearing_7075_MPa": {
+    "mcp_2p2mm": 28,
+    "pip_1p2mm": 52
+   },
+   "pin_bearing_cheek_2p2_MPa": 9,
+   "pin_m2_tail_bending_if_unregistered_MPa": 437
+  },
+  "0.55": {
+   "face": 2.432,
+   "rm": 4.14,
+   "Ft": 132.9,
+   "Fr": 34.2,
+   "Fax": 34.2,
+   "F_side": 137.2,
+   "contact_MPa": 1446.2,
+   "root_MPa": 629.5,
+   "root_thickness": 0.692,
+   "contact_with_KHb_1.5_MPa": 1771,
+   "bearing_radial_N": [
+    137,
+    200
+   ],
+   "bearing_P0_N": [
+    137,
+    200
+   ],
+   "bearing_static_safety_NSK": [
+    1.09,
+    1.59
+   ],
+   "bearing_static_safety_NMB": [
+    0.97,
+    1.41
+   ],
+   "motor_output_if_bearing_were_a_pivot": {
+    "side_N": 62,
+    "thrust_N": 34
+   },
+   "motor_moment_if_it_holds_all_Nmm": 440,
+   "coupling": {
+    "separation_N": 143,
+    "tilt_equivalent_N": 474,
+    "preload_needed_N": 617,
+    "flank_MPa": 25.4
+   },
+   "dowel_force_N": 196.4,
+   "dowel_shear_MPa": 63,
+   "dowel_hub_bearing_7075_MPa": {
+    "mcp_2p2mm": 45,
+    "pip_1p2mm": 82
+   },
+   "pin_bearing_cheek_2p2_MPa": 15,
+   "pin_m2_tail_bending_if_unregistered_MPa": 686
+  },
+  "0.9": {
+   "face": 2.432,
+   "rm": 4.14,
+   "Ft": 217.4,
+   "Fr": 55.9,
+   "Fax": 55.9,
+   "F_side": 224.5,
+   "contact_MPa": 1850.0,
+   "root_MPa": 1030.0,
+   "root_thickness": 0.692,
+   "contact_with_KHb_1.5_MPa": 2266,
+   "bearing_radial_N": [
+    224,
+    327
+   ],
+   "bearing_P0_N": [
+    224,
+    327
+   ],
+   "bearing_static_safety_NSK": [
+    0.67,
+    0.97
+   ],
+   "bearing_static_safety_NMB": [
+    0.59,
+    0.86
+   ],
+   "motor_output_if_bearing_were_a_pivot": {
+    "side_N": 102,
+    "thrust_N": 56
+   },
+   "motor_moment_if_it_holds_all_Nmm": 721,
+   "coupling": {
+    "separation_N": 234,
+    "tilt_equivalent_N": 776,
+    "preload_needed_N": 1010,
+    "flank_MPa": 41.5
+   },
+   "dowel_force_N": 321.4,
+   "dowel_shear_MPa": 102,
+   "dowel_hub_bearing_7075_MPa": {
+    "mcp_2p2mm": 73,
+    "pip_1p2mm": 134
+   },
+   "pin_bearing_cheek_2p2_MPa": 24,
+   "pin_m2_tail_bending_if_unregistered_MPa": 1123
+  }
+ },
+ "m2_centre_screw": {
+  "0.22 N·m (k=0.2)": "550 N",
+  "0.22 N·m (k=0.16)": "688 N",
+  "0.35 N·m (k=0.2)": "875 N"
+ },
+ "backlash_per_mm_of_shim_one_gear": 0.484,
+ "shim_for_0p01_backlash_both_gears_mm": 0.0103,
+ "din988_0p04_shim_tol_backlash_shift_mm": 0.0193,
+ "mr106_mc3_unpreloaded_axial_play_mm_est": [
+  0.05,
+  0.1
+ ],
+ "joint_play": {
+  "0.02 mm normal at heel": {
+   "deg": 0.244,
+   "index_tip_mm_from_mcp": 0.41,
+   "from_pip": 0.21,
+   "little_tip_mm_from_mcp": 0.32
+  },
+  "0.03 mm normal at heel": {
+   "deg": 0.366,
+   "index_tip_mm_from_mcp": 0.61,
+   "from_pip": 0.32,
+   "little_tip_mm_from_mcp": 0.48
+  },
+  "0.04 mm normal at heel": {
+   "deg": 0.488,
+   "index_tip_mm_from_mcp": 0.82,
+   "from_pip": 0.42,
+   "little_tip_mm_from_mcp": 0.64
+  }
+ },
+ "why_shims": {
+  "stack_tolerances_mm": {
+   "apex_to_motor_face": 0.05,
+   "hub_and_pinion_length": 0.02,
+   "bearing_radial_play": 0.005,
+   "joint_axis_height": 0.02,
+   "gear_mounting": 0.02
+  },
+  "worst_case_backlash_change_mm": 0.053
+ },
+ "suggested_bench_cap_Nm": 0.35
+}

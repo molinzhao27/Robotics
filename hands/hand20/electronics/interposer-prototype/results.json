@@ -1,0 +1,156 @@
+{
+ "geometry": {
+  "tap_corner_radius_mm": 6.934,
+  "data_track_mm": {
+   "B1_LINE1": 21.17,
+   "B1_LINE2": 21.4,
+   "B2_LINE1": 20.51,
+   "B2_LINE2": 20.74,
+   "B3_LINE1": 20.51,
+   "B3_LINE2": 20.74,
+   "B4_LINE1": 20.51,
+   "B4_LINE2": 20.74,
+   "B5_LINE1": 21.17,
+   "B5_LINE2": 21.4
+  }
+ },
+ "study": {
+  "interposer_sha256_unchanged": true,
+  "positions": 14,
+  "nets": 20,
+  "pins": 40
+ },
+ "bom_rows": 10,
+ "native": {
+  "interposer": {
+   "erc": {},
+   "drc": {
+    "kicad": "9.0.9",
+    "violations": {},
+    "unconnected_items": {},
+    "schematic_parity": {}
+   },
+   "netlist": true,
+   "placed": [
+    "J1",
+    "J10",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9"
+   ],
+   "listed": [
+    [
+     "J1",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J10",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J2",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J3",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J4",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J5",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J6",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J7",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J8",
+     "DF57H-4P-1.2V(21)"
+    ],
+    [
+     "J9",
+     "DF57H-4P-1.2V(21)"
+    ]
+   ]
+  },
+  "tap": {
+   "erc": {},
+   "drc": {
+    "kicad": "9.0.9",
+    "violations": {},
+    "unconnected_items": {},
+    "schematic_parity": {}
+   },
+   "netlist": true,
+   "placed": [],
+   "listed": []
+  }
+ },
+ "faults_caught": {
+  "schematic label swapped": [
+   "interposer ERC global_label_dangling",
+   "interposer ERC single_global_label",
+   "interposer DRC net_conflict",
+   "interposer netlist differs from board"
+  ],
+  "one data track removed": [
+   "interposer DRC track_dangling",
+   "interposer DRC unconnected_items"
+  ],
+  "track in connector no-copper area": [
+   "interposer DRC track_dangling",
+   "interposer DRC items_not_allowed"
+  ],
+  "track under screw hardware": [
+   "interposer DRC track_dangling",
+   "interposer DRC items_not_allowed"
+  ],
+  "connector moved 0.1 mm": [
+   "geometry: J3 moved",
+   "interposer DRC lib_footprint_mismatch"
+  ],
+  "paste removed from one pad": [
+   "geometry: J4 layers",
+   "interposer DRC lib_footprint_mismatch"
+  ],
+  "tail bridge shorted": [
+   "tap DRC solder_mask_bridge",
+   "tap DRC tracks_crossing",
+   "tap DRC shorting_items"
+  ]
+ },
+ "clean": true,
+ "sha256": {
+  "interposer/fp-lib-table": "9d6769d79a08b23ce7cd71cd794464ff7468e54e01be98ac95b09ed5031a157b",
+  "interposer/interposer.kicad_dru": "811cecac7f2486dc71aff6178b5bbee2c8456188ce79754fb446932a35ff5c52",
+  "interposer/interposer.kicad_pcb": "954d2ed1caecf9faa413a086375e3cb297245cae0dd4626e8fd6843f209318b0",
+  "interposer/interposer.kicad_pro": "d925a3913c1568a4434edd37eba58ec19eeaf6f6f66b34c247405b42e80bcb12",
+  "interposer/interposer.kicad_sch": "ed2f38d8e46345fbc58291db12df85df01574f29293711fbf12944e788f47016",
+  "interposer/sym-lib-table": "89d2e4c692c704afea874c5d7a9ee698865268dbab2a11b5695478ba9a428ff4",
+  "lib/HAND20.kicad_sym": "91e174696422e0be51b11e1b01ce9ddec251bc9ed0a2ddb44f3941cab2fa7285",
+  "lib/HAND20.pretty/BRIDGE_OPEN.kicad_mod": "96a546220256140d35223b37fa6dd93468636a139179a03d7aca537d27ac25c4",
+  "lib/HAND20.pretty/DF57H-4P-1.2V.kicad_mod": "0012e6dabedccb2e260283b94b7429459537cb14e55d73a2bd12103d88cb0db2",
+  "lib/HAND20.pretty/M2_NPTH_2.4.kicad_mod": "14af69e1acb4cb0b824e296ce80b13748f21dd706b494159ab4e7041b9d27f17",
+  "lib/HAND20.pretty/TAIL_PAD.kicad_mod": "5c6547e24fee6c3fd5bdc040b0083d8bbe536424b9557a46475fde44afdfdefe",
+  "lib/HAND20.pretty/WIRE_PADS_4.kicad_mod": "67074ce3c399d11dcd6ecac8ba05b880340d72afd9322bad92d845c4e704a29e",
+  "tap/fp-lib-table": "9d6769d79a08b23ce7cd71cd794464ff7468e54e01be98ac95b09ed5031a157b",
+  "tap/sym-lib-table": "89d2e4c692c704afea874c5d7a9ee698865268dbab2a11b5695478ba9a428ff4",
+  "tap/tap.kicad_dru": "a72345f3dd99e2651a7c756d66122136f27424653584f0fc755d59b2b56ab5bc",
+  "tap/tap.kicad_pcb": "e60fc4dbec87050f81ced8859c37e46a89b2bf193a907a1517f54442f5752d5c",
+  "tap/tap.kicad_pro": "5b7d9eb7b15d0e1fbe6b0442a452056bf4b823bcfdaeda7b0388a2e8f5ef405e",
+  "tap/tap.kicad_sch": "5cc1386493d4e1cac02454cd5a9dd25402737836bced6888993947cdc464dc86"
+ }
+}

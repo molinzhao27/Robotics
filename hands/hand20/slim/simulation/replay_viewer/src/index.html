@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>HAND20 pickup replay</title>
+<style>{{STYLE}}</style>
+</head>
+<body data-ready="false">
+<header>
+  <h1>Pickup replay</h1>
+  <p id="status"></p>
+  <nav id="groups" aria-label="Grips" hidden></nav>
+  <nav id="trials" aria-label="Trials"></nav>
+</header>
+<section id="stage" aria-label="3D view">
+  <div id="scene">
+  <canvas id="view" tabindex="0" role="application" aria-label="The hand and the object in 3D. Drag or use the arrow keys to turn, plus and minus to zoom."></canvas>
+  <canvas id="over" aria-hidden="true"></canvas>
+  <p id="stamp"></p>
+  </div>
+  <div id="views">
+    <div role="group" aria-label="View"><button data-view="hand">Whole hand</button><button data-view="contact">Contacts</button></div>
+    <div role="group" aria-label="Turn to"><button data-turn="front">Front</button><button data-turn="side">Side</button><button data-turn="above">Above</button></div>
+    <label><input type="checkbox" id="real"> Real CAD surface</label>
+  </div>
+</section>
+<section id="player" aria-label="Timeline">
+  <div id="keys">
+    <button id="back" aria-label="Back one recorded frame"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l-7 6 7 6zM4 4h1.6v12H4z"/></svg></button>
+    <button id="play" aria-label="Play"><svg viewBox="0 0 20 20" aria-hidden="true"><path/></svg></button>
+    <button id="next" aria-label="Forward one recorded frame"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l7 6-7 6zM14.4 4H16v12h-1.6z"/></svg></button>
+    <div id="speed" role="group" aria-label="Speed"><button data-speed="1" aria-label="Real time">1×</button><button data-speed="0.25" aria-label="Quarter speed">¼×</button></div>
+    <p id="clock"></p>
+  </div>
+  <div id="strips"></div>
+  <input id="scrub" type="range" min="0" value="0" step="1" aria-label="Recorded frame">
+</section>
+<aside>
+  <section id="verdict"></section>
+  <section id="often" aria-label="How often it worked" hidden></section>
+  <section id="now" aria-label="At this moment"></section>
+  <section id="limits"></section>
+  <details><summary>Source and checks</summary><div id="source"></div></details>
+  <details><summary>Licences</summary><pre>{{LICENCES}}</pre></details>
+</aside>
+<p id="wait" role="status">Opening the replay</p>
+<p id="say" role="status"></p>
+<script type="application/json" id="spec">{{SPEC}}</script>
+{{CHUNKS}}
+<script>{{THREE}}</script>
+<script>{{CODE}}</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+Subject: J1506 Single Sample Inquiry (Low-Profile Side-Exit Lead, Clocking & Sensing)
+
+Hello Mosrac team,
+
+We are evaluating 1 Mosrac J1506 sample for a compact robotic hand prototype (evaluation only). Your J15 page shows a closed rear cap with an off-center cable exit, 4-wire pigtail, and white 4-pin plug. Could you please confirm in writing:
+
+1. Does 1 J1506 ship with this 4-wire pigtail and plug, and can you offer a clockable, low-profile inward side-exit 4-core lead (with custom lead length)?
+2. Please share a rear photo and unambiguous rear-view dimensioned drawing showing exit/grommet location and clocking relative to a mounting ear, actual rear envelope (radius and axial projection), wire gauge, OD, minimum straight length and dynamic bend radius, exact plug and mating connector part numbers, and pin order.
+3. Does J1506 support closed-loop angle commands and measured position readback over RS485 without any external encoder? Please confirm sensor type, location (motor vs. output), absolute position recovery after full power-off (or homing requirement), resolution, and update rate.
+4. RS485 addressing/comms guide, plus 1-sample quote, lead time, and MOQ.
+
+Thank you.

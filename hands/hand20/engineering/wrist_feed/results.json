@@ -1,0 +1,532 @@
+{
+ "cad": {
+  "production": {
+   "export_arc_radius_mm": [
+    2.69,
+    3.31,
+    5.33,
+    3.02,
+    2.58
+   ],
+   "solved_radius_mm": [
+    2.38,
+    3.41,
+    5.38,
+    2.98,
+    2.12
+   ],
+   "worst_radius_mm": 2.12,
+   "worst_inner_over_od": 2.86,
+   "turn_3mm_behind_plug_deg": 43.5,
+   "length_mm": [
+    40.91,
+    40.67,
+    40.44,
+    40.2,
+    36.97,
+    36.77,
+    36.59,
+    36.41,
+    35.6,
+    35.58,
+    35.58,
+    35.6,
+    36.57,
+    36.74,
+    36.93,
+    37.12,
+    40.51,
+    40.74,
+    40.97,
+    41.21
+   ]
+  },
+  "study": {
+   "export_arc_radius_mm": [
+    4.29,
+    5.11,
+    7.3,
+    6.58,
+    4.85
+   ],
+   "solved_radius_mm": [
+    4.34,
+    5.27,
+    7.36,
+    6.65,
+    4.89
+   ],
+   "worst_radius_mm": 4.29,
+   "worst_inner_over_od": 6.31,
+   "turn_3mm_behind_plug_deg": 39.1,
+   "length_mm": [
+    41.15,
+    40.95,
+    40.75,
+    40.56,
+    37.17,
+    36.94,
+    36.73,
+    36.54,
+    36.96,
+    36.93,
+    36.92,
+    36.95,
+    36.84,
+    37.02,
+    37.21,
+    37.43,
+    40.5,
+    40.75,
+    41.0,
+    41.26
+   ]
+  },
+  "nearest_parts_mm": {
+   "J1": [
+    [
+     0.372,
+     "palm_frame"
+    ],
+    [
+     0.685,
+     "wrist_interposer"
+    ],
+    [
+     2.186,
+     "interposer_j2"
+    ]
+   ],
+   "J2": [
+    [
+     0.685,
+     "wrist_interposer"
+    ],
+    [
+     0.96,
+     "palm_frame"
+    ],
+    [
+     2.182,
+     "interposer_j1"
+    ]
+   ],
+   "J3": [
+    [
+     0.56,
+     "palm_frame"
+    ],
+    [
+     0.685,
+     "wrist_interposer"
+    ],
+    [
+     2.185,
+     "interposer_j2"
+    ]
+   ],
+   "J4": [
+    [
+     0.685,
+     "palm_frame"
+    ],
+    [
+     0.685,
+     "wrist_interposer"
+    ],
+    [
+     2.185,
+     "interposer_j3"
+    ]
+   ],
+   "J5": [
+    [
+     0.394,
+     "palm_frame"
+    ],
+    [
+     0.685,
+     "wrist_interposer"
+    ],
+    [
+     2.178,
+     "palm_guard_2_insert"
+    ]
+   ]
+  },
+  "wire_to_wire_mm": 0.043,
+  "crossings_upper_lower": [
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "tape": {
+   "to_frame_mm": 0.15,
+   "to_guard_mm": 3.8,
+   "to_wires_mm": 0.0,
+   "knot_to_frame_mm": 0.562,
+   "knot_to_guard_mm": 6.048,
+   "knot_to_wires_mm": 1.885,
+   "inside_length_mm": 66.9
+  },
+  "exports": {
+   "core": {
+    "manifest_sha256": "4a796925a93a7c5a8b179ff031b6ad93885b3b9a4eeeaa7268b9b4899dd6b2c8",
+    "parts": 412,
+    "compared": 406,
+    "overlaps": [],
+    "closest": [
+     [
+      0.15,
+      "tape",
+      "palm_frame"
+     ],
+     [
+      0.369,
+      "J1",
+      "palm_frame"
+     ],
+     [
+      0.386,
+      "J5",
+      "palm_frame"
+     ],
+     [
+      0.561,
+      "J3",
+      "palm_frame"
+     ]
+    ],
+    "closest_cover": null
+   },
+   "seam": {
+    "manifest_sha256": "e6041f0c152bf6cbbd6167e980b90c89542571ac5e73318d754bae108aefe342",
+    "parts": 431,
+    "compared": 425,
+    "overlaps": [],
+    "closest": [
+     [
+      0.15,
+      "tape",
+      "palm_frame"
+     ],
+     [
+      0.369,
+      "J1",
+      "palm_frame"
+     ],
+     [
+      0.386,
+      "J5",
+      "palm_frame"
+     ],
+     [
+      0.561,
+      "J3",
+      "palm_frame"
+     ]
+    ],
+    "closest_cover": [
+     6.369,
+     "J1",
+     "balanced_cuff"
+    ]
+   },
+   "plate": {
+    "manifest_sha256": "6816a0df33100b521bc603c8d1a06e1fb71fcb0cdb5ac205ba8172daae50bfc8",
+    "parts": 34,
+    "compared": 34,
+    "overlaps": [],
+    "closest": [
+     [
+      4.679,
+      "J3",
+      "plate_shield"
+     ],
+     [
+      4.681,
+      "J1",
+      "plate_shield"
+     ],
+     [
+      4.681,
+      "J2",
+      "plate_shield"
+     ],
+     [
+      4.681,
+      "J4",
+      "plate_shield"
+     ]
+    ],
+    "closest_cover": [
+     4.679,
+     "J3",
+     "plate_shield"
+    ]
+   },
+   "pearl": {
+    "manifest_sha256": "14bec478a1ae317a4d817ccd1765caf53c85a14f5423ebfdff2eb9ca02ce406f",
+    "parts": 7,
+    "compared": 7,
+    "overlaps": [],
+    "closest": [
+     [
+      6.045,
+      "J3",
+      "organic_cuff"
+     ],
+     [
+      6.961,
+      "J4",
+      "organic_cuff"
+     ],
+     [
+      7.029,
+      "J2",
+      "organic_cuff"
+     ],
+     [
+      7.416,
+      "J4",
+      "organic_skin"
+     ]
+    ],
+    "closest_cover": [
+     6.045,
+     "J3",
+     "organic_cuff"
+    ]
+   }
+  }
+ },
+ "hand": {
+  "as drawn": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    4.35,
+    5.71,
+    7.77,
+    6.99,
+    5.17
+   ],
+   "worst_inner_over_od": 6.41,
+   "palm_gap_mm": 0.38,
+   "residual": 0.002,
+   "stretch": 2e-05
+  },
+  "not tied": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    4.6,
+    6.66,
+    7.51,
+    7.99,
+    5.26
+   ],
+   "worst_inner_over_od": 6.81,
+   "palm_gap_mm": 0.26,
+   "residual": 0.05,
+   "stretch": 1e-05
+  },
+  "all wires 0.8 short": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    4.32,
+    5.96,
+    10.17,
+    5.52,
+    3.54
+   ],
+   "worst_inner_over_od": 5.12,
+   "palm_gap_mm": 0.1,
+   "residual": 0.009,
+   "stretch": 2e-05
+  },
+  "all wires 0.8 long": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    5.05,
+    6.35,
+    6.16,
+    7.82,
+    5.48
+   ],
+   "worst_inner_over_od": 7.52,
+   "palm_gap_mm": 0.1,
+   "residual": 0.002,
+   "stretch": 2e-05
+  },
+  "neighbours 0.8 apart in length": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    3.18,
+    3.98,
+    6.37,
+    5.0,
+    3.29
+   ],
+   "worst_inner_over_od": 4.55,
+   "palm_gap_mm": 0.2,
+   "residual": 0.042,
+   "stretch": 6e-05
+  },
+  "one length mark for each row": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    4.94,
+    5.59,
+    7.66,
+    6.37,
+    5.47
+   ],
+   "worst_inner_over_od": 7.35,
+   "palm_gap_mm": 0.11,
+   "residual": 0.002,
+   "stretch": 2e-05
+  },
+  "board 0.3 sideways, 0.3 low": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    5.67,
+    8.43,
+    7.63,
+    7.25,
+    4.22
+   ],
+   "worst_inner_over_od": 6.2,
+   "palm_gap_mm": 0.1,
+   "residual": 0.005,
+   "stretch": 2e-05
+  },
+  "tape loop 1 mm short": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    4.51,
+    4.93,
+    7.26,
+    5.44,
+    4.69
+   ],
+   "worst_inner_over_od": 6.67,
+   "palm_gap_mm": 0.1,
+   "residual": 0.296,
+   "stretch": 2e-05
+  }
+ },
+ "limits": {
+  "plugs lifted 1.4 with the tie closed": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    3.83,
+    5.29,
+    4.94,
+    5.33,
+    3.68
+   ],
+   "worst_inner_over_od": 5.35,
+   "palm_gap_mm": 0.1,
+   "residual": 0.116,
+   "stretch": 2e-05
+  },
+  "tape loop 1 mm short, wires 0.8 short": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    3.95,
+    4.66,
+    7.0,
+    5.06,
+    3.51
+   ],
+   "worst_inner_over_od": 5.07,
+   "palm_gap_mm": 0.1,
+   "residual": 0.014,
+   "stretch": 2e-05
+  },
+  "tape pulled down to one layer": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    3.29,
+    4.04,
+    5.14,
+    5.19,
+    3.78
+   ],
+   "worst_inner_over_od": 4.73,
+   "palm_gap_mm": 0.1,
+   "residual": 0.136,
+   "stretch": 1e-05
+  },
+  "tape at the plug end of the slot": {
+   "settled": true,
+   "meets_goal": false,
+   "radius_mm": [
+    2.52,
+    5.61,
+    7.85,
+    6.64,
+    4.27
+   ],
+   "worst_inner_over_od": 3.5,
+   "palm_gap_mm": 0.33,
+   "residual": 0.004,
+   "stretch": 2e-05
+  }
+ },
+ "free": {
+  "released strap height": {
+   "settled": true,
+   "meets_goal": true,
+   "radius_mm": [
+    3.98,
+    3.96,
+    7.47,
+    4.41,
+    3.97
+   ],
+   "worst_inner_over_od": 5.79,
+   "palm_gap_mm": 0.05,
+   "residual": 0.152,
+   "stretch": 3e-05
+  },
+  "released strap height, plugs lifted 1.4": {
+   "settled": false,
+   "meets_goal": false,
+   "radius_mm": [
+    3.23,
+    3.43,
+    1.58,
+    3.02,
+    3.68
+   ],
+   "worst_inner_over_od": 2.0,
+   "palm_gap_mm": 0.05,
+   "residual": 0.274,
+   "stretch": 0.00229
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "contour.subassembly.v0.2",
+  "status": "Active integration contract; preserves Contour v0.1/v0.2 palm, wrist, and kinematic datums.",
+  "world_frame": {
+    "units": "mm",
+    "angles": "deg",
+    "origin": "wrist crease Y=0",
+    "axes": "+X little, +Y distal, +Z dorsal",
+    "handedness": "right"
+  },
+  "digit_local_drawing_frame": {
+    "native_handing": "little (side = +1): wire on local -X, gear on local +X",
+    "mirrored_digits": ["index", "middle", "ring"],
+    "mirror_rule": "X -> -X (YZ plane mirror) via contourcad.frames.embed(digit)",
+    "link_roles": {
+      "carrier": "Origin on MCP axis (shifted onto <digit>_spread pivot by adapter)",
+      "mcp_joint_parent": "Origin on MCP bevel apex, motor along -Y (s = -y)",
+      "proximal": "Origin on MCP joint axis, +Y toward PIP",
+      "pip_joint_parent": "Origin on PIP bevel apex, motor along -Y (s = -y)",
+      "middle": "Origin on PIP joint axis, +Y toward DIP",
+      "distal": "Origin on DIP joint axis, +Y toward fingertip",
+      "drum": "Origin at layout.json drums[digit].centre, axis X",
+      "palm": "World palm frame"
+    }
+  },
+  "required_peer_deliverables": {
+    "gears": {
+      "owner": "Mac gears worker",
+      "manifest_path": "gears/manifest.json",
+      "required_files": [
+        "manifest.json (schema contour.subassembly.v0.2)",
+        "STEP solids per joint (index/middle/ring/little x MCP/PIP, or native + mirror flag): pinion, hub, pinion_shim, joint_gear, gear_shim, bearing, dowel, pin_gear, pin_wire",
+        "check_summary.json (mesh backlash, clearance vs cap/wire, load cap, axial thrust resolution)"
+      ],
+      "frozen_datums": {
+        "apex": "Joint axis origin (0, 0, 0) in mcp_joint_parent / pip_joint_parent",
+        "d_mcp_mm": {"index": 11.4, "middle": 11.4, "ring": 11.4, "little": 14.0},
+        "d_pip_mm": {"index": 11.0, "middle": 11.0, "ring": 11.0, "little": 10.4},
+        "cheek_inner_x_mm": [-8.30, 6.60],
+        "bearing_s_mm": {"imr_mcp": [5.85, 8.85], "imr_pip": [5.85, 8.85], "little_mcp": [5.85, 8.85], "little_pip": [5.85, 8.35]}
+      }
+    },
+    "cable": {
+      "owner": "Mac cable worker",
+      "manifest_path": "cable/manifest.json",
+      "required_files": [
+        "manifest.json (schema contour.subassembly.v0.2)",
+        "STEP solids: 4x palm drums (in drum frame, within X -1.3..+1.75 from drum centre, R <= 9.9), MCP/PIP idler wheels (X -7.95..-5.75), spread bridge eyelets, fingertip anchor+tensioner, and wire swept centerlines/solids",
+        "cable_spec.json (locked wire OD, bare vs coated OD, construction, MBL/WLL, groove R, dorsal lip vs keeper, little-finger shoe surface vs centreline)"
+      ],
+      "frozen_datums": {
+        "drum_radius_mm": 9.5,
+        "drum_centres_world_mm": {
+          "index": [-20.7, 9.6, -1.6],
+          "middle": [-1.1, -10.4, -2.5],
+          "ring": [24.2, -10.4, -2.5],
+          "little": [30.8, 9.6, -1.6]
+        },
+        "local_wire_lane_x_mm": [-8.30, -5.50],
+        "little_bend_limit": "5.4*MCP + 7.7*PIP + 7.2*DIP <= 1588 deg"
+      }
+    },
+    "metal": {
+      "owner": "contour-metal worker",
+      "manifest_path": "contour-metal/manifest.json",
+      "required_files": [
+        "manifest.json (schema contour.subassembly.v0.2)",
+        "STEP solids per digit: carrier_rear, carrier_cap, proximal_rear, proximal_cap, middle_body, distal_body, spread_bridges (2x), cross_shafts (2x)",
+        "interface_resolution.json (reconciled cheek bore/pin, torque dowel, rotor pocket Ø14, bearing axial retention, dorsal lip seat)"
+      ],
+      "frozen_datums": {
+        "spread_pivot_local_mm": {"x": -6.5, "y": -24.0},
+        "yoke_arm_z_clearance_mm": [-10.75, 10.75],
+        "spread_journal_dia_mm": 6.0,
+        "outer_width_max_mm": 18.3
+      }
+    },
+    "glove": {
+      "owner": "contour-glove worker",
+      "manifest_path": "contour-glove/manifest.json",
+      "required_files": [
+        "manifest.json (schema contour.subassembly.v0.2)",
+        "Watertight meshes (GLB/NPZ) registered in world right-hand frame for named poses in config/poses.json"
+      ],
+      "frozen_datums": {
+        "skin_min_mm": 0.6,
+        "neighbour_air_min_mm": 0.5
+      }
+    }
+  }
+}

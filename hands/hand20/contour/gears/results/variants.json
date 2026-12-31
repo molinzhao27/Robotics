@@ -1,0 +1,30 @@
+{
+ "little_mcp": {
+  "overlaps": {},
+  "valid": true,
+  "hub_front_to_bearing": 3.25,
+  "centre_thread_engaged": 1.07,
+  "gear_teeth": 7
+ },
+ "little_pip": {
+  "overlaps": {},
+  "valid": true,
+  "hub_front_to_bearing": 0.15,
+  "centre_thread_engaged": 1.07,
+  "gear_teeth": 8
+ },
+ "middle_mcp": {
+  "overlaps": {},
+  "valid": true,
+  "hub_front_to_bearing": 0.65,
+  "centre_thread_engaged": 1.07,
+  "gear_teeth": 7
+ },
+ "middle_pip": {
+  "overlaps": {},
+  "valid": true,
+  "hub_front_to_bearing": 0.25,
+  "centre_thread_engaged": 1.07,
+  "gear_teeth": 8
+ }
+}

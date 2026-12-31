@@ -1,0 +1,268 @@
+{
+  "schema": "hand20.palm_fit.v1",
+  "physical_test": false,
+  "sha256": {
+    "slim/palm.py": "661e74ac8016be14eecaf2ace075d9b3901c4c00dd033c3158d5e64a51bf4956",
+    "slim/architecture/stack.py": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+    "slim/profile.py": "f7a753f8704224dc692ce3862eff609e90281b9c71d56a3e72cf52ffbc73abd5",
+    "slim/architecture/profile.json": "ece28c7a6544778cd8ac1f73fe6442ad8ed321ced54e6c809fa430fd55c2b26b"
+  },
+  "skeleton_sha256": "f9616ce1e251fa4a9aa0031e20a7f38ea7aada0e6f0078b140545b7b53d2eaab",
+  "palm_datums": {
+    "slot_y_mm": 39.25,
+    "guard_xy_mm": [
+      [
+        -22.0,
+        3.2
+      ],
+      [
+        23.0,
+        3.2
+      ],
+      [
+        -21.0,
+        44.0
+      ],
+      [
+        30.0,
+        27.5
+      ]
+    ],
+    "radial_guard_pitch_mm": 40.81,
+    "full_palm_frame_bbox_mm": [
+      86.41,
+      82.67,
+      31.0
+    ]
+  },
+  "assumed_actuators": {
+    "model": "Mosrac J1506 (published outline J01506-00000 V1.0 / CAD assumption only)",
+    "physically_measured": false,
+    "note": "Seat-tab and guard-tower fits here are evaluated in nominal CAD only; no actuator or printed coupon has been physically measured or energized."
+  },
+  "crop_boxes_world_mm": {
+    "frame": [
+      -42.0,
+      -14.5,
+      -0.5,
+      62.0,
+      -10.5,
+      10.0
+    ],
+    "guard": [
+      -32.0,
+      -14.5,
+      0.0,
+      53.0,
+      7.0,
+      11.0
+    ]
+  },
+  "kit_totals": {
+    "volume_cm3": 6.258,
+    "est_mass_petg_g": 7.7
+  },
+  "parts": {
+    "palm_frame_radial_crop": {
+      "solids": 1,
+      "valid": true,
+      "volume_cm3": 5.338,
+      "est_mass_petg_g": 6.57,
+      "bed_contact_mm2": 124.3,
+      "world_bbox_mm": {
+        "x": [
+          -40.45,
+          -14.5
+        ],
+        "y": [
+          -0.5,
+          57.66
+        ],
+        "z": [
+          -10.5,
+          10.0
+        ]
+      },
+      "print_size_mm": [
+        25.95,
+        58.16,
+        20.5
+      ],
+      "print_transform": {
+        "rotate_xyz_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "down_local": "-z",
+        "support": "part",
+        "brim_mm": 3,
+        "translate_mm": [
+          27.475,
+          -28.579,
+          10.5
+        ]
+      },
+      "recipe_hint": {
+        "printer": "Anycubic Kobra X",
+        "material": "PETG",
+        "nozzle_mm": 0.4,
+        "layer_mm": 0.16,
+        "first_layer_mm": 0.2,
+        "first_layer_width_mm": 0.42,
+        "walls": 4,
+        "infill_pct": 40,
+        "support": "part",
+        "brim_mm": 3
+      },
+      "files": {
+        "step": "step/palm_frame_radial_crop.step",
+        "stl": "stl/palm_frame_radial_crop.stl",
+        "step_sha256": "2742f4faed962f702dc9a5b7409566c94b97a5a4311a4e4730a10bfc3bf77808",
+        "stl_sha256": "eb7a2211e88b2c37ca025466c63d7176e98feab2aef306bf8818617815f0180d"
+      }
+    },
+    "palm_guard_radial_crop": {
+      "solids": 1,
+      "valid": true,
+      "volume_cm3": 0.589,
+      "est_mass_petg_g": 0.72,
+      "bed_contact_mm2": 355.7,
+      "world_bbox_mm": {
+        "x": [
+          -31.0,
+          -14.5
+        ],
+        "y": [
+          0.3,
+          49.0
+        ],
+        "z": [
+          8.2,
+          10.2
+        ]
+      },
+      "print_size_mm": [
+        16.5,
+        48.7,
+        2.0
+      ],
+      "print_transform": {
+        "rotate_xyz_deg": [
+          180.0,
+          0.0,
+          0.0
+        ],
+        "down_local": "+z",
+        "support": "none",
+        "brim_mm": 3,
+        "translate_mm": [
+          22.75,
+          24.65,
+          10.2
+        ]
+      },
+      "recipe_hint": {
+        "printer": "Anycubic Kobra X",
+        "material": "PETG",
+        "nozzle_mm": 0.4,
+        "layer_mm": 0.16,
+        "first_layer_mm": 0.2,
+        "first_layer_width_mm": 0.42,
+        "walls": 4,
+        "infill_pct": 40,
+        "support": "none",
+        "brim_mm": 3
+      },
+      "files": {
+        "step": "step/palm_guard_radial_crop.step",
+        "stl": "stl/palm_guard_radial_crop.stl",
+        "step_sha256": "1cee3e5191b3338ac57d38c64686e958edf426bd0bc283d1f2576d2b9bec6f0b",
+        "stl_sha256": "1d0a8c89c568b74e4035f7be7ad311100099d6d50a15880fd0519dd7f403b63d"
+      }
+    },
+    "tab_gauge_14p50": {
+      "solids": 1,
+      "valid": true,
+      "volume_cm3": 0.331,
+      "est_mass_petg_g": 0.41,
+      "bed_contact_mm2": 132.4,
+      "world_bbox_mm": {
+        "x": [
+          -7.25,
+          7.25
+        ],
+        "y": [
+          -19.2,
+          -8.5
+        ],
+        "z": [
+          0.0,
+          2.5
+        ]
+      },
+      "print_size_mm": [
+        14.5,
+        10.7,
+        2.5
+      ],
+      "print_transform": {
+        "rotate_xyz_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "down_local": "-z",
+        "support": "none",
+        "brim_mm": 0,
+        "translate_mm": [
+          -0.0,
+          13.85,
+          -0.0
+        ]
+      },
+      "recipe_hint": {
+        "printer": "Anycubic Kobra X",
+        "material": "PETG",
+        "nozzle_mm": 0.4,
+        "layer_mm": 0.16,
+        "first_layer_mm": 0.2,
+        "first_layer_width_mm": 0.42,
+        "walls": 4,
+        "infill_pct": 40,
+        "support": "none",
+        "brim_mm": 0
+      },
+      "files": {
+        "step": "step/tab_gauge_14p50.step",
+        "stl": "stl/tab_gauge_14p50.stl",
+        "step_sha256": "917f9d83934f07ddb024cd124cb45a7e5e8ba83ad198e2549638ef1770e3cb54",
+        "stl_sha256": "e9d570b1f97bc1fede26a1b130f087406986ead8549cea1553df63a4eacf6bed"
+      }
+    }
+  },
+  "positive_checks": {
+    "index_real_seat_overlap_mm3": 0.0,
+    "thumb_real_seat_overlap_mm3": 0.0,
+    "guard_to_frame_contact_mm": 0.0,
+    "guard_to_frame_overlap_mm3": 0.0,
+    "guard_1_screw_overlap_mm3": 0.0,
+    "guard_3_screw_overlap_mm3": 0.0,
+    "tab_14p50_index_overlap_mm3": 0.0,
+    "tab_14p50_thumb_overlap_mm3": 0.0
+  },
+  "negative_controls": {
+    "tab_nogo_14p95_index_overlap_mm3": 0.2636,
+    "tab_nogo_14p95_thumb_overlap_mm3": 0.2607,
+    "guard_1_csk_drift_0p30_overlap_mm3": 0.8477,
+    "all_faults_caught": true
+  },
+  "explicitly_unqualified": [
+    "Full-span palm_frame warping across 86.4x82.7 mm tray and ulnar side (guard_4 [30.0, 27.5], SLOT_Y=39.25)",
+    "Actual heat-set insert pullout strength or thermal drift (supplier ruthex process required; no authorization to heat inserts here)",
+    "Horizontal M3 wrist pocket droop on palm_frame arm face (Y=-25)",
+    "Full-hand digit seat insertion and tool access",
+    "Any electrical, motor, or powered operation"
+  ],
+  "elapsed_s": 23.86
+}

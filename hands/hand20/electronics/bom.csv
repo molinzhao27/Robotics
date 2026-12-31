@@ -1,0 +1,26 @@
+zone,item,qty,unit,candidate_or_function,release_dependency
+hand,PCB,1,ea,46 x 30 x 1.2 mm passive interposer,Parent interposer.kicad_pcb is an unrouted placement mock. The routed P0 in interposer-prototype has the same outline and is provisional. Neither is released. EDC-343906-21-04 specifies 0.1 mm stencil (no 1.0 mm PCB limit); enforce <=0.02 mm warpage and 250 C max / 2 reflow cycles
+hand,J1-J10,10,ea,Hirose DF57H-4P-1.2V(21),UL 29 V AC/DC and +75 C max incl self-heating; 1.5 A/pin 4-pos (26-28 AWG); 30 cycles; no live mating; tin plating only
+hand,plugs,10,ea,Option A (Slim) DF57H-4S-1.2C or Option B (Baseline) DF57AH-4S-1.2C,Max loose body 6.05 x 4.80 x 1.35 (A) or 1.55 mm (B) plus straight wire exit. Never mix A/B or reuse extracted housings
+hand,contacts,40,ea,Option A DF57-2830SCF (28-30 AWG 0.50-0.63 OD) or Option B DF57-2628SCF(41),No Hirose pre-crimped leads; contract crimp with AP105 applicator (HT305 hand tool UL1571-only ~$2305). Qualify fine-strand pull >=16 N @ 28 AWG. Excludes spares
+hand,stator interface,20,sets,4-conductor tap plus short supplier tail,One-sample-first gate: STOP/HOLD on unknown motor pad electrical probing until written supplier pinout/ESD constraints (Q6) and supplier-approved unpowered method (no energization; keep off-board empty-cable/PCB continuity distinct) before any tap or pass-through assumption
+hand,wrist and digit power,8.4,conductor_m,28 AWG thin-wall ETFE/elastomer or Cu-alloy (Slim <=0.80 OD) / 26 AWG Baseline study,5 x 0.84 m x 2 excl tap tails. 20 C R=0.197-0.238 ohm/m (28 AWG); reject 10-mil silicone/mPPE/tinsel. Consider detached 22 AWG S0 tether
+hand,wrist and digit data,4.2,pair_m,28-32 AWG thin-wall differential pair (<=0.63 OD for DF57-2830SCF),5 x 0.84 m excl twist take-up and tap tails. Qualify flex at moving R=5.75-6.25 mm (stress 3.18-4.30 mm) and RS-485 impedance/crimp before freezing gauge
+hand,wrist restraint,1,set,CID A-A-52081-C-3 Size 3 Finish C elastomer lacing tape (NOT Finish B waxed) and edge protection,Shared mechanical item; legacy CAD metadata says waxed — order Finish C elastomer only (X/load230)
+hand,loom restraints,5,sets,Fixed anchors and moving loops with abrasion guards,Keep moving leads unbundled with slip; no solder/crimp inside bend zones; coordinate with covers
+hand,far-end termination,5,options,Removable end element or supplier termination,Only if required and not already fitted. Verify fit at last tap
+box,controller,1,ea,PJRC Teensy 4.1,Controller carrier and logic power budget TBD
+box,UART isolation,5,ea,TI ISO1430 (or slower-edge ISO1410 if baud permits) plus decoupling,Verify half duplex and reflections on 0.84 m trunk and line fault protection
+box,control isolation,1,set,Isolated health telemetry and hardware permit crossings,Review all barriers including debug ports
+box,field supply,1,set,Regulated field-side logic rail referenced to motor return,Independent of MCU. Prove no backfeed with motor power cut
+box,branch fuse,5,sets,DC fuse and touch-safe holder,Prospective fault current and coordination TBD
+box,branch disconnect,5,sets,TI TPS26630/TPS26632 latch-off eFuse and supporting network,Avoid 2x pulse-overload suffixes exceeding 1.5 A/pin. Exact thresholds require bench test
+box,branch measurement,5,sets,TI INA228 plus Kelvin shunt and local acquisition,Sign and range and sampling and isolation TBD
+box,energy management,5,sets,Load-side regeneration and discharge network clamped below 29 V UL cap,Per isolated energy pocket (~62 mJ into 470 uF hits 29 V). Ratings and backup path TBD
+box,bus interface,5,sets,ESD and fault network plus termination and optional bias links,Confirm bus idle polarity and existing loading
+box,tether exit,5,sets,Labeled keyed 4-way field mates or captive gland terminals,Strain relief and swap prevention. No live mating
+box,source,1,set,Isolated adjustable DC source with energy limitation,Confirm permitted motor input range and reverse energy capability
+box,input protection,1,set,DC main fuse and reverse input protection plus disconnect,Review voltage and clearing energy and fault rating
+box,independent stop,1,set,Guard interlock and latched stop and monitored DC switching with external watchdog,Risk assessment and witnessed tests required. No safety rating claimed
+box,mechanical,1,set,Enclosed carrier assembly with thermal paths and finger-safe barriers,Separate service access for each branch
+bench,instrumentation,1,set,Isolated differential probes and current measurement and 4-wire Kelvin/glitch and temperature logger,Separate test equipment. Include fixture and flex coupon rig and restraint and dummy loads

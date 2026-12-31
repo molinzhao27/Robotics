@@ -1,0 +1,259 @@
+{
+  "module": "qualification.slim",
+  "contract": "hand20.slim.v0.2",
+  "units": "mm",
+  "tail_mm": {
+    "seat_to_rail": 12.0,
+    "budget": 1.6999999999999993,
+    "running_gap": 0.4,
+    "steps": [
+      1.2,
+      1.6999999999999993,
+      3.15
+    ]
+  },
+  "cup_mm": {
+    "master": {
+      "barrel_bore": 16.05,
+      "collar_bore": 14.65,
+      "slot": 14.3
+    },
+    "trial": {
+      "barrel_bore": 16.2,
+      "collar_bore": 14.8,
+      "slot": 14.6
+    }
+  },
+  "height_on_layers_mm": {
+    "0.10": {
+      "12.00": 12.0,
+      "10.30": 10.3,
+      "1.20": 1.2,
+      "1.70": 1.7,
+      "3.15": 3.1
+    },
+    "0.20": {
+      "12.00": 12.0,
+      "10.30": 10.2,
+      "1.20": 1.2,
+      "1.70": 1.6,
+      "3.15": 3.2
+    }
+  },
+  "physical_test": false,
+  "hardware_fit": "unverified",
+  "parts": [
+    {
+      "name": "tail_gauge",
+      "stl": "tail_gauge.stl",
+      "step": "tail_gauge.step",
+      "stl_sha256": "4d4d5881c81e462d390c103a19b6765caa15f397aa37296c9b6fbac42cbde0e3",
+      "volume_mm3": 6297.7801,
+      "size_mm": [
+        26.0,
+        30.0,
+        12.0
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.75
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 544.14
+    },
+    {
+      "name": "step_key",
+      "stl": "step_key.stl",
+      "step": "step_key.step",
+      "stl_sha256": "1537a1f92ce8e52ab85402a9afb8585054438ecc3599741c2c928b4b439dc2ab",
+      "volume_mm3": 326.7,
+      "size_mm": [
+        6.0,
+        27.0,
+        3.15
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -9.55
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 162.0
+    },
+    {
+      "name": "root_trial",
+      "stl": "root_trial.stl",
+      "step": "root_trial.step",
+      "stl_sha256": "9d8eaf94db36605697d3e31e8d37ef02937d313a66788b64d11010737c6440e4",
+      "volume_mm3": 388.1083,
+      "size_mm": [
+        14.599,
+        23.298,
+        1.65
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          11.2
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 280.93
+    },
+    {
+      "name": "cup_trial",
+      "stl": "cup_trial.stl",
+      "step": "cup_trial.step",
+      "stl_sha256": "5362c42ed20ad0c66d747f3ffc40c4b569014c0b893627ca585b8de5472f3275",
+      "volume_mm3": 692.3878,
+      "size_mm": [
+        20.0,
+        16.834,
+        10.25
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          13.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 108.68
+    },
+    {
+      "name": "cup_master",
+      "step": "cup_master.step",
+      "volume_mm3": 720.31,
+      "size_mm": [
+        10.25,
+        16.991,
+        19.999
+      ],
+      "printable": false,
+      "process": "machine",
+      "material": "machinist's choice",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ]
+}

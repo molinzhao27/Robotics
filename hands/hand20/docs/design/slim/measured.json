@@ -1,0 +1,292 @@
+{
+ "slim": {
+  "index": {
+   "first bone": [
+    22.3,
+    19.0
+   ],
+   "PIP": [
+    23.5,
+    19.8
+   ],
+   "second bone": [
+    23.0,
+    18.6
+   ],
+   "DIP": [
+    23.3,
+    19.3
+   ],
+   "pad": [
+    19.4,
+    15.0
+   ],
+   "85 % of tip": [
+    12.6,
+    9.9
+   ],
+   "length / width": 4.17
+  },
+  "middle": {
+   "first bone": [
+    22.3,
+    19.0
+   ],
+   "PIP": [
+    23.5,
+    19.8
+   ],
+   "second bone": [
+    23.0,
+    18.6
+   ],
+   "DIP": [
+    23.3,
+    19.3
+   ],
+   "pad": [
+    19.4,
+    15.0
+   ],
+   "85 % of tip": [
+    12.8,
+    10.2
+   ],
+   "length / width": 4.49
+  },
+  "ring": {
+   "first bone": [
+    22.3,
+    19.0
+   ],
+   "PIP": [
+    23.5,
+    19.8
+   ],
+   "second bone": [
+    23.0,
+    18.6
+   ],
+   "DIP": [
+    23.3,
+    19.3
+   ],
+   "pad": [
+    19.3,
+    15.0
+   ],
+   "85 % of tip": [
+    12.4,
+    9.8
+   ],
+   "length / width": 4.13
+  },
+  "little": {
+   "first bone": [
+    23.3,
+    19.4
+   ],
+   "PIP": [
+    23.5,
+    19.6
+   ],
+   "second bone": [
+    23.0,
+    18.6
+   ],
+   "DIP": [
+    23.3,
+    19.3
+   ],
+   "pad": [
+    18.6,
+    14.1
+   ],
+   "85 % of tip": [
+    11.5,
+    9.2
+   ],
+   "length / width": 3.23
+  },
+  "thumb": {
+   "first bone": [
+    33.5,
+    29.8
+   ],
+   "PIP": [
+    25.0,
+    23.6
+   ],
+   "second bone": [
+    23.0,
+    18.8
+   ],
+   "DIP": [
+    23.3,
+    19.2
+   ],
+   "pad": [
+    20.3,
+    15.8
+   ],
+   "85 % of tip": [
+    13.8,
+    10.7
+   ],
+   "length / width": 4.11
+  },
+  "knuckle breadth, zero pose": 96.6,
+  "knuckle breadth, fanned": 103.1,
+  "crease": [
+   63.5,
+   31.8
+  ],
+  "palm depth at y 60": 27.8,
+  "wrist to middle tip": 197.6
+ },
+ "reference": {
+  "index": {
+   "first bone": [
+    20.1,
+    19.2
+   ],
+   "PIP": [
+    19.5,
+    18.3
+   ],
+   "second bone": [
+    18.5,
+    17.4
+   ],
+   "DIP": [
+    17.3,
+    16.7
+   ],
+   "pad": [
+    17.1,
+    14.8
+   ],
+   "85 % of tip": [
+    12.2,
+    10.0
+   ],
+   "length / width": 5.09
+  },
+  "middle": {
+   "first bone": [
+    20.1,
+    19.2
+   ],
+   "PIP": [
+    19.5,
+    18.3
+   ],
+   "second bone": [
+    18.5,
+    17.4
+   ],
+   "DIP": [
+    17.3,
+    16.7
+   ],
+   "pad": [
+    17.1,
+    14.8
+   ],
+   "85 % of tip": [
+    12.5,
+    10.2
+   ],
+   "length / width": 5.49
+  },
+  "ring": {
+   "first bone": [
+    20.1,
+    19.2
+   ],
+   "PIP": [
+    19.5,
+    18.3
+   ],
+   "second bone": [
+    18.5,
+    17.4
+   ],
+   "DIP": [
+    17.3,
+    16.7
+   ],
+   "pad": [
+    17.0,
+    14.8
+   ],
+   "85 % of tip": [
+    12.1,
+    9.9
+   ],
+   "length / width": 5.05
+  },
+  "little": {
+   "first bone": [
+    17.2,
+    16.7
+   ],
+   "PIP": [
+    17.0,
+    16.3
+   ],
+   "second bone": [
+    16.2,
+    15.6
+   ],
+   "DIP": [
+    15.3,
+    15.1
+   ],
+   "pad": [
+    15.3,
+    13.4
+   ],
+   "85 % of tip": [
+    10.9,
+    8.9
+   ],
+   "length / width": 4.58
+  },
+  "thumb": {
+   "first bone": [
+    31.7,
+    29.4
+   ],
+   "PIP": [
+    22.9,
+    22.7
+   ],
+   "second bone": [
+    20.2,
+    17.6
+   ],
+   "DIP": [
+    19.7,
+    17.2
+   ],
+   "pad": [
+    18.6,
+    15.2
+   ],
+   "85 % of tip": [
+    13.4,
+    10.5
+   ],
+   "length / width": 4.55
+  },
+  "knuckle breadth, zero pose": 89.9,
+  "knuckle breadth, fanned": 96.1,
+  "crease": [
+   63.5,
+   31.8
+  ],
+  "palm depth at y 60": 27.9,
+  "wrist to middle tip": 197.6
+ }
+}

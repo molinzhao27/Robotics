@@ -1,0 +1,16 @@
+sample_id,part_or_interface,quantity,nominal,unit,reading_1,reading_2,reading_3,absolute_bound,notes
+,tail_gauge,bottom face to rails,12,mm,,,,,four corners within 0.05
+,step_key,step 1.20,1.2,mm,,,,,rule gap 0.50
+,step_key,step 1.70,1.7,mm,,,,,must be rejected
+,step_key,step 3.15,3.15,mm,,,,,must be rejected
+,sample,rule to bare motor back,1.7,mm,,,,,ears seated
+,sample,rule to highest lead point,0.4,mm,,,,,smallest gap found and negative if the rule lifts
+,sample,lead joint fitted,,yes/no,,,,,a bare motor cannot prove the 0.50 joint
+,sample,lead exit width at gate,12,mm,,,,,one layer
+,sample,lead pack inside barrel outline,16,mm,,,,,needed to enter the seat
+,root_trial,land step,0.4,mm,,,,,collar underside to land face
+,sample+root_trial,gap under collar,0.5,mm,,,,,four places
+,metal root,thickness,1.65,mm,,,,,
+,metal root,collar OD,14.6,mm,,,,,
+,metal root,floor under screw head,1.1,mm,,,,,all five holes
+,screw lot,under-head length,3,mm,,,,,length minus floor 1.70 to 2.00

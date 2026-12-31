@@ -1,0 +1,107 @@
+{
+  "identity": {
+    "variant": "mechanical",
+    "part_count": 443,
+    "solved_looms": 25,
+    "wire_stamp": "0ba8aacb2a20a409",
+    "bank_sha256": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+    "wire_metadata_sha256": "5d5bf0a7983a2b768193e43ca7cdfaa7afe4363f952027fcf12952a37cc46618",
+    "manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+    "profile_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+    "waypoints_sha256": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+    "reach_key": "55246f209a0b5f165742d7a86aae989973b92efd29ecc894e9ee30917466ec93",
+    "motor_approval": false,
+    "inventory_file_sha256": "70651fc6d7816723a3a92538cdae4f7d8f4bb44651e0ae6941eda622ed2d14db",
+    "inventory_sha256": "405d461e6aebccf8709c0ffe369ac374b29489d8ae1326203688a15cc87e475f",
+    "scene": "2d0cb03c31f15ee5a79765d615679eb83c4164d2dcf0cc0dc676d9238eb5ab6e",
+    "method": "380b0c7f40708381fb2e24d090f6abd2419626435a3d613bd8bddb76a1e90b6e",
+    "counts": {
+      "parts": 443,
+      "bodies": 112,
+      "looms": 25,
+      "flexible": 15,
+      "multi": 5010,
+      "hinges": 20,
+      "hinge_pairs": 820,
+      "factory_exemptions": 50
+    },
+    "native_sources": {
+      "slim/architecture/motion_audit.py": "df3212d9a68251f62d21bdca832bc6594785262d748b413341e4b2bf7b7c5c18",
+      "slim/architecture/motion_guard.py": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+      "slim/architecture/motion_sources.py": "ae3ba30d9e9868ec2497dd7fbfe41128dbfba89a42459e88df106a392ed44a3e",
+      "slim/architecture/motion_inventory.json": "70651fc6d7816723a3a92538cdae4f7d8f4bb44651e0ae6941eda622ed2d14db",
+      "slim/reach/results/waypoints.json": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+      "slim/reach/results/contacts.json": "74e453d0499a321e2645542fbc68ec689218caa57317d8991ecb775a278d0f6f",
+      "slim/wiring/routes.py": "cc4f42150e9b3781f9f9a56898d430cd09ea8ae516b93cc598b04eaae03606db",
+      "slim/wiring/shapes.npz": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+      "slim/wiring/summary.json": "5d5bf0a7983a2b768193e43ca7cdfaa7afe4363f952027fcf12952a37cc46618"
+    },
+    "requirements_mm": {
+      "rigid": 0.4,
+      "hinge": 0.2,
+      "loom": 0.1,
+      "loom_hinge": 0.02,
+      "pads": 0.0
+    },
+    "plate_curl_mm": 2.2,
+    "mesh_allowances_mm": {
+      "index_mcp_link": 0.0291,
+      "little_pip_link": 0.0696,
+      "middle_pip_link": 0.0408,
+      "plate_index_dip_cup": 0.0495,
+      "plate_index_dip_nail": 0.0348,
+      "plate_index_pip_back": 0.0539,
+      "plate_little_dip_cup": 0.0656,
+      "plate_little_dip_nail": 0.0321,
+      "plate_little_mcp_back": 0.0333,
+      "plate_middle_dip_cup": 0.0385,
+      "plate_middle_mcp_clamp": 0.0251,
+      "plate_ring_dip_cup": 0.0408,
+      "plate_ring_pip_back": 0.0531,
+      "plate_thumb_mcp_back": 0.0401
+    },
+    "evidence": {
+      "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+      "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+      "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+    },
+    "not_checked": [
+      "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+      "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+      "Parts on the same link are not checked against each other. That is an assembly check.",
+      "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+      "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+      "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+      "Pads are undeformed. No contact force, grip or squash.",
+      "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+      "Only the Plate cover. The Seam and Pearl skins are not covered.",
+      "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+    ]
+  },
+  "retained": {
+    "hinge_index_dip.json": "0dfe611711bcb554b3b079219ea34f80a828e40ef05427299fb004b643250fbf",
+    "hinge_index_mcp.json": "84a208a347e1f5c62765cd01ab69fd7dda43cd8b92daf0d4fabf8165d20a3516",
+    "hinge_index_pip.json": "58bda0be53c4713692f3b095cb1453d2e91df2be2c3c58991d3adb897ce917e9",
+    "hinge_index_spread.json": "a64bc49c375846600f8d9f671899e8d2b60ddc735a8be194200e15c3c7d7242e",
+    "hinge_little_dip.json": "9bb57900e24280542a2e674fced085cbfc98b8751163a8957938a5df974e52a5",
+    "hinge_little_pip.json": "caa447a6770719a736128e00743ff92697b2df1644b4de40af76efb0f9cc3411",
+    "hinge_little_spread.json": "25746acc8249b708faa8ea48ff85be1a406283f5db8babcf6941120c01640330",
+    "hinge_middle_spread.json": "da920cc517ae95231b1862aafecc73e7fc6f46f9cb37899f13b3ce1542493a78",
+    "hinge_ring_spread.json": "928079ccd6d8863d1b42ae7692fb49f9511579b1f472e6b8c7274859108b59e3",
+    "hinge_thumb_opposition.json": "370036561420ce7869794de423478b2172f3683f72998e94ad02b9f14d41c017"
+  },
+  "parity": {
+    "joint": "little_pip",
+    "identical": true,
+    "samples": 1025,
+    "seconds": 21.79,
+    "tube_cache": {
+      "max_entries": 40,
+      "peak": 40,
+      "releases": 13,
+      "insertions": 511
+    },
+    "rss_kib": 2708928
+  },
+  "operator_sha256": "e3f1cbade53a02291f9b598f53d9a43d6bf6af6d659d4eec63ad0b3db707bf28"
+}

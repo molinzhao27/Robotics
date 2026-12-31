@@ -1,0 +1,2679 @@
+{
+  "schema": "hand20.print-library.config.v1",
+  "release_id": "hand20.r120l8.v40",
+  "edition": "v40 (Option C digital prototype, R120 L8)",
+  "title": "HAND20 R120 L8 print kits",
+  "source_revision": {
+    "name": "R120 L8",
+    "roll_deg": -120,
+    "lift_deg": 8,
+    "profile_sha256": "065c7ac18f44363fc9144e2e4ec0b74dd28e2f8f62b390d5ad4f671f95edc6c5",
+    "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+    "wire_stamp": "0ba8aacb2a20a409",
+    "method_files_sha256": {
+      "slim/architecture/motion_guard.py": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+      "slim/reach/results/waypoints.json": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+      "slim/reach/results/contacts.json": "74e453d0499a321e2645542fbc68ec689218caa57317d8991ecb775a278d0f6f"
+    },
+    "bare_manifest_sha256": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+    "plate_manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f"
+  },
+  "review": {
+    "stage_sums_sha256": "480b8f25096cf81912e93fd7165e602b134f0ae994de733e3ab8949e230e82f6",
+    "passive_sums_sha256": "2d39a1d1b7b9b9c2c8700228fa6fca0dae3dbc1f28af3b54305d4f9358cf93e3",
+    "passive_evidence": {
+      "ACTIVE_3MF_SHA256SUMS": "acf9dde5d3e280e9a7679291a6ff3e88a62a1d2778f7c2e5805fcd76216c4f5a",
+      "proof/binding.json": "75f581bfd81417a69bc77296c3d53460407138200a143b90577add3b691398db",
+      "proof/enclosure.json": "43684800b7b85b5b59715318300e5bb80d5f4599f6580222bde84827bc2cbb5e",
+      "proof/operator.json": "09d9e47d581d60944b8df7bab92a112acc5cb7cd26ab1bfa7d954a15a75ab0b2",
+      "proof/parts.json": "c23dd1439c1b916c8b52446814b296b80d624a4ed41eac64b0c749a7cfaa4745",
+      "proof/posing.json": "4b9636bb37a973bfe192a9798093f5e8f1367d05de4db6ea57d5444c0d317277",
+      "proof/profile.json": "c033a0f94c4f9d5b893a4ce3f25303e251ad082f437d16bad60e90f978810df0",
+      "proof/stack.json": "4119210569c59bebfc0eed3b2eaccc226829073461a654814b0cf0894573d6ad",
+      "proof/transforms.json": "ba08e5122a4a8fbda843ae5e749fae3f56b4ba48f44912c868bbabff0d45adc1",
+      "readback.json": "cfc530af8bc274f4613b30b573431448da6f5309504dd2560577cf9df8e8b268"
+    },
+    "cover_evidence": {
+      "contacts.json": "18dd3a5af34cf7af1e966641bdfd49c7acec9aaab0c5a1c7ee33973f8fe05321",
+      "placement.json": "403e28196601199395e3628f3adc36c1de493ee1e1faaa92b0545db52d6aed7c",
+      "production.json": "2f1fee8718dff1e2a4cea104d14adf524631d8fe567fad289dd3027d58dbecc3",
+      "projects.json": "46162249a1bba47495f6ccb8223f9ae92cd0cfe43afbe9ebf31cf532e9a55d11",
+      "projects_fit.json": "8edce48612c9f27aaf079f21e02538793c6fe2d36ccaae40f75a9de02d40de19"
+    },
+    "excluded_optional": [
+      "2-passive-hand/trial11-nowaste-plate5-stand-only_PETG_L0.20.3mf",
+      "2-passive-hand/true-cuff80-coupons_PETG_L0.16.3mf"
+    ],
+    "archived_designs": [
+      "11-contour-prototype",
+      "12-baseline-bench"
+    ],
+    "machining": "machining/R120_L8_CMC_yoke_17-4PH_H900_mm.step",
+    "support_sha256": {
+      "0-fingertip-sample/guide-1-1-fingertip-sample-guide.html": "ef9cbe2208eddc4d6748b53f9e6c012590821e8321caf8e875d798cbb08c81f3",
+      "0-fingertip-sample/guide-option-c-profile214-look-sample-review-print-review216.html": "5f65eb4bcaab3a451b1f529fc7a4fc1c29c86d2ec5d30d16cd48fb0922fb0ef0",
+      "0-fingertip-sample/option_c_profile214_template_1to1.pdf": "61ece825024aa613263bb15dddb00b953c58af7957d9089df6d50045d94a3775",
+      "1-printer-check/guide-measuring-the-kit.html": "824ee2aa7f0ed0d3bfb36568ea9d50abb16216cb2d0f15c8edf45a531938482b",
+      "1-printer-check/guide.svg": "858c83d0550bf07aeb809180d7d5e3d722b82549b7817a548474f058b63cfba0",
+      "1-printer-check/measurements.csv": "7a6cddce3ab7e8e7e089f98a575aff5bd4d43b5a3bf6caa7ae7e96dc04758033",
+      "1-printer-check/stl/01_ladder.stl": "c4d0fb92af24aa219c200904915a9b71e66e2e605aa91be6ab3c8d0ce85f0796",
+      "1-printer-check/stl/02_front.stl": "6f087326883225a994d470c0efc1e1891851c854167acac6baed663e00852125",
+      "1-printer-check/stl/03_rear.stl": "08b6877b72d860dd38bc314b3aad7ffce70307956e64f5db013187bbc73db81e",
+      "1-printer-check/stl/04_seat.stl": "1bd60f391123dcae59153ed06fdc4bb78fbf4bffc5b7e1dc471f142cf2008439",
+      "1-printer-check/stl/05_arm.stl": "e752608115941c6b21bdaf1854a4afd2ff9481717cbda6c8171e455c06195514",
+      "10b-thumb-pad-mold/guide-linux-2-0-0-7-slicer-review-print-review151.html": "0cdbc0d8069daa77ebc14feb9c05e49c8392e2ed88cb01f292db5b9fb0ce841c",
+      "10b-thumb-pad-mold/guide-slim-thumb-ip-pad-mold-guide-dry-fit-pour-demold.html": "d2598585732f16fcbfb31a02f04faf669d5bed63b8323e5f4710e2b93847bbc2",
+      "10b-thumb-pad-mold/stl/thumb_pad_block.stl": "01c7d6e1188bef7640c1965e745618b3480f4df53f52e84f79b8db74591138ed",
+      "10b-thumb-pad-mold/stl/thumb_pad_lid.stl": "31f120de3ee70950b575cc6eaac10b5d69b057c3712769297c6fdce24009d4e7",
+      "10b-thumb-pad-mold/stl/thumb_pad_shoe.stl": "dfeb4a39d89823d66e28e218f2983416885fde0e8311e427fe92414cbcca7907",
+      "10b-thumb-pad-mold/stl/thumb_pad_slide.stl": "348c2a1df223c7a429103dd1ca0e68bd4bab2ca5469080449fc29e165085fdfe",
+      "10c-cast224-pad-molds/guide-option-c-cast224-index-middle-ring-cold-bench-pad-molds-review-print-review225.html": "f15c0cd7bbbbad76c55c7f37c2c326131c9f667cb99089dace33fb6b03b6442e",
+      "10c-cast224-pad-molds/guide-option-c-cast235-a2-right-little-geometry-parity-report.html": "0370a6a8c7bd8eec6374436419a10c5896236825db22d6f72d75c1f457221900",
+      "10c-cast224-pad-molds/guide-option-c-cast235-a2-right-little-mold-linux-2-0-0-7-review-print-review236.html": "034985b791eb97cdba7cc05ab11a1cd60100805891929f32095337bd89285804",
+      "10c-cast224-pad-molds/manifest.json": "2307b8c2fbe621dbac486dd881d30e0b404cd6df91724aafdb260fabb4dfdae8",
+      "10c-cast224-pad-molds/media/R_little_A2_placement_guide.svg": "e1014f64a216c34cf36f8d0a944e81d02727b110fd4bd2191c9d0c98f78e2e60",
+      "2-passive-hand/README.md": "e2bb237f2d36383c91e03cd0c353ebe057d205f59a4c2c745a5c316410133404",
+      "2-passive-hand/bom.csv": "ce6289f926e344c0f11f7228ef318478c1dee64046e06c5d538a2f78e93730a0",
+      "2-passive-hand/fit.json": "b61e4ce4ebd32688e15a1d6f5d96935effca3885b7312e821123e3b5df0d11ae",
+      "2-passive-hand/hand20-passive-guide-r120l8-A4.pdf": "ff5883bbf59d899ba65205ddbe77f53dadd2d227ff2b15d209045109466d700e",
+      "2-passive-hand/hand20-passive-guide-r120l8-Letter.pdf": "0fd49a4125a2e06988f417f2b68024a481a4c67d631a3c842f7c89382418f957",
+      "2-passive-hand/manifest.json": "c42024c09ded591e94d1a81eb3acb8664d058e5be1ced639438bb23986044305",
+      "2-passive-hand/print-review269/passive256_binding.json": "5ea7342108c3cb7775db6adcb52d9642ac4b976e5908f6bcc2f86afe0bc0e915",
+      "2-passive-hand/print-review269/plates.json": "7692a9729141cda0b6aa42c369d8b0fb5d7a5522def0026a4c158ab344304eb7",
+      "2-passive-hand/print-review269/recipe.json": "0e0c39de703fa23e86ae2d9d3730ca6eda1510ce39cd351c812a19086b7adfad",
+      "2-passive-hand/print-review269/visuals/r120l8-plate4-thumb_PETG_L0.20.paths.png": "e5f362c7e02091ea3370784bed65be73643d7a6c7cd4766bb27dd18188d34d3b",
+      "2-passive-hand/print-review269/visuals/r120l8-tips-full-x5_PETG_L0.16.paths.png": "b2b79a966f956429ef5669284313746e56693a444e8b8ac2370fc98307d7a85f",
+      "2-passive-hand/reslice.json": "c3148520654332d4812fc833a0abd81a39e2511d632f4a11e9830147257d7108",
+      "2-passive-hand/stl/gauge.stl": "81d9388d5d1e5cfa12d1d3b4486793337bc7148f48e3ceb7b81becce9f9becd9",
+      "2-passive-hand/stl/index_1_knuckle.stl": "fb72e72d097f3201244b84fd5c99342acbfad18640ea8e88eb1b42f0415f10d7",
+      "2-passive-hand/stl/index_2_proximal.stl": "f6f80991e5aa83ba66dd4df09e5bd7afc16785c5a70d8863ebc14c475bd7d67c",
+      "2-passive-hand/stl/index_3_middle.stl": "25587e70f5c368f1456732bc8886936cee9771b92433976939e54d331768810c",
+      "2-passive-hand/stl/little_1_knuckle.stl": "9002e2f20baba6a96ec27d1277ddf16087ad2a823c4e42d76eb6bf59fa4923ab",
+      "2-passive-hand/stl/little_2_proximal.stl": "7e3a7015f7e61ffa577c7c8863467a3aefba36e253653637875fc62a73207369",
+      "2-passive-hand/stl/little_3_middle.stl": "a3160d9bb23ed3381ff0fa4b6bca98881d0309ad7645cd0f9e096cb4edafa9ca",
+      "2-passive-hand/stl/middle_1_knuckle.stl": "af796c9172f9cb7efe8ef6ee2633ab6c243c9c26686c36d356bb79682d9e451d",
+      "2-passive-hand/stl/middle_2_proximal.stl": "294ce5dd417b67d74786877b50007f29e40cf2270881c8335e57b1d25e40196d",
+      "2-passive-hand/stl/middle_3_middle.stl": "3f77b8c9f1ddcc8ca7da59cc95f024267b8ab14a65e6cb4db89140ed41c322d0",
+      "2-passive-hand/stl/palm.stl": "12e9c866ce9f43e1b77434528538c0808a3930a31f7c84cfa09fe52ed72af908",
+      "2-passive-hand/stl/passive_index_tip.stl": "48b9eaef25611f67faa2564650207aaedc7bbcdea91dafd16a154e49b7fc6d78",
+      "2-passive-hand/stl/passive_little_tip.stl": "8f3e608aa04437fd9514d4d07c3e882cb122ac0096fca62ad30b6b2c97878ea9",
+      "2-passive-hand/stl/passive_middle_tip.stl": "ff6471b43ec9e5a5a367dc472d6b14fe605814627255bf154d1a3f9a42cbebf0",
+      "2-passive-hand/stl/passive_ring_tip.stl": "139a47fcb5956dc0bdc578acd5cb56355dcd5303a9a9a817fb4d3edd5fd9644e",
+      "2-passive-hand/stl/passive_thumb_tip.stl": "bc0061bce5f00c0d5b1b52b5fcbf7cc9e7e077c6a8c937444b0d15e1367617a8",
+      "2-passive-hand/stl/ring_1_knuckle.stl": "599d095caadfdc657d50bc295b3c070397c6d906934f09fc9d018d9496ce566f",
+      "2-passive-hand/stl/ring_2_proximal.stl": "beee91ed75cbdeab5264a4a98b79c5a57554f659506938a3aad3fb7ea2b232f3",
+      "2-passive-hand/stl/ring_3_middle.stl": "3c5c59c0e2431fb0c552f69737286c5861f2b949dd33c84ab870f46e0a05b83f",
+      "2-passive-hand/stl/thumb_1_base.stl": "3da97907f48208a2613322e31ef538debace0567ec434ef42e16858be13d1f1a",
+      "2-passive-hand/stl/thumb_2_cross.stl": "a623b26d8f32d4197fcfc9b92d19b6e4b45df511f9b069b9882f5062993de81f",
+      "2-passive-hand/stl/thumb_3_proximal.stl": "00f81d2187dce1b3709387f5de8e099200a8f2f956b38b23c728ad0d041d9068",
+      "2-passive-hand/stl/true_cuff_wrist_distal.stl": "0b9472406729fe7d7068801ca11fa4fd9be442531155adebb9975e2f12ece8dc",
+      "2-passive-hand/stl/true_cuff_wrist_proximal.stl": "f1372fdaa5d6794c122de341fcf0e72038646fb0fb764600b82404423035fca4",
+      "2c-overtravel-gauge/arch_fit.step": "c6f7cefe2d56dc3ffef2db13311d93832f16fb2415bd27888ae70c0c18ff1658",
+      "2c-overtravel-gauge/arch_push.step": "29df1763267345a820abf55d762d8be25c52ea1a9e790b061845f7e4262ef598",
+      "2c-overtravel-gauge/bar.step": "7a8fd74f1c75ed5d7030b1f4e676db7fd69d9fdd638fa4e4ba1d37bea1affbda",
+      "2c-overtravel-gauge/base.step": "de59949731702cb6ff0fda546795dc1bfb50082d946d82027776ee36217940f8",
+      "2c-overtravel-gauge/check_back.step": "84a1948bee5bc2493b4b9de931eb7a861a08c9033cfffddec5ea2580c340d178",
+      "2c-overtravel-gauge/check_bend.step": "e347cdd2b9585be1753dab03bbe5e3a7bc1c8ed898bb74aabfa5b1abfac662c4",
+      "2c-overtravel-gauge/cheek.step": "726de6297044ab0eae5dc5c4ad6b691f77ed552170d611ed5ba88a07ae1c66b0",
+      "2c-overtravel-gauge/files.json": "f253fca8ba2b62e1c53384b67b3b9b87d8432d3f098566465d01c113462416ea",
+      "2c-overtravel-gauge/guide-overtravel-gauge-instructions-rigstock109.html": "07cd957834a314fd7718e702585cde1cbf5932aaf09b0443309c78d89d40a315",
+      "2c-overtravel-gauge/guide-rig-fastener-reference-3-m1-6-6-iso-4762-1-m3-16-locknut.html": "35b77280c32697c7eacaefa007111f011811a25ff3b8950b4432c41e63f1b79e",
+      "2c-overtravel-gauge/guide-slicer-review-print-review110.html": "a10a5a9ef7d70ddde997204c9ddb1be487b61279fdd805e7d683c1eee1ef5a0c",
+      "2c-overtravel-gauge/hardware.json": "1aad91ae2ce06b507de2c43019eeeea54b17b42ca5ff5d5aa67366d3adbcfe46",
+      "2c-overtravel-gauge/lever.step": "fd78218c5bfb381d302ac46d4fac87873db304d65190153c509486136e30d789",
+      "2c-overtravel-gauge/recipe.json": "b9695363c9343146787c339e740b0a3361e9d6356ea35ec1cca33260cb0eeabc",
+      "2c-overtravel-gauge/rigstock109_SHA256SUMS": "8c598ef2db35ad91c7b901568e1a99fcb26d8ea69fbcca21b2f6151ea560b3ad",
+      "2c-overtravel-gauge/stl/arch_fit.stl": "cc3466f8088d8f97dd3784e74860b6b8ce9a3c8e9b3c22d6ca7510b811c70f33",
+      "2c-overtravel-gauge/stl/arch_push.stl": "f4385c556d86406d7eaecb7a14032dca0a25fe4778f4e697dc56d07f102a87a7",
+      "2c-overtravel-gauge/stl/bar.stl": "d027b936e60ed7fbac12b7de0928d4a4a1e870f33c758d3adf8d7694da7b8d16",
+      "2c-overtravel-gauge/stl/base.stl": "2dfd32642757989a0a0453a3ca3f570f6bac32de52cacd503db94e659d984917",
+      "2c-overtravel-gauge/stl/check_back.stl": "e22aa7235afb4b55f49df87dfc02ef2798d1b855654a02265fda995b0f22cc61",
+      "2c-overtravel-gauge/stl/check_bend.stl": "e5e6eb31193d5494db92f7707734473d782dc85b21dded5e61d5b7b0e45fc011",
+      "2c-overtravel-gauge/stl/cheek.stl": "2f2362d0d740f31982eb2b08fe99614745ad7fa4f336f287d86d9efd327ec12e",
+      "2c-overtravel-gauge/stl/lever.stl": "092fcf0662ca9c45d5f8b6b0ffb9e45aa8fdff8df0b507bc733799dadbf74279",
+      "2c-overtravel-gauge/verification.json": "417b4996cd35082fbc0364ad03c9b03d08fd451a701e74f75d2664e7981c013d",
+      "2d-open-collar-bench/glove_collar.step": "caa8f4701d450ac87ab7338f236fe1c817b9b54b8c8944e8f2fdf1dfe8121283",
+      "2d-open-collar-bench/groove_gauge.step": "a544cf12c5c656a9c36ec889c4d071a707bf0e8ad741a323d33f7670a50d04f5",
+      "2d-open-collar-bench/guide-groove-gauge-collar-review-print-review109.html": "e92c1e5ee79f951ef6fc75595371e128ef39d2ace8404f867426977d302855f8",
+      "2d-open-collar-bench/guide-open-collar-bench-trial-note-v19.html": "2314ba21a43069a704ddcb9ff75b7e1ee4388e1cc99830b9fc11cab9e425bbd6",
+      "2d-open-collar-bench/guide-revised-solid-wrist-stub-v2-review-print-review111.html": "ec0d9a2f7cf364a66a2114d6923db07ec0a7d35ebd2348f72e321d2a0fec74a1",
+      "2d-open-collar-bench/stl/glove_collar.stl": "545cc4767611b53086fe0a9a8b44327aceaca246920393e6ac7c3773b1a9e8aa",
+      "2d-open-collar-bench/stl/groove_gauge.stl": "1e59e4e57459bf7f5f9ae629eaebc7043c11aba56cccf8af212c023e83f43d2d",
+      "2d-open-collar-bench/stl/wrist_stub.stl": "422334563ba4c9fdc0818e9dcab79aa9c1ec8ca0301fe29b422ce7925cd43ea6",
+      "2d-open-collar-bench/wrist_stub.step": "b0dac060488fd232cfd52042d0fe1a15196b8d328e28824aba9f47148b63d1b7",
+      "3-bench-jigs/guide-linux-2-0-0-7-slicer-review-print-review30.html": "bdfe413e51bbd47be882f07fc386721ce0d00a5cd8589f67aac6a2221100f101",
+      "3-bench-jigs/guide-screw-sorting-ear-protrusion-procedure.html": "698ed1b45a9f8d95c621dd6da5f91bbd76baeffbe1a047d43aeba73037f017ee",
+      "3-bench-jigs/guide-spread-zero-alignment-procedure.html": "4eb08410be2eb2c879d822fd7089086330d2caf2ad096c644ac9148b81383967",
+      "4-wiring-fit/guide-df57h-cold-fit-rehearsal-procedure.html": "4a726020088e1bddb9758a225d6b72912d8c64fedabea52b5cefb97781a092ac",
+      "4-wiring-fit/guide-option-c-loom225-linux-2-0-0-7-review-print-review226.html": "3b96799d075a94529dc294812dea5f0e3c4cd165073a9cb1f81a3322adeb71a8",
+      "4-wiring-fit/manifest.json": "caabe033a36053424cac94abfb7a9fde46e096d41e4a1b12d301130b12ccd5ce",
+      "4-wiring-fit/stl/plate_kobra_x_petg_0p4.stl": "76e93e3492785e8a0d5e17d43c9ffea8ca2d62ab764d61fd6b7f837c32bf971d",
+      "4c-thumb-stencil-aid/guide-thumb-c1-twin-strip-alignment-aid-guide-qualification-thumb-stencil.html": "2cb7a886b3b6ebd74e6a9fa072b4188419c48130f84aa2d9d4503b624dc37bea",
+      "4c-thumb-stencil-aid/guide-thumb-stencil-bed-plate-linux-2-0-0-7-review-print-review178.html": "e54b4c780c945a1391500364f87e6cd85548cdcffa621d58772dcdd97c86fa21",
+      "4c-thumb-stencil-aid/stl/thumb_stencil_cradle_bed.stl": "584939fe9756d9a1747d86cb25a545c0c284b83d23f121ea8d7f4344a19d6cdd",
+      "4c-thumb-stencil-aid/stl/thumb_stencil_pin_bridge_bed.stl": "eb84f1e1115eb5e67d55d70a61c3f635a75e724cafaeb9bf49215c8dd349d52c",
+      "4c-thumb-stencil-aid/summary.json": "4ebf1b04402f7c2f6a13cbd41c2aa330c6698101bfece604a0e7833a9a83378a",
+      "4c-thumb-stencil-aid/thumb_stencil_mask_1to1.dxf": "f36a3b2c08c315b7235fb332e0ecbcd41ae53d07a071a99ae4bd2bb586aa8db4",
+      "4c-thumb-stencil-aid/thumb_stencil_mask_1to1.pdf": "a73fdf10a060aa8991fa532e36b95f53e043fd7aab0b7a41ee544ecf7dfac6a8",
+      "4c-thumb-stencil-aid/thumb_stencil_mask_1to1.svg": "716326113ce224745572d9915694347cb36ea3e39af919436fb6372593c1d988",
+      "4e-little-a2-fit-tools/guide-right-little-a2-fit-tools-geometry-verification-report-fittool237.html": "e8f15536770dd58506c96fd348c27b598554c15fffc3607306192648365bd40b",
+      "4e-little-a2-fit-tools/guide-right-little-a2-fit-tools-linux-2-0-0-7-review-print-review237.html": "60a44173c1c4b9fa3d54281af02067ab207f272cf549cc20c2be206671f0945b",
+      "5-play-fixture/guide-j1506-play-repeatability-procedure.html": "5e78343cef2b30f608d3a99416060854cb1155ca2334db2ba7829ceefabf3076",
+      "5-play-fixture/guide-linux-2-0-0-7-slicer-review-print-review35.html": "8ea8b5c50accfc4b7ec9db762995a0339aca23743a35b4802c0656ca75dce186",
+      "5-play-fixture/media/guide.png": "00d066a4c9a314ea1a624994c56c6fe0094fb8880a8a2fcd6a71dab6fa3a6751",
+      "5-play-fixture/media/play33-j1506-fixture-plate_PETG_L0.16.paths.png": "aa4d245758deb8e9f27b50743347fec8ea0a95f339d8fa37afef588d9edac031",
+      "6-motor-gauges/coupon_measurements.csv": "f28c24f9d5eb00c0724dfbb1d851e82f0b5433decb1ae2ee3ecdb0983e0402b3",
+      "6-motor-gauges/guide-gauge-guide.html": "e50ae672aa53d99b6a0db2b6f91a8708ad4fc73c9ce5e919c19637f3a26dfb79",
+      "6-motor-gauges/guide-slim-coupon-guide.html": "71036e5a36347ec0d0787bdb177a2add9ca2477d0148107b8a6d594a9db39fa3",
+      "6-motor-gauges/guide-slim-one-motor-gauge-linux-2-0-0-7-review-print-review62.html": "236f96a2698e35108d9ae0bb549d97ec91520ff3b99288b06b1c51baca4785fa",
+      "6-motor-gauges/measurements.csv": "7a6cddce3ab7e8e7e089f98a575aff5bd4d43b5a3bf6caa7ae7e96dc04758033",
+      "6-motor-gauges/media/gauges.svg": "e320ea43f41e5d50a125cefd60b35efe234b3ea8521daa453dd611b7885d7044",
+      "6-motor-gauges/media/setup.svg": "f976ac831ca033a58b602ccfde2fc692cf8ef1748dbfde4f32e2634a0bb6c150",
+      "6-motor-gauges/stl/cup_trial.stl": "5362c42ed20ad0c66d747f3ffc40c4b569014c0b893627ca585b8de5472f3275",
+      "6-motor-gauges/stl/g1_front.stl": "f25fd8ff4366d4127906e888645584437522c9168709700abbcf23566a0098f8",
+      "6-motor-gauges/stl/g1_rear.stl": "ff1000f949a38d0df5dd68fbd50b397774aea1ccd3491a6258162c247efbb9a5",
+      "6-motor-gauges/stl/g1_reserve.stl": "4480e171ecc9b17acccb8afb6e06919a6eec7010f0f521897042ddad82f9cf83",
+      "6-motor-gauges/stl/root_trial.stl": "9d8eaf94db36605697d3e31e8d37ef02937d313a66788b64d11010737c6440e4",
+      "6-motor-gauges/stl/step_key.stl": "1537a1f92ce8e52ab85402a9afb8585054438ecc3599741c2c928b4b439dc2ab",
+      "6-motor-gauges/stl/tail_gauge.stl": "4d4d5881c81e462d390c103a19b6765caa15f397aa37296c9b6fbac42cbde0e3",
+      "7-wrist-stand/guide-stand-guide.html": "1594eea4e36ed19cb8f4c0a63282bb01f89c6d43d524faec7ecf7741f1e385b2",
+      "7-wrist-stand/media/guide.png": "4dd9f98cb152a4cf7d444f6fe5a995ba36b862a66956036628831264b200f7c4",
+      "7-wrist-stand/stl/WF1_gauge.stl": "e78715bfbfe99bb3a992a86184079b538622ad654881149679e98ba1d8b6545f",
+      "7-wrist-stand/stl/WF1_stand.stl": "d2f75c788705333b7f08d6e5e65d930f53a2b6833bbf0eaf3a391aea6c01b341",
+      "8-slim-powered-parts/guide-grouped-8-cheek-linux-2-0-0-7-review-print-review33.html": "0b95cd67bb03efa1f70bb0a3d710584b278a3aa85ad6baca7f736c4dc434e095",
+      "8-slim-powered-parts/guide-option-c-final-core226-14-part-parity-review-print-review228.html": "08b588087478287f9346d5c3b35607f7110ac06f8812e6e60b87a6d477b25f61",
+      "8-slim-powered-parts/guide-option-c-palm-frame-30-infill-clean-review-print-review229.html": "fa36e5da06d7fce86d9eff892cb3e00410eba7ae1d8e2667bfe85ce0f3809e65",
+      "8-slim-powered-parts/guide-option-c-powered-petg-tips-guard-review-print-review219.html": "d04f7c0dad44096bc23f2b2861dcf1a245755903586044e18d4a1fe6ba5537a3",
+      "8-slim-powered-parts/media/slim-c29-cheeks-all-x8_PETG_L0.16.paths.png": "c33ffd3226f2595234a4f53e697e7a4bb075a8aa4d5ff24626714b0df7891f98",
+      "8a-palm-insert-coupons/guide-option-c-palm-fit253-radial-coupon-review-print-review253.html": "43ca3195343eda4d3c82402b7014133f55f3b00eb9c2e4f2b869f2eef1e46fc8",
+      "8c-plate-digit-covers/CARRYOVER_R120L8_NOTE.md": "44fe376f7587db0ab2c5212db1ee8d3ccd25cb26bb97773fb95690107b995925",
+      "8c-plate-digit-covers/guide-invariant-mcp-clamps-review-print-review116.html": "14a05d08c09a40ad53d0eb9f4986e7618a24247667bfab877c115871178f84b5",
+      "8c-plate-digit-covers/guide-invariant-thumb-mcp-back-pitch28-review-print-review121.html": "ff4376cb2737dc6d0c4784106136be15b6798dbb8fc150ae6d47918333d55368",
+      "8c-plate-digit-covers/guide-option-c-plate-batch-slicer-review-print-review220.html": "6ebb0d3193ac5fc17366f458e302d6c058cdfaf0d7ce2f543bec45f35c8b493b",
+      "8e-plate-four-finger-nails/guide-option-c-plate-batch-4-nail-review-print-review220.html": "5cc73cdbcacda517599f68722e3c4703dc940880c661ef773578054bd8e0c456",
+      "fit-only/R120_L8_CMC_yoke_UNPOWERED_BED_mm.stl": "f7120500d7507fb0205cca3103d98373a389c522aad577bd3067085e4c61bf4f",
+      "fit-only/R120_L8_CMC_yoke_UNPOWERED_mm.stl": "4b6178c14e3cd5de92737c00fe018d6c020bca849eaa5d5363bf1b81641f036c",
+      "fit-only/sliceyoke256/plates.json": "7d0fa7662d792c9e147575a7646bca3d7b329d17a0351b3bc2fc41c25e40ac7c",
+      "fit-only/sliceyoke256/recipe.json": "1df229cdeac7821100d034499075f4578c4a5a919eada31eddc73ed9b5baa525",
+      "fit-only/sliceyoke256/visuals/r120l8-cmc-yoke-unpowered-fit_PETG_L0.16.paths.png": "f7ba31659356a653ce9cc5271de55f432c8d8f4c608ac412d7af6bd62fc2b208",
+      "fit-only/sliceyoke256/visuals/yoke_layer_proof_sheet.png": "3f1913df65f92e17a4df38d37926430911afac34525da93ba0085ec588acce8b",
+      "machining/R120_L8_CMC_yoke_17-4PH_H900_mm.step": "282a73cb52efd19a60521d1562e1f904ad1738603ce2d7d6304651eb9cb643cb"
+    }
+  },
+  "not_promoted_reviews": [
+    "slicer-frozen/print-review4",
+    "slicer-frozen/print-review5",
+    "print-review31",
+    "print-review32",
+    "print-review34",
+    "print-review36",
+    "print-review37",
+    "print-review39",
+    "print-review43",
+    "print-review44",
+    "print-review49",
+    "print-review51",
+    "print-review55",
+    "print-review57",
+    "print-review58",
+    "print-review61",
+    "print-review67",
+    "print-review68",
+    "print-review69",
+    "print-review76",
+    "print-review80",
+    "print-review81",
+    "print-review86",
+    "print-review104",
+    "print-review106",
+    "print-review117",
+    "print-review118",
+    "print-review124",
+    "print-review136",
+    "print-review141",
+    "print-review147",
+    "print-review166",
+    "print-review168",
+    "print-review170",
+    "print-review171",
+    "print-review172",
+    "print-review173",
+    "print-review176",
+    "print-review185",
+    "print-review188",
+    "print-review192",
+    "print-review228",
+    "print-review152",
+    "print-review177",
+    "print-review121",
+    "print-review238",
+    "print-review235",
+    "print-review256"
+  ],
+  "withheld_kits": [
+    "2b-cold-sleeve-form",
+    "2e-seam-film-nails",
+    "4b-thumb-wire-jig",
+    "4d-opposition-wire-jig",
+    "8b-plate-palm-covers",
+    "8d-thumb-asymmetric-trial"
+  ],
+  "size_check": {
+    "sheets": [
+      "hand:docs/size-check/hand20-size-check-A4.pdf",
+      "hand:docs/size-check/hand20-size-check-Letter.pdf",
+      "hand:docs/size-check/widths.json",
+      "hand:docs/size-check/widths.recheck.json"
+    ],
+    "sheet_sha256": {
+      "hand:docs/size-check/hand20-size-check-A4.pdf": "d178cbed895ca320768dcdebc444273ad4170314e447887e4d08528e4aea3225",
+      "hand:docs/size-check/hand20-size-check-Letter.pdf": "a61da211cf856c0c144c5f20713eceab70caadded7c76eddacd4457622fc9331",
+      "hand:docs/size-check/widths.json": "cec92b5f1452f6a2613772b005505797de925dc6525b00c260a0f0588fd320df",
+      "hand:docs/size-check/widths.recheck.json": "be81b64f9f100943e73c5516ef5f81fd5664db7a839ce1322afc7471edc48d41"
+    },
+    "guide": "hand:docs/size-check/README.md",
+    "guide_sha256": "65dffc7c827f9c1719d85b6902667457b81bafcbecb25c456439fa5e97187c7d"
+  },
+  "start": [
+    {
+      "title": "Check paper size first",
+      "text": "Choose A4 or US Letter. Use actual size and check both 100 mm bars. The width tables describe nominal geometry. Printed parts still need measuring.",
+      "links": [
+        [
+          "Size guide",
+          "size-check/index.html"
+        ],
+        [
+          "A4",
+          "size-check/hand20-size-check-A4.pdf"
+        ],
+        [
+          "US Letter",
+          "size-check/hand20-size-check-Letter.pdf"
+        ],
+        [
+          "Widths",
+          "size-check/widths.json"
+        ],
+        [
+          "Independent recheck",
+          "size-check/widths.recheck.json"
+        ]
+      ]
+    },
+    {
+      "title": "Plan the first fit check",
+      "text": "Review the printer check and the standalone white fingertip sample. Physical printing stays on hold until the PETG bed setting and the spool specification agree.",
+      "links": [
+        [
+          "Printer check",
+          "1-printer-check/index.html"
+        ],
+        [
+          "Fingertip sample",
+          "0-fingertip-sample/index.html"
+        ]
+      ]
+    },
+    {
+      "title": "Use one unpowered hand set",
+      "text": "Seven projects supply 23 hand pieces and a separate gauge. Keep I3 from Plate 0 and check it with the index tip. For manual posing, move the thumb first, then the fingers. Stop at first touch. Never use these poses for motor control.",
+      "links": [
+        [
+          "Seven projects",
+          "2-passive-hand/index.html"
+        ],
+        [
+          "Assembly guide",
+          "2-passive-hand/guide.html"
+        ],
+        [
+          "Review record",
+          "2-passive-hand/audit/readback.json"
+        ]
+      ]
+    },
+    {
+      "title": "Keep the yokes separate",
+      "text": "The PETG yoke checks fit on an unpowered bench. The separate 17-4PH H900 file describes the metal component. Neither is cleared for powered use.",
+      "links": [
+        [
+          "Fit witness",
+          "fit-only/index.html"
+        ],
+        [
+          "Metal yoke CAD",
+          "machining/R120_L8_CMC_yoke_17-4PH_H900_mm.step"
+        ]
+      ]
+    }
+  ],
+  "before_print": [
+    [
+      "Physical hold",
+      "The Kobra X PETG preset specifies a 75 °C bed. The supplied spool range is 60–70 °C. Resolve this discrepancy with the actual material and recheck the first layer before any print trial. Never use these projects as machine instructions."
+    ],
+    [
+      "Passive fit",
+      "The T2 slot roof, ledges, bore exits and actual screw, washer and nut fits need physical checks. Inspect manually. A clear digital sample cannot establish continuous clearance."
+    ],
+    [
+      "Yoke access",
+      "Fit the opposition ear screws on the loose seat before the palm guard. Remove the guard for service. The straight approach to thumb_opposition_ear_screw_2 intersects it. Check a measured Ø2.50 mm plain T4 blade at all five counterbores. Reject a 3 mm shoulder. Check the captive lead through the detached empty yoke and the nominal 0.10 mm side gap."
+    ],
+    [
+      "Scope",
+      "Digital prototype only. No part has been printed, measured, cast or load tested. Keep the manual model, fit witnesses, tooling and mechanism parts separate. No machining, production, controller or power authorization."
+    ]
+  ],
+  "not_included": [
+    [
+      "8b palm covers and 8d asymmetric thumb trial",
+      "Held. The focused digit-cover review does not clear either kit."
+    ],
+    [
+      "2b and 2e glove tools, 4b and 4d wiring jigs",
+      "Withdrawn. The separate 4c stencil registers only on the rigid local thumb tip."
+    ],
+    [
+      "Optional desk stand and cuff coupons",
+      "Outside the audited seven-project hand. Use the hand column of the bill of materials."
+    ],
+    [
+      "Retired designs and superseded projects",
+      "Excluded. Use only the R120 L8 thumb and the full set of five tips. No alternate mounts or retired glove tooling."
+    ]
+  ],
+  "kits": [
+    {
+      "id": "0-fingertip-sample",
+      "title": "Option C fingertip look sample (profile214, White PETG + 1:1 PDF)",
+      "summary": "Standalone Option C 1:1 passive appearance check of the longer middle fingertip (L3 = 29.69 mm) plus medial and plan silhouette gauges (print-review216 / profile214: White PETG, 0.12 mm, 1h 9m 31s, 10.46 g, 246 layers, no supports, no brim, 2× 1-thread reopen det=True) paired with the 1:1 paper template PDF (template215). Retires pre-C profile-sample27 (print-review30). Passive look sample only — no release, hardware, or powered claims.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread reopen det=True, blank plater_name, zero G-code)"
+        ],
+        [
+          "Material & colour",
+          "White PETG (#F5F5F5, dry filament)"
+        ],
+        [
+          "PETG temperature caveat",
+          "Stock Kobra X PETG preset: 230 °C nozzle / 75 °C bed (Anycubic PETG spec 60–70 °C; consider 70 °C for first trial)"
+        ],
+        [
+          "Layers & infill",
+          "0.12 mm layers, 0.20 mm initial layer, 0.42 mm first-layer width, 4 walls, 25 % gyroid infill"
+        ],
+        [
+          "Supports & brim",
+          "None (0 supports, no brim); centered 3-part plate with 10.0 mm gaps"
+        ],
+        [
+          "Scope & binder",
+          "Passive appearance check only: no motors, no fasteners, no adhesive, no glove material claims."
+        ]
+      ],
+      "steps": [
+        "Clean the Textured PEI plate and load dry White PETG.",
+        "Open profile214-option-c-look-sample-3pcs_PETG_white_L0.12_stock.3mf in Anycubic Slicer Next for Kobra X (0.4 mm). Do not rotate, rescale, or add supports.",
+        "Print option_c_profile214_template_1to1.pdf at 100 % scale (no fit-to-page) and verify the 20.00 × 10.00 mm shrinkage tab before judging fit.",
+        "Hold option_c_tip_positive in hand and check its medial and dorsal silhouettes against the two +0.20 mm negative gauges."
+      ],
+      "look": [
+        "print-review216 (1e177e89da90): 10.46 g, 1h 9m 31s, 246 layers, 2× 1-thread reopen det=True, bad=[], fl=0, miss=0, oh=0.",
+        "0.30 mm collar step (z=9.22 mm) is visible and tactile (~2–3 layers at 0.12 mm); r=0.22 mm nail groove is partially resolved as a shallow crease softened by 0.40 mm nozzle corner radius; printed top z=29.6 mm vs 29.686 mm CAD.",
+        "Retires pre-C profile-sample27 (print-review30, blacklisted). Passive appearance sample only; no user release or hardware claims."
+      ],
+      "projects": [
+        {
+          "title": "Option C 1:1 fingertip look sample (profile214, tip + 2 gauges)",
+          "file": "cache:0-fingertip-sample/profile214-option-c-look-sample-3pcs_PETG_white_L0.12_stock.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "1e177e89da904e1a48f5d18854aa2dfe674af24554c957325e6c70ff0905e823",
+          "material": "White PETG",
+          "first": true,
+          "parts": [
+            "option_c_tip_positive",
+            "option_c_medial_gauge",
+            "option_c_plan_gauge"
+          ],
+          "note": "1h 9m 31s, 10.46 g, 246 layers, 0.12 mm White PETG, 4 walls, 25 % gyroid, no supports, no brim, 2× 1-thread reopen det=True. Retires pre-C profile-sample27.",
+          "build_objects": [
+            "option_c_medial_gauge",
+            "option_c_plan_gauge",
+            "option_c_tip_positive"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 1 h 10 min",
+            "grams": 10.5
+          }
+        }
+      ],
+      "stl": [],
+      "files": [
+        "cache:0-fingertip-sample/option_c_profile214_template_1to1.pdf"
+      ],
+      "guides": [
+        [
+          "1:1 fingertip sample guide",
+          "cache:0-fingertip-sample/guide-1-1-fingertip-sample-guide.html"
+        ],
+        [
+          "Option C profile214 look sample review (print-review216)",
+          "cache:0-fingertip-sample/guide-option-c-profile214-look-sample-review-print-review216.html"
+        ]
+      ],
+      "role": "appearance_sample"
+    },
+    {
+      "id": "1-printer-check",
+      "title": "Check your printer",
+      "summary": "Find the hole fit your printer really makes before anything bigger.",
+      "settings": [
+        [
+          "Printer",
+          "Kobra X, 0.4 mm nozzle, textured PEI"
+        ],
+        [
+          "Slicer verified",
+          "Anycubic Slicer Next 2.0.0.3 (reslice in 2.0.0.7)"
+        ],
+        [
+          "Material",
+          "PETG (230 °C / 75 °C stock; consider 70 °C bed). TPU 95A for the bend strip"
+        ],
+        [
+          "Layers",
+          "0.16 mm, first layer 0.20 mm, first-layer line 0.42 mm"
+        ],
+        [
+          "Walls and infill",
+          "4 walls, 40 %"
+        ],
+        [
+          "Brim and supports",
+          "3 mm outer brim, no supports"
+        ],
+        [
+          "Adhesive / binder",
+          "None"
+        ]
+      ],
+      "steps": [
+        "Print the ladder first. Let it cool and remove the brim.",
+        "Measure the plate. It should be 50 × 41 × 4 mm.",
+        "Try your real screw and pin in each hole, largest first. Write the smallest free fit in the measurement log.",
+        "The dummy drive parts and the bend strip are optional practice."
+      ],
+      "look": [
+        "Cracked or missing thin walls, closed holes, loose first layer.",
+        "The dummy drive has square ears and no screw holes. A good fit there says nothing about a real motor."
+      ],
+      "projects": [
+        {
+          "title": "Hole and slot ladder",
+          "file": "cache:1-printer-check/01_ladder_PETG_sample.3mf",
+          "slicer": "Slicer Next 2.0.0.3",
+          "sha256": "3dc41fd41158933f89d4a7d5dd949ff83a0fef2fd01b61bb8d446f6ebbb2f24b",
+          "material": "PETG",
+          "first": true,
+          "build_objects": [
+            "01_ladder"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 31 min",
+            "grams": 7.6
+          }
+        },
+        {
+          "title": "Dummy drive, seat and arm",
+          "file": "cache:1-printer-check/02_fixture_PETG_sample.3mf",
+          "slicer": "Slicer Next 2.0.0.3",
+          "sha256": "20659b0aecc9e4f742e60d7d6e1c0d130753ef2f2b413698ddaa49d1135d05c2",
+          "material": "PETG",
+          "note": "Optional practice.",
+          "build_objects": [
+            "02_front",
+            "03_rear",
+            "04_seat",
+            "05_arm"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 51 min",
+            "grams": 15.7
+          }
+        },
+        {
+          "title": "Bend strip",
+          "file": "cache:1-printer-check/03_strip_TPU_95A_sample.3mf",
+          "slicer": "Slicer Next 2.0.0.3",
+          "sha256": "47e2570a808632f0932b56be4ad3f10cc5ff20e649401b22a588569ca229c880",
+          "material": "TPU 95A",
+          "note": "Optional. Feel three thicknesses.",
+          "build_objects": [
+            "flex_strip"
+          ],
+          "material_code": "TPU",
+          "review": {
+            "status": "sliced",
+            "time": "about 4 min",
+            "grams": 0.8
+          }
+        }
+      ],
+      "stl": [
+        "cache:1-printer-check/stl/01_ladder.stl",
+        "cache:1-printer-check/stl/02_front.stl",
+        "cache:1-printer-check/stl/03_rear.stl",
+        "cache:1-printer-check/stl/04_seat.stl",
+        "cache:1-printer-check/stl/05_arm.stl"
+      ],
+      "files": [
+        "cache:1-printer-check/guide.svg",
+        "cache:1-printer-check/measurements.csv"
+      ],
+      "guides": [
+        [
+          "Measuring the kit",
+          "cache:1-printer-check/guide-measuring-the-kit.html"
+        ]
+      ],
+      "role": "printer_calibration"
+    },
+    {
+      "id": "2-passive-hand",
+      "title": "Unpowered hand · Seven projects",
+      "summary": "23 hand pieces, one separate gauge and 59 purchased fasteners. The lifted thumb uses −120° roll and +8° lift. This is the R120 L8 hand for manual fit checks.",
+      "warning": "Digital fit only. Keep printing on hold for bed temperature, T2 roof and ledge inspection, and hardware fit. Thumb first, then fingers. Stop at first touch. Never use the route for motors.",
+      "settings": [
+        [
+          "Machine",
+          "Kobra X with 0.4 mm nozzle and PETG. Use 100% scale, 0.20 mm first layer, 0.42 mm initial width, four walls, 15% infill and no supports."
+        ],
+        [
+          "Layer height",
+          "0.20 mm for Plates 0 through 4. Use 0.16 mm for the five upright tips and the split wrist."
+        ],
+        [
+          "Thumb",
+          "Arachne with 60% minimum bead width, 15% minimum feature size, 25° transition angle and 15% filter deviation. All other projects use Classic."
+        ],
+        [
+          "Hand hardware",
+          "17 M3 × 18 and 5 M3 × 14 screws, 22 DIN 985 M3 locknuts and 15 DIN 433 washers. Fit washers under the flexion heads only. No M3 × 12 on the hand."
+        ]
+      ],
+      "steps": [
+        "Check the gauge and the actual Ø6.20 mm washer seat in I3. Trial one joint with the index tip before committing to the remaining parts.",
+        "Inspect the T2 ears, bridge, ledges and inclined bores. Follow the assembly guide for the opposing fork heads. Never force a joint.",
+        "Pose manually with the thumb first. Stop as soon as anything touches. Leave the hand unpowered."
+      ],
+      "look": [
+        "Twelve nominal endpoints and ten distinct thumb-first manual routes passed the sampled checks. The smallest sampled T2-to-palm gap was 2.085 mm.",
+        "The isolated thumb MCP touched the index at the 72° sample. Closing fingers first also caused contact. The digital routes do not establish a safe motor trajectory.",
+        "The five retained projects have checked meshes and embedded settings. Time and mass estimates are shown only for the two new projects with current slicer records."
+      ],
+      "projects": [
+        {
+          "title": "Plate 0 · I3 and one gauge",
+          "file": "cache:2-passive-hand/trial11-nowaste-plate0-test_PETG_L0.20.3mf",
+          "material": "PETG",
+          "sha256": "7e2d4b6ba01cd967b2fce8273440ecb91eafd34d26860bc03b076671547002e0",
+          "first": true,
+          "parts": [
+            "gauge",
+            "index_3_middle"
+          ],
+          "note": "Keep I3 for the hand. Use its actual washer seat for the first joint trial.",
+          "build_objects": [
+            "gauge",
+            "index_3_middle"
+          ],
+          "material_code": "PETG"
+        },
+        {
+          "title": "Plate 1 · Palm",
+          "file": "cache:2-passive-hand/mock212-palm_PETG_L0.20.3mf",
+          "material": "PETG",
+          "sha256": "8335b2b5ea07260280327581eedffab0cd76f1d63bdf370dee8dece4fc851f1f",
+          "first": false,
+          "parts": [
+            "palm"
+          ],
+          "note": "The embedded 0.20 mm layer height overrides the preset name. Inspect the counterbore bridges.",
+          "build_objects": [
+            "palm"
+          ],
+          "material_code": "PETG"
+        },
+        {
+          "title": "Plate 2 · Index and middle",
+          "file": "cache:2-passive-hand/trial11-nowaste-plate2-index-middle_PETG_L0.20.3mf",
+          "material": "PETG",
+          "sha256": "24023c908f81774b316129b917f9fdccc2e86af92bb1309e6085ae079d6bdb28",
+          "first": false,
+          "parts": [
+            "index_1_knuckle",
+            "index_2_proximal",
+            "middle_1_knuckle",
+            "middle_2_proximal",
+            "middle_3_middle"
+          ],
+          "note": "I1 and I2 plus three middle links. I3 is already on Plate 0.",
+          "build_objects": [
+            "index_1_knuckle",
+            "index_2_proximal",
+            "middle_1_knuckle",
+            "middle_2_proximal",
+            "middle_3_middle"
+          ],
+          "material_code": "PETG"
+        },
+        {
+          "title": "Plate 3 · Ring and little",
+          "file": "cache:2-passive-hand/trial11-nowaste-plate3-ring-little_PETG_L0.20.3mf",
+          "material": "PETG",
+          "sha256": "b5636b18ff9ed2b96110370dc4fe303540b8f4e1e44a3cdcfc4d0da29f928153",
+          "first": false,
+          "parts": [
+            "little_1_knuckle",
+            "little_2_proximal",
+            "little_3_middle",
+            "ring_1_knuckle",
+            "ring_2_proximal",
+            "ring_3_middle"
+          ],
+          "note": "Keep all three links of each digit together.",
+          "build_objects": [
+            "little_1_knuckle",
+            "little_2_proximal",
+            "little_3_middle",
+            "ring_1_knuckle",
+            "ring_2_proximal",
+            "ring_3_middle"
+          ],
+          "material_code": "PETG"
+        },
+        {
+          "title": "Plate 4 · Lifted thumb",
+          "file": "cache:2-passive-hand/r120l8-plate4-thumb_PETG_L0.20.3mf",
+          "material": "PETG",
+          "sha256": "c9e3c95b1e3536d3bf110a0dc934c675c5953d9d4806abeb8d91da3a240c4097",
+          "first": false,
+          "parts": [
+            "thumb_1_base",
+            "thumb_2_cross",
+            "thumb_3_proximal"
+          ],
+          "note": "The Arachne layout uses 3, 6 and 3 mm brims on T1, T2 and T3. Check the T2 slot bridge and ledges.",
+          "build_objects": [
+            "thumb_1_base",
+            "thumb_2_cross",
+            "thumb_3_proximal"
+          ],
+          "material_code": "PETG"
+        },
+        {
+          "title": "Five full-length tips",
+          "file": "cache:2-passive-hand/r120l8-tips-full-x5_PETG_L0.16.3mf",
+          "material": "PETG",
+          "sha256": "16a14050879486b4ee07f51fd95e22fea0598a628ef56d3d4888ec02fad6a9eb",
+          "first": false,
+          "parts": [
+            "passive_index_tip",
+            "passive_little_tip",
+            "passive_middle_tip",
+            "passive_ring_tip",
+            "passive_thumb_tip"
+          ],
+          "note": "Use the complete Classic plate. Mark index, middle, ring, little and thumb before removal. Keep 6 mm brims.",
+          "build_objects": [
+            "passive_index_tip",
+            "passive_little_tip",
+            "passive_middle_tip",
+            "passive_ring_tip",
+            "passive_thumb_tip"
+          ],
+          "material_code": "PETG"
+        },
+        {
+          "title": "Split wrist pair",
+          "file": "cache:2-passive-hand/true-cuff80-wrist-pair_PETG_L0.16.3mf",
+          "material": "PETG",
+          "sha256": "40720098178f90a0d0e089cb7b8d73de351c0cba32a5d29557fbe38e0d97be96",
+          "first": false,
+          "parts": [
+            "true_cuff_wrist_distal",
+            "true_cuff_wrist_proximal"
+          ],
+          "note": "Keep both halves. Use the wrist orientation in the assembly guide.",
+          "build_objects": [
+            "true_cuff_wrist_distal",
+            "true_cuff_wrist_proximal"
+          ],
+          "material_code": "PETG"
+        }
+      ],
+      "guides": [],
+      "stl": [
+        "cache:2-passive-hand/stl/gauge.stl",
+        "cache:2-passive-hand/stl/index_1_knuckle.stl",
+        "cache:2-passive-hand/stl/index_2_proximal.stl",
+        "cache:2-passive-hand/stl/index_3_middle.stl",
+        "cache:2-passive-hand/stl/little_1_knuckle.stl",
+        "cache:2-passive-hand/stl/little_2_proximal.stl",
+        "cache:2-passive-hand/stl/little_3_middle.stl",
+        "cache:2-passive-hand/stl/middle_1_knuckle.stl",
+        "cache:2-passive-hand/stl/middle_2_proximal.stl",
+        "cache:2-passive-hand/stl/middle_3_middle.stl",
+        "cache:2-passive-hand/stl/palm.stl",
+        "cache:2-passive-hand/stl/passive_index_tip.stl",
+        "cache:2-passive-hand/stl/passive_little_tip.stl",
+        "cache:2-passive-hand/stl/passive_middle_tip.stl",
+        "cache:2-passive-hand/stl/passive_ring_tip.stl",
+        "cache:2-passive-hand/stl/passive_thumb_tip.stl",
+        "cache:2-passive-hand/stl/ring_1_knuckle.stl",
+        "cache:2-passive-hand/stl/ring_2_proximal.stl",
+        "cache:2-passive-hand/stl/ring_3_middle.stl",
+        "cache:2-passive-hand/stl/thumb_1_base.stl",
+        "cache:2-passive-hand/stl/thumb_2_cross.stl",
+        "cache:2-passive-hand/stl/thumb_3_proximal.stl",
+        "cache:2-passive-hand/stl/true_cuff_wrist_distal.stl",
+        "cache:2-passive-hand/stl/true_cuff_wrist_proximal.stl"
+      ],
+      "files": [
+        "cache:2-passive-hand/README.md",
+        "cache:2-passive-hand/bom.csv",
+        "cache:2-passive-hand/fit.json",
+        "cache:2-passive-hand/hand20-passive-guide-r120l8-A4.pdf",
+        "cache:2-passive-hand/hand20-passive-guide-r120l8-Letter.pdf",
+        "cache:2-passive-hand/manifest.json",
+        "cache:2-passive-hand/print-review269/passive256_binding.json",
+        "cache:2-passive-hand/print-review269/plates.json",
+        "cache:2-passive-hand/print-review269/recipe.json",
+        "cache:2-passive-hand/print-review269/visuals/r120l8-plate4-thumb_PETG_L0.20.paths.png",
+        "cache:2-passive-hand/print-review269/visuals/r120l8-tips-full-x5_PETG_L0.16.paths.png",
+        "cache:2-passive-hand/reslice.json"
+      ],
+      "role": "manual_fit_hand"
+    },
+    {
+      "id": "fit-only",
+      "title": "Unpowered CMC yoke fit witness",
+      "summary": "One PETG witness checks the R120 L8 seat and driver access. Keep it outside the mechanism. The two STL orientations describe the same piece.",
+      "warning": "Fit only. Never install the polymer witness as a working yoke. The metal part has a separate machining reference and remains unqualified.",
+      "settings": [
+        [
+          "Printer",
+          "Kobra X, 0.4 mm nozzle, PETG, 100% scale. Use one BED copy only."
+        ],
+        [
+          "Layer setup",
+          "0.16 mm layers, 0.20 mm first layer, 0.42 mm initial width, four walls and 40% gyroid."
+        ],
+        [
+          "Supports",
+          "3 mm outer brim and snug build-plate supports. Preserve the five counterbore blockers."
+        ]
+      ],
+      "steps": [
+        "Confirm the BED orientation, all five blockers and the low lug support in the preview.",
+        "Check access to clear the removable support at the 16.1 mm seat. Inspect the thin upper lip and all bores.",
+        "Keep the witness off the moving mechanism. No load or motor test."
+      ],
+      "look": [
+        "The operator recorded two 0.074 mm² wall gaps at 4.68 mm and a 1.93 mm unsupported reach at 17.48 mm. Inspect both layers and the actual part.",
+        "The seat contains 1.3592 mm³ of accessible support. The protected bores have no reported support material. Verify removal and fit physically."
+      ],
+      "projects": [
+        {
+          "title": "CMC yoke · BED orientation",
+          "file": "cache:fit-only/r120l8-cmc-yoke-unpowered-fit_PETG_L0.16.3mf",
+          "material": "PETG",
+          "sha256": "f036c3d5c289eb7e48dde9e9be52238d24522ee79211e1d803defe35871d3482",
+          "first": true,
+          "parts": [
+            "R120_L8_CMC_yoke_UNPOWERED_BED"
+          ],
+          "note": "One dry-fit witness. Preserve the support blockers and 3 mm brim.",
+          "build_objects": [
+            "R120_L8_CMC_yoke_UNPOWERED_BED"
+          ],
+          "material_code": "PETG",
+          "slicer": "Anycubic Slicer Next 2.0.0.7"
+        }
+      ],
+      "guides": [],
+      "stl": [
+        "cache:fit-only/R120_L8_CMC_yoke_UNPOWERED_BED_mm.stl",
+        "cache:fit-only/R120_L8_CMC_yoke_UNPOWERED_mm.stl"
+      ],
+      "files": [
+        "cache:fit-only/sliceyoke256/plates.json",
+        "cache:fit-only/sliceyoke256/recipe.json",
+        "cache:fit-only/sliceyoke256/visuals/r120l8-cmc-yoke-unpowered-fit_PETG_L0.16.paths.png",
+        "cache:fit-only/sliceyoke256/visuals/yoke_layer_proof_sheet.png"
+      ],
+      "role": "unpowered_yoke_witness"
+    },
+    {
+      "id": "2c-overtravel-gauge",
+      "title": "Unpowered overtravel fit gauge (optional standalone hand-turned trial)",
+      "summary": "Optional, completely separate 8-part unpowered hand-turned overtravel fit gauge (rigstock109 / print-review110, 1h 48m 12s, 23.96 g, 0.12 mm PETG, support-free, 4 mm brim, updated cheek 2f2362d0 with Ø3.60 mm pockets). arch_fit / hand-turned fit check ONLY — no operational, torque, or impact claims, never swap the rig cheek into a real hand, and offline slicing is not physical verification.",
+      "warning": "ARCH_FIT / HAND-TURNED FIT CHECK ONLY — NO operational, torque, strength, or impact claims. NEVER swap the rig cheek (2f2362d0) with a real hand, and do NOT treat as physically verified just because Kobra X Linux sliced it. Uses its own rig-only fasteners (3× ordinary ISO 4762 M1.6×6 with 1.5 mm hex key + 1× extra M3×16 and M3 nylon locknut) — do not borrow hand screws. Historical cheek e1ec784a and older print-review104/106/109 are excluded.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, checked offline in Anycubic Slicer Next 2.0.0.7 (2× deterministic reopen, blank plater_name, zero G-code)"
+        ],
+        [
+          "Per-object exception (allowlisted)",
+          "Global wall_generator=classic across 7 parts; explicit per-object override wall_generator=arachne on base.stl ONLY embedded in Metadata/model_settings.config (keep intact — verified by SHA-256 allowlist ce3a1496ad97)"
+        ],
+        [
+          "Material & temperature caution",
+          "PETG (#E8A33D). Stock Kobra X PETG profile sets 230 °C nozzle / 75 °C bed (Anycubic PETG spec 60–70 °C; consider 70 °C for first trial)"
+        ],
+        [
+          "Layers, walls & infill",
+          "0.12 mm layers (0.20 mm first layer, 0.42 mm first-layer width), 4 walls, 25 % gyroid infill, 109 layers"
+        ],
+        [
+          "Supports & brim",
+          "None (0 support lines); 4 mm outer brim"
+        ],
+        [
+          "Rig-only fasteners (separate from hand)",
+          "3× ordinary ISO 4762 M1.6×6 socket cap screws (1.5 mm hex key; 2× cheek, 1× arch) + 1× extra M3×16 socket cap screw + 1× M3 nylon locknut (2.5 mm hex key). See hardware/rig_fasteners.md and hardware.json."
+        ]
+      ],
+      "steps": [
+        "Keep this kit completely separate from the 23-part passive hand and powered Slim parts.",
+        "Open rigstock109-overtravel-trial-x8_PETG_L0.12.3mf in Anycubic Slicer Next without stripping the per-object wall_generator=arachne setting on base.stl (~1 h 48 min, 23.96 g, 4 mm brim, no supports).",
+        "Inspect the updated cheek (2f2362d0): verify both Ø1.80 mm M1.6 bores and widened Ø3.60 mm screw-head pockets clear cleanly, and measure incoming fasteners before assembly.",
+        "Assemble with the rig-only fasteners (3× M1.6×6 ISO 4762 + 1× extra M3×16 & M3 locknut) following INSTRUCTIONS.md, and use arch_fit strictly for unpowered hand-turned fit checks only."
+      ],
+      "look": [
+        "All 8 parts pass Linux 2.0.0.7 with 0 gate errors, 0 missing walls, 0 floating regions, 0 supports, 0 out-of-bed moves, and 2× deterministic reopen.",
+        "Updated cheek (2f2362d0, replaces obsolete e1ec784a): both M1.6 bores slice 1.772–1.773 mm clear across 14 floor layers; widened Ø3.60 mm head pockets keep >= 1.6 mm solid 4-wall backing; blind dovetail bridges at z = 4.04 mm (1.14 mm reach).",
+        "Offline toolpath verification is NOT physical print, fit, torque, or fastening qualification."
+      ],
+      "projects": [
+        {
+          "title": "8-part unpowered overtravel gauge plate (updated cheek 2f2362d0)",
+          "file": "cache:2c-overtravel-gauge/rigstock109-overtravel-trial-x8_PETG_L0.12.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7",
+          "sha256": "ce3a1496ad97273362740dcaa03cedb721bbacf206e787d494fd937e99d8bf46",
+          "per_object_settings": true,
+          "material": "PETG",
+          "first": true,
+          "parts": [
+            "arch_fit",
+            "arch_push",
+            "bar",
+            "base",
+            "check_back",
+            "check_bend",
+            "cheek",
+            "lever"
+          ],
+          "note": "1h 48m 12s, 23.96 g, 109 layers, 0.12 mm, 4 mm brim, support-free; base.stl uses Arachne, other 7 parts Classic (allowlisted per-object settings). arch_fit / hand-turned fit check only — no torque, impact, or operational claims.",
+          "build_objects": [
+            "arch_fit",
+            "arch_push",
+            "bar",
+            "base",
+            "check_back",
+            "check_bend",
+            "cheek",
+            "lever"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 1 h 48 min",
+            "grams": 24
+          }
+        }
+      ],
+      "stl": [
+        "cache:2c-overtravel-gauge/stl/arch_fit.stl",
+        "cache:2c-overtravel-gauge/stl/arch_push.stl",
+        "cache:2c-overtravel-gauge/stl/bar.stl",
+        "cache:2c-overtravel-gauge/stl/base.stl",
+        "cache:2c-overtravel-gauge/stl/check_back.stl",
+        "cache:2c-overtravel-gauge/stl/check_bend.stl",
+        "cache:2c-overtravel-gauge/stl/cheek.stl",
+        "cache:2c-overtravel-gauge/stl/lever.stl"
+      ],
+      "files": [
+        "cache:2c-overtravel-gauge/arch_fit.step",
+        "cache:2c-overtravel-gauge/arch_push.step",
+        "cache:2c-overtravel-gauge/bar.step",
+        "cache:2c-overtravel-gauge/base.step",
+        "cache:2c-overtravel-gauge/check_back.step",
+        "cache:2c-overtravel-gauge/check_bend.step",
+        "cache:2c-overtravel-gauge/cheek.step",
+        "cache:2c-overtravel-gauge/files.json",
+        "cache:2c-overtravel-gauge/hardware.json",
+        "cache:2c-overtravel-gauge/lever.step",
+        "cache:2c-overtravel-gauge/recipe.json",
+        "cache:2c-overtravel-gauge/rigstock109_SHA256SUMS",
+        "cache:2c-overtravel-gauge/verification.json"
+      ],
+      "guides": [
+        [
+          "Overtravel gauge instructions (rigstock109)",
+          "cache:2c-overtravel-gauge/guide-overtravel-gauge-instructions-rigstock109.html"
+        ],
+        [
+          "Rig fastener reference (3× M1.6×6 ISO 4762 + 1× M3×16 & locknut)",
+          "cache:2c-overtravel-gauge/guide-rig-fastener-reference-3-m1-6-6-iso-4762-1-m3-16-locknut.html"
+        ],
+        [
+          "Slicer review (print-review110)",
+          "cache:2c-overtravel-gauge/guide-slicer-review-print-review110.html"
+        ]
+      ],
+      "role": "manual_overtravel_gauge"
+    },
+    {
+      "id": "2d-open-collar-bench",
+      "title": "Unpowered open-collar bench trial (3 plates, separate from 23-part hand)",
+      "summary": "Optional, strictly separate 3-plate unpowered PETG cold-fit trial of the openable cuff collar (total 23.11 g, 84m 54s at 0.16 mm, support-free): 1) groove gauge (print-review109, 3.31 g, 17m 51s), 2) openable collar (print-review109, 2.03 g, 11m 11s), and 3) revised solid wrist stub v2 (print-review111, 17.77 g, 55m 52s; obsolete failed stub 852300790f88 rejected). Cold fit only — only tests collar opening; truncated stub cannot test donning over palm or real sliding. No clinical, strength, or actual-fit acceptance.",
+      "warning": "COLD FIT BENCH TRIAL ONLY — NO heat on hand, NO clinical, strength, or actual-fit acceptance. The 0.25–0.30 mm collar latch gap can fuse on a 0.4 mm nozzle — dry-test first. Gauge the stub groove with a 1.5 mm rod before testing and check M2×6 screw heads dry. This truncated stub ONLY tests collar opening — it CANNOT test donning over the palm or real sliding. Strictly separate from 2-passive-hand; obsolete failed wrist_stub 852300790f88 is rejected.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, checked offline in Anycubic Slicer Next 2.0.0.7 (2× deterministic reopen, blank plater_name, zero G-code)"
+        ],
+        [
+          "Material & temperature caution",
+          "0.16 mm PETG (stock Kobra X PETG preset: 230 °C nozzle / 75 °C bed; Anycubic PETG spec 60–70 °C, consider 70 °C)"
+        ],
+        [
+          "Per-plate settings",
+          "1) groove_gauge: 3 walls, 25 % gyroid, no brim; 2) glove_collar: White PETG, 3 walls, 100 % solid, 4 mm outer brim; 3) wrist_stub v2: arm side down (exact STL orientation), 4 walls, 20 % gyroid, no brim. All 3 support-free."
+        ],
+        [
+          "Total (3 plates)",
+          "23.11 g, 84m 54s (1h 24m 54s) including 17m 51s groove gauge."
+        ],
+        [
+          "Dry checks required",
+          "Print groove gauge first; dry-test 0.25–0.30 mm collar latch gap; gauge stub groove with a 1.5 mm rod; check M2×6 heads dry."
+        ]
+      ],
+      "steps": [
+        "1. Print groove_gauge first (17m 51s, 3.31 g, no brim) and verify the 1.40 / 1.55 / 1.70 mm stepped groove roofs.",
+        "2. Print glove_collar (11m 11s, 2.03 g, 4 mm outer brim, 100 % solid) and dry-test the 0.25–0.30 mm latch split gap by hand (may lightly tack/fuse on PETG) and check M2×6 screw heads.",
+        "3. Print revised solid wrist_stub v2 (55m 52s, 17.77 g, arm side down, no brim), gauge its cuff groove with a 1.5 mm rod, and cold-test collar opening only (never apply heat; truncated stub cannot test donning over palm or sliding)."
+      ],
+      "look": [
+        "groove_gauge (print-review109): 0 defects, 0 warnings; all 3 stepped roofs clean.",
+        "glove_collar (print-review109): both M2×6 through-holes 2.238 mm clear; tight 0.25–0.30 mm latch split gap (z = 2.76 mm, 0.109 mm² review note) may lightly tack on a real print — dry-test first.",
+        "wrist_stub v2 (print-review111, STL 42233456…): 0 defects, 0 supports; 1.60 mm groove height at z = 14.76..16.20 mm, 1.13 mm roof overhang at z = 16.36 mm (check with 1.5 mm rod); both M2 insert bores 3.045 mm clear."
+      ],
+      "projects": [
+        {
+          "title": "1. Groove gauge (print first, 0.16 mm)",
+          "file": "cache:2d-open-collar-bench/cuff-release93-groove-gauge_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7",
+          "sha256": "9b6d44c9f4e25adc98b2de2454cd14b14d6933d85f0a2fdf66db4648d013f364",
+          "material": "PETG",
+          "first": true,
+          "parts": [
+            "groove_gauge"
+          ],
+          "note": "17m 51s, 3.31 g, 75 layers, 0.16 mm, 3 walls, 25 % gyroid, no brim, support-free, 0 flags. Print first.",
+          "build_objects": [
+            "groove_gauge"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 18 min",
+            "grams": 3.3
+          }
+        },
+        {
+          "title": "2. Openable collar (0.16 mm, 4 mm brim)",
+          "file": "cache:2d-open-collar-bench/cuff-release93-glove-collar_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7",
+          "sha256": "d583271a29e30886e54556d4ef33441119113211fb87196549d138ebd5b1e3b5",
+          "material": "White PETG",
+          "parts": [
+            "glove_collar"
+          ],
+          "look_note": "Tight-tolerance caution: 0.25–0.30 mm latch split gap (z = 2.76 mm, 0.109 mm² review note) can lightly tack or fuse on a 0.4 mm PETG nozzle — dry-test opening/closing by hand.",
+          "note": "11m 11s, 2.03 g, 58 layers, 0.16 mm, 3 walls, 100 % solid, 4 mm outer brim, support-free; M2×6 bores 2.238 mm clear.",
+          "build_objects": [
+            "glove_collar"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 11 min",
+            "grams": 2
+          }
+        },
+        {
+          "title": "3. Revised solid wrist stub v2 (print-review111, 0.16 mm, arm side down)",
+          "file": "cache:2d-open-collar-bench/cuff109-wrist-stub-v2_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7",
+          "sha256": "60e40515472a3514166f8cb4d5a0352fce573b5b019bea27c850b86aa22d6f06",
+          "material": "PETG",
+          "parts": [
+            "wrist_stub"
+          ],
+          "note": "55m 52s, 17.77 g, 157 layers, 0.16 mm, 4 walls, 20 % gyroid, no brim, support-free, STL arm-down 42233456… Gauge groove with 1.5 mm rod; truncated stub only tests collar opening, not donning over palm or real sliding.",
+          "build_objects": [
+            "wrist_stub"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 56 min",
+            "grams": 17.8
+          }
+        }
+      ],
+      "withheld": [
+        {
+          "title": "Obsolete failed wrist_stub (print-review109, STL 852300790f88)",
+          "why": "REJECTED & WITHHELD: failed slicing on unprintable internal palm_frame cavities (air starts + trapped support). Replaced by solid wrist_stub v2 (42233456…) in print-review111; blocked by FORBIDDEN_PART_DIGESTS in library.py."
+        }
+      ],
+      "stl": [
+        "cache:2d-open-collar-bench/stl/glove_collar.stl",
+        "cache:2d-open-collar-bench/stl/groove_gauge.stl",
+        "cache:2d-open-collar-bench/stl/wrist_stub.stl"
+      ],
+      "files": [
+        "cache:2d-open-collar-bench/glove_collar.step",
+        "cache:2d-open-collar-bench/groove_gauge.step",
+        "cache:2d-open-collar-bench/wrist_stub.step"
+      ],
+      "guides": [
+        [
+          "Open-collar bench trial note (v19)",
+          "cache:2d-open-collar-bench/guide-open-collar-bench-trial-note-v19.html"
+        ],
+        [
+          "Groove gauge & collar review (print-review109)",
+          "cache:2d-open-collar-bench/guide-groove-gauge-collar-review-print-review109.html"
+        ],
+        [
+          "Revised solid wrist stub v2 review (print-review111)",
+          "cache:2d-open-collar-bench/guide-revised-solid-wrist-stub-v2-review-print-review111.html"
+        ]
+      ],
+      "role": "collar_bench_trial"
+    },
+    {
+      "id": "3-bench-jigs",
+      "title": "Bench setup & sorting jigs (PETG workholding)",
+      "summary": "Two separate 0.16 mm Grey PETG workholding jig plates verified on Linux Anycubic Slicer Next 2.0.0.7 (print-review30): metal screw sorting + ear-protrusion cradle, and single-finger spread-zero setup carrier. Strictly workholding — never printed precision datums.",
+      "warning": "PETG prints are workholding carriers ONLY — never printed precision datums. Desktop PETG (±0.20–0.50 mm) cannot check the 0.05 mm ear-protrusion limit or 0.10° spread-zero budget. All pass/fail decisions must be made metal-to-metal with a steel Datum-A strip, surface plate + ground parallel, and 0.01 mm DTI / micrometer / feelers.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× deterministic reopen)"
+        ],
+        [
+          "Material & colour",
+          "Grey PETG (#808080)"
+        ],
+        [
+          "PETG temperature caveat",
+          "Stock Kobra X PETG preset: 230 °C nozzle / 75 °C bed (Anycubic PETG spec 60–70 °C; consider 70 °C for first trial)"
+        ],
+        [
+          "Layers",
+          "0.16 mm, first layer 0.20 mm, first-layer line 0.42 mm"
+        ],
+        [
+          "Walls & infill",
+          "4 walls, 25 % gyroid infill"
+        ],
+        [
+          "Supports & brim",
+          "None (0 supports); 3 mm outer brim"
+        ],
+        [
+          "Metal datums & tools required",
+          "Sorting plate: steel Datum-A strip (metal_datum_plate.step, NEVER PRINT) or two 12.7 mm feeler leaves, micrometer/caliper, 0.05 mm feeler. Spread-zero carrier: 2× ruthex RX-M2x4 inserts, 2× M2×6 bolts, surface plate, ground steel parallel, 0.01 mm DTI, 130 mm bend-zero bar."
+        ]
+      ],
+      "steps": [
+        "Screw sorting plate (1 h 4 min, 17.48 g): seat the metal Datum-A steel strip (never printed plastic) in fastener_carrier to segregate and measure all 206 screws across Lots 1/2/3 from Datum A; use ear_protrusion_cradle only to hold the metal seat while checking ≤ 0.05 mm proud directly on the metal ear front.",
+        "Spread-zero carrier (25 min, 5.29 g): press 2× ruthex RX-M2x4 inserts flush with a ≤ Ø3.7 mm tip, bolt any removed Slim finger's palm.seat() with 2× M2×6, register a ground steel parallel directly to the machined palm.seat() +X = +8.90 flat (0.60 mm clear of print), and sweep MCP/PIP/DIP +X = +11.20 faces with a 0.01 mm DTI.",
+        "Read both linked bench procedures before measuring; do not use a plain handheld caliper for spread zero (jaw-yaw error > 0.24°)."
+      ],
+      "look": [
+        "Zero floating regions, zero overhangs, zero closed holes, zero moves outside the 260×260 mm bed on both plates.",
+        "Sorting plate 0.08 mm grid note: the internal z = 2.20 mm shelf in ear_protrusion_cradle steps -0.08 mm (2.12 mm) on the 0.16 mm grid, plus two cosmetic 0.15 mm² chamfer specks at z = 27.40 mm on fastener_carrier. Workholding only — not a metrology datum.",
+        "Spread-zero carrier is immune to printed tip and cheek revisions (≥ 13.19 mm clear of carrier)."
+      ],
+      "projects": [
+        {
+          "title": "Metal screw sorting & ear-protrusion workholding plate",
+          "file": "cache:3-bench-jigs/sorting29-sorting-plate_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "3f0a4ef26c555180ce90f3c3cde92c4a2cfd6b4e1e5405cf35b2dde9ea22f978",
+          "material": "Grey PETG",
+          "first": true,
+          "parts": [
+            "fastener_carrier",
+            "ear_protrusion_cradle"
+          ],
+          "note": "1 h 4 min, 17.48 g, 175 layers, 3 mm brim, no supports. Requires steel Datum-A strip / feeler leaves (never print metal_datum_plate.step). 0.08 mm grid note on cradle shelf (workholding only).",
+          "build_objects": [
+            "sorting_plate"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 1 h 4 min",
+            "grams": 17.5
+          }
+        },
+        {
+          "title": "Spread-zero setup carrier (single finger, unpowered)",
+          "file": "cache:3-bench-jigs/zero29-spread-setup-carrier_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "9162386c2f48d1b42fa1f23b310402cae29774dff05486023f59d2d1c931c226",
+          "material": "Grey PETG",
+          "parts": [
+            "spread_setup_carrier"
+          ],
+          "note": "25 min, 5.29 g, 92 layers, 3 mm brim, no supports. Holds palm.seat() while all metrology runs metal-to-metal via surface plate, ground parallel, and 0.01 mm DTI (≤ 0.07° budget).",
+          "build_objects": [
+            "spread_setup_carrier"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 25 min",
+            "grams": 5.3
+          }
+        }
+      ],
+      "stl": [],
+      "files": [],
+      "guides": [
+        [
+          "Screw sorting & ear-protrusion procedure",
+          "cache:3-bench-jigs/guide-screw-sorting-ear-protrusion-procedure.html"
+        ],
+        [
+          "Spread-zero alignment procedure",
+          "cache:3-bench-jigs/guide-spread-zero-alignment-procedure.html"
+        ],
+        [
+          "Linux 2.0.0.7 slicer review (print-review30)",
+          "cache:3-bench-jigs/guide-linux-2-0-0-7-slicer-review-print-review30.html"
+        ]
+      ],
+      "role": "workholding"
+    },
+    {
+      "id": "4-wiring-fit",
+      "title": "Option C wiring cold-fit rehearsal kit (loom225 J5, unpowered)",
+      "summary": "Refreshed Option C 1:1 support-free PETG spatial rehearsal of the two tightest Slim wiring passages (D5 little-finger drop with J10 board edge, and D6 wrist-duct 5th DF57H plug; print-review226 / loom225: 13 watertight bodies on 1 plate, 0.16 mm Arachne 65 %, 1h 11m 6s, 18.07 g, 193 layers, 2× 1-thread reopen det=True). Replaces retired pre-C loom-fit32 (print-review34) and supersedes failed print-review220 loom219. Mechanical rehearsal only — strictly unpowered.",
+      "warning": "Unpowered mechanical spatial rehearsal ONLY — zero electrical tests, never power a PCB or mate/unmate energized DF57H connectors. Keep separate from powered hand assembly and passive fit hand. Retires pre-C print-review34 loom-fit32 (blacklisted) and supersedes failed print-review220 loom219.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread deterministic reopen det=True, blank plater_name, zero G-code)"
+        ],
+        [
+          "Material",
+          "PETG (stock 230 °C / 75 °C; Anycubic PETG spec 60–70 °C; consider 70 °C bed)"
+        ],
+        [
+          "Layers",
+          "0.16 mm, initial layer 0.20 mm, first-layer line 0.42 mm (193 layers)"
+        ],
+        [
+          "Walls & infill",
+          "4 walls Arachne 65 % (min_feature_size 20 %), 40 % infill"
+        ],
+        [
+          "Supports & brim",
+          "None (0 slicer support lines); 3 mm outer brim cleanly separated across all 13/13 bodies"
+        ],
+        [
+          "BOM (13 printed bodies, 0 inserts)",
+          "little_drop_coupon, wrist_duct_coupon, guard_slice_j10, board_datum_proxy, board_datum_real_j10, board_spacer_1/2, plug_dummy_1..5, plug_nogo. 0 brass inserts required (optional M2 screws/tape or unpowered PCB sample)."
+        ]
+      ],
+      "steps": [
+        "Trim the 3 mm brim and any first-layer elephant's foot completely, then check plug_nogo (7.40 × 4.80 × 3.00 mm) and plug_dummy_1..5 with calipers before rehearsing.",
+        "Rehearse D5 little-drop nose-first threading and dorsal turn at Z ≥ +7.5 mm (and confirm guard_slice_j10 blocks unmating when fitted).",
+        "Rehearse D6 wrist-duct staged high-ride passage with 4 flat bundles + 5th plug.",
+        "Protect real Hirose DF57H housings: never pull wires, never reuse an extracted housing (ETAD-H0421-00), and always lift the inboard lever straight +Z with a plastic pick."
+      ],
+      "look": [
+        "print-review226 (273cedb244c2): 13/13 CAD bodies produce exactly 13 clean L0 footprints (2042.41 mm²), fl=0, sup=0, moves_outside_bed=0, 2× 1-thread reopen det=True; resolves both prior loom219 z=2.28 mm defects and 14->13 footprint split.",
+        "Arachne 65 % clears all classic gate errors down to 1 disclosed sub-threshold review feather (0.076 mm², 0.52 × 0.27 mm at z=13.80 mm, allowlisted).",
+        "Widened wrist_duct_coupon two-sided bridges at z=16.20 (2.85/1.20 mm), z=20.20 (3.20 mm), z=26.12 (1.43 mm), z=29.16 (1.07 mm) slice cleanly support-free; horizontal bore 2.865 mm clear (CAD 2.978 mm), vertical bores 2.387 mm clear (CAD 2.399 mm)."
+      ],
+      "projects": [
+        {
+          "title": "Option C DF57H cold-fit threading & lever-unmating plate (loom225, 13 parts, Arachne 65 %)",
+          "file": "cache:4-wiring-fit/loom225-plate_PETG_L0.16_arachne65.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "273cedb244c2cf127b3c595725319f592f645c8c98f76c1f5ebbdddd2cf7ac77",
+          "material": "PETG",
+          "first": true,
+          "parts": [
+            "little_drop_coupon",
+            "wrist_duct_coupon",
+            "guard_slice_j10",
+            "board_datum_proxy",
+            "board_datum_real_j10",
+            "board_spacer_1",
+            "board_spacer_2",
+            "plug_dummy_1..5",
+            "plug_nogo"
+          ],
+          "look_note": "1 disclosed sub-threshold review feather (0.076 mm² at z=13.80 mm) and permitted wrist_duct_coupon two-sided bridge (3.20 mm at z=20.20 mm); 13/13 bodies clean, fl=0, sup=0.",
+          "note": "1h 11m 6s, 18.07 g, 193 layers, 0.16 mm Arachne 65 %, support-free (0 lines), 3 mm brim, 2× 1-thread reopen det=True. Replaces retired pre-C loom-fit32 (print-review34) and supersedes failed loom219 (print-review220).",
+          "build_objects": [
+            "loom225_plate"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 1 h 11 min",
+            "grams": 18.1
+          }
+        }
+      ],
+      "stl": [
+        "cache:4-wiring-fit/stl/plate_kobra_x_petg_0p4.stl"
+      ],
+      "files": [
+        "cache:4-wiring-fit/manifest.json"
+      ],
+      "guides": [
+        [
+          "DF57H cold-fit rehearsal procedure",
+          "cache:4-wiring-fit/guide-df57h-cold-fit-rehearsal-procedure.html"
+        ],
+        [
+          "Option C loom225 Linux 2.0.0.7 review (print-review226)",
+          "cache:4-wiring-fit/guide-option-c-loom225-linux-2-0-0-7-review-print-review226.html"
+        ]
+      ],
+      "role": "unpowered_wiring_rehearsal"
+    },
+    {
+      "id": "4c-thumb-stencil-aid",
+      "title": "Thumb C1 twin-strip alignment aid & P4a+P4b 1:1 mask (independent thumb_ip_tip alignment only; zero dependency on withdrawn 4b/4d wire jigs; no adhesive selected)",
+      "summary": "INDEPENDENT ALIGNMENT-ONLY BADGE (registers solely on rigid thumb_ip_tip flanks/nose + M2x5 holes, unchanged locally in R120 L8 406/416 mesh audit; zero dependency on withdrawn 4b/4d wire jigs or thumb_cmc_yoke). Unpowered precision-cut lab alignment trial ONLY: combines the reviewed print-review178 bed plate (8602f9d572a3: 1.25 g, 8m 35s, 50 layers, 0.12 mm PETG, support-free, no brim, 2× 1-thread reopen det=True) for thumb_stencil_cradle_bed and thumb_stencil_pin_bridge_bed with the exact matching revised stencil182 1:1 P4a+P4b mask files (PDF, DXF, SVG) and reference dry readout (summary.json). No adhesive is selected; carries mandatory bridge, caliper-calibration, and precision-mask caveats and does NOT override any retention, adhesive, or build holds.",
+      "warning": "HOLD — UNPOWERED PRECISION-CUT LAB TRIAL ONLY. No adhesive selected, no certification, manufacturing, retention, or hardware claims; never trim or place by eye. Bridge caveat: thumb_stencil_cradle_bed has 1 support-free 0.8 mm bridge (5.57 mm reach, 18.77 mm²) — inspect cleanly before dry fit. Precision-mask caveat: uncalibrated FDM plastic alone (±0.40 mm / ±1.64°) FAILS — mandatory caliper check (19.00 ± 0.10 mm peg pitch; 4.75 ± 0.10 mm peg-to-inner-window-wall or 8.40 ± 0.10 mm peg-to-outer-distal-wall) and bare dry fit on thumb_ip_tip before any material. Adhesive cold-flow/squeeze-out, mask compliance, liner transfer stretch, and 0.55 mm sub-mm cutting repeatability remain untested.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread deterministic reopen det=True, blank plater_name, zero G-code). Verify settings after opening the 3MF."
+        ],
+        [
+          "Material & layers",
+          "PETG (stock 230 °C / 75 °C; consider 70 °C bed), 0.12 mm layers, 0.20 mm initial layer, 0.42 mm first-layer width, 4 walls, 40 % gyroid infill, support-free, no brim."
+        ],
+        [
+          "2D mask insert (stencil182 P4a+P4b)",
+          "Replaceable 0.10–0.20 mm 2D mask insert from thumb_stencil_mask_1to1.{pdf,dxf,svg} at 100 % SCALE (NO fit-to-page); verify 100.00 mm X and 50.00 mm Y fiducials. P4a proximal 8.60 × 0.85 mm, P4b distal 5.20 × 0.55 mm (6.775 mm dry screw band Y ∈ [14.35, 20.55] clear in 2D)."
+        ],
+        [
+          "Mandatory caliper checks (peg center Y = 17.00 mm)",
+          "Peg pitch 19.00 ± 0.10 mm; peg center to flat inner distal window wall 4.75 ± 0.10 mm; peg center to flat outer distal cradle face 8.40 ± 0.10 mm (easiest caliper feature). Uncalibrated FDM FAILS (±0.40 mm / ±1.64°)."
+        ]
+      ],
+      "steps": [
+        "1. Print stencil178-thumb-cradle-bridge_PETG_L0.12_stock.3mf (1.25 g, 8m 35s, 0.12 mm PETG, support-free, no brim) and inspect the single 0.8 mm bridge on thumb_stencil_cradle_bed (5.57 mm reach) and both 3.20 mm pin-bridge holes (3.172 / 3.173 mm sliced) cleanly before dry fit.",
+        "2. Caliper-verify peg pitch (19.00 ± 0.10 mm) and peg-to-outer-distal-face (8.40 ± 0.10 mm) or peg-to-inner-window-wall (4.75 ± 0.10 mm); reject or calibrate if out of band.",
+        "3. Print/cut the 1:1 P4a+P4b mask from thumb_stencil_mask_1to1.{pdf,dxf,svg} at 100 % scale (NO fit-to-page), verify the 100.00 mm X and 50.00 mm Y fiducials, and perform a bare dry fit on thumb_ip_tip (pre-screw mode for pin bridge) — do NOT claim adhesive selection or retention."
+      ],
+      "look": [
+        "print-review178 (8602f9d572a3): 1.25 g, 8m 35s, 50 layers, 2× 1-thread reopen det=True (motion_sha256 642dff53f03c), bad=[], fl=0, miss=0, air_gap_splits=0; STL meshes match stencil182 bed STLs byte-for-byte (584939fe9756 & eb84f1e1115e).",
+        "Bridge caveat: thumb_stencil_cradle_bed has 1 reviewed support-free overhang/bridge at z=0.8 mm (reach 5.57 mm, 18.77 mm²); thumb_stencil_pin_bridge_bed has 0 overhangs and both Ø3.20 mm locating holes clear at 3.172 / 3.173 mm.",
+        "Precision-mask & dry-readout hold (stencil182 summary.json): 2D calibrated geometric margin is +0.0481 mm (P4a) / +0.0536 mm (P4b) only after caliper calibration; uncalibrated FDM fails, no adhesive is selected, and squeeze-out/cold-flow/compliance/transfer/sub-mm cutting remain untested."
+      ],
+      "projects": [
+        {
+          "title": "Thumb stencil cradle + pin bridge bed plate (print-review178, 0.12 mm PETG)",
+          "file": "cache:4c-thumb-stencil-aid/stencil178-thumb-cradle-bridge_PETG_L0.12_stock.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "8602f9d572a316d265d8fa3989bba759c1344750ce395cb62704a132d76348e0",
+          "material": "PETG",
+          "first": true,
+          "parts": [
+            "thumb_stencil_cradle_bed",
+            "thumb_stencil_pin_bridge_bed"
+          ],
+          "look_note": "Single reviewed 0.8 mm support-free bridge on thumb_stencil_cradle_bed (5.57 mm reach, 18.77 mm²) — inspect cleanly before dry fit.",
+          "note": "8m 35s, 1.25 g, 50 layers, 0.12 mm PETG, 4 walls, 40 % gyroid, support-free, no brim, 2× 1-thread reopen det=True. Exact match to stencil182 P4a+P4b 1:1 masks (PDF/DXF/SVG) & dry readout; unpowered lab trial only, no adhesive selected.",
+          "build_objects": [
+            "thumb_stencil_cradle_bed",
+            "thumb_stencil_pin_bridge_bed"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 9 min",
+            "grams": 1.2
+          }
+        }
+      ],
+      "stl": [
+        "cache:4c-thumb-stencil-aid/stl/thumb_stencil_cradle_bed.stl",
+        "cache:4c-thumb-stencil-aid/stl/thumb_stencil_pin_bridge_bed.stl"
+      ],
+      "files": [
+        "cache:4c-thumb-stencil-aid/summary.json",
+        "cache:4c-thumb-stencil-aid/thumb_stencil_mask_1to1.dxf",
+        "cache:4c-thumb-stencil-aid/thumb_stencil_mask_1to1.pdf",
+        "cache:4c-thumb-stencil-aid/thumb_stencil_mask_1to1.svg"
+      ],
+      "guides": [
+        [
+          "Thumb C1 twin-strip alignment aid guide (qualification/thumb_stencil)",
+          "cache:4c-thumb-stencil-aid/guide-thumb-c1-twin-strip-alignment-aid-guide-qualification-thumb-stencil.html"
+        ],
+        [
+          "Thumb stencil bed plate Linux 2.0.0.7 review (print-review178)",
+          "cache:4c-thumb-stencil-aid/guide-thumb-stencil-bed-plate-linux-2-0-0-7-review-print-review178.html"
+        ]
+      ],
+      "role": "rigid_thumb_tip_alignment"
+    },
+    {
+      "id": "4e-little-a2-fit-tools",
+      "title": "Right-little A2 bare-core fit surrogate & +0.10 mm companion mandrel (fittool237, 0.12 mm only, unpowered)",
+      "summary": "Separate unpowered cold bench fit kit for Option C right-little A2 cast-cup seating checks (print-review237 / fittool237, 0.12 mm PETG plates ONLY): (1) A2 bare-core surrogate (516cb29c1d5e: 1.96 g, 26m 56s, 195 layers, 0 supports, bad=[], 1.71 mm review note at non-mating Z=12.44 tang step) to test a cast A2 cup off the hand on the unchanged Option C little_dip_tip core geometry; and (2) companion +0.10 mm bead0p35 mandrel (d78a7c4b7889: 2.47 g, 31m 13s, 196 layers, 0 supports, bad=[], review=[]). TEST STOCK 0.25 mm MANDREL (cast235 in 10c-cast224-pad-molds) FIRST before considering the +0.10 mm bead0p35 option for measured loose casts only. 0.08 mm extra mandrel is omitted because 0.12 mm toolpath already resolves the exact -0.1025 / -0.0955 mm radial step with 0.0000 mm seating datum error. Unpowered fit check only — NO retention strength claim.",
+      "warning": "UNPOWERED COLD FIT CHECK ONLY — NO RETENTION STRENGTH, PULL-OFF, LOAD, OR HARDWARE CLAIMS. TEST STOCK 0.25 mm MANDREL (cast235 in 10c-cast224-pad-molds) FIRST; deploy the +0.10 mm bead0p35 companion mandrel ONLY if a physical cast proves loose on the unchanged Option C hard core. Exact nominal bottom (0.0000 mm seating datum error) with no wiggle. Never print an elastomer end pad from rigid PETG — these are bench fit/casting tools only. 0.08 mm extra mandrel is NOT included or recommended (0.12 mm toolpath resolves the radial step equally).",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread deterministic reopen det=True, blank plater_name, zero G-code). Verify settings after opening each 3MF."
+        ],
+        [
+          "Material & layers (0.12 mm ONLY)",
+          "PETG (stock 230 °C / 75 °C; Anycubic PETG spec 60–70 °C; consider 70 °C bed), 0.12 mm layers, 0.20 mm initial layer, 0.42 mm first-layer width, 4 walls, 25 % gyroid infill, 0 supports (0 support lines), no brim. Do NOT add the 0.08 mm extra mandrel (0.12 mm already achieves -0.1025 / -0.0955 mm radial step and 0.0000 mm datum error)."
+        ],
+        [
+          "Use order (mandatory)",
+          "1) Cast with stock 0.25 mm mandrel (cast235 in 10c-cast224-pad-molds) and dry-fit onto prod_c_R_little_A2_hard_core_surrogate FIRST -> 2) Print & use prod_c_R_little_A2_mandrel_bead0p35 ONLY if physical casts measure loose on the hard core."
+        ]
+      ],
+      "steps": [
+        "1. Print fittool237-R-little-A2-hard-core-surrogate_PETG_L0.12_bp_sup.3mf (1.96 g, 26m 56s, 0.12 mm PETG) to check an A2 cast cup on the exact unchanged Option C little_dip_tip core profile off the hand (inspect the single 1.71 mm overhang at non-mating Z=12.44 tang step; all mating faces are clean with 0 supports).",
+        "2. ALWAYS cast and test with the stock 0.25 mm mandrel (cast235 in 10c-cast224-pad-molds) FIRST before printing the companion mandrel.",
+        "3. ONLY if physical casts from the stock 0.25 mm mandrel measure loose on the hard core, print fittool237-R-little-A2-mandrel-bead0p35_PETG_L0.12.3mf (2.47 g, 31m 13s, 0.12 mm PETG) for a tighter +0.10 mm bead (exact nominal bottom, 0.0000 mm seating datum error, no wiggle). Unpowered fit check only — NO retention strength claim."
+      ],
+      "look": [
+        "Both 0.12 mm plates pass Linux 2.0.0.7 with bad=[], sup=0, 2× 1-thread reopen det=True, and STL shapes verified against snapshots/fittool237/out/*.stl.",
+        "fittool237-R-little-A2-mandrel-bead0p35 (d78a7c4b7889): 0.12 mm toolpath resolves exact -0.1025 / -0.0955 mm inward radial bead step across 5 bead layers and 3 floor layers with 0.0000 mm seating datum error (equal to 0.08 mm; 0.08 mm extra omitted).",
+        "fittool237-R-little-A2-hard-core-surrogate (516cb29c1d5e): 0 supports on mating faces; single disclosed 1.71 mm review note at non-mating Z=12.44 mm tang step (box [0.5, 0.29, 13.5, 11.22]).",
+        "Physical casting, pull-off, and retention strength remain UNTESTED / ON HOLD."
+      ],
+      "projects": [
+        {
+          "title": "1. A2 bare-core fit surrogate (0.12 mm PETG, unpowered fit check only)",
+          "file": "cache:4e-little-a2-fit-tools/fittool237-R-little-A2-hard-core-surrogate_PETG_L0.12_bp_sup.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "516cb29c1d5e86a032b5050e6ca704c782cf08af1533e55bcc08227f4f76fcfa",
+          "material": "PETG (bench fit surrogate only)",
+          "first": true,
+          "parts": [
+            "prod_c_R_little_A2_hard_core_surrogate"
+          ],
+          "look_note": "1 disclosed 1.71 mm unsupported reach at non-mating Z=12.44 mm tang step; 0 supports on mating faces, bad=[], det=True.",
+          "note": "26m 56s, 1.96 g, 195 layers, 0.12 mm PETG, 0 supports, bad=[], 2× 1-thread reopen det=True. Exact unchanged Option C little_dip_tip core profile for off-hand dry fit; unpowered fit check only, NO retention strength claim.",
+          "build_objects": [
+            "prod_c_R_little_A2_hard_core_surrogate"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 27 min",
+            "grams": 2
+          }
+        },
+        {
+          "title": "2. OPTIONAL companion +0.10 mm bead0p35 mandrel (0.12 mm PETG — ONLY if stock 0.25 mm cast proves loose)",
+          "file": "cache:4e-little-a2-fit-tools/fittool237-R-little-A2-mandrel-bead0p35_PETG_L0.12.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "d78a7c4b7889c8f89db197bde5a24490e75d7393eba5680a615ec264500aad25",
+          "material": "PETG (optional loose-cast mandrel only)",
+          "parts": [
+            "prod_c_R_little_A2_mandrel_bead0p35"
+          ],
+          "note": "31m 13s, 2.47 g, 196 layers, 0.12 mm PETG, 0 supports, bad=[], review=[], 2× 1-thread reopen det=True. Test stock 0.25 mm mandrel (cast235) FIRST; deploy ONLY for measured loose casts. Resolves exact -0.1025 / -0.0955 mm step with 0.0000 mm seating datum error (no wiggle; 0.08 mm extra omitted); NO retention strength claim.",
+          "build_objects": [
+            "prod_c_R_little_A2_mandrel_bead0p35"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 31 min",
+            "grams": 2.5
+          }
+        }
+      ],
+      "withheld": [
+        {
+          "title": "Redundant 0.08 mm companion mandrel (fittool237-R-little-A2-mandrel-bead0p35_PETG_L0.08.3mf, f3989b28cb95)",
+          "why": "Omitted intentionally: 0.12 mm toolpath already resolves the exact -0.1025 / -0.0955 mm radial step with 0.0000 mm seating datum error (toolpath tests equal to 0.08 mm)."
+        }
+      ],
+      "stl": [],
+      "files": [],
+      "guides": [
+        [
+          "Right-little A2 fit tools Linux 2.0.0.7 review (print-review237)",
+          "cache:4e-little-a2-fit-tools/guide-right-little-a2-fit-tools-linux-2-0-0-7-review-print-review237.html"
+        ],
+        [
+          "Right-little A2 fit tools geometry & verification report (fittool237)",
+          "cache:4e-little-a2-fit-tools/guide-right-little-a2-fit-tools-geometry-verification-report-fittool237.html"
+        ]
+      ],
+      "role": "little_finger_fit_tooling"
+    },
+    {
+      "id": "5-play-fixture",
+      "title": "J1506 axial-tilt & free-play fixture (unpowered)",
+      "summary": "Revised support-free PETG bench fixture (play33) for measuring static axial tilt free play of a single unpowered J1506 off the hand, separating stator/fixture flex from output motion via two ground steel bars. 6 watertight bodies on 1 plate, 0.16 mm, 3 h 18 min, 65.73 g, Linux 2.0.0.7 verified (print-review35).",
+      "warning": "Unpowered passive bench metrology ONLY — do not power the J1506 or apply proof loads. No resolution claim before running the mandatory rigid_dummy zero-play repeatability trial (calculator.py rejects inconclusive setups). Never treat a screening reading as device certification.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× deterministic reopen)"
+        ],
+        [
+          "Material",
+          "PETG (stock 230 °C / 75 °C; consider 70 °C bed)"
+        ],
+        [
+          "Layers",
+          "0.16 mm, initial layer 0.20 mm, first-layer line 0.42 mm"
+        ],
+        [
+          "Walls & infill",
+          "4 walls, 40 % infill"
+        ],
+        [
+          "Supports & brim",
+          "None (0 slicer support lines); 3 mm outer brim cleanly separated across all 6 bodies"
+        ],
+        [
+          "BOM (6 printed bodies + external metal metrology)",
+          "Printed: base_arch, seat_plate, case_collar, output_hub, rigid_dummy, station_jig. External hardware: 2× DIN 6885 6×6×150 mm ground steel bars, two 0.01 mm dial indicators, bench clamps, fasteners."
+        ]
+      ],
+      "steps": [
+        "Print play33-j1506-fixture-plate_PETG_L0.16.3mf as supplied (support-free, 3 mm brim) and trim brims cleanly.",
+        "Verify J1506 ear-outline fit with G1 (kit 6-motor-gauges) before mounting a real actuator.",
+        "Assemble with the two 6×6×150 mm ground steel bars and run the mandatory zero-play repeatability trial on rigid_dummy first; feed readings into qualification/play/calculator.py before trusting any J1506 play measurement."
+      ],
+      "look": [
+        "All 69 prior thin-wall areas resolved (missing_edge: []): rigid_dummy ear rims are continuous closed rings and output_hub steel-bar webs are solid across all layers.",
+        "0 closed holes or bores: all 29 vertical holes (≥ 1.772 mm clear) and all 18 horizontal bores/channels (≥ 3.237 mm clear) are open.",
+        "0 air starts, 0 CAD islands, 0 support lines, 0 branch warnings; only 4 small 1.37 mm two-sided bridges on base_arch M3 nut slots (z = 8.04 and 37.96 mm)."
+      ],
+      "projects": [
+        {
+          "title": "J1506 play fixture plate (6 parts, play33)",
+          "file": "cache:5-play-fixture/play33-j1506-fixture-plate_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "d97e07eccabcb0aed03d88246a2a2084fadfbd09e65883cb6b66e9be4043b2bd",
+          "material": "PETG",
+          "first": true,
+          "parts": [
+            "base_arch",
+            "seat_plate",
+            "case_collar",
+            "output_hub",
+            "rigid_dummy",
+            "station_jig"
+          ],
+          "note": "3 h 18 min, 65.73 g, 250 layers, support-free (0 lines), 3 mm brim. All 69 thin-wall spots resolved; 29 vertical + 18 horizontal bores open. Nothing physically printed yet.",
+          "build_objects": [
+            "play33_plate"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 3 h 18 min",
+            "grams": 65.7
+          }
+        }
+      ],
+      "stl": [],
+      "files": [
+        "cache:5-play-fixture/media/guide.png",
+        "cache:5-play-fixture/media/play33-j1506-fixture-plate_PETG_L0.16.paths.png"
+      ],
+      "guides": [
+        [
+          "J1506 play & repeatability procedure",
+          "cache:5-play-fixture/guide-j1506-play-repeatability-procedure.html"
+        ],
+        [
+          "Linux 2.0.0.7 slicer review (print-review35)",
+          "cache:5-play-fixture/guide-linux-2-0-0-7-slicer-review-print-review35.html"
+        ]
+      ],
+      "role": "unpowered_motor_fixture"
+    },
+    {
+      "id": "6-motor-gauges",
+      "title": "Motor fit gauges",
+      "summary": "Unpowered bench fit gauges for when a real J1506 motor is on your desk. Includes the refreshed Ø13.14 mm four-piece Slim one-motor gauge (print-review62, replacing the stale Ø13.20 mm root trial) and G1 outline gauges. Toolpath proof only — not real printed tolerance.",
+      "warning": "Unpowered bench gauges ONLY. Sliced toolpath verification is NOT real printed tolerance or hardware fit proof — measure every printed height and boss diameter with feelers/micrometer before trusting a gauge.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, Linux Anycubic Slicer Next 2.0.0.7 (2× deterministic reopen on Slim one-motor gauge)"
+        ],
+        [
+          "Material",
+          "PETG (230 °C / 75 °C stock; consider 70 °C bed)"
+        ],
+        [
+          "Layers",
+          "0.10 mm, first layer 0.20 mm"
+        ],
+        [
+          "Walls & infill",
+          "4 walls, 40 % infill"
+        ],
+        [
+          "Supports & brim",
+          "None (flat side down); 3 mm outer brim on Slim one-motor gauge"
+        ],
+        [
+          "Adhesive / binder",
+          "None; unpowered check only"
+        ]
+      ],
+      "steps": [
+        "G1 gauges the drive outline.",
+        "The refreshed four-piece Slim one-motor gauge (cup_trial, Ø13.14 root_trial, step_key, tail_gauge; ~41 min, 7.66 g) checks whether the back of the motor and its wires fit in the 1.70 mm Slim allows.",
+        "Measure the printed heights and Ø13.14 mm boss with feelers, micrometer, and a steel rule before trusting any fit."
+      ],
+      "look": [
+        "Slim one-motor gauge (print-review62, 0 gate errors / 0 review flags, 119 layers, support-free): proves the Ø13.20 → Ø13.14 mm (-0.060 mm) root_trial boss reduction survives 1:1 in reopened toolpaths (-0.060 mm at z = 1.40/1.50 mm, -0.068/-0.060 mm at z = 1.60 mm). Toolpath span is not real printed tolerance.",
+        "G1 heights as sliced: front 8.80, rear 13.30, reserve 3.20 mm (CAD 3.15). Coupon heights as sliced: tail gauge 12.0, steps 1.2 / 1.7 / 3.2 (CAD 3.15), root 1.6 (CAD 1.65), cup 10.3.",
+        "A good fit shows agreement with the drawing only. It is not a measurement of your motor and nothing here has been physically printed."
+      ],
+      "projects": [
+        {
+          "title": "G1 outline gauges",
+          "file": "cache:6-motor-gauges/b04-gauge-G1_PETG_L0.10.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "0dd8414eb6e9ea1bcf22d12bfab21624d4ad0876fea9748f7542b7d4e702da25",
+          "material": "PETG",
+          "first": true,
+          "build_objects": [
+            "g1_front",
+            "g1_rear",
+            "g1_reserve"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 28 min",
+            "grams": 4
+          }
+        },
+        {
+          "title": "Slim one-motor gauge (Ø13.14 root trial, 4 pieces)",
+          "file": "cache:6-motor-gauges/slim-one-motor-gauge-r62_PETG_L0.10.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "e053d989a6501e104cda0f465468fec74a306b4dbd1635814138693bcdd85a0e",
+          "material": "PETG",
+          "parts": [
+            "cup_trial",
+            "root_trial",
+            "step_key",
+            "tail_gauge"
+          ],
+          "note": "Replaces stale Ø13.20 root trial: 41 min, 7.66 g, 119 layers, 0.10 mm, 4 walls, 40 % infill, 3 mm brim, support-free, 0 flags, 2× deterministic reopen. Unpowered toolpath proof only — not real printed tolerance.",
+          "build_objects": [
+            "cup_trial",
+            "root_trial",
+            "step_key",
+            "tail_gauge"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 41 min",
+            "grams": 7.7
+          }
+        }
+      ],
+      "stl": [
+        "cache:6-motor-gauges/stl/cup_trial.stl",
+        "cache:6-motor-gauges/stl/g1_front.stl",
+        "cache:6-motor-gauges/stl/g1_rear.stl",
+        "cache:6-motor-gauges/stl/g1_reserve.stl",
+        "cache:6-motor-gauges/stl/root_trial.stl",
+        "cache:6-motor-gauges/stl/step_key.stl",
+        "cache:6-motor-gauges/stl/tail_gauge.stl"
+      ],
+      "files": [
+        "cache:6-motor-gauges/coupon_measurements.csv",
+        "cache:6-motor-gauges/measurements.csv",
+        "cache:6-motor-gauges/media/gauges.svg",
+        "cache:6-motor-gauges/media/setup.svg"
+      ],
+      "guides": [
+        [
+          "Gauge guide",
+          "cache:6-motor-gauges/guide-gauge-guide.html"
+        ],
+        [
+          "Slim coupon guide",
+          "cache:6-motor-gauges/guide-slim-coupon-guide.html"
+        ],
+        [
+          "Slim one-motor gauge Linux 2.0.0.7 review (print-review62)",
+          "cache:6-motor-gauges/guide-slim-one-motor-gauge-linux-2-0-0-7-review-print-review62.html"
+        ]
+      ],
+      "role": "unpowered_motor_gauges"
+    },
+    {
+      "id": "7-wrist-stand",
+      "title": "Wrist stand",
+      "summary": "A bench stand that holds the hand by its wrist while you work on it. Unpowered use only.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, Linux Anycubic Slicer Next 2.0.0.7"
+        ],
+        [
+          "Material",
+          "PETG (230 °C / 75 °C stock; consider 70 °C bed)"
+        ],
+        [
+          "Layers",
+          "0.16 mm, first layer line 0.42 mm"
+        ],
+        [
+          "Walls and infill",
+          "4 walls, 40 %"
+        ],
+        [
+          "Supports",
+          "None, as exported"
+        ],
+        [
+          "Hardware & binder",
+          "4× M3×16 screws with washers; clamp or bolt both feet. No glue."
+        ]
+      ],
+      "steps": [
+        "Print the flat hole gauge first and try it on the palm.",
+        "Then print the stand. Put the 168 mm length along X.",
+        "Use four M3×16 screws with washers, and clamp or bolt both feet."
+      ],
+      "look": [
+        "Use only for a separate, unpowered trial against the mechanism palm frame. It is outside the 23-piece passive set.",
+        "No torque or load limit is given. Never leave the hand on an unsecured stand."
+      ],
+      "projects": [
+        {
+          "title": "Hole gauge",
+          "file": "cache:7-wrist-stand/WF1-hole-gauge_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "5d8b6ebbb9e374d34c1047316bf1c22aae1ffcf545abff5b801ca5d135ace04f",
+          "material": "PETG",
+          "first": true,
+          "build_objects": [
+            "wf1_gauge"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 9 min",
+            "grams": 3
+          }
+        },
+        {
+          "title": "Stand",
+          "file": "cache:7-wrist-stand/WF1-wrist-stand_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "a54108060a5020375433741378c98fd010c7ac0649b3e26313b559d5562d9bc4",
+          "material": "PETG",
+          "look_note": "Two 1.4 mm unsupported spots at 10.6 mm height. Look at those layers.",
+          "build_objects": [
+            "wf1_stand"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 3 h 42 min",
+            "grams": 89.1
+          }
+        }
+      ],
+      "stl": [
+        "cache:7-wrist-stand/stl/WF1_gauge.stl",
+        "cache:7-wrist-stand/stl/WF1_stand.stl"
+      ],
+      "files": [
+        "cache:7-wrist-stand/media/guide.png"
+      ],
+      "guides": [
+        [
+          "Stand guide",
+          "cache:7-wrist-stand/guide-stand-guide.html"
+        ]
+      ],
+      "role": "unpowered_frame_stand"
+    },
+    {
+      "id": "8-slim-powered-parts",
+      "title": "Option C hard-core bare Slim prototype parts — Hold until one motor passes (all 15/15 PETG parts staged)",
+      "summary": "Hold for one-motor bench qualification. These 15 PETG pieces are five tips, eight cheeks, the guard and the frame. The 30° infill review found 24/24 insert pockets clear in software. The R120 L8 mesh check confirmed the carried parts.",
+      "warning": "Hold for one motor, insert trials and physical measurement. Keep all 15 pieces separate from 2-passive-hand. The fit witness is excluded. Fit the opposition ear screws before the guard and check a measured Ø2.50 mm plain T4 at all five CMC counterbores.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread deterministic reopen det=True, blank plater_name, zero G-code)"
+        ],
+        [
+          "Material & colour",
+          "PETG, dark production colour (#23282B) to distinguish from passive fit hand (#E8A33D) and White fingertip sample (#F5F5F5)"
+        ],
+        [
+          "PETG temperature caveat",
+          "Stock Kobra X PETG preset: 230 °C nozzle / 75 °C bed vs Anycubic PETG spec 60–70 °C (consider lowering bed to 70 °C for first trial)"
+        ],
+        [
+          "Layers",
+          "0.16 mm standard, initial layer 0.20 mm, first-layer line width 0.42 mm"
+        ],
+        [
+          "Walls & infill",
+          "4 walls, 40 % gyroid infill, 0.1 mm elephant-foot compensation; palm_frame (print-review229) sets infill_direction = 30° to eliminate the z=16.68 internal infill air-start"
+        ],
+        [
+          "Supports & brim",
+          "Support-free (0 lines) on the 5-tip plate, 8-cheek plate, and palm_guard; palm_frame (print-review229) uses normal(auto)/snug support (730 lines, build-plate-only off, independent_support_layer_height=0) + 8 native cylindrical support blockers (4× M3 wrist bores r=2.30 mm, 2× thumb M2 r=1.95 mm, 2× cuff M2 r=1.95 mm) keeping all 24/24 insert pockets 0.000 mm³ clear; 3 mm outer brim"
+        ],
+        [
+          "Orientations",
+          "Rigid +90° X mount-face down for all 5 Option C fingertips, flat Z = 0 for all 8 cheeks, rigid 180° X (+Z flat face down) for Option C palm_guard, -Z down for palm_frame"
+        ],
+        [
+          "Hardware & binder",
+          "Fasteners into machined metal links and palm frame (no adhesive). No actuators, controller, power, or ordering implied."
+        ]
+      ],
+      "steps": [
+        "Qualify insert fit on the smaller three-part 8a coupon kit first. Its slicer estimate is 8.01 g and 39 min 48 s.",
+        "2. Print Option C 5-tip plate (slim-c219-tips-x5, 27m 0s, 5.14 g), Option C palm_guard (slim-c219-palm-guard, 10m 37s, 4.00 g), and proven-invariant 8-cheek plate (slim-c29-cheeks-all-x8, 45m 31s, 11.70 g, BOM parity 8/8).",
+        "3. Print Option C 30°-infill 8-blocker palm_frame (print-review229, f0a54c7f9db5: 3h 29m 40s, 54.11 g, 193 layers) only after 8a-palm-insert-coupons and one-motor bench checks pass. Confirm infill_direction=30° and all 8 embedded blockers remain active in preview before slicing.",
+        "4. Post-print cleanup on palm_frame: pull the 131.2 mm³ enclosed tray support out the unobstructed +Z dorsal sky bays (676.8, 653.0, 70.8 mm²) with tweezers/needle-nose pliers and confirm all 24/24 insert pockets and the wrist duct/slot flanks/J9 wall are clear."
+      ],
+      "look": [
+        "Option C 5-tip plate (print-review219, 42b396bd9bb5; byte-identical in final-core226 per print-review228): 5.14 g, 27m 0s, 96 layers, support-free, bad=[], review=[], 2× reopen det=True.",
+        "Option C palm_guard (print-review219, c77636120635; byte-identical in final-core226 per print-review228): 4.00 g, 10m 37s, 12 layers, support-free, bad=[], review=[], 4 M2 holes 2.382–2.384 mm clear.",
+        "Grouped 8-cheek plate (print-review33, 8abe29d0ce15, BOM 8/8; byte-identical in final-core226 per print-review228): PROVEN REUSABLE UNCHANGED on Option C (max_surf_dist 0.0075–0.0181 mm).",
+        "Option C 30°-infill 8-blocker palm_frame (print-review229, f0a54c7f9db5; final-core226 manifest 951e1589b669): 54.11 g, 3h 29m 40s, 193 layers, 730 snug support lines, bad=[], fl=0, oh=0, 2× repeatable det=True; 24/24 insert pockets 0.000 mm³ clear; 30° infill solves the z=16.68 unsupported dot from print-review228; 2 minor sub-bead wall feathers (<= 0.142 mm² at z=12.04 mm) and 131.2 mm³ accessible tray support via open +Z dorsal bays."
+      ],
+      "projects": [
+        {
+          "title": "Option C all 5 hard fingertips (print-review219 / final-core226 parity, 0.16 mm)",
+          "file": "cache:8-slim-powered-parts/slim-c219-tips-x5_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "42b396bd9bb54595acef3d955dc85ab6592d779c051253b13cf5bb7a4daed0c8",
+          "material": "PETG",
+          "first": true,
+          "parts": [
+            "index_dip_tip",
+            "middle_dip_tip",
+            "ring_dip_tip",
+            "little_dip_tip",
+            "thumb_ip_tip"
+          ],
+          "note": "BOM parity 5/5 (byte-identical to final-core226 per print-review228): 27m 0s, 5.14 g, 96 layers, support-free (0 lines), 3 mm brim, bad=[], review=[], 2× 1-thread reopen det=True. Replaces retired pre-C print-review44 (1ad55baa).",
+          "build_objects": [
+            "index_dip_tip",
+            "little_dip_tip",
+            "middle_dip_tip",
+            "ring_dip_tip",
+            "thumb_ip_tip"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 27 min",
+            "grams": 5.1
+          }
+        },
+        {
+          "title": "All 8 powered finger cheeks (PROVEN REUSABLE UNCHANGED on final-core226, print-review33)",
+          "file": "cache:8-slim-powered-parts/slim-c29-cheeks-all-x8_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux)",
+          "sha256": "8abe29d0ce1558f094a4a238309233a6d4b288a608083e3d90fa867d8d600062",
+          "material": "PETG",
+          "parts": [
+            "index_mcp_cheek",
+            "middle_mcp_cheek",
+            "ring_mcp_cheek",
+            "little_mcp_cheek",
+            "index_pip_cheek",
+            "middle_pip_cheek",
+            "ring_pip_cheek",
+            "little_pip_cheek"
+          ],
+          "note": "REUSE_UNCHANGED_PROVEN per print-review219/228 (byte-identical to final-core226, max_surf_dist 0.0075–0.0181 mm): 45m 31s, 11.70 g, 48 layers, support-free, 3 mm brim, 0 gate errors / 0 review flags.",
+          "build_objects": [
+            "index_mcp_cheek",
+            "index_pip_cheek",
+            "little_mcp_cheek",
+            "little_pip_cheek",
+            "middle_mcp_cheek",
+            "middle_pip_cheek",
+            "ring_mcp_cheek",
+            "ring_pip_cheek"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 46 min",
+            "grams": 11.7
+          }
+        },
+        {
+          "title": "Option C palm guard (print-review219 / final-core226 parity, 0.16 mm)",
+          "file": "cache:8-slim-powered-parts/slim-c219-palm-guard_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "c77636120635b5defd524dfdfbddf787fd11b96f07711d73e6888696ddfcc0f2",
+          "material": "PETG",
+          "parts": [
+            "palm_guard"
+          ],
+          "note": "Byte-identical to final-core226 per print-review228: 10m 37s, 4.00 g, 12 layers, +Z flat face down, support-free, 3 mm brim, bad=[], review=[], all 4 M2 holes 2.382–2.384 mm clear, 2× reopen det=True. Replaces retired pre-C print-review4 (6cdcd597).",
+          "build_objects": [
+            "palm_guard"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 11 min",
+            "grams": 4
+          }
+        },
+        {
+          "title": "Option C palm frame — 30°-infill 8-blocker clean (print-review229 / final-core226, 0.16 mm)",
+          "file": "cache:8-slim-powered-parts/slim-c226-palm-frame-8blk-clean-idir30_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "f0a54c7f9db5944fdc555ca1fa630a6155c8203fa6189475867f6edb6d054f6f",
+          "material": "PETG",
+          "parts": [
+            "palm_frame"
+          ],
+          "look_note": "2 minor sub-bead wall feathers (<= 0.142 mm² at z=12.04 mm) and 131.2 mm³ accessible tray support via open +Z dorsal sky bays (676.8, 653.0, 70.8 mm²); bad=[], fl=0, oh=0, all 24/24 insert pockets 0.000 mm³ clear.",
+          "note": "3h 29m 40s, 54.11 g, 193 layers, 730 snug support lines, infill_direction=30° (resolves z=16.68 unsupported dot from print-review228), 8 native support blockers, 24/24 insert pockets 0.000 mm³ clear, 2× repeatable det=True, final-core226 manifest 951e1589b669. Test 8a-palm-insert-coupons first.",
+          "build_objects": [
+            "palm_frame"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 3 h 30 min",
+            "grams": 54.1
+          }
+        }
+      ],
+      "withheld": [
+        {
+          "title": "Superseded Option C palm_frame plates (print-review228 bc536e52 & print-review219 46ff90f0)",
+          "why": "BLACKLISTED in FORBIDDEN_PART_DIGESTS: both had a z=16.68 unsupported internal-infill dot; superseded by print-review229 30°-infill clean plate (f0a54c7f9db5)."
+        },
+        {
+          "title": "Retired pre-C palm_frame plates (print-review170 99e8b631, print-review168 c3443f8e, defective print-review5 77fc2ea4)",
+          "why": "BLACKLISTED in FORBIDDEN_PART_DIGESTS: pre-C geometry (print-review170) or defective/superseded (print-review168/5) — cannot be used on Option C."
+        }
+      ],
+      "stl": [],
+      "files": [
+        "cache:8-slim-powered-parts/media/slim-c29-cheeks-all-x8_PETG_L0.16.paths.png"
+      ],
+      "guides": [
+        [
+          "Option C palm_frame 30°-infill clean review (print-review229)",
+          "cache:8-slim-powered-parts/guide-option-c-palm-frame-30-infill-clean-review-print-review229.html"
+        ],
+        [
+          "Option C final-core226 14-part parity review (print-review228)",
+          "cache:8-slim-powered-parts/guide-option-c-final-core226-14-part-parity-review-print-review228.html"
+        ],
+        [
+          "Option C powered PETG tips & guard review (print-review219)",
+          "cache:8-slim-powered-parts/guide-option-c-powered-petg-tips-guard-review-print-review219.html"
+        ],
+        [
+          "Grouped 8-cheek Linux 2.0.0.7 review (print-review33)",
+          "cache:8-slim-powered-parts/guide-grouped-8-cheek-linux-2-0-0-7-review-print-review33.html"
+        ]
+      ],
+      "role": "held_mechanism_prints"
+    },
+    {
+      "id": "8a-palm-insert-coupons",
+      "title": "Option C palm insert & trim coupon kit (palm_fit253 / 661e74ac, 3 pieces across 2 plates)",
+      "summary": "Three insert and trim coupons on two projects. The current frame crop retains two bore blockers. Total estimate 8.01 g and 39 min 48 s. Check insert clearance and trim physically before a frame trial.",
+      "warning": "INTERNAL BENCH COUPON TRIAL ONLY — NO physical assessment or release, NO heat-set insert heating, actuators, power, or ordering. Qualify insert/blocker fit on these 3 small Option C crops (8.01 g) before printing a full palm_frame. Obsolete pre-661e74ac palm214-frame-crop-2blk (2af6327f165d), retired pre-C palm165 crops (print-review166 3194a022, print-review170 810efbbc), and rejected print-review168 crop (dfb26960) are BLACKLISTED.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread deterministic reopen det=True). Verify settings after opening each 3MF."
+        ],
+        [
+          "Plate 1 — Option C Guard + tab crops (print-review215, retained exact parity)",
+          "1.19 g, 5m 32s, 15 layers, 0.16 mm, 4 walls Arachne (65%/15%), 40 % gyroid, 3 mm outer brim, support-free (0 lines). Verified 0.00000 mm max surface delta and 0.000 mm³ volume delta against base250 / palm_fit253."
+        ],
+        [
+          "Plate 2 — Option C Radial frame 2-blocker crop (print-review253, post-661e74ac)",
+          "6.82 g, 34m 16s, 128 layers, 0.16 mm classic, 4 walls, 40 % infill, 3 mm outer brim, snug supports + 2 native .3mf support blockers (r=1.95 mm, t0=-0.80 mm, t1=5.45 mm on thumb_opposition_seat_1 & 2), enc=0.0 mm³, 0.000 mm³ in both thumb M2 pockets."
+        ],
+        [
+          "PETG temperature caution",
+          "Stock Kobra X PETG preset commands 230 °C nozzle / 75 °C bed vs Anycubic PETG supplier 60–70 °C spec (disclosed, unaltered; consider 70 °C)."
+        ]
+      ],
+      "steps": [
+        "1. Print Plate 1 first (palm214-guard-and-tab-x2, 1.19 g, 5m 32s, support-free, exact parity with 661e74ac) and check the Option C countersink bores on palm_guard_radial_crop and 2 bores on tab_gauge_14p50.",
+        "2. Print Plate 2 (palm253-frame-crop-2blk, 6.82 g, 34m 16s, confirm both embedded thumb-bore blockers remain active) and verify both 20°-tilted thumb M2 blind pockets are completely clear of support before testing heat-set inserts."
+      ],
+      "look": [
+        "Plate 1 (print-review215, 215fb0d1721f, retained exact parity 0.00000 mm / 0.000 mm³): miss=0, fl=0, oh=0, sup=0; all vertical bores 2.321–2.329 mm clear.",
+        "Plate 2 (print-review253, 3cb20c714590, motion 83eea4b4d761): 2× 1-thread reopen det=True, bad=[], fl=0, air_starts=0, moves_outside_bed=0, enc=0.0 mm³, bores_with_sup=[], 0.000 mm³ support in both thumb M2 pockets; disclosed non-blocking notes: 1 tiny missing_edge (0.088 mm² at z=6.44 mm) and 1 short overhang (1.44 mm reach / 0.63 mm² at z=13.80 mm)."
+      ],
+      "projects": [
+        {
+          "title": "1. Option C guard radial crop + 14.50 mm tab gauge (print-review215, retained exact parity, 0.16 mm, support-free)",
+          "file": "cache:8a-palm-insert-coupons/palm214-guard-and-tab-x2_PETG_L0.16_no_sup.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "215fb0d1721fd776db277e3137672eff62e5e802fb80ffaebb330e7101b7f311",
+          "material": "PETG",
+          "first": true,
+          "parts": [
+            "palm_guard_radial_crop",
+            "tab_gauge_14p50"
+          ],
+          "note": "5m 32s, 1.19 g, 15 layers, 0.16 mm, 4 walls Arachne 65%, 40 % gyroid, 3 mm brim, support-free, fl/miss/oh=0/0/0, 2× 1-thread reopen; 0.00000 mm / 0.000 mm³ CAD parity vs palm_fit214 (print-review253/plates.json).",
+          "build_objects": [
+            "palm_guard_radial_crop",
+            "tab_gauge_14p50"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 6 min",
+            "grams": 1.2
+          }
+        },
+        {
+          "title": "2. Option C palm frame radial crop — 2-blocker repeatable (print-review253, post-661e74ac, 0.16 mm)",
+          "file": "cache:8a-palm-insert-coupons/palm253-frame-crop-2blk_PETG_L0.16.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "3cb20c7145902ec6b96dbfe2185b224c9fe51ffa3a2017116db04c13839dd554",
+          "material": "PETG",
+          "parts": [
+            "palm_frame_radial_crop"
+          ],
+          "look_note": "Disclosed non-blocking notes: 1 tiny missing_edge (0.088 mm² at z=6.44 mm) and 1 short overhang (1.44 mm reach / 0.63 mm² at z=13.80 mm); enc=0.0 mm³, air_starts=0, 0.000 mm³ support in both thumb M2 pockets.",
+          "note": "34m 16s, 6.82 g, 128 layers, 0.16 mm classic, 3 mm brim, 2 native .3mf support blockers (r=1.95, t0=-0.80, t1=5.45), 0.000 mm³ pocket support, enc=0.0 mm³, 2× 1-thread reopen det=True. STL eb7a2211e88b (5.338 cm³) verified; replaces blacklisted pre-661e74ac palm214 frame crop (2af6327f165d).",
+          "build_objects": [
+            "palm_frame_radial_crop"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 34 min",
+            "grams": 6.8
+          }
+        }
+      ],
+      "stl": [],
+      "files": [],
+      "guides": [
+        [
+          "Option C palm_fit253 radial coupon review (print-review253)",
+          "cache:8a-palm-insert-coupons/guide-option-c-palm-fit253-radial-coupon-review-print-review253.html"
+        ]
+      ],
+      "role": "held_insert_trials"
+    },
+    {
+      "id": "8c-plate-digit-covers",
+      "title": "Digit covers · Nominal unpowered fit trial",
+      "summary": "18 PETG pieces across seven unchanged projects. Five MCP clamps, four spread caps, five MCP backs and four PIP backs. No palm covers, thumb hood or PIP clamps.",
+      "warning": "Focused nominal checks only. No blanket clearance, physical retention, thermal, production or powered approval. The unpowered replica is a separate model.",
+      "settings": [
+        [
+          "Printer",
+          "Kobra X with 0.4 mm nozzle, PETG, 0.12 mm layer height. Preserve orientation, brims and support choices in each 3MF."
+        ],
+        [
+          "Scope",
+          "Only the seven named digit-cover projects are approved for this digital library. The broader evidence includes withheld geometry for contact analysis."
+        ]
+      ],
+      "steps": [
+        "Review the two clamp plates and keep the little and thumb standing clamps together.",
+        "Match the backs and spread caps by the part names on each project. Check the supported saddles and thin edges in the layer preview.",
+        "Keep the palm-cover and asymmetric thumb kits on hold. No powered movement."
+      ],
+      "look": [
+        "The wider cover audit checked 13,237 pairs with the 443-part CAD geometry and 3,508 pairs with project meshes. These counts cover focused tests across the study. They are not independent trials of each digit piece.",
+        "The two previously held thumb-bearing projects are permitted only in these exact digit-cover positions. The evidence identifies the reviewed files and the remaining contacts."
+      ],
+      "projects": [
+        {
+          "title": "Three flat MCP clamps",
+          "file": "cache:8c-plate-digit-covers/plate110-s2a-flat-clamps-x3_PETG_L0.12.3mf",
+          "material": "PETG",
+          "sha256": "7774fd0de2f34274a650d8507ba77552c2debfedc540be0e7c451acd6657f3ae",
+          "first": true,
+          "parts": [
+            "plate_index_mcp_clamp",
+            "plate_middle_mcp_clamp",
+            "plate_ring_mcp_clamp"
+          ],
+          "note": "REUSE_UNCHANGED_PROVEN per print-review220 (dv=0.00 %, max_surf_dist 0.0094–0.0130 mm): 3m 31s, 0.69 g, 11 layers, 0.12 mm, 3 walls Arachne (85%/25%), 100 % rectilinear, no brim, support-free, 2× reopen.",
+          "build_objects": [
+            "plate_index_mcp_clamp",
+            "plate_middle_mcp_clamp",
+            "plate_ring_mcp_clamp"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 4 min",
+            "grams": 0.7
+          }
+        },
+        {
+          "title": "Two standing MCP clamps",
+          "file": "cache:8c-plate-digit-covers/plate110-s2b1-standing-clamps-x2_PETG_L0.12_no_sup.3mf",
+          "material": "PETG",
+          "sha256": "98cb180097d35f330cde670dcc9c2a16e99c97f12d1cf64ea8535d1e6d28dbb1",
+          "first": false,
+          "parts": [
+            "plate_little_mcp_clamp",
+            "plate_thumb_mcp_clamp"
+          ],
+          "note": "REUSE_UNCHANGED_PROVEN per print-review220 (dv<=0.03 %, max_surf_dist 0.0136–0.0147 mm): 6m 34s, 0.42 g, 106 layers, 0.12 mm, 3 walls Arachne (65%/15%), 100 % rectilinear, 6 mm outer brim required, support-free, 2× reopen.",
+          "build_objects": [
+            "plate_little_mcp_clamp",
+            "plate_thumb_mcp_clamp"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 7 min",
+            "grams": 0.4
+          }
+        },
+        {
+          "title": "Four spread caps",
+          "file": "cache:8c-plate-digit-covers/opal-c219-spread-caps-x4_PETG_L0.12_arachne65_no_sup.3mf",
+          "material": "PETG (matte white)",
+          "sha256": "5171dc747da25c9ee38ff16241cba144be748f2d103a5b22e50514cbbb50f7e4",
+          "first": false,
+          "parts": [
+            "plate_index_spread_cap",
+            "plate_little_spread_cap",
+            "plate_middle_spread_cap",
+            "plate_ring_spread_cap"
+          ],
+          "note": "52m 0s, 3.50 g, 310 layers, 0.12 mm, 3 walls Arachne (65%/15%), 6 mm outer brim, support-free (0 lines), bad=[], review=[], 2× 1-thread reopen det=True. Replaces retired pre-C print-review147 (c76a9127).",
+          "build_objects": [
+            "plate_index_spread_cap",
+            "plate_little_spread_cap",
+            "plate_middle_spread_cap",
+            "plate_ring_spread_cap"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 52 min",
+            "grams": 3.5
+          }
+        },
+        {
+          "title": "Four MCP backs and the middle PIP back",
+          "file": "cache:8c-plate-digit-covers/plate-c219-s2c-back-panels-x5_PETG_L0.12_arachne65_sup45.3mf",
+          "material": "PETG",
+          "sha256": "7a0a549ee8fa182df66b2523592d2b6973b2f82ccd912e072645d28802f9b8c3",
+          "first": false,
+          "parts": [
+            "plate_index_mcp_back",
+            "plate_little_mcp_back",
+            "plate_middle_mcp_back",
+            "plate_middle_pip_back",
+            "plate_ring_mcp_back"
+          ],
+          "note": "55m 33s, 7.38 g, 169 layers, 0.12 mm, 3 walls Arachne (65%/15%), 5 mm outer brim, normal(auto) snug supports (45°, 454 lines), bad=[], 2× 1-thread reopen det=True. Replaces retired pre-C print-review116 s2c (5ae37e25).",
+          "build_objects": [
+            "plate_index_mcp_back",
+            "plate_little_mcp_back",
+            "plate_middle_mcp_back",
+            "plate_middle_pip_back",
+            "plate_ring_mcp_back"
+          ],
+          "material_code": "PETG",
+          "look_note": "Minor review feathers (<= 0.114 mm² at z=19.28–20.36 mm) and internal 1.85–2.04 mm saddle steps at z=13.16 mm; bad=[], det=True.",
+          "review": {
+            "status": "look",
+            "time": "about 56 min",
+            "grams": 7.4
+          }
+        },
+        {
+          "title": "Ring and little PIP backs",
+          "file": "cache:8c-plate-digit-covers/opal-c219-pip-backs-ring-little-x2_PETG_L0.12_arachne65_sup55.3mf",
+          "material": "PETG (matte white)",
+          "sha256": "d20a82a91b471595238e810105b21a351a546c20035340215001e91b35d1c376",
+          "first": false,
+          "parts": [
+            "plate_little_pip_back",
+            "plate_ring_pip_back"
+          ],
+          "note": "25m 3s, 1.55 g, 165 layers, 0.12 mm, 3 walls Arachne (65%/15%), 5 mm outer brim, normal(auto) snug supports (55°, 215 lines), bad=[], 2× 1-thread reopen det=True. Replaces retired pre-C print-review141 (9ec4cee8).",
+          "build_objects": [
+            "plate_little_pip_back",
+            "plate_ring_pip_back"
+          ],
+          "material_code": "PETG",
+          "look_note": "Minor review feathers (0.067–0.137 mm²) and 1.84–1.86 mm internal saddle steps at z=13.16–13.28 mm; bad=[], det=True.",
+          "review": {
+            "status": "look",
+            "time": "about 25 min",
+            "grams": 1.6
+          }
+        },
+        {
+          "title": "Index PIP back",
+          "file": "cache:8c-plate-digit-covers/opal-c219-index-pip-back-x1_PETG_L0.12_arachne65_sup55.3mf",
+          "material": "PETG (matte white)",
+          "sha256": "46b804f84d1ed99c91d6b92bbf17bae03482a3e12eb3acfccb31d49cd0d4bd5c",
+          "first": false,
+          "parts": [
+            "plate_index_pip_back"
+          ],
+          "note": "12m 52s, 0.85 g, 165 layers, 0.12 mm, 3 walls Arachne (65%/15%), 5 mm outer brim, normal(auto) snug supports (55°, 58 lines), bad=[], 2× 1-thread reopen det=True. Replaces retired pre-C print-review147 (0ba9bf85).",
+          "build_objects": [
+            "plate_index_pip_back"
+          ],
+          "material_code": "PETG",
+          "look_note": "Benign internal 1.86 mm saddle step at z=13.28 mm; bad=[], det=True.",
+          "review": {
+            "status": "look",
+            "time": "about 13 min",
+            "grams": 0.8
+          }
+        },
+        {
+          "title": "Thumb MCP back",
+          "file": "cache:8c-plate-digit-covers/plate121-thumb-mcp-back-distal-pitch28_PETG_L0.12_sup45.3mf",
+          "material": "PETG (matte white)",
+          "sha256": "7a6568a852cb3fc1e4e0e13e2fd994dbaacc2b827b8ec2b8a84fdc3a8318a89f",
+          "first": false,
+          "parts": [
+            "plate_thumb_mcp_back"
+          ],
+          "note": "REUSE_UNCHANGED_PROVEN per print-review220 (dv=0.000 %, max_surf_dist 0.0143 mm): 24m 2s, 1.49 g, 212 layers, 0.12 mm, 3 walls Arachne (65%/15%), 6 mm outer brim, bed-only snug supports (45°), miss=0, 0.0 mm² outer cosmetic support, 2× reopen.",
+          "build_objects": [
+            "plate_thumb_mcp_back"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 24 min",
+            "grams": 1.5
+          }
+        }
+      ],
+      "guides": [
+        [
+          "Clamp layer review",
+          "cache:8c-plate-digit-covers/guide-invariant-mcp-clamps-review-print-review116.html"
+        ],
+        [
+          "Thumb back layer review",
+          "cache:8c-plate-digit-covers/guide-invariant-thumb-mcp-back-pitch28-review-print-review121.html"
+        ],
+        [
+          "Digit panel batch review",
+          "cache:8c-plate-digit-covers/guide-option-c-plate-batch-slicer-review-print-review220.html"
+        ]
+      ],
+      "stl": [],
+      "files": [
+        "cache:8c-plate-digit-covers/CARRYOVER_R120L8_NOTE.md"
+      ],
+      "role": "nominal_unpowered_digit_cover_trial"
+    },
+    {
+      "id": "8e-plate-four-finger-nails",
+      "title": "Option C Plate four PETG finger nails trial (index/middle/ring/little — 4 real cups ON HOLD)",
+      "summary": "Four PETG fingernails for a separate, unpowered bench trial. The four real cast cups remain on hold. The tooling is in 10c-cast224-pad-molds. No thumb nail is included.",
+      "warning": "NO physical assessment. Keep the four nails separate from the glove and the unpowered fit hand. Retention and casting remain on hold.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread deterministic reopen det=True, blank plater_name, zero G-code). Verify settings after opening the 3MF."
+        ],
+        [
+          "Material",
+          "Satin warm-white PETG (ACE Pro compatible); stock PETG 230 °C / 75 °C (Anycubic PETG spec 60–70 °C; consider 70 °C)."
+        ],
+        [
+          "Layers & infill",
+          "0.08 mm layers, 0.20 mm initial layer, 0.42 mm first-layer width, 3 walls, 100 % rectilinear infill (207 layers)."
+        ],
+        [
+          "Arachne tuning (mandatory)",
+          "Arachne wall generator: min_bead_width = 60 % (0.24 mm), min_feature_size = 15 %, wall_transition_angle = 25°, wall_transition_filter_deviation = 15 %. Do NOT revert to Arachne 65 %."
+        ],
+        [
+          "Brim & supports",
+          "6 mm outer brim (mandatory for cuticle-down contact), support-free (0 lines). Trim brim carefully off the hidden cuticle edge."
+        ]
+      ],
+      "steps": [
+        "1. Confirm the Arachne 60 % / 15 % / 25° settings and 6 mm outer brim after opening the 3MF on clean PEI.",
+        "2. Print the Option C 4 finger nails (0.79 g, 20m 12s, 207 layers, support-free) and trim the 6 mm brim cleanly off each hidden cuticle edge.",
+        "Use these four digit pieces only. Do not substitute thumb tooling or combine them with the passive hand."
+      ],
+      "look": [
+        "print-review220 (a83fb7176670): 0.79 g, 20m 12s, 207 layers, support-free (0 lines), bad=[], 2× 1-thread reopen det=True.",
+        "1 minor disclosed review feather on plate_index_dip_nail (0.062 mm² at z=5.48 mm); all 4 nails clear gate checks.",
+        "Replaces & blacklists pre-C print-review188 (02677d7f8432) and print-review172 (087fb23643af). Software slicing evidence only — no physical print, fit, retention, or release claims."
+      ],
+      "projects": [
+        {
+          "title": "Option C four PETG finger nails (index/middle/ring/little, print-review220, 0.08 mm Arachne 60/15/25)",
+          "file": "cache:8e-plate-four-finger-nails/plate-c219-4nails-cuticle-down_PETG_L0.08_a60_f15_t25.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "a83fb717667014ff31dce76002cfbfac1fc20a12d3065b181ea53e0330d0b91d",
+          "material": "PETG (satin warm white)",
+          "first": true,
+          "parts": [
+            "plate_index_dip_nail",
+            "plate_middle_dip_nail",
+            "plate_ring_dip_nail",
+            "plate_little_dip_nail"
+          ],
+          "look_note": "1 minor disclosed review feather on plate_index_dip_nail (0.062 mm² at z=5.48 mm); bad=[], sup=0, det=True.",
+          "note": "The 207-layer review recorded 0.79 g and 20 min 12 s. Preserve the 6 mm outer brim. All four real cups remain on hold.",
+          "build_objects": [
+            "plate_index_dip_nail",
+            "plate_little_dip_nail",
+            "plate_middle_dip_nail",
+            "plate_ring_dip_nail"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "look",
+            "time": "about 20 min",
+            "grams": 0.8
+          }
+        }
+      ],
+      "withheld": [
+        {
+          "title": "4 real production cast dip cups (ON HOLD — distinct from unpowered cold bench pad molds in 10c-cast224-pad-molds)",
+          "why": "Production powered-cup molds and shells remain ON HOLD. Separate Option C unpowered 4-digit cold bench pad molds are in 10c-cast224-pad-molds. Older cup trials (print-review69 cast65, print-review117 cast110, pre-C cast173) are retired & blacklisted."
+        },
+        {
+          "title": "Retired pre-C print-review188 thick179 nails (02677d7f8432), print-review172 fillet169 (087fb23643af) & failed print-review171",
+          "why": "Excluded in not_promoted_reviews and blacklisted in FORBIDDEN_PART_DIGESTS; replaced by Option C print-review220 (a83fb7176670)."
+        }
+      ],
+      "stl": [],
+      "files": [],
+      "guides": [
+        [
+          "Option C Plate batch & 4-nail review (print-review220)",
+          "cache:8e-plate-four-finger-nails/guide-option-c-plate-batch-4-nail-review-print-review220.html"
+        ]
+      ],
+      "role": "held_fingernail_trial"
+    },
+    {
+      "id": "10b-thumb-pad-mold",
+      "title": "Slim thumb_ip_pad 40A casting mold (PETG tooling only, opt-in lab-only)",
+      "summary": "Opt-in lab-only 4-part PETG casting mold tooling (NOT rigid pads) for casting the replaceable Shore 40A polyurethane thumb_ip_pad (~0.93 mL pad / ~1.35 mL total fill; print-review151 / a7f914a5). Plate 1 is the COMPLETE mold including a spare shoe (22.93 g, 2h 9m 6s, 0.12 mm, support-free) — Plate 2 (5.36 g, 1h 22m 28s, 0.08 mm extra fine slide + 2 shoes) is strictly OPTIONAL so you do not double mandatory print cost.",
+      "warning": "PETG CASTING TOOLING ONLY — NOT RIGID PADS, opt-in lab-only experiment. Does NOT lift any OEM, purchase, or powered hold; not for Plate nail/shell or finger cast cups (molds follow separately via X/cast173). Physical dry-fit and cure-inhibition tests are mandatory before pouring: clear both Ø1.2 mm slide vents with 1 mm wire, confirm hand-sliding dovetail fit, pass dry air-flow check through BOTH slot and both small vents, pour at the built-in 8° slanted foot lean (do not level), and demold in exact order (never pull on the elastomer buttons). Nothing has been physically printed or cast.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× deterministic reopen, blank plater_name, zero G-code). Projects do not record values as changes from stock — verify settings after opening."
+        ],
+        [
+          "Plate 1 — Complete mold (MANDATORY ONLY THIS PLATE)",
+          "thumbtool150-complete-x5 (block + lid + slide + shoe + spare shoe = 5 objects, 22.93 g, 2h 9m 6s): 0.12 mm layers, 0.20 mm initial layer, 0.42 mm first-layer width, 4 walls Arachne (65 % / 15 %), 25 % gyroid, 7 top / 5 bottom, 4 mm outer brim, support-free."
+        ],
+        [
+          "Plate 2 — Extra fine slide & shoes (STRICTLY OPTIONAL)",
+          "thumbtool150-slide-shoes-x3 (slide + 2× shoe = 3 objects, 5.36 g, 1h 22m 28s): 0.08 mm layers, 0.20 mm initial layer, 0.42 mm first-layer width, 4 walls Arachne (65 % / 15 %), 100 % rectilinear, 7 top / 5 bottom, 4 mm outer brim, support-free. Print ONLY if you want finer 0.08 mm replacement slide/shoes."
+        ],
+        [
+          "PETG temperature caution",
+          "Stock Kobra X PETG preset: 230 °C nozzle / 75 °C bed (Anycubic PETG spec 60–70 °C; consider 70 °C)."
+        ],
+        [
+          "Hardware & elastomer",
+          "4× M3×25 screws with nuts and washers, rubber band, syringe, 1 mm wire for vent check, nominal Shore 40A polyurethane (~0.93 mL pad / ~1.35 mL total fill; test on scrap PETG first for cure inhibition; follow TDS/SDS)."
+        ]
+      ],
+      "steps": [
+        "1. Print Plate 1 ONLY for the complete mold (22.93 g, 2h 9m 6s, 0.12 mm, 4 mm brim, support-free; already includes a spare shoe). Skip Plate 2 unless you specifically want optional 0.08 mm replacement slide/shoes.",
+        "2. Mandatory dry-fit & reject checks BEFORE any rubber: clear both Ø1.2 mm slide vents with a 1 mm wire (do not sand cavity), push shoe onto slide dovetails from nose end (must slide by hand and not drop off), bolt block + lid with 4× M3×25 until parting faces just close, blow gently into round port (REJECT/fix if air does not exit BOTH slot and both small vents), and dry-open in exact order.",
+        "3. Pour: stand mold on its slanted 8° foot (do NOT level), loop rubber band over pull tab and under foot so slide cannot float, fill slowly through round port until rubber shows in slot (~1.35 mL total). Follow elastomer TDS/SDS and test cure on scrap PETG first.",
+        "4. Demold / removal order (protect button rims): remove screws and lift block -> lift lid and cut nose gate -> pull slide straight back by its tab -> ease shoe up while leaning both buttons toward open back (DO NOT pull on buttons; keep underside of button rims intact). Measure cured pad against 18.8 × 16.8 × 9.8 mm for shrinkage."
+      ],
+      "look": [
+        "Both plates pass Linux 2.0.0.7 cleanly support-free (miss=0, fl=0, sup_segs=0, bad=[], 2× deterministic reopen); STL shapes verified against thumbtool140/out/stl/thumb_pad_{block,lid,slide,shoe}.stl.",
+        "Both Ø1.2 mm slide vents survive completely open across all 206 layers at 0.12 mm (1.119 mm clear) and 309 layers at 0.08 mm (1.114–1.119 mm); dovetail rails crisp at z=28.04 mm; ~0.7 mm shoe walls beside button seats 100 % continuous.",
+        "All 4× block/lid through-bolt bores open (3.334–3.346 mm) and 2× lid registration sockets open (3.203–3.221 mm). Toolpath check is NOT physical casting, button-retention, or wear proof."
+      ],
+      "projects": [
+        {
+          "title": "1. Complete thumb_ip_pad mold (5 objects incl. spare shoe — print this, 0.12 mm)",
+          "file": "cache:10b-thumb-pad-mold/thumbtool150-complete-x5_PETG_L0.12_no_sup.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7",
+          "sha256": "e938828cfd0645c190fb393119f419d28051200beeda671fc0520e03af97c03a",
+          "material": "PETG (tooling only)",
+          "first": true,
+          "parts": [
+            "thumb_pad_block",
+            "thumb_pad_lid",
+            "thumb_pad_slide",
+            "thumb_pad_shoe",
+            "thumb_pad_shoe_spare"
+          ],
+          "note": "COMPLETE MOLD (2h 9m 6s, 22.93 g, 269 layers, 0.12 mm, 4 walls Arachne 65%/15%, 25 % gyroid, 4 mm brim, support-free, 2× reopen). Already includes spare shoe; PETG casting tooling only, not rigid pads.",
+          "build_objects": [
+            "thumb_pad_block",
+            "thumb_pad_lid",
+            "thumb_pad_shoe",
+            "thumb_pad_shoe_spare",
+            "thumb_pad_slide"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 2 h 9 min",
+            "grams": 22.9
+          }
+        },
+        {
+          "title": "2. OPTIONAL extra fine slide + 2 shoes only (0.08 mm — not required)",
+          "file": "cache:10b-thumb-pad-mold/thumbtool150-slide-shoes-x3_PETG_L0.08_no_sup.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7",
+          "sha256": "5cfd564c753cf10e063dc64a5f267999f9acb2309912766e8b83e1ca8dc37b53",
+          "material": "PETG (tooling only)",
+          "parts": [
+            "thumb_pad_slide",
+            "thumb_pad_shoe_1",
+            "thumb_pad_shoe_2"
+          ],
+          "note": "OPTIONAL EXTRA ONLY (1h 22m 28s, 5.36 g, 403 layers, 0.08 mm, 4 walls Arachne 65%/15%, 100 % rectilinear, 4 mm brim, support-free, 2× reopen). Do not double mandatory cost — Plate 1 already contains the complete mold + spare shoe.",
+          "build_objects": [
+            "thumb_pad_shoe",
+            "thumb_pad_shoe_spare",
+            "thumb_pad_slide"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 1 h 22 min",
+            "grams": 5.4
+          }
+        }
+      ],
+      "stl": [
+        "cache:10b-thumb-pad-mold/stl/thumb_pad_block.stl",
+        "cache:10b-thumb-pad-mold/stl/thumb_pad_lid.stl",
+        "cache:10b-thumb-pad-mold/stl/thumb_pad_shoe.stl",
+        "cache:10b-thumb-pad-mold/stl/thumb_pad_slide.stl"
+      ],
+      "files": [],
+      "guides": [
+        [
+          "Slim thumb_ip_pad mold guide (dry-fit, pour & demold)",
+          "cache:10b-thumb-pad-mold/guide-slim-thumb-ip-pad-mold-guide-dry-fit-pour-demold.html"
+        ],
+        [
+          "Linux 2.0.0.7 slicer review (print-review151)",
+          "cache:10b-thumb-pad-mold/guide-linux-2-0-0-7-slicer-review-print-review151.html"
+        ]
+      ],
+      "role": "held_thumb_mold"
+    },
+    {
+      "id": "10c-cast224-pad-molds",
+      "title": "Option C production-shape 4-digit pad molds (cast224 I/M/R + cast235 A2 little — cast cups ON HOLD)",
+      "summary": "EXACT PRODUCTION-SHAPE OPTION C MOLDS & MANDRELS (qualification/production_tip: cast224 index/middle/ring + cast235 A2 relief right-little) — PRINTABILITY VERIFIED, CAST CUPS ON HOLD ONLY FOR ACTUAL PHYSICAL CASTING, PULL-OFF, RETENTION, OR NEW GEOMETRY. For an initial 4-digit set from scratch, print ONLY the 4 complete 3-piece PETG plates (120.52 g, 10h 52m 33s total, 12/12 bodies, 0.12 mm stock PETG, support-free, no brim, bad=[], review=[], 2× 1-thread reopen det=True): cast224 index (010f1056fd38), cast224 middle (34adef0c848f), cast224 ring (ca62f31f5225), and cast235-R-little-A2-mold-3pcs (print-review236, 9c4fe462da82, 29.91 g, 2h 40m 34s). Old stock cast224 little mold (441184caebfe) and stock little mold_neg (32ade6f4e9d4) are OMITTED, SUPERSEDED, and BLACKLISTED. Optional 1-piece spare cast235-R-little-A2-mold-neg-only (1690796c62cb, 13.78 g, 1h 12m 51s) is listed strictly as an alternative ONLY if casting with previously printed old cast224 little mandrel (max_d=0.0000 mm invariant) + mold_pos (max_d=0.0104 mm invariant) already in hand — NO need to print both little molds and NEVER double-count. The A2 cast cup goes on the SAME unchanged Option C little_dip_tip hard core; reference stock 416 grip-simulation geometry and changed A2 little are explicitly separate identities. NEVER print an end pad from rigid PETG. For off-hand dry fit & optional +0.10 mm loose-cast mandrel (test stock 0.25 mm mandrel FIRST), see separate unpowered kit 4e-little-a2-fit-tools.",
+      "warning": "PRODUCTION-SHAPE OPTION C MOLD TOOLING (qualification/production_tip) — CAST CUPS REMAIN ON HOLD FOR ACTUAL PHYSICAL CASTING, CURING, BONDING, PULL-OFF, RETENTION, OR NEW GEOMETRY (INDEPENDENT OF PRINTABILITY). NEVER print an end pad from rigid PETG — cast elastomer only. A2 cast cup fits the SAME unchanged Option C little_dip_tip hard core; reference stock 416 grip-simulation geometry and changed A2 little are EXPLICITLY SEPARATE IDENTITIES. No need to print both little molds: print cast235-R-little-A2-mold-3pcs (9c4fe462da82) for a fresh build, OR print ONLY optional spare cast235-R-little-A2-mold-neg-only (1690796c62cb) if you already have old cast224 little mandrel + mold_pos in hand (never double-count). Superseded stock cast224 little mold (441184caebfe), stock little mold_neg (32ade6f4e9d4), retired pre-C cast173 (print-review173/185), and failed cast218 are excluded/blacklisted.",
+      "settings": [
+        [
+          "Printer & slicer",
+          "Kobra X, 0.4 mm nozzle, verified offline on Linux Anycubic Slicer Next 2.0.0.7 (2× 1-thread deterministic reopen det=True, blank plater_name, zero G-code). Verify each plate's settings after opening."
+        ],
+        [
+          "Fresh 4-digit set (120.52 g, 10h 52m 33s)",
+          "Print ONLY cast224 index (010f1056fd38), cast224 middle (34adef0c848f), cast224 ring (ca62f31f5225), and cast235-R-little-A2-mold-3pcs (9c4fe462da82): 0.12 mm stock PETG (stock 230 °C / 75 °C; Anycubic PETG spec 60–70 °C; consider 70 °C), 0.20 mm initial layer, 0.42 mm initial line width, 4 walls, 25 % gyroid infill, support-free (0 lines), no brim."
+        ],
+        [
+          "Optional spare ONLY (if cast224 little already printed)",
+          "cast235-R-little-A2-mold-neg-only (1690796c62cb, 13.78 g, 1h 12m 51s, 133 layers) reuses invariant cast224 little mandrel (max_surf_dist=0.0000 mm) and mold_pos (max_surf_dist=0.0104 mm). Discard old stock little mold_neg (32ade6f4e9d4). Do NOT print both little plates."
+        ],
+        [
+          "A2 relief & separate identities",
+          "cast235 adds the A2 crescent relief boss on right-little mold_neg only (+17.158 mm³, max_surf_dist=0.9348 mm) while fitting the SAME unchanged Option C little_dip_tip hard core. Reference stock 416 grip-simulation geometry and changed A2 little are explicitly separate identities. Never print an end pad from rigid material."
+        ],
+        [
+          "Hardware",
+          "4× M3×35 clamp bolts + nuts per mold, flat 400-grit lapping paper, elastomer TDS/SDS + release agent."
+        ]
+      ],
+      "steps": [
+        "1. For a fresh 4-digit set, print ONLY the 4 complete 3-piece plates: cast224 index, cast224 middle, cast224 ring, and cast235-R-little-A2-mold-3pcs (9c4fe462da82). Skip the 5th optional spare plate unless you already printed old cast224 little mandrel + mold_pos (in which case print ONLY cast235-R-little-A2-mold-neg-only 1690796c62cb and discard stock little mold_neg).",
+        "2. Lightly lap x = 0 parting faces on flat 400-grit paper; confirm all 4 chamfered registration cones seat flush and mandrel seats cleanly with 4× M3×35 bolts finger-tight.",
+        "3. Mandatory dry-air vent check before any elastomer: confirm unobstructed airflow from palmar pour runner (z=-12.2 mm) through Ø2.6 mm gate out BOTH distal apex riser (Ø1.7 mm) and dorsal proximal cuticle bleeder (1.3 mm sq).",
+        "4. Test casts with the stock 0.25 mm mandrel FIRST (including off-hand dry fit on 4e-little-a2-fit-tools surrogate and physical pull-off checks) before considering the optional +0.10 mm bead0p35 mandrel. Keep results strictly as unpowered cold bench trials; 4 real production cups remain ON HOLD."
+      ],
+      "look": [
+        "Fresh 4-digit set (12/12 printed pieces, 120.52 g, 10h 52m 33s): cast224 index/middle/ring (print-review225) + cast235-R-little-A2-mold-3pcs (print-review236, 9c4fe462da82) all pass Linux 2.0.0.7 with bad=[], review=[], miss=0, fl=0, oh=0, sup=0, and 2× 1-thread reopen det=True.",
+        "Stock parity vs cast224 little verified in print-review236/out/plates.json: mandrel dv=0.000 mm³ / max_surf_dist=0.0000 mm (invariant), mold_pos dv=+0.012 mm³ / max_surf_dist=0.0104 mm (invariant), mold_neg dv=+17.158 mm³ / max_surf_dist=0.9348 mm (changed A2 relief boss).",
+        "All palmar fill runners, Ø2.6 mm gates, Ø1.7 mm risers, 1.3 mm sq bleeders, 4× M3 clamp bores, and 4× registration cones slice cleanly open with zero channel blockages.",
+        "Physical cold-trial gates (curing, demold, seating, pull-off) remain unchanged and UNTESTED; never print an end pad from rigid material."
+      ],
+      "projects": [
+        {
+          "title": "1. Option C Index cold bench pad mold (3 pcs, print-review225, 0.12 mm)",
+          "file": "cache:10c-cast224-pad-molds/cast224-index-mold-3pcs_PETG_L0.12.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "010f1056fd388552d4d002bc92795e462309ac35f031e3a99a08bea62f622b6d",
+          "material": "PETG (cold bench tooling)",
+          "first": true,
+          "parts": [
+            "prod_c_index_mold_neg",
+            "prod_c_index_mold_pos",
+            "prod_c_index_mandrel"
+          ],
+          "note": "2h 43m 33s, 30.17 g, 218 layers, 0.12 mm stock PETG, support-free, no brim, bad=[], review=[], 2× 1-thread reopen det=True. Replaces retired pre-C cast173 index (2cc652d9).",
+          "build_objects": [
+            "prod_c_index_mandrel",
+            "prod_c_index_mold_neg",
+            "prod_c_index_mold_pos"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 2 h 44 min",
+            "grams": 30.2
+          }
+        },
+        {
+          "title": "2. Option C Middle cold bench pad mold (3 pcs, print-review225, 0.12 mm)",
+          "file": "cache:10c-cast224-pad-molds/cast224-middle-mold-3pcs_PETG_L0.12.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "34adef0c848f6b48487c8bce126cd0cdefee8a1f96a14bd627f73f05a1dd1b1a",
+          "material": "PETG (cold bench tooling)",
+          "parts": [
+            "prod_c_middle_mold_neg",
+            "prod_c_middle_mold_pos",
+            "prod_c_middle_mandrel"
+          ],
+          "note": "2h 45m 33s, 30.32 g, 231 layers, 0.12 mm stock PETG, support-free, no brim, bad=[], review=[], 2× 1-thread reopen det=True. Replaces retired pre-C cast173 middle (bdd607a8).",
+          "build_objects": [
+            "prod_c_middle_mandrel",
+            "prod_c_middle_mold_neg",
+            "prod_c_middle_mold_pos"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 2 h 46 min",
+            "grams": 30.3
+          }
+        },
+        {
+          "title": "3. Option C Ring cold bench pad mold (3 pcs, print-review225, 0.12 mm)",
+          "file": "cache:10c-cast224-pad-molds/cast224-ring-mold-3pcs_PETG_L0.12.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "ca62f31f5225418ca059776357bf873238dccd688e7979769debb4990aa3b3d4",
+          "material": "PETG (cold bench tooling)",
+          "parts": [
+            "prod_c_ring_mold_neg",
+            "prod_c_ring_mold_pos",
+            "prod_c_ring_mandrel"
+          ],
+          "note": "2h 42m 53s, 30.12 g, 214 layers, 0.12 mm stock PETG, support-free, no brim, bad=[], review=[], 2× 1-thread reopen det=True. Replaces retired pre-C cast173 ring (6f36414d).",
+          "build_objects": [
+            "prod_c_ring_mandrel",
+            "prod_c_ring_mold_neg",
+            "prod_c_ring_mold_pos"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 2 h 43 min",
+            "grams": 30.1
+          }
+        },
+        {
+          "title": "4. Option C Right-Little A2 cold bench pad mold (3 pcs, print-review236 / cast235, 0.12 mm — fresh build)",
+          "file": "cache:10c-cast224-pad-molds/cast235-R-little-A2-mold-3pcs_PETG_L0.12.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "9c4fe462da825e5d2a618bf9efcb05225de773d1c6605db0bb2fb9f6e91f49eb",
+          "material": "PETG (cold bench tooling)",
+          "parts": [
+            "prod_c_R_little_A2_mold_neg",
+            "prod_c_R_little_A2_mold_pos",
+            "prod_c_R_little_A2_mandrel"
+          ],
+          "note": "2h 40m 34s, 29.91 g, 196 layers, 0.12 mm stock PETG, support-free, no brim, bad=[], review=[], 2× 1-thread reopen det=True. Replaces & blacklists stock cast224-little-mold-3pcs (441184caebfe). Fits SAME Option C little_dip_tip hard core; separate identity from stock 416 grip-sim little. No need to print plate 5 below.",
+          "build_objects": [
+            "prod_c_R_little_A2_mandrel",
+            "prod_c_R_little_A2_mold_neg",
+            "prod_c_R_little_A2_mold_pos"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 2 h 41 min",
+            "grams": 29.9
+          }
+        },
+        {
+          "title": "5. OPTIONAL SPARE ONLY: Right-Little A2 negative half only (1 pc, print-review236 — ONLY if old cast224 little mandrel+mold_pos already printed)",
+          "file": "cache:10c-cast224-pad-molds/cast235-R-little-A2-mold-neg-only_PETG_L0.12.3mf",
+          "slicer": "Anycubic Slicer Next 2.0.0.7 (Linux, 1-thread)",
+          "sha256": "1690796c62cb40c2ee96746d3c9e9f269ba470fe01d4043d2274b0d90f452b08",
+          "material": "PETG (optional spare half only)",
+          "parts": [
+            "prod_c_R_little_A2_mold_neg_spare_only"
+          ],
+          "note": "OPTIONAL ALTERNATIVE ONLY (1h 12m 51s, 13.78 g, 133 layers, 0.12 mm stock PETG, support-free, no brim, bad=[], review=[], 2× 1-thread reopen det=True) — print ONLY if you already have previously printed cast224 little mandrel (max_d=0.0000 mm invariant) + mold_pos (max_d=0.0104 mm invariant) in hand, and discard old stock mold_neg (32ade6f4e9d4). Do NOT print both plate 4 and plate 5; never double-count.",
+          "build_objects": [
+            "prod_c_R_little_A2_mold_neg"
+          ],
+          "material_code": "PETG",
+          "review": {
+            "status": "sliced",
+            "time": "about 1 h 13 min",
+            "grams": 13.8
+          }
+        }
+      ],
+      "withheld": [
+        {
+          "title": "4 cast dip cups (ON HOLD for physical casting, pull-off, retention, or new geometry)",
+          "why": "cast224 index/middle/ring + cast235 A2 little ARE the four exact production-shape Option C molds and mandrels (qualification/production_tip) with verified printability; the 4 cast cups remain ON HOLD solely for actual physical casting, curing, bonding, pull-off, retention, or new geometry."
+        },
+        {
+          "title": "Superseded stock cast224 little mold (441184caebfe) & stock little mold_neg (32ade6f4e9d4)",
+          "why": "Omitted, superseded by cast235 A2 relief right-little mold (9c4fe462da82), and blacklisted in FORBIDDEN_PART_DIGESTS."
+        },
+        {
+          "title": "Retired pre-C cast173 molds (print-review173/185) & failed Option C cast218 (print-review220)",
+          "why": "Retired pre-C cast173 plates are blacklisted in FORBIDDEN_PART_DIGESTS; failed cast218 knife-edge slivers are resolved by revised cast224/cast235."
+        }
+      ],
+      "stl": [],
+      "files": [
+        "cache:10c-cast224-pad-molds/manifest.json",
+        "cache:10c-cast224-pad-molds/media/R_little_A2_placement_guide.svg"
+      ],
+      "guides": [
+        [
+          "Option C cast235 A2 right-little mold Linux 2.0.0.7 review (print-review236)",
+          "cache:10c-cast224-pad-molds/guide-option-c-cast235-a2-right-little-mold-linux-2-0-0-7-review-print-review236.html"
+        ],
+        [
+          "Option C cast235 A2 right-little geometry & parity report",
+          "cache:10c-cast224-pad-molds/guide-option-c-cast235-a2-right-little-geometry-parity-report.html"
+        ],
+        [
+          "Option C cast224 index/middle/ring cold bench pad molds review (print-review225)",
+          "cache:10c-cast224-pad-molds/guide-option-c-cast224-index-middle-ring-cold-bench-pad-molds-review-print-review225.html"
+        ]
+      ],
+      "role": "held_digit_molds"
+    }
+  ],
+  "physical_holds": [
+    "Resolve the 75 °C PETG bed setting against the supplied 60–70 °C range.",
+    "Check the T2 roof, ledges and bore exits, and measure the screw, nut and washer fit.",
+    "Use only manual thumb-first posing. Stop at first touch. No motor control.",
+    "Check yoke lead passage, driver access, support removal, fit and retention on real hardware.",
+    "Mechanism operation, casting, torque, power, load, wear, machining and production remain unqualified."
+  ]
+}

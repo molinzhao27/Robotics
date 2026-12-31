@@ -1,0 +1,149 @@
+{
+ "schema": "hand20.silhouette-targets.v1",
+ "units": "mm",
+ "note": "Covered outer size as [W, D], upper limits. Bands are the widest cut in the window named in measure.py. A stretched cover must pass, not only its CAD.",
+ "tiers": {
+  "slim": {
+   "means": "Best shape the 22.45 mm slim J1506 stack allows",
+   "fingers_max": {
+    "index": {
+     "MCP": [23.1, 20],
+     "shaft1": [21.5, 18.5],
+     "PIP": [23.1, 19.5],
+     "shaft2": [22.8, 18.5],
+     "DIP": [22.6, 19],
+     "pad": [17, 15.5],
+     "tip85": [14, 12.5]
+    },
+    "middle": {
+     "MCP": [23.1, 20],
+     "shaft1": [21.5, 18.5],
+     "PIP": [23.1, 19.5],
+     "shaft2": [22.8, 18.5],
+     "DIP": [22.6, 19],
+     "pad": [17, 15.5],
+     "tip85": [14, 12.5]
+    },
+    "ring": {
+     "MCP": [23.1, 20],
+     "shaft1": [21.5, 18.5],
+     "PIP": [23.1, 19.5],
+     "shaft2": [22.8, 18.5],
+     "DIP": [22.6, 19],
+     "pad": [17, 15.5],
+     "tip85": [14, 12.5]
+    },
+    "little": {
+     "MCP": [23.1, 19.5],
+     "shaft1": [22.5, 18],
+     "PIP": [23, 19.2],
+     "shaft2": [22.6, 18.2],
+     "DIP": [22.5, 18.8],
+     "pad": [16, 14.5],
+     "tip85": [13.5, 12]
+    }
+   },
+   "slender_min": {
+    "index": 4.4,
+    "middle": 4.7,
+    "ring": 4.35,
+    "little": 3.45
+   },
+   "swell_max": {
+    "PIP": 1.2,
+    "DIP": 3.3
+   },
+   "breadth_mcp_max": 95,
+   "levels_max": {
+    "15": [94, 30],
+    "25": [92, 32],
+    "35": [90, 33],
+    "45": [87, 33],
+    "60": [82, 34]
+   },
+   "air_min": {
+    "neutral": {
+     "mid1": 0.4,
+     "PIP": 0.4,
+     "DIP": 0.6
+    },
+    "fanned": {
+     "mid1": 2.4,
+     "PIP": 3.3,
+     "DIP": 5.3
+    }
+   }
+  },
+  "elegant": {
+   "means": "What the two pictures ask for. Not reachable with J1506 drives in the fingers",
+   "fingers_max": {
+    "index": {
+     "MCP": [21.5, 20.5],
+     "shaft1": [20.5, 19.5],
+     "PIP": [19.5, 18.5],
+     "shaft2": [18.5, 18],
+     "DIP": [17.5, 17],
+     "pad": [16.5, 15.5],
+     "tip85": [14, 12.5]
+    },
+    "middle": {
+     "MCP": [21.5, 20.5],
+     "shaft1": [20.5, 19.5],
+     "PIP": [19.5, 18.5],
+     "shaft2": [18.5, 18],
+     "DIP": [17.5, 17],
+     "pad": [16.5, 15.5],
+     "tip85": [14, 12.5]
+    },
+    "ring": {
+     "MCP": [21.5, 20.5],
+     "shaft1": [20.5, 19.5],
+     "PIP": [19.5, 18.5],
+     "shaft2": [18.5, 18],
+     "DIP": [17.5, 17],
+     "pad": [16.5, 15.5],
+     "tip85": [14, 12.5]
+    },
+    "little": {
+     "MCP": [18.5, 18],
+     "shaft1": [17.8, 17.5],
+     "PIP": [17, 16.5],
+     "shaft2": [16.2, 16],
+     "DIP": [15.5, 15.5],
+     "pad": [15, 14.5],
+     "tip85": [12.5, 11.5]
+    }
+   },
+   "slender_min": {
+    "index": 5.0,
+    "middle": 5.4,
+    "ring": 4.95,
+    "little": 4.5
+   },
+   "swell_max": {
+    "PIP": 0.5,
+    "DIP": 0.5
+   },
+   "breadth_mcp_max": 88,
+   "levels_max": {
+    "15": [89, 30],
+    "25": [89, 33],
+    "35": [88, 35],
+    "45": [86, 36],
+    "60": [82, 36]
+   },
+   "air_min": {
+    "neutral": {
+     "mid1": 1,
+     "PIP": 2,
+     "DIP": 3
+    },
+    "fanned": {
+     "mid1": 4,
+     "PIP": 7,
+     "DIP": 10
+    }
+   }
+  }
+ }
+}

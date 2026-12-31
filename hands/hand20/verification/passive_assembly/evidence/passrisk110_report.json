@@ -1,0 +1,1241 @@
+{
+  "schema": "hand20.passrisk110_mcp_tail_risk.v1",
+  "scope": "Dense continuous-path screening across all 44 revised base110 routes (924 waypoints) + continuous relative-spread sweeps at 0/20/45/70 deg flexion, verified in exact OCCT B-Rep under nominal, +0.35 mm screw, and +0.80 mm adverse stacked tolerances. Zero host/snapshot paths.",
+  "inputs_sha256": {
+    "assembly_with_hardware_step": "6002c23ffa004c8616a01f2031e164f35ff82a9c57f5e46ba37b7a7d097bce17"
+  },
+  "route_coverage": {
+    "routes_screened": 44,
+    "waypoints_per_route": 21,
+    "total_waypoints": 924,
+    "tolerance_states_mm_over_16_12": {
+      "16_12_nom": 0.0,
+      "18_14_nom": 2.0,
+      "18_14_plus035": 2.35,
+      "18_14_adverse": 2.8
+    }
+  },
+  "global_worst_across_44_routes_brep": {
+    "16_12_nom": {
+      "route": "contact_ring>contact_little",
+      "wp_idx": 20,
+      "joint": "little_mcp",
+      "host_link": "little_1_knuckle",
+      "neighbor": "ring_1_knuckle",
+      "fcl_mm": 2.5787,
+      "brep_tail_gap_mm": 2.5781,
+      "brep_visible_petg_gap_mm": 0.7504
+    },
+    "18_14_nom": {
+      "route": "contact_ring>contact_little",
+      "wp_idx": 20,
+      "joint": "little_mcp",
+      "host_link": "little_1_knuckle",
+      "neighbor": "ring_1_knuckle",
+      "fcl_mm": 0.5803,
+      "brep_tail_gap_mm": 0.5792,
+      "brep_visible_petg_gap_mm": 0.7504
+    },
+    "18_14_plus035": {
+      "route": "contact_ring>contact_little",
+      "wp_idx": 20,
+      "joint": "little_mcp",
+      "host_link": "little_1_knuckle",
+      "neighbor": "ring_1_knuckle",
+      "fcl_mm": 0.2304,
+      "brep_tail_gap_mm": 0.2293,
+      "brep_visible_petg_gap_mm": 0.7504
+    },
+    "18_14_adverse": {
+      "route": "contact_index+fan>contact_middle+fan",
+      "wp_idx": 0,
+      "joint": "index_mcp",
+      "host_link": "index_1_knuckle",
+      "neighbor": "middle_1_knuckle",
+      "fcl_mm": 0.0,
+      "brep_tail_gap_mm": 0.0,
+      "brep_visible_petg_gap_mm": 0.8158
+    }
+  },
+  "key_routes_worst_brep": {
+    "contact_index>fist": {
+      "16_12_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 2.6479,
+        "brep_tail_gap_mm": 2.6479,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.6487,
+        "brep_tail_gap_mm": 0.6486,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_plus035": {
+        "route": "contact_index>fist",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.2987,
+        "brep_tail_gap_mm": 0.2986,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_adverse": {
+        "route": "contact_index>fist",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.0,
+        "brep_tail_gap_mm": 0.0,
+        "brep_visible_petg_gap_mm": 0.8158
+      }
+    },
+    "open>fist": {
+      "16_12_nom": {
+        "route": "open>fist",
+        "wp_idx": 20,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 2.8005,
+        "brep_tail_gap_mm": 2.7997,
+        "brep_visible_petg_gap_mm": 0.9534
+      },
+      "18_14_nom": {
+        "route": "open>fist",
+        "wp_idx": 20,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.802,
+        "brep_tail_gap_mm": 0.8008,
+        "brep_visible_petg_gap_mm": 0.9534
+      },
+      "18_14_plus035": {
+        "route": "open>fist",
+        "wp_idx": 20,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.4522,
+        "brep_tail_gap_mm": 0.4509,
+        "brep_visible_petg_gap_mm": 0.9534
+      },
+      "18_14_adverse": {
+        "route": "open>fist",
+        "wp_idx": 20,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.0024,
+        "brep_tail_gap_mm": 0.001,
+        "brep_visible_petg_gap_mm": 0.9534
+      }
+    },
+    "personal>contact_index": {
+      "16_12_nom": {
+        "route": "personal>contact_index",
+        "wp_idx": 20,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 2.6479,
+        "brep_tail_gap_mm": 2.6479,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_nom": {
+        "route": "personal>contact_index",
+        "wp_idx": 20,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.6487,
+        "brep_tail_gap_mm": 0.6486,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_plus035": {
+        "route": "personal>contact_index",
+        "wp_idx": 20,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.2987,
+        "brep_tail_gap_mm": 0.2986,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_adverse": {
+        "route": "personal>contact_index",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.0,
+        "brep_tail_gap_mm": 0.0,
+        "brep_visible_petg_gap_mm": 0.9531
+      }
+    },
+    "personal>contact_middle": {
+      "16_12_nom": {
+        "route": "personal>contact_middle",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 2.7908,
+        "brep_tail_gap_mm": 2.7901,
+        "brep_visible_petg_gap_mm": 0.9531
+      },
+      "18_14_nom": {
+        "route": "personal>contact_middle",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.7923,
+        "brep_tail_gap_mm": 0.7912,
+        "brep_visible_petg_gap_mm": 0.9531
+      },
+      "18_14_plus035": {
+        "route": "personal>contact_middle",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.4424,
+        "brep_tail_gap_mm": 0.4413,
+        "brep_visible_petg_gap_mm": 0.9531
+      },
+      "18_14_adverse": {
+        "route": "personal>contact_middle",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.0,
+        "brep_tail_gap_mm": 0.0,
+        "brep_visible_petg_gap_mm": 0.9531
+      }
+    },
+    "personal>fist": {
+      "16_12_nom": {
+        "route": "personal>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 2.7908,
+        "brep_tail_gap_mm": 2.7901,
+        "brep_visible_petg_gap_mm": 0.9531
+      },
+      "18_14_nom": {
+        "route": "personal>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.7923,
+        "brep_tail_gap_mm": 0.7912,
+        "brep_visible_petg_gap_mm": 0.9531
+      },
+      "18_14_plus035": {
+        "route": "personal>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.4424,
+        "brep_tail_gap_mm": 0.4413,
+        "brep_visible_petg_gap_mm": 0.9531
+      },
+      "18_14_adverse": {
+        "route": "personal>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.0,
+        "brep_tail_gap_mm": 0.0,
+        "brep_visible_petg_gap_mm": 0.9531
+      }
+    },
+    "rest>fist": {
+      "16_12_nom": {
+        "route": "rest>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 2.8005,
+        "brep_tail_gap_mm": 2.7997,
+        "brep_visible_petg_gap_mm": 0.9534
+      },
+      "18_14_nom": {
+        "route": "rest>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.802,
+        "brep_tail_gap_mm": 0.8008,
+        "brep_visible_petg_gap_mm": 0.9534
+      },
+      "18_14_plus035": {
+        "route": "rest>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.4522,
+        "brep_tail_gap_mm": 0.4509,
+        "brep_visible_petg_gap_mm": 0.9534
+      },
+      "18_14_adverse": {
+        "route": "rest>fist",
+        "wp_idx": 0,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.0024,
+        "brep_tail_gap_mm": 0.001,
+        "brep_visible_petg_gap_mm": 0.9534
+      }
+    }
+  },
+  "tight_joints_worst_across_44_routes_brep": {
+    "index_mcp": {
+      "16_12_nom": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 2.6479,
+        "brep_tail_gap_mm": 2.6479,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_nom": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.6487,
+        "brep_tail_gap_mm": 0.6486,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_plus035": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.2987,
+        "brep_tail_gap_mm": 0.2986,
+        "brep_visible_petg_gap_mm": 0.8158
+      },
+      "18_14_adverse": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 0,
+        "joint": "index_mcp",
+        "host_link": "index_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.0,
+        "brep_tail_gap_mm": 0.0,
+        "brep_visible_petg_gap_mm": 0.8158
+      }
+    },
+    "little_mcp": {
+      "16_12_nom": {
+        "route": "contact_ring>contact_little",
+        "wp_idx": 20,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 2.5787,
+        "brep_tail_gap_mm": 2.5781,
+        "brep_visible_petg_gap_mm": 0.7504
+      },
+      "18_14_nom": {
+        "route": "contact_ring>contact_little",
+        "wp_idx": 20,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.5803,
+        "brep_tail_gap_mm": 0.5792,
+        "brep_visible_petg_gap_mm": 0.7504
+      },
+      "18_14_plus035": {
+        "route": "contact_ring>contact_little",
+        "wp_idx": 20,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.2304,
+        "brep_tail_gap_mm": 0.2293,
+        "brep_visible_petg_gap_mm": 0.7504
+      },
+      "18_14_adverse": {
+        "route": "contact_middle>contact_ring",
+        "wp_idx": 3,
+        "joint": "little_mcp",
+        "host_link": "little_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.0,
+        "brep_tail_gap_mm": 0.0,
+        "brep_visible_petg_gap_mm": 0.9501
+      }
+    },
+    "middle_mcp": {
+      "16_12_nom": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "middle_mcp",
+        "host_link": "middle_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 2.8526,
+        "brep_tail_gap_mm": 2.8526,
+        "brep_visible_petg_gap_mm": 1.0193
+      },
+      "18_14_nom": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "middle_mcp",
+        "host_link": "middle_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.8534,
+        "brep_tail_gap_mm": 0.8534,
+        "brep_visible_petg_gap_mm": 1.0193
+      },
+      "18_14_plus035": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "middle_mcp",
+        "host_link": "middle_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.5034,
+        "brep_tail_gap_mm": 0.5034,
+        "brep_visible_petg_gap_mm": 1.0193
+      },
+      "18_14_adverse": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "middle_mcp",
+        "host_link": "middle_1_knuckle",
+        "neighbor": "ring_1_knuckle",
+        "fcl_mm": 0.0535,
+        "brep_tail_gap_mm": 0.0535,
+        "brep_visible_petg_gap_mm": 1.0193
+      }
+    },
+    "ring_mcp": {
+      "16_12_nom": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "ring_mcp",
+        "host_link": "ring_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 2.8792,
+        "brep_tail_gap_mm": 2.8786,
+        "brep_visible_petg_gap_mm": 1.0193
+      },
+      "18_14_nom": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "ring_mcp",
+        "host_link": "ring_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.8799,
+        "brep_tail_gap_mm": 0.8793,
+        "brep_visible_petg_gap_mm": 1.0193
+      },
+      "18_14_plus035": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "ring_mcp",
+        "host_link": "ring_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.5299,
+        "brep_tail_gap_mm": 0.5293,
+        "brep_visible_petg_gap_mm": 1.0193
+      },
+      "18_14_adverse": {
+        "route": "contact_index+fan>contact_middle+fan",
+        "wp_idx": 19,
+        "joint": "ring_mcp",
+        "host_link": "ring_1_knuckle",
+        "neighbor": "middle_1_knuckle",
+        "fcl_mm": 0.0799,
+        "brep_tail_gap_mm": 0.0793,
+        "brep_visible_petg_gap_mm": 1.0193
+      }
+    },
+    "index_dip": {
+      "16_12_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "index_dip",
+        "host_link": "index_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 3.1528,
+        "brep_tail_gap_mm": 3.1528,
+        "brep_visible_petg_gap_mm": 1.251
+      },
+      "18_14_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "index_dip",
+        "host_link": "index_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 1.1539,
+        "brep_tail_gap_mm": 1.1539,
+        "brep_visible_petg_gap_mm": 1.251
+      },
+      "18_14_plus035": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "index_dip",
+        "host_link": "index_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 0.8039,
+        "brep_tail_gap_mm": 0.8039,
+        "brep_visible_petg_gap_mm": 1.251
+      },
+      "18_14_adverse": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "index_dip",
+        "host_link": "index_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 0.354,
+        "brep_tail_gap_mm": 0.354,
+        "brep_visible_petg_gap_mm": 1.251
+      }
+    },
+    "little_dip": {
+      "16_12_nom": {
+        "route": "rest>contact_ring",
+        "wp_idx": 13,
+        "joint": "little_dip",
+        "host_link": "little_3_middle",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 2.7086,
+        "brep_tail_gap_mm": 2.7084,
+        "brep_visible_petg_gap_mm": 0.8894
+      },
+      "18_14_nom": {
+        "route": "rest>contact_ring",
+        "wp_idx": 13,
+        "joint": "little_dip",
+        "host_link": "little_3_middle",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 0.7106,
+        "brep_tail_gap_mm": 0.7105,
+        "brep_visible_petg_gap_mm": 0.8894
+      },
+      "18_14_plus035": {
+        "route": "rest>contact_ring",
+        "wp_idx": 13,
+        "joint": "little_dip",
+        "host_link": "little_3_middle",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 0.3608,
+        "brep_tail_gap_mm": 0.3607,
+        "brep_visible_petg_gap_mm": 0.8894
+      },
+      "18_14_adverse": {
+        "route": "contact_middle>contact_ring",
+        "wp_idx": 12,
+        "joint": "little_dip",
+        "host_link": "little_3_middle",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 0.0,
+        "brep_tail_gap_mm": 0.0,
+        "brep_visible_petg_gap_mm": 0.9276
+      }
+    },
+    "middle_dip": {
+      "16_12_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "middle_dip",
+        "host_link": "middle_3_middle",
+        "neighbor": "ring_3_middle",
+        "fcl_mm": 3.3927,
+        "brep_tail_gap_mm": 3.3927,
+        "brep_visible_petg_gap_mm": 1.3397
+      },
+      "18_14_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "middle_dip",
+        "host_link": "middle_3_middle",
+        "neighbor": "ring_3_middle",
+        "fcl_mm": 1.3945,
+        "brep_tail_gap_mm": 1.3945,
+        "brep_visible_petg_gap_mm": 1.3397
+      },
+      "18_14_plus035": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "middle_dip",
+        "host_link": "middle_3_middle",
+        "neighbor": "ring_3_middle",
+        "fcl_mm": 1.0447,
+        "brep_tail_gap_mm": 1.0447,
+        "brep_visible_petg_gap_mm": 1.3397
+      },
+      "18_14_adverse": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "middle_dip",
+        "host_link": "middle_3_middle",
+        "neighbor": "ring_3_middle",
+        "fcl_mm": 0.5949,
+        "brep_tail_gap_mm": 0.5949,
+        "brep_visible_petg_gap_mm": 1.3397
+      }
+    },
+    "ring_dip": {
+      "16_12_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "ring_dip",
+        "host_link": "ring_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 3.2085,
+        "brep_tail_gap_mm": 3.2077,
+        "brep_visible_petg_gap_mm": 1.3397
+      },
+      "18_14_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "ring_dip",
+        "host_link": "ring_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 1.2103,
+        "brep_tail_gap_mm": 1.2095,
+        "brep_visible_petg_gap_mm": 1.3397
+      },
+      "18_14_plus035": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "ring_dip",
+        "host_link": "ring_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 0.8604,
+        "brep_tail_gap_mm": 0.8596,
+        "brep_visible_petg_gap_mm": 1.3397
+      },
+      "18_14_adverse": {
+        "route": "contact_index>fist",
+        "wp_idx": 19,
+        "joint": "ring_dip",
+        "host_link": "ring_3_middle",
+        "neighbor": "middle_3_middle",
+        "fcl_mm": 0.4107,
+        "brep_tail_gap_mm": 0.4099,
+        "brep_visible_petg_gap_mm": 1.3397
+      }
+    },
+    "index_pip": {
+      "16_12_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 12,
+        "joint": "index_pip",
+        "host_link": "index_2_proximal",
+        "neighbor": "middle_2_proximal",
+        "fcl_mm": 3.129,
+        "brep_tail_gap_mm": 3.1286,
+        "brep_visible_petg_gap_mm": 1.2862
+      },
+      "18_14_nom": {
+        "route": "contact_index>fist",
+        "wp_idx": 12,
+        "joint": "index_pip",
+        "host_link": "index_2_proximal",
+        "neighbor": "middle_2_proximal",
+        "fcl_mm": 1.1396,
+        "brep_tail_gap_mm": 1.137,
+        "brep_visible_petg_gap_mm": 1.2862
+      },
+      "18_14_plus035": {
+        "route": "contact_index>fist",
+        "wp_idx": 12,
+        "joint": "index_pip",
+        "host_link": "index_2_proximal",
+        "neighbor": "middle_2_proximal",
+        "fcl_mm": 0.7916,
+        "brep_tail_gap_mm": 0.7888,
+        "brep_visible_petg_gap_mm": 1.2862
+      },
+      "18_14_adverse": {
+        "route": "contact_index>fist",
+        "wp_idx": 12,
+        "joint": "index_pip",
+        "host_link": "index_2_proximal",
+        "neighbor": "middle_2_proximal",
+        "fcl_mm": 0.3441,
+        "brep_tail_gap_mm": 0.3413,
+        "brep_visible_petg_gap_mm": 1.2862
+      }
+    },
+    "little_pip": {
+      "16_12_nom": {
+        "route": "personal>contact_ring",
+        "wp_idx": 13,
+        "joint": "little_pip",
+        "host_link": "little_2_proximal",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 3.5966,
+        "brep_tail_gap_mm": 3.5921,
+        "brep_visible_petg_gap_mm": 1.0447
+      },
+      "18_14_nom": {
+        "route": "personal>contact_ring",
+        "wp_idx": 13,
+        "joint": "little_pip",
+        "host_link": "little_2_proximal",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 1.5986,
+        "brep_tail_gap_mm": 1.5936,
+        "brep_visible_petg_gap_mm": 1.0447
+      },
+      "18_14_plus035": {
+        "route": "personal>contact_ring",
+        "wp_idx": 13,
+        "joint": "little_pip",
+        "host_link": "little_2_proximal",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 1.2488,
+        "brep_tail_gap_mm": 1.2437,
+        "brep_visible_petg_gap_mm": 1.0447
+      },
+      "18_14_adverse": {
+        "route": "personal>contact_ring",
+        "wp_idx": 13,
+        "joint": "little_pip",
+        "host_link": "little_2_proximal",
+        "neighbor": "ring_2_proximal",
+        "fcl_mm": 0.799,
+        "brep_tail_gap_mm": 0.794,
+        "brep_visible_petg_gap_mm": 1.0447
+      }
+    }
+  },
+  "continuous_relative_spread_sweeps_brep": [
+    {
+      "pair": "index_mcp_vs_middle",
+      "joint": "index_mcp",
+      "host": "index_1_knuckle",
+      "neighbor": "middle_1_knuckle",
+      "flex_sweeps": [
+        {
+          "mcp_flex_deg": 0.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.07,
+            "16_12_nom": 3.132,
+            "18_14_nom": 1.133,
+            "18_14_plus035": 0.783,
+            "18_14_adverse": 0.333
+          },
+          "petg_knuckle_contact_rel_deg": 2.75,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 3.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 2.0,
+              "brep_tail_gap_mm": 0.01,
+              "visible_petg_gap_at_tail_hit_mm": 0.396
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 1.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.961
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 20.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.07,
+            "16_12_nom": 3.132,
+            "18_14_nom": 1.133,
+            "18_14_plus035": 0.783,
+            "18_14_adverse": 0.333
+          },
+          "petg_knuckle_contact_rel_deg": 2.75,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 3.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 2.0,
+              "brep_tail_gap_mm": 0.01,
+              "visible_petg_gap_at_tail_hit_mm": 0.396
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 1.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.961
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 45.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.07,
+            "16_12_nom": 3.132,
+            "18_14_nom": 1.133,
+            "18_14_plus035": 0.783,
+            "18_14_adverse": 0.333
+          },
+          "petg_knuckle_contact_rel_deg": 2.75,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 3.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 2.0,
+              "brep_tail_gap_mm": 0.01,
+              "visible_petg_gap_at_tail_hit_mm": 0.396
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 1.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.961
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 70.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.07,
+            "16_12_nom": 3.132,
+            "18_14_nom": 1.133,
+            "18_14_plus035": 0.783,
+            "18_14_adverse": 0.333
+          },
+          "petg_knuckle_contact_rel_deg": 2.75,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 3.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 2.0,
+              "brep_tail_gap_mm": 0.01,
+              "visible_petg_gap_at_tail_hit_mm": 0.396
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 1.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.961
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pair": "middle_mcp_vs_ring",
+      "joint": "middle_mcp",
+      "host": "middle_1_knuckle",
+      "neighbor": "ring_1_knuckle",
+      "flex_sweeps": [
+        {
+          "mcp_flex_deg": 0.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.752,
+            "18_14_nom": 1.753,
+            "18_14_plus035": 1.403,
+            "18_14_adverse": 0.953
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 20.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.752,
+            "18_14_nom": 1.753,
+            "18_14_plus035": 1.403,
+            "18_14_adverse": 0.953
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 45.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.752,
+            "18_14_nom": 1.753,
+            "18_14_plus035": 1.403,
+            "18_14_adverse": 0.953
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 70.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.752,
+            "18_14_nom": 1.753,
+            "18_14_plus035": 1.403,
+            "18_14_adverse": 0.953
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.0,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pair": "ring_mcp_vs_middle",
+      "joint": "ring_mcp",
+      "host": "ring_1_knuckle",
+      "neighbor": "middle_1_knuckle",
+      "flex_sweeps": [
+        {
+          "mcp_flex_deg": 0.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.631,
+            "18_14_nom": 1.633,
+            "18_14_plus035": 1.283,
+            "18_14_adverse": 0.833
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.038,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 20.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.631,
+            "18_14_nom": 1.633,
+            "18_14_plus035": 1.283,
+            "18_14_adverse": 0.833
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.038,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 45.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.631,
+            "18_14_nom": 1.633,
+            "18_14_plus035": 1.283,
+            "18_14_adverse": 0.833
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.038,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 70.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 1.401,
+            "16_12_nom": 3.631,
+            "18_14_nom": 1.633,
+            "18_14_plus035": 1.283,
+            "18_14_adverse": 0.833
+          },
+          "petg_knuckle_contact_rel_deg": 4.0,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 4.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 3.25,
+              "brep_tail_gap_mm": 0.038,
+              "visible_petg_gap_at_tail_hit_mm": 0.38
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.0,
+              "visible_petg_gap_at_tail_hit_mm": 0.933
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pair": "little_mcp_vs_ring",
+      "joint": "little_mcp",
+      "host": "little_1_knuckle",
+      "neighbor": "ring_1_knuckle",
+      "flex_sweeps": [
+        {
+          "mcp_flex_deg": 0.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 0.953,
+            "16_12_nom": 2.8,
+            "18_14_nom": 0.801,
+            "18_14_plus035": 0.451,
+            "18_14_adverse": 0.001
+          },
+          "petg_knuckle_contact_rel_deg": 2.25,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.032,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 1.25,
+              "brep_tail_gap_mm": 0.027,
+              "visible_petg_gap_at_tail_hit_mm": 0.462
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 0.0,
+              "brep_tail_gap_mm": 0.001,
+              "visible_petg_gap_at_tail_hit_mm": 0.953
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 20.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 0.953,
+            "16_12_nom": 2.8,
+            "18_14_nom": 0.801,
+            "18_14_plus035": 0.451,
+            "18_14_adverse": 0.001
+          },
+          "petg_knuckle_contact_rel_deg": 2.25,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.032,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 1.25,
+              "brep_tail_gap_mm": 0.027,
+              "visible_petg_gap_at_tail_hit_mm": 0.462
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 0.0,
+              "brep_tail_gap_mm": 0.001,
+              "visible_petg_gap_at_tail_hit_mm": 0.953
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 45.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 0.953,
+            "16_12_nom": 2.8,
+            "18_14_nom": 0.801,
+            "18_14_plus035": 0.451,
+            "18_14_adverse": 0.001
+          },
+          "petg_knuckle_contact_rel_deg": 2.25,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.032,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 1.25,
+              "brep_tail_gap_mm": 0.027,
+              "visible_petg_gap_at_tail_hit_mm": 0.462
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 0.0,
+              "brep_tail_gap_mm": 0.001,
+              "visible_petg_gap_at_tail_hit_mm": 0.953
+            }
+          }
+        },
+        {
+          "mcp_flex_deg": 70.0,
+          "at_0deg_rel_spread": {
+            "petg_gap_mm": 0.953,
+            "16_12_nom": 2.8,
+            "18_14_nom": 0.801,
+            "18_14_plus035": 0.451,
+            "18_14_adverse": 0.001
+          },
+          "petg_knuckle_contact_rel_deg": 2.25,
+          "tail_contact_onset": {
+            "16_12_nom": null,
+            "18_14_nom": {
+              "rel_spread_deg": 2.25,
+              "brep_tail_gap_mm": 0.032,
+              "visible_petg_gap_at_tail_hit_mm": 0.0
+            },
+            "18_14_plus035": {
+              "rel_spread_deg": 1.25,
+              "brep_tail_gap_mm": 0.027,
+              "visible_petg_gap_at_tail_hit_mm": 0.462
+            },
+            "18_14_adverse": {
+              "rel_spread_deg": 0.0,
+              "brep_tail_gap_mm": 0.001,
+              "visible_petg_gap_at_tail_hit_mm": 0.953
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "caliper_go_no_go_rules": {
+    "formula": "P_proud_mm = L_underhead_meas - G_clevis_stack_meas - D_pocket_meas (nominal D_pocket = 6.00 mm flexion, 6.53-7.30 mm spread/opp)",
+    "bare_unpowered_hand_flexion_go_max_proud_mm": 0.25,
+    "bare_unpowered_hand_flexion_no_go_proud_mm": 0.5,
+    "knit_sleeve_middle_finger_go_max_proud_mm": 0.0,
+    "spread_and_wrist_m3x14_m3x18_status": "UNCONDITIONAL_GO (recessed -0.33..-1.10 mm on all 5 spread/opp; +2.50 mm axial palm cavity clearance on both wrist bolts)."
+  }
+}

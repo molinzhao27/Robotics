@@ -1,0 +1,423 @@
+{
+  "joints": {
+    "index_mcp": {
+      "mirror": true,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "95": {
+          "pinion_deg": 95.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0112
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 1.9014
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 1.9012
+        },
+        "95": {
+          "pinion_deg": -95.0,
+          "overlap_mm3": 1.5387
+        }
+      }
+    },
+    "index_pip": {
+      "mirror": true,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "110": {
+          "pinion_deg": 110.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0104
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 1.9013
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 1.9014
+        },
+        "110": {
+          "pinion_deg": -110.0,
+          "overlap_mm3": 0.7615
+        }
+      }
+    },
+    "middle_mcp": {
+      "mirror": true,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "95": {
+          "pinion_deg": 95.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0112
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 1.9014
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 1.9012
+        },
+        "95": {
+          "pinion_deg": -95.0,
+          "overlap_mm3": 1.5387
+        }
+      }
+    },
+    "middle_pip": {
+      "mirror": true,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "110": {
+          "pinion_deg": 110.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0104
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 1.9013
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 1.9014
+        },
+        "110": {
+          "pinion_deg": -110.0,
+          "overlap_mm3": 0.7615
+        }
+      }
+    },
+    "ring_mcp": {
+      "mirror": true,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "95": {
+          "pinion_deg": 95.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0112
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 1.9014
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 1.9012
+        },
+        "95": {
+          "pinion_deg": -95.0,
+          "overlap_mm3": 1.5387
+        }
+      }
+    },
+    "ring_pip": {
+      "mirror": true,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "110": {
+          "pinion_deg": 110.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0104
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 1.9013
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 1.9014
+        },
+        "110": {
+          "pinion_deg": -110.0,
+          "overlap_mm3": 0.7615
+        }
+      }
+    },
+    "little_mcp": {
+      "mirror": false,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "87": {
+          "pinion_deg": -87.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 1.9014
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 1.9012
+        },
+        "87": {
+          "pinion_deg": 87.0,
+          "overlap_mm3": 1.4456
+        }
+      }
+    },
+    "little_pip": {
+      "mirror": false,
+      "fixed_pinion_angle": {
+        "0": {
+          "pinion_deg": -0.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "22.5": {
+          "pinion_deg": -22.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0109
+        },
+        "45": {
+          "pinion_deg": -45.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0106
+        },
+        "67.5": {
+          "pinion_deg": -67.5,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0111
+        },
+        "110": {
+          "pinion_deg": -110.0,
+          "overlap_mm3": 0.0,
+          "min_gap_mm": 0.0104
+        }
+      },
+      "assemble_py_inverted": {
+        "0": {
+          "pinion_deg": 0.0,
+          "overlap_mm3": 0.0
+        },
+        "22.5": {
+          "pinion_deg": 22.5,
+          "overlap_mm3": 1.9013
+        },
+        "45": {
+          "pinion_deg": 45.0,
+          "overlap_mm3": 0.0
+        },
+        "67.5": {
+          "pinion_deg": 67.5,
+          "overlap_mm3": 1.9014
+        },
+        "110": {
+          "pinion_deg": 110.0,
+          "overlap_mm3": 0.7615
+        }
+      }
+    }
+  },
+  "all_8_fixed_pass": true,
+  "all_8_inverted_clash": false,
+  "seconds": 68.0
+}

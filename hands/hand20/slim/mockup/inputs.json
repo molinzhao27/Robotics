@@ -1,0 +1,1041 @@
+{
+ "schema": "hand20.mockup.inputs.v1",
+ "source": {
+  "file": "slim/architecture/profile.json",
+  "schema": "hand20.slim.v0.2",
+  "sha256": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+  "skeleton_sha256": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18"
+ },
+ "lengths": {
+  "index": [
+   46.064,
+   25.241,
+   24.61
+  ],
+  "middle": [
+   49.956,
+   27.344,
+   26.187
+  ],
+  "ring": [
+   45.778,
+   25.489,
+   23.857
+  ],
+  "little": [
+   31.165,
+   22.577,
+   21.455
+  ],
+  "thumb": [
+   24.378,
+   30.815,
+   28.396
+  ]
+ },
+ "spread_offset": 24,
+ "cmc_offset": [
+  0,
+  24,
+  -10
+ ],
+ "thumb_roll": -70,
+ "drive_stack_x": [
+  -11.25,
+  11.2
+ ],
+ "tip_allowance": 2,
+ "pip_derate": {
+  "little": [
+   80,
+   0.5
+  ]
+ },
+ "joints": [
+  {
+   "name": "index_spread",
+   "digit": "index",
+   "parent": "palm",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -31.7
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     68.55
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.63
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "limits": [
+    -15,
+    2
+   ]
+  },
+  {
+   "name": "index_mcp",
+   "digit": "index",
+   "parent": "index_spread",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     24.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    -5,
+    95
+   ]
+  },
+  {
+   "name": "index_pip",
+   "digit": "index",
+   "parent": "index_mcp",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     46.064
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    110
+   ]
+  },
+  {
+   "name": "index_dip",
+   "digit": "index",
+   "parent": "index_pip",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     25.241
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    80
+   ]
+  },
+  {
+   "name": "middle_spread",
+   "digit": "middle",
+   "parent": "palm",
+   "origin": [
+    [
+     0.999847695156,
+     0.017452406437,
+     0.0,
+     -8.318857754495
+    ],
+    [
+     -0.017452406437,
+     0.999847695156,
+     0.0,
+     70.763655316247
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.47
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "limits": [
+    -7,
+    7
+   ]
+  },
+  {
+   "name": "middle_mcp",
+   "digit": "middle",
+   "parent": "middle_spread",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     24.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    -5,
+    95
+   ]
+  },
+  {
+   "name": "middle_pip",
+   "digit": "middle",
+   "parent": "middle_mcp",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     49.956
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    110
+   ]
+  },
+  {
+   "name": "middle_dip",
+   "digit": "middle",
+   "parent": "middle_pip",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     27.344
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    80
+   ]
+  },
+  {
+   "name": "ring_spread",
+   "digit": "ring",
+   "parent": "palm",
+   "origin": [
+    [
+     0.998806137341,
+     0.048849769796,
+     0.0,
+     15.127605524905
+    ],
+    [
+     -0.048849769796,
+     0.998806137341,
+     0.0,
+     66.268652703806
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "limits": [
+    -7,
+    8
+   ]
+  },
+  {
+   "name": "ring_mcp",
+   "digit": "ring",
+   "parent": "ring_spread",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     24.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    -5,
+    95
+   ]
+  },
+  {
+   "name": "ring_pip",
+   "digit": "ring",
+   "parent": "ring_mcp",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     45.778
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    110
+   ]
+  },
+  {
+   "name": "ring_dip",
+   "digit": "ring",
+   "parent": "ring_pip",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     25.489
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    80
+   ]
+  },
+  {
+   "name": "little_spread",
+   "digit": "little",
+   "parent": "palm",
+   "origin": [
+    [
+     0.998536670326,
+     0.054078812985,
+     0.0,
+     37.902108488365
+    ],
+    [
+     -0.054078812985,
+     0.998536670326,
+     0.0,
+     55.435119912171
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     -3.68
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "limits": [
+    -3,
+    16
+   ]
+  },
+  {
+   "name": "little_mcp",
+   "digit": "little",
+   "parent": "little_spread",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     24.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    -5,
+    95
+   ]
+  },
+  {
+   "name": "little_pip",
+   "digit": "little",
+   "parent": "little_mcp",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     31.165
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    110
+   ]
+  },
+  {
+   "name": "little_dip",
+   "digit": "little",
+   "parent": "little_pip",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     22.577
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    80
+   ]
+  },
+  {
+   "name": "thumb_opposition",
+   "digit": "thumb",
+   "parent": "palm",
+   "origin": [
+    [
+     0.719846310393,
+     -0.642787609687,
+     0.262002630229,
+     -34.0
+    ],
+    [
+     0.604022773555,
+     0.766044443119,
+     0.219846310393,
+     21.0
+    ],
+    [
+     -0.342020143326,
+     0.0,
+     0.939692620786,
+     -4.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "limits": [
+    -20,
+    85
+   ]
+  },
+  {
+   "name": "thumb_cmc",
+   "digit": "thumb",
+   "parent": "thumb_opposition",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     24.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     -10.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    -15,
+    65
+   ]
+  },
+  {
+   "name": "thumb_mcp",
+   "digit": "thumb",
+   "parent": "thumb_cmc",
+   "origin": [
+    [
+     0.342020143326,
+     0.0,
+     -0.939692620786,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     24.378
+    ],
+    [
+     0.939692620786,
+     0.0,
+     0.342020143326,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    75
+   ]
+  },
+  {
+   "name": "thumb_ip",
+   "digit": "thumb",
+   "parent": "thumb_mcp",
+   "origin": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     30.815
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "axis": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "limits": [
+    0,
+    80
+   ]
+  }
+ ],
+ "poses": {
+  "neutral": {},
+  "personal": {
+   "index_spread": -0.15,
+   "middle_spread": 0.2,
+   "ring_spread": 0.09,
+   "little_spread": 0.03,
+   "thumb_opposition": 26.47,
+   "thumb_cmc": 10.35,
+   "thumb_mcp": 9.45,
+   "thumb_ip": 5.86
+  },
+  "spread": {
+   "index_spread": -10.19,
+   "middle_spread": -2.96,
+   "ring_spread": 1.93,
+   "little_spread": 9.01,
+   "thumb_opposition": 0.42,
+   "thumb_cmc": -5.39,
+   "thumb_mcp": 16.24,
+   "thumb_ip": 15.98
+  },
+  "rest": {
+   "index_mcp": 17.87,
+   "index_pip": 29.1,
+   "index_dip": 12.47,
+   "middle_mcp": 21.96,
+   "middle_pip": 31.27,
+   "middle_dip": 13.52,
+   "ring_mcp": 22.97,
+   "ring_pip": 31.67,
+   "ring_dip": 13.68,
+   "little_mcp": 20.22,
+   "little_pip": 37.17,
+   "little_dip": 17.98,
+   "thumb_opposition": 23.33,
+   "thumb_cmc": 6.01,
+   "thumb_mcp": 29.22,
+   "thumb_ip": 0.32
+  },
+  "pinch_index": {
+   "index_spread": 1.21,
+   "index_mcp": 28.05,
+   "index_pip": 56.61,
+   "index_dip": 79.5,
+   "middle_mcp": 15.0,
+   "middle_pip": 20.0,
+   "middle_dip": 10.0,
+   "ring_mcp": 15.0,
+   "ring_pip": 20.0,
+   "ring_dip": 10.0,
+   "little_mcp": 15.0,
+   "little_pip": 20.0,
+   "little_dip": 10.0,
+   "thumb_opposition": 42.54,
+   "thumb_cmc": 5.5,
+   "thumb_mcp": 0.5,
+   "thumb_ip": 0.5
+  },
+  "pinch_middle": {
+   "index_mcp": 15.0,
+   "index_pip": 20.0,
+   "index_dip": 10.0,
+   "middle_spread": 2.18,
+   "middle_mcp": 34.68,
+   "middle_pip": 68.71,
+   "middle_dip": 61.9,
+   "ring_mcp": 15.0,
+   "ring_pip": 20.0,
+   "ring_dip": 10.0,
+   "little_mcp": 15.0,
+   "little_pip": 20.0,
+   "little_dip": 10.0,
+   "thumb_opposition": 56.38,
+   "thumb_cmc": 6.19,
+   "thumb_mcp": 1.0,
+   "thumb_ip": 0.51
+  },
+  "pinch_ring": {
+   "index_mcp": 15.0,
+   "index_pip": 20.0,
+   "index_dip": 10.0,
+   "middle_mcp": 15.0,
+   "middle_pip": 20.0,
+   "middle_dip": 10.0,
+   "ring_spread": 0.44,
+   "ring_mcp": 46.48,
+   "ring_pip": 56.69,
+   "ring_dip": 58.0,
+   "little_mcp": 15.0,
+   "little_pip": 20.0,
+   "little_dip": 10.0,
+   "thumb_opposition": 70.9,
+   "thumb_cmc": 5.5,
+   "thumb_mcp": 0.5,
+   "thumb_ip": 0.5
+  },
+  "pinch_little": {
+   "index_mcp": 15.0,
+   "index_pip": 20.0,
+   "index_dip": 10.0,
+   "middle_mcp": 15.0,
+   "middle_pip": 20.0,
+   "middle_dip": 10.0,
+   "ring_mcp": 15.0,
+   "ring_pip": 20.0,
+   "ring_dip": 10.0,
+   "little_spread": -0.53,
+   "little_mcp": 62.33,
+   "little_pip": 63.77,
+   "little_dip": 19.63,
+   "thumb_opposition": 75.23,
+   "thumb_cmc": 10.65,
+   "thumb_mcp": 15.3,
+   "thumb_ip": 33.31
+  },
+  "fist": {
+   "index_mcp": 59.0,
+   "index_pip": 94.0,
+   "index_dip": 61.0,
+   "middle_mcp": 72.0,
+   "middle_pip": 96.0,
+   "middle_dip": 62.0,
+   "ring_mcp": 76.0,
+   "ring_pip": 90.0,
+   "ring_dip": 55.0,
+   "little_mcp": 72.0,
+   "little_pip": 85.0,
+   "little_dip": 50.0,
+   "thumb_opposition": 47.19,
+   "thumb_cmc": 29.62,
+   "thumb_mcp": 58.68
+  },
+  "pinch": {
+   "index_spread": 1.21,
+   "index_mcp": 28.05,
+   "index_pip": 56.61,
+   "index_dip": 79.5,
+   "middle_mcp": 15.0,
+   "middle_pip": 20.0,
+   "middle_dip": 10.0,
+   "ring_mcp": 15.0,
+   "ring_pip": 20.0,
+   "ring_dip": 10.0,
+   "little_mcp": 15.0,
+   "little_pip": 20.0,
+   "little_dip": 10.0,
+   "thumb_opposition": 42.54,
+   "thumb_cmc": 5.5,
+   "thumb_mcp": 0.5,
+   "thumb_ip": 0.5
+  },
+  "hero": {
+   "index_spread": -6.0,
+   "index_mcp": 4.0,
+   "index_pip": 13.0,
+   "index_dip": 9.0,
+   "middle_spread": -2.0,
+   "middle_mcp": 15.0,
+   "middle_pip": 21.0,
+   "middle_dip": 14.0,
+   "ring_spread": 1.0,
+   "ring_mcp": 32.0,
+   "ring_pip": 40.0,
+   "ring_dip": 22.0,
+   "little_spread": 4.5,
+   "little_mcp": 43.0,
+   "little_pip": 48.0,
+   "little_dip": 28.0,
+   "thumb_opposition": 23.33,
+   "thumb_cmc": 6.01,
+   "thumb_mcp": 29.22,
+   "thumb_ip": 0.32
+  },
+  "open": {
+   "index_spread": -8.0,
+   "middle_spread": -2.0,
+   "ring_spread": 2.2,
+   "little_spread": 6.9,
+   "thumb_opposition": 0.42,
+   "thumb_cmc": -5.39,
+   "thumb_mcp": 16.24,
+   "thumb_ip": 15.98
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "index_spread": {
+    "bare_carrier": "seat",
+    "insertion_envelope_interference_mm3": 0.0,
+    "neutral_key_lane_diameter_mm": 4,
+    "parts_checked": 74
+  },
+  "index_mcp": {
+    "bare_carrier": "index_spread_yoke",
+    "insertion_envelope_interference_mm3": 0.0,
+    "neutral_key_lane_diameter_mm": 4,
+    "parts_checked": 74
+  },
+  "index_pip": {
+    "bare_carrier": "index_pip_seat",
+    "insertion_envelope_interference_mm3": 0.0,
+    "neutral_key_lane_diameter_mm": 4,
+    "parts_checked": 74
+  },
+  "index_dip": {
+    "bare_carrier": "index_pip_yoke",
+    "insertion_envelope_interference_mm3": 0.0,
+    "neutral_key_lane_diameter_mm": 4,
+    "parts_checked": 74
+  }
+}

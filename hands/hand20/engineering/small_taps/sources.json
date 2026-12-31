@@ -1,0 +1,123 @@
+{
+ "read_on": "2026-12-30",
+ "sources": [
+  {
+   "id": "T1",
+   "title": "AmesWeb, metric internal thread chart, ASME B1.13M, class 6H",
+   "url": "https://amesweb.info/Screws/metric-internal-thread-dimensions-chart.aspx",
+   "used": "M1.6x0.35: minor 1.221 to 1.321, pitch 1.373 to 1.458, major 1.600 min, 1.736 tool-design reference. M2x0.4: minor 1.567 to 1.679, pitch 1.740 to 1.830, major reference 2.148",
+   "note": "Secondary chart. The page says the major maximum is not normally specified",
+   "sha256": "3a1ddbec5a278e82a3d974390cbf764d2b82d76913f6b78f17184c9e67f3a003"
+  },
+  {
+   "id": "T2",
+   "title": "ISO 965-2:2024, limits of sizes for 6H and 6g",
+   "url": "https://www.iso.org/standard/87890.html",
+   "used": "Governing standard, title and scope only",
+   "note": "Paywalled. The table itself was not read"
+  },
+  {
+   "id": "Y1",
+   "title": "Yamawa European Catalogue YEU23, SP 1.5P spiral fluted taps",
+   "url": "https://www.yamawa.eu/files/Yamawa_European_Catalogue_YEU23.pdf",
+   "where": "printed pages 150 and 151, PDF pages 152 and 153",
+   "used": "SY1.6DPNEBA: M1.6x0.35, class P1, 1.5P chamfer, hole 1.25 to 1.30, overall 36, thread 6.3, shank 3. SY2.0EPNEBA: M2x0.4, hole 1.60 to 1.65. Listed for ISO groups P1 to P4 and N1 to N4. Stock mark: check stock JP",
+   "sha256": "65f626eba76d6c4c8ddf06708741f4a4ec97a6c7c7702bd4e6c92ef76d34ba3f"
+  },
+  {
+   "id": "Y2",
+   "title": "Same catalogue, technical pages",
+   "url": "https://www.yamawa.eu/files/Yamawa_European_Catalogue_YEU23.pdf",
+   "where": "PDF pages 26, 27, 624, 634, 650, 740",
+   "used": "7075 is group N1. 17-4PH (1.4548, SUS 630) is a PH stainless, group P8. M1.6x0.35 6H pitch tolerance 85 um. P1 tap pitch limits +10 to +25 um. An external centre lies ahead of the chamfer and outside the stated tool length",
+   "note": "The SP 1.5P page does not state whether this tap has an external centre",
+   "sha256": "65f626eba76d6c4c8ddf06708741f4a4ec97a6c7c7702bd4e6c92ef76d34ba3f"
+  },
+  {
+   "id": "O1",
+   "title": "OSG 22801, EXOCARB CHT, M1.6x0.35 carbide tap",
+   "url": "https://osgtool.com/22801",
+   "used": "Straight flute, helix 0, 3 flutes, brazed carbide, limit OH3, meets 6H, 1.5P chamfer 0.020669 in (0.525 mm). Rated best for 6061 and 7075, cast aluminium, copper alloys, cast iron and cobalt-chrome. No steel or stainless rating",
+   "note": "Read from the specification data in the page",
+   "sha256": "eccc953451b0016a0ce3ec2c53409f24798921bf730276d4a0af458f6d36f772"
+  },
+  {
+   "id": "O2",
+   "title": "OSG List 349, EXOCARB CHT",
+   "url": "https://osgtool.com/content/literature/8002024CA/List%20349%20-%20EXOCARB%20CHT.pdf",
+   "used": "22801 M1.6x0.35 and 22804 M2x0.4, both 1.5P, straight flute, helix 0",
+   "note": "OH3 is not converted to a size here",
+   "sha256": "6ebdbd30fc2a4e293c856c8bc0d529b3c76fa9578eaabd6bbf47f9fc58eb576d"
+  },
+  {
+   "id": "O3",
+   "title": "OSG 1410100101, HY-PRO NRT forming tap, M1.6x0.35",
+   "url": "https://osgtool.com/1410100101",
+   "used": "Rated good for 17-4PH and for hardened steel at 35 HRC, 2.5P chamfer",
+   "note": "A forming tap, which this project does not allow. Not proposed",
+   "sha256": "2870d8f2971157b0b081fcb7f29bc3ba448cdfc93bf2a7619e2048b7f362096e"
+  },
+  {
+   "id": "D1",
+   "title": "Kennametal Tech Tip 65, chamfer length for blind holes",
+   "url": "https://cdn.mscdirect.com//global/media/pdf/product/kmt-tech-tips-chamfer.pdf",
+   "used": "Longest chamfer = drill depth - full thread - one pitch",
+   "sha256": "ae0b69f56fb1b9a13831c2de110bed3a0ee8a7554df381948ed5883b116187e9"
+  },
+  {
+   "id": "D2",
+   "title": "Tapmatic, Tapping Questions Handbook",
+   "url": "http://media.whydevelop.com/t/www.tapmatic.com/uploads/files/Tapping_Questions_HB.pdf",
+   "where": "page 11",
+   "used": "Clearance = chamfer teeth + one pitch + 1 mm",
+   "sha256": "b0fd7061a77ff6513134c4d450590befd1ebec595860c72fdbba1917327ac22a"
+  },
+  {
+   "id": "D3",
+   "title": "Cutting Tool Engineering, Tapping Deep Holes",
+   "url": "https://www.ctemag.com/news/articles/tapping-deep-hole",
+   "used": "Taps of 3/8 in and smaller often keep an external centre, typically about half the major diameter long",
+   "note": "Rule of thumb. 0.80 on M1.6 is our arithmetic from it",
+   "sha256": "3797054f1f97e5bd285518a411d36160a4a1a0b7c49ec287b9cd921b9d6686c2"
+  },
+  {
+   "id": "M1",
+   "title": "Hoffmann GARANT Master TM 139625 M1,6, single-profile thread mill",
+   "url": "https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_3409908.pdf",
+   "used": "Cutter 1.17, flute length 0.46, thread depth 4.8, overhang 5.6, shank 6, blind holes to 3xD, AlTiN",
+   "note": "The sheet claims a wide material range. It does not name 7075",
+   "sha256": "67ec7f0ef0f87049f7a69cc5c2416f073846234c89f7a3fbd08589a4d74d1aad"
+  },
+  {
+   "id": "M2",
+   "title": "Harvey Tool 890316, M1.6 single-form thread mill",
+   "url": "https://www.harveytool.com/products/tool-details-890316",
+   "used": "Cutter 1.160, greatest thread depth 2.100. Too short for 2.60",
+   "sha256": "590150c4278354af2a361eec5c22b1804a8feba7e00d1f821b9301272b6b7a67"
+  },
+  {
+   "id": "M3",
+   "title": "OSG 3900498, M1.6x0.35 thread mill",
+   "url": "https://osgtool.com/3900498",
+   "used": "Cutter 1.20, cut length 0.36, neck 4.35, shank 3",
+   "note": "Name marks it for stainless",
+   "sha256": "b8cead3c787abc18062df64843cd36e0c011f43e6c810a8002d226ba9ca065e0"
+  },
+  {
+   "id": "C1",
+   "title": "MIL-A-8625F, anodic coatings for aluminium",
+   "url": "https://usanodize.com/wp-content/uploads/MIL-A-8625F.pdf",
+   "where": "6.10.1, 6.10.1.1 and 6.10.2",
+   "used": "Growth is half the coating per surface. A 60 degree thread pitch diameter moves four times the growth. Film in small and tapped holes can vary from none to full",
+   "note": "Now superseded in name by MIL-PRF-8625. Guidance, not a coating callout for this part",
+   "sha256": "da9005988a3af7be598b3e11e853b7d0f326bb6a2363093b74dcb468ea80aa5a"
+  },
+  {
+   "id": "N1",
+   "title": "NBK SNZCXS-M1.6 product data, search extract",
+   "url": "https://nbk1560.com/images/en/product/hexalobularscrew/SNZCXS/SNZCXS_1.pdf",
+   "used": "M1.6x0.35, length 4, head 2.4 x 0.5, 0.1 N m maximum tightening torque",
+   "note": "File returned HTTP 403 and 503. No length tolerance, point shape or incomplete-thread length found"
+  }
+ ]
+}

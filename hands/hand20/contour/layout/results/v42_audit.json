@@ -1,0 +1,1074 @@
+{
+  "schema": "contour.v42_ready_audit.v0.4",
+  "metal_delivery": "delivery_v42",
+  "cable_variant": "ss045",
+  "thumb_source": "core34/hand20/slim/thumb.py (live cold build)",
+  "thumb_registration_error_mm": 0.0,
+  "thumb_rule_contour_distinct": "CMC >= -5 deg when opposition >= 40 deg; opposition <= 83.5 deg",
+  "palm_v04_brep_overlaps": [],
+  "palm_v04_wall_feathers": {
+    "palm_frame": {
+      "area_share_under_0p8mm": 0.0112,
+      "area_share_under_1p1mm": 0.0273,
+      "median_mm": 1.5,
+      "top_thin_cells": [
+        {
+          "cell_mm": [
+            -30,
+            -6,
+            -6
+          ],
+          "hits": 14,
+          "min_mm": 0.04,
+          "median_mm": 0.47
+        },
+        {
+          "cell_mm": [
+            30,
+            36,
+            -12
+          ],
+          "hits": 12,
+          "min_mm": 0.28,
+          "median_mm": 0.47
+        },
+        {
+          "cell_mm": [
+            -30,
+            -6,
+            -12
+          ],
+          "hits": 10,
+          "min_mm": 0.02,
+          "median_mm": 0.29
+        },
+        {
+          "cell_mm": [
+            -24,
+            -6,
+            -12
+          ],
+          "hits": 10,
+          "min_mm": 0.03,
+          "median_mm": 0.44
+        },
+        {
+          "cell_mm": [
+            12,
+            18,
+            0
+          ],
+          "hits": 9,
+          "min_mm": 0.36,
+          "median_mm": 0.42
+        },
+        {
+          "cell_mm": [
+            30,
+            36,
+            0
+          ],
+          "hits": 8,
+          "min_mm": 0.2,
+          "median_mm": 0.3
+        },
+        {
+          "cell_mm": [
+            -24,
+            0,
+            -12
+          ],
+          "hits": 8,
+          "min_mm": 0.05,
+          "median_mm": 0.45
+        },
+        {
+          "cell_mm": [
+            -24,
+            54,
+            -12
+          ],
+          "hits": 8,
+          "min_mm": 0.53,
+          "median_mm": 0.53
+        }
+      ]
+    },
+    "palm_lid": {
+      "area_share_under_0p8mm": 0.0027,
+      "area_share_under_1p1mm": 0.0094,
+      "median_mm": 1.5,
+      "top_thin_cells": [
+        {
+          "cell_mm": [
+            -30,
+            -6,
+            12
+          ],
+          "hits": 8,
+          "min_mm": 0.04,
+          "median_mm": 0.36
+        },
+        {
+          "cell_mm": [
+            30,
+            -6,
+            12
+          ],
+          "hits": 6,
+          "min_mm": 0.03,
+          "median_mm": 0.29
+        },
+        {
+          "cell_mm": [
+            30,
+            -6,
+            6
+          ],
+          "hits": 6,
+          "min_mm": 0.39,
+          "median_mm": 0.64
+        },
+        {
+          "cell_mm": [
+            -30,
+            -18,
+            6
+          ],
+          "hits": 5,
+          "min_mm": 0.19,
+          "median_mm": 0.47
+        },
+        {
+          "cell_mm": [
+            -30,
+            -24,
+            6
+          ],
+          "hits": 5,
+          "min_mm": 0.12,
+          "median_mm": 0.26
+        },
+        {
+          "cell_mm": [
+            24,
+            -30,
+            6
+          ],
+          "hits": 4,
+          "min_mm": 0.09,
+          "median_mm": 0.29
+        },
+        {
+          "cell_mm": [
+            -30,
+            -6,
+            6
+          ],
+          "hits": 4,
+          "min_mm": 0.35,
+          "median_mm": 0.46
+        },
+        {
+          "cell_mm": [
+            24,
+            -18,
+            6
+          ],
+          "hits": 3,
+          "min_mm": 0.08,
+          "median_mm": 0.16
+        }
+      ]
+    }
+  },
+  "zero_a1_finger_proxies": true,
+  "poses": {
+    "neutral": {
+      "rule_breaks": [],
+      "little_coupling": {
+        "allowed": true,
+        "wheel_turn_deg": 0.0,
+        "limit_wheel_deg": 294.0,
+        "margin_wheel_deg": 294.0,
+        "linear_lhs": 0.0,
+        "linear_limit": 1587.6
+      },
+      "total_parts": 407,
+      "glb_kb": 30685,
+      "step_kb": 98377,
+      "d1_index_harness_vs_middle_strand_D_mm": 2.0,
+      "per_finger_c03_strands_vs_carrier_and_bridges": {
+        "index": {
+          "min_mm": [
+            0.3,
+            "c03_index_strand_P",
+            "metal_index_carrier_body"
+          ],
+          "contacts": []
+        },
+        "middle": {
+          "min_mm": [
+            0.247,
+            "c03_middle_strand_D",
+            "metal_middle_carrier_body"
+          ],
+          "contacts": []
+        },
+        "ring": {
+          "min_mm": [
+            0.3,
+            "c03_ring_strand_D",
+            "metal_ring_carrier_body"
+          ],
+          "contacts": []
+        },
+        "little": {
+          "min_mm": [
+            0.0,
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ],
+          "contacts": [
+            [
+              "c03_little_strand_D",
+              "metal_little_carrier_body"
+            ]
+          ]
+        }
+      },
+      "clearances_mm": {
+        "inter_digit_metal_v42": [
+          2.5,
+          "metal_little_mcp_bush_n",
+          "metal_ring_mcp_cap"
+        ],
+        "metal_v42_vs_palm_v04": [
+          1.139,
+          "metal_ring_carrier_body",
+          "palm_frame"
+        ],
+        "cable_c03_vs_palm_v04": [
+          0.175,
+          "c03_middle_strand_D",
+          "board_tray"
+        ],
+        "cable_c03_vs_core34_thumb": [
+          2.285,
+          "c03_index_drum",
+          "drive_thumb_opposition_stator"
+        ],
+        "core34_thumb_vs_palm_v04": [
+          7.977,
+          "drive_thumb_opposition_rotor",
+          "palm_frame"
+        ]
+      },
+      "contacts": {
+        "inter_digit_metal_v42": [],
+        "metal_v42_vs_palm_v04": [],
+        "cable_c03_vs_palm_v04": [],
+        "cable_c03_vs_core34_thumb": [],
+        "core34_thumb_vs_palm_v04": []
+      }
+    },
+    "rest": {
+      "rule_breaks": [],
+      "little_coupling": {
+        "allowed": true,
+        "wheel_turn_deg": 97.755,
+        "limit_wheel_deg": 294.0,
+        "margin_wheel_deg": 196.245,
+        "linear_lhs": 527.88,
+        "linear_limit": 1587.6
+      },
+      "total_parts": 407,
+      "glb_kb": null,
+      "step_kb": null,
+      "d1_index_harness_vs_middle_strand_D_mm": 2.0,
+      "per_finger_c03_strands_vs_carrier_and_bridges": {
+        "index": {
+          "min_mm": [
+            0.3,
+            "c03_index_strand_D",
+            "metal_index_carrier_body"
+          ],
+          "contacts": []
+        },
+        "middle": {
+          "min_mm": [
+            0.253,
+            "c03_middle_strand_D",
+            "metal_middle_carrier_body"
+          ],
+          "contacts": []
+        },
+        "ring": {
+          "min_mm": [
+            0.3,
+            "c03_ring_strand_D",
+            "metal_ring_carrier_body"
+          ],
+          "contacts": []
+        },
+        "little": {
+          "min_mm": [
+            0.0,
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ],
+          "contacts": [
+            [
+              "c03_little_strand_D",
+              "metal_little_carrier_body"
+            ]
+          ]
+        }
+      },
+      "clearances_mm": {
+        "inter_digit_metal_v42": [
+          2.105,
+          "metal_little_mcp_cap",
+          "metal_ring_mcp_cap"
+        ],
+        "metal_v42_vs_palm_v04": [
+          1.159,
+          "metal_ring_mcp_motor",
+          "yoke_ring"
+        ],
+        "cable_c03_vs_palm_v04": [
+          0.175,
+          "c03_middle_strand_D",
+          "board_tray"
+        ],
+        "cable_c03_vs_core34_thumb": [
+          2.291,
+          "c03_index_drum",
+          "drive_thumb_opposition_stator"
+        ],
+        "core34_thumb_vs_palm_v04": [
+          7.129,
+          "thumb_opposition_yoke",
+          "palm_frame"
+        ]
+      },
+      "contacts": {
+        "inter_digit_metal_v42": [],
+        "metal_v42_vs_palm_v04": [],
+        "cable_c03_vs_palm_v04": [],
+        "cable_c03_vs_core34_thumb": [],
+        "core34_thumb_vs_palm_v04": []
+      }
+    },
+    "graceful": {
+      "rule_breaks": [],
+      "little_coupling": {
+        "allowed": true,
+        "wheel_turn_deg": 263.481,
+        "limit_wheel_deg": 294.0,
+        "margin_wheel_deg": 30.519,
+        "linear_lhs": 1422.8,
+        "linear_limit": 1587.6
+      },
+      "total_parts": 407,
+      "glb_kb": 30268,
+      "step_kb": 98722,
+      "d1_index_harness_vs_middle_strand_D_mm": 2.0,
+      "per_finger_c03_strands_vs_carrier_and_bridges": {
+        "index": {
+          "min_mm": [
+            0.3,
+            "c03_index_strand_D",
+            "metal_index_carrier_body"
+          ],
+          "contacts": []
+        },
+        "middle": {
+          "min_mm": [
+            0.239,
+            "c03_middle_strand_D",
+            "metal_middle_carrier_body"
+          ],
+          "contacts": []
+        },
+        "ring": {
+          "min_mm": [
+            0.3,
+            "c03_ring_strand_D",
+            "metal_ring_carrier_body"
+          ],
+          "contacts": []
+        },
+        "little": {
+          "min_mm": [
+            0.0,
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ],
+          "contacts": [
+            [
+              "c03_little_strand_D",
+              "metal_little_carrier_body"
+            ]
+          ]
+        }
+      },
+      "clearances_mm": {
+        "inter_digit_metal_v42": [
+          3.299,
+          "metal_index_carrier_body",
+          "metal_middle_carrier_body"
+        ],
+        "metal_v42_vs_palm_v04": [
+          1.185,
+          "metal_ring_mcp_motor",
+          "yoke_ring"
+        ],
+        "cable_c03_vs_palm_v04": [
+          0.175,
+          "c03_middle_strand_D",
+          "board_tray"
+        ],
+        "cable_c03_vs_core34_thumb": [
+          2.293,
+          "c03_index_drum",
+          "drive_thumb_opposition_stator"
+        ],
+        "core34_thumb_vs_palm_v04": [
+          6.121,
+          "thumb_opposition_yoke",
+          "palm_frame"
+        ]
+      },
+      "contacts": {
+        "inter_digit_metal_v42": [],
+        "metal_v42_vs_palm_v04": [],
+        "cable_c03_vs_palm_v04": [],
+        "cable_c03_vs_core34_thumb": [],
+        "core34_thumb_vs_palm_v04": []
+      }
+    },
+    "fist": {
+      "rule_breaks": [],
+      "little_coupling": {
+        "allowed": true,
+        "wheel_turn_deg": 285.698,
+        "limit_wheel_deg": 294.0,
+        "margin_wheel_deg": 8.302,
+        "linear_lhs": 1542.77,
+        "linear_limit": 1587.6
+      },
+      "total_parts": 407,
+      "glb_kb": 30289,
+      "step_kb": null,
+      "d1_index_harness_vs_middle_strand_D_mm": 2.001,
+      "per_finger_c03_strands_vs_carrier_and_bridges": {
+        "index": {
+          "min_mm": [
+            0.3,
+            "c03_index_strand_D",
+            "metal_index_carrier_body"
+          ],
+          "contacts": []
+        },
+        "middle": {
+          "min_mm": [
+            0.3,
+            "c03_middle_strand_D",
+            "metal_middle_carrier_body"
+          ],
+          "contacts": []
+        },
+        "ring": {
+          "min_mm": [
+            0.3,
+            "c03_ring_strand_D",
+            "metal_ring_carrier_body"
+          ],
+          "contacts": []
+        },
+        "little": {
+          "min_mm": [
+            0.0,
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ],
+          "contacts": [
+            [
+              "c03_little_strand_D",
+              "metal_little_carrier_body"
+            ]
+          ]
+        }
+      },
+      "clearances_mm": {
+        "inter_digit_metal_v42": [
+          1.354,
+          "metal_little_pip_cap",
+          "metal_ring_pip_cap"
+        ],
+        "metal_v42_vs_palm_v04": [
+          0.835,
+          "metal_ring_carrier_body",
+          "palm_frame"
+        ],
+        "cable_c03_vs_palm_v04": [
+          0.174,
+          "c03_middle_strand_D",
+          "board_tray"
+        ],
+        "cable_c03_vs_core34_thumb": [
+          2.293,
+          "c03_index_drum",
+          "drive_thumb_opposition_stator"
+        ],
+        "core34_thumb_vs_palm_v04": [
+          5.3,
+          "thumb_opposition_yoke",
+          "palm_frame"
+        ]
+      },
+      "contacts": {
+        "inter_digit_metal_v42": [],
+        "metal_v42_vs_palm_v04": [],
+        "cable_c03_vs_palm_v04": [],
+        "cable_c03_vs_core34_thumb": [],
+        "core34_thumb_vs_palm_v04": []
+      }
+    },
+    "pinch_index": {
+      "rule_breaks": [],
+      "little_coupling": {
+        "allowed": true,
+        "wheel_turn_deg": 56.852,
+        "limit_wheel_deg": 294.0,
+        "margin_wheel_deg": 237.148,
+        "linear_lhs": 307.0,
+        "linear_limit": 1587.6
+      },
+      "total_parts": 407,
+      "glb_kb": 30466,
+      "step_kb": null,
+      "d1_index_harness_vs_middle_strand_D_mm": 2.0,
+      "per_finger_c03_strands_vs_carrier_and_bridges": {
+        "index": {
+          "min_mm": [
+            0.3,
+            "c03_index_strand_D",
+            "metal_index_carrier_body"
+          ],
+          "contacts": []
+        },
+        "middle": {
+          "min_mm": [
+            0.247,
+            "c03_middle_strand_D",
+            "metal_middle_carrier_body"
+          ],
+          "contacts": []
+        },
+        "ring": {
+          "min_mm": [
+            0.3,
+            "c03_ring_strand_D",
+            "metal_ring_carrier_body"
+          ],
+          "contacts": []
+        },
+        "little": {
+          "min_mm": [
+            0.0,
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ],
+          "contacts": [
+            [
+              "c03_little_strand_D",
+              "metal_little_carrier_body"
+            ]
+          ]
+        }
+      },
+      "clearances_mm": {
+        "inter_digit_metal_v42": [
+          2.5,
+          "metal_little_mcp_bush_n",
+          "metal_ring_mcp_cap"
+        ],
+        "metal_v42_vs_palm_v04": [
+          1.067,
+          "metal_index_mcp_motor",
+          "yoke_index"
+        ],
+        "cable_c03_vs_palm_v04": [
+          0.175,
+          "c03_middle_strand_D",
+          "board_tray"
+        ],
+        "cable_c03_vs_core34_thumb": [
+          2.291,
+          "c03_index_drum",
+          "drive_thumb_opposition_stator"
+        ],
+        "core34_thumb_vs_palm_v04": [
+          5.168,
+          "thumb_opposition_yoke",
+          "palm_frame"
+        ]
+      },
+      "contacts": {
+        "inter_digit_metal_v42": [],
+        "metal_v42_vs_palm_v04": [],
+        "cable_c03_vs_palm_v04": [],
+        "cable_c03_vs_core34_thumb": [],
+        "core34_thumb_vs_palm_v04": []
+      }
+    }
+  },
+  "path_samples": [
+    {
+      "segment": "neutral->rest",
+      "t": 0.25,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        7.984,
+        "drive_thumb_opposition_rotor",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        9.07,
+        "drive_thumb_opposition_rotor",
+        "c03_index_strand_D"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "neutral->rest",
+      "t": 0.5,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        7.986,
+        "drive_thumb_opposition_rotor",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        9.071,
+        "drive_thumb_opposition_rotor",
+        "c03_index_strand_D"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "neutral->rest",
+      "t": 0.75,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        7.866,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        9.068,
+        "drive_thumb_opposition_rotor",
+        "c03_index_strand_D"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "rest->graceful",
+      "t": 0.25,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        6.866,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        9.075,
+        "drive_thumb_opposition_rotor",
+        "c03_index_strand_D"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "rest->graceful",
+      "t": 0.5,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        6.611,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        9.064,
+        "drive_thumb_opposition_rotor",
+        "c03_index_strand_D"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "rest->graceful",
+      "t": 0.75,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        6.362,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        9.061,
+        "drive_thumb_opposition_rotor",
+        "c03_index_strand_D"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "graceful->fist",
+      "t": 0.25,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        5.906,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        8.006,
+        "thumb_cmc_yoke",
+        "c03_index_strand_P"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "graceful->fist",
+      "t": 0.5,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        5.697,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        7.457,
+        "thumb_cmc_yoke",
+        "c03_index_strand_P"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "graceful->fist",
+      "t": 0.75,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.174,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        5.495,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        6.949,
+        "thumb_cmc_yoke",
+        "c03_index_strand_P"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "rest->pinch_index",
+      "t": 0.25,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        6.589,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        9.278,
+        "drive_thumb_opposition_rotor",
+        "c03_index_strand_D"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "rest->pinch_index",
+      "t": 0.5,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        6.081,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        8.477,
+        "thumb_cmc_yoke",
+        "c03_index_strand_P"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    },
+    {
+      "segment": "rest->pinch_index",
+      "t": 0.75,
+      "rule_breaks": [],
+      "little_allowed": true,
+      "c03_strands_vs_palm_mm": [
+        0.175,
+        "c03_middle_strand_D",
+        "board_tray"
+      ],
+      "c03_strands_vs_carrier_bridges_mm": [
+        0.0,
+        "c03_little_strand_D",
+        "metal_little_carrier_body"
+      ],
+      "thumb_vs_palm_mm": [
+        5.607,
+        "thumb_opposition_yoke",
+        "palm_frame"
+      ],
+      "thumb_vs_c03_strands_mm": [
+        7.219,
+        "thumb_cmc_yoke",
+        "c03_index_strand_P"
+      ],
+      "contacts": {
+        "c_palm": [],
+        "c_bridges": [
+          [
+            "c03_little_strand_D",
+            "metal_little_carrier_body"
+          ]
+        ],
+        "thumb_palm": [],
+        "thumb_c03": []
+      }
+    }
+  ]
+}

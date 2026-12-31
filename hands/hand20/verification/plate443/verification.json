@@ -1,0 +1,63 @@
+{
+  "schema": "hand20.plate.verification.v1",
+  "scene": "2d0cb03c31f15ee5a79765d615679eb83c4164d2dcf0cc0dc676d9238eb5ab6e",
+  "method": "380b0c7f40708381fb2e24d090f6abd2419626435a3d613bd8bddb76a1e90b6e",
+  "plate_sha256": {
+    "manifest.json": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+    "assembly.step": "5785cd47a8dd40da276a7cfeaf92ddce51aa45968c176ebd1a34ffed2c3461f9",
+    "assembly.glb": "d33e9e51814a63a7a546360d17e4b6ea003cad6a18f2e4341b748805c2977c08"
+  },
+  "inventory_file_sha256": "70651fc6d7816723a3a92538cdae4f7d8f4bb44651e0ae6941eda622ed2d14db",
+  "allowlist_file_sha256": "fe3359d2205c80b3e2556978fe1a6f6bceed13c7149ad5b3464f218adfc34f06",
+  "evidence_sha256": {
+    "preflight.json": "ab27b6e79e46bcb407993411e964cf939e34c220aea6b746f9abbb06efb1a687",
+    "pinned.json": "b71a191eb2f502ba7875bd7f11b712a91a2b934a489d87a6e96d7ca77c6428b9",
+    "readback.json": "69ebd77334db407f01abebee97337b0f1f5a95af2c0c32a77e7e36dc5d70b54f",
+    "checked_inputs.json": "d1b3f4accdd90037ee2414b4a2fe2bc2dd174af1b3554c66ac98f800aa2ca571",
+    "native443.json": "9b1a94b74276a101920071eab87160596f181d4d47fd9bbe2cc3f48fc691b185",
+    "signed443.json": "1eb029969a2870e6eb8aa1d2c09359560f3bc4bd5a7098d04fffb3b011947ef7"
+  },
+  "operators_sha256": {
+    "plate_native.py": "e3f1cbade53a02291f9b598f53d9a43d6bf6af6d659d4eec63ad0b3db707bf28",
+    "plate_timing.py": "a6cec51e844a9b1dd3a025524a40ac0380dda6fa4b4504c750932b6cca55bc39",
+    "plate_verify.py": "fdd9c643a2f46ecf85c6ad61bc0ff5c6fdbd2f5d1f693534636eb668744e4bb5",
+    "inherited.sha256": "68a305845d3e9ba906e4f5389dc07213838aa3738e9421e8d773ecced8adb8fc"
+  },
+  "retained_hinges": 10,
+  "hinges": 20,
+  "moves": 44,
+  "ordered_readbacks": 88,
+  "interpolation_knots": 408,
+  "signed_direction_cases": 176,
+  "distinct_segments": 38,
+  "directed_native": 58,
+  "signed_segments_reswept": 27,
+  "one_clock_segments": 11,
+  "hinge_samples": 11980,
+  "distinct_synchronized_samples": 5430,
+  "signed_samples": 1150,
+  "terminal_core_samples": 28,
+  "controls_blocked": 14,
+  "rejections": {
+    "cross_variant": "wrong profile, variant, pose or guard",
+    "unregistered_manifest": "wrong native manifest",
+    "wire_bank": "foreign wire bank",
+    "altered_stl": "unsafe, stale or missing STL drive_index_dip_contacts",
+    "altered_motion_guard.py": "wrong or stale input slim/architecture/motion_guard.py",
+    "altered_shapes.npz": "wrong or stale input slim/wiring/shapes.npz",
+    "method_sha256": "other gaps",
+    "scene_sha256": "other gaps",
+    "inventory_sha256": "another export",
+    "skeleton_sha256": "another skeleton",
+    "stale_geometry": "source files changed",
+    "route_hash": "waypoints changed",
+    "held_move": "checked and refused",
+    "submicrodegree_change": "unregistered waypoint table",
+    "lost_pad_scope": "foreign edge",
+    "weakened_core": "unexpected contact leg or core gap",
+    "lost_sign": "missing timing sign",
+    "mutated_knot": "bad clock or reverse",
+    "wrong_reverse": "bad clock or reverse"
+  },
+  "motor_approval": false
+}

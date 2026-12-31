@@ -1,0 +1,518 @@
+{
+  "cable_variant": "ss045",
+  "poses": {
+    "neutral": {
+      "fixed_mesh_check": {
+        "index_mcp": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "index_pip": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_mcp": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_pip": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_mcp": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_pip": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_mcp": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_pip": {
+          "dist_mm": 0.0147,
+          "collide": false,
+          "pen_mm": 0.0
+        }
+      },
+      "min_gaps_mm": {
+        "metal_non_seat": [
+          0.0,
+          "gear_index_mcp_dowel",
+          "metal_index_mcp_dowel"
+        ],
+        "cable_strands": [
+          0.95,
+          "gear_index_mcp_hub",
+          "c03_index_strand_P"
+        ],
+        "cable_hardware": [
+          0.397,
+          "gear_little_pip_pinion",
+          "c03_little_pip_wheel"
+        ]
+      },
+      "unintended_count": 8,
+      "unintended": [
+        {
+          "gear": "gear_index_mcp_dowel",
+          "other": "metal_index_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_mcp_dowel",
+          "other": "metal_middle_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_mcp_dowel",
+          "other": "metal_ring_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_mcp_dowel",
+          "other": "metal_little_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_index_pip_dowel",
+          "other": "metal_index_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_pip_dowel",
+          "other": "metal_middle_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_pip_dowel",
+          "other": "metal_ring_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_pip_dowel",
+          "other": "metal_little_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        }
+      ]
+    },
+    "graceful": {
+      "fixed_mesh_check": {
+        "index_mcp": {
+          "dist_mm": 0.0155,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "index_pip": {
+          "dist_mm": 0.0157,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_mcp": {
+          "dist_mm": 0.0156,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_pip": {
+          "dist_mm": 0.0144,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_mcp": {
+          "dist_mm": 0.0144,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_pip": {
+          "dist_mm": 0.0142,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_mcp": {
+          "dist_mm": 0.0136,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_pip": {
+          "dist_mm": 0.0141,
+          "collide": false,
+          "pen_mm": 0.0
+        }
+      },
+      "min_gaps_mm": {
+        "metal_non_seat": [
+          0.0,
+          "gear_index_mcp_dowel",
+          "metal_index_mcp_dowel"
+        ],
+        "cable_strands": [
+          0.949,
+          "gear_middle_mcp_hub",
+          "c03_middle_strand_P"
+        ],
+        "cable_hardware": [
+          0.396,
+          "gear_little_pip_pinion",
+          "c03_little_pip_wheel"
+        ]
+      },
+      "unintended_count": 8,
+      "unintended": [
+        {
+          "gear": "gear_index_mcp_dowel",
+          "other": "metal_index_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_mcp_dowel",
+          "other": "metal_middle_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_mcp_dowel",
+          "other": "metal_ring_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_mcp_dowel",
+          "other": "metal_little_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_index_pip_dowel",
+          "other": "metal_index_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_pip_dowel",
+          "other": "metal_middle_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_pip_dowel",
+          "other": "metal_ring_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_pip_dowel",
+          "other": "metal_little_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        }
+      ]
+    },
+    "fist": {
+      "fixed_mesh_check": {
+        "index_mcp": {
+          "dist_mm": 0.0144,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "index_pip": {
+          "dist_mm": 0.0157,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_mcp": {
+          "dist_mm": 0.0154,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_pip": {
+          "dist_mm": 0.0157,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_mcp": {
+          "dist_mm": 0.0146,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_pip": {
+          "dist_mm": 0.0157,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_mcp": {
+          "dist_mm": 0.0148,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_pip": {
+          "dist_mm": 0.0161,
+          "collide": false,
+          "pen_mm": 0.0
+        }
+      },
+      "min_gaps_mm": {
+        "metal_non_seat": [
+          0.0,
+          "gear_index_mcp_dowel",
+          "metal_index_mcp_dowel"
+        ],
+        "cable_strands": [
+          1.079,
+          "gear_middle_pip_hub",
+          "c03_middle_strand_P"
+        ],
+        "cable_hardware": [
+          0.396,
+          "gear_middle_mcp_pinion",
+          "c03_middle_mcp_wheel"
+        ]
+      },
+      "unintended_count": 8,
+      "unintended": [
+        {
+          "gear": "gear_index_mcp_dowel",
+          "other": "metal_index_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_mcp_dowel",
+          "other": "metal_middle_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_mcp_dowel",
+          "other": "metal_ring_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_mcp_dowel",
+          "other": "metal_little_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_index_pip_dowel",
+          "other": "metal_index_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_pip_dowel",
+          "other": "metal_middle_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_pip_dowel",
+          "other": "metal_ring_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_pip_dowel",
+          "other": "metal_little_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        }
+      ]
+    },
+    "pinch_index": {
+      "fixed_mesh_check": {
+        "index_mcp": {
+          "dist_mm": 0.0142,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "index_pip": {
+          "dist_mm": 0.0143,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_mcp": {
+          "dist_mm": 0.0136,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "middle_pip": {
+          "dist_mm": 0.0153,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_mcp": {
+          "dist_mm": 0.0136,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "ring_pip": {
+          "dist_mm": 0.0153,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_mcp": {
+          "dist_mm": 0.0136,
+          "collide": false,
+          "pen_mm": 0.0
+        },
+        "little_pip": {
+          "dist_mm": 0.0153,
+          "collide": false,
+          "pen_mm": 0.0
+        }
+      },
+      "min_gaps_mm": {
+        "metal_non_seat": [
+          0.0,
+          "gear_index_mcp_dowel",
+          "metal_index_mcp_dowel"
+        ],
+        "cable_strands": [
+          0.763,
+          "gear_ring_mcp_rotor_screws",
+          "c03_ring_strand_P"
+        ],
+        "cable_hardware": [
+          0.336,
+          "gear_index_mcp_rotor_screws",
+          "c03_index_mcp_wheel"
+        ]
+      },
+      "unintended_count": 8,
+      "unintended": [
+        {
+          "gear": "gear_index_mcp_dowel",
+          "other": "metal_index_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_mcp_dowel",
+          "other": "metal_middle_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_mcp_dowel",
+          "other": "metal_ring_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_mcp_dowel",
+          "other": "metal_little_mcp_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 18.6306,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_index_pip_dowel",
+          "other": "metal_index_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_middle_pip_dowel",
+          "other": "metal_middle_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_ring_pip_dowel",
+          "other": "metal_ring_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        },
+        {
+          "gear": "gear_little_pip_dowel",
+          "other": "metal_little_pip_dowel",
+          "dist_mm": 0.0,
+          "pen_mm": 0.0,
+          "overlap_mm3": 15.5255,
+          "class": "DUPLICATE_HARDWARE_DOWEL"
+        }
+      ]
+    }
+  },
+  "seconds": 290.0
+}

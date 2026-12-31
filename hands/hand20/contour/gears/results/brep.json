@@ -1,0 +1,26 @@
+{
+ "index_mcp@0": {
+  "min_distance": 0.01003,
+  "common_volume": 0.0
+ },
+ "index_mcp@45": {
+  "min_distance": 0.01003,
+  "common_volume": 0.0
+ },
+ "index_mcp@49.5": {
+  "min_distance": 0.00984,
+  "common_volume": 0.0
+ },
+ "little_pip@0": {
+  "min_distance": 0.01003,
+  "common_volume": 0.0
+ },
+ "little_pip@45": {
+  "min_distance": 0.01003,
+  "common_volume": 0.0
+ },
+ "little_pip@49.5": {
+  "min_distance": 0.00984,
+  "common_volume": 0.0
+ }
+}

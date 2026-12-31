@@ -1,0 +1,1174 @@
+{
+  "solid_check": {
+    "index": {
+      "carrier_body": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 842.5
+      },
+      "bridge_dorsal": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 275.5
+      },
+      "bridge_palmar": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 255.3
+      }
+    },
+    "middle": {
+      "carrier_body": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 843.5
+      },
+      "bridge_dorsal": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 275.0
+      },
+      "bridge_palmar": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 255.4
+      }
+    },
+    "ring": {
+      "carrier_body": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 844.7
+      },
+      "bridge_dorsal": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 289.0
+      },
+      "bridge_palmar": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 255.4
+      }
+    },
+    "little": {
+      "carrier_body": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 836.2
+      },
+      "bridge_dorsal": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 299.0
+      },
+      "bridge_palmar": {
+        "valid": true,
+        "solids": 1,
+        "vol_mm3": 249.8
+      }
+    }
+  },
+  "named_poses": {
+    "neutral": {
+      "index": {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.663
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.741
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.352
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.581
+        }
+      },
+      "middle": {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.247
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.609
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.741
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.279
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.548
+        }
+      },
+      "ring": {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.741
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.37
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.612
+        }
+      },
+      "little": {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.538
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.273
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      }
+    },
+    "graceful": {
+      "index": {
+        "spread_deg": -7.5,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.414
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.733
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.318
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.58
+        }
+      },
+      "middle": {
+        "spread_deg": -2.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.238
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.543
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.738
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.269
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.547
+        }
+      },
+      "ring": {
+        "spread_deg": 1.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.828
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.376
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.612
+        }
+      },
+      "little": {
+        "spread_deg": 4.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.428
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.338
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      }
+    },
+    "fist": {
+      "index": {
+        "spread_deg": -8.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.397
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.835
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.317
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.58
+        }
+      },
+      "middle": {
+        "spread_deg": -9.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.299
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.305
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.245
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.525
+        }
+      },
+      "ring": {
+        "spread_deg": -2.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.604
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.832
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.359
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.612
+        }
+      },
+      "little": {
+        "spread_deg": -3.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.538
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.338
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      }
+    },
+    "pinch_index": {
+      "index": {
+        "spread_deg": -9.31,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.352
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.831
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.313
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.579
+        }
+      },
+      "middle": {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.247
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.609
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.73
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.279
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.548
+        }
+      },
+      "ring": {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.73
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.37
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.612
+        }
+      },
+      "little": {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.538
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.279
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      }
+    },
+    "spread": {
+      "index": {
+        "spread_deg": -12.22,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.276
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.251
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.741
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.307
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.576
+        }
+      },
+      "middle": {
+        "spread_deg": -3.13,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.238
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.505
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.741
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.264
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.547
+        }
+      },
+      "ring": {
+        "spread_deg": 4.41,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.303
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.73
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.399
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.611
+        }
+      },
+      "little": {
+        "spread_deg": 12.36,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.192
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.273
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.653
+        }
+      }
+    }
+  },
+  "spread_rom_extremes": {
+    "index": [
+      {
+        "spread_deg": -16.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.166
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.118
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.303
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.345
+        }
+      },
+      {
+        "spread_deg": -8.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.397
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.317
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.58
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.663
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.352
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.581
+        }
+      },
+      {
+        "spread_deg": 3.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.37
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.581
+        }
+      },
+      {
+        "spread_deg": 6.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.39
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.58
+        }
+      }
+    ],
+    "middle": [
+      {
+        "spread_deg": -9.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.299
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.305
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.245
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.525
+        }
+      },
+      {
+        "spread_deg": -4.5,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.237
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.459
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.258
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.547
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.247
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.609
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.279
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.548
+        }
+      },
+      {
+        "spread_deg": 4.5,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.307
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.547
+        }
+      },
+      {
+        "spread_deg": 9.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.34
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.546
+        }
+      }
+    ],
+    "ring": [
+      {
+        "spread_deg": -6.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.356
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.34
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.612
+        }
+      },
+      {
+        "spread_deg": -3.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.542
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.354
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.612
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.37
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.612
+        }
+      },
+      {
+        "spread_deg": 6.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.41
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.611
+        }
+      },
+      {
+        "spread_deg": 12.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.665
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 12.829
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.456
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.607
+        }
+      }
+    ],
+    "little": [
+      {
+        "spread_deg": -3.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.538
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.345
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      },
+      {
+        "spread_deg": -1.5,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.538
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.345
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.538
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.345
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      },
+      {
+        "spread_deg": 9.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.196
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.345
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.775
+        }
+      },
+      {
+        "spread_deg": 18.0,
+        "carrier_body|strand_D": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "carrier_body|strand_P": {
+          "overlap_mm3": 5e-05,
+          "dist_mm": 0.0
+        },
+        "bridge_dorsal|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.047
+        },
+        "bridge_dorsal|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.288
+        },
+        "bridge_palmar|strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 16.333
+        },
+        "bridge_palmar|strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.342
+        }
+      }
+    ]
+  }
+}

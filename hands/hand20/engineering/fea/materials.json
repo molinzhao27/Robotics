@@ -1,0 +1,95 @@
+{
+ "checked": "2026-12-30",
+ "materials": {
+  "17-4PH H900": {
+   "E_MPa": 197000,
+   "nu": 0.272,
+   "density_g_cm3": 7.8,
+   "yield_MPa": 1103,
+   "ultimate_MPa": 1310,
+   "yield_basis": "Lowest measured value found: 0.5 in bar in the Boeing study, 1103 MPa yield, 1343 ultimate. Producer strip data are higher, 1194 to 1289 yield. Ultimate 1310 is the usual H900 specification minimum and was not opened for this study.",
+   "fatigue_smooth_MPa": 655,
+   "fatigue_basis": "Smooth 6.35 mm rotating bending, R = -1. Failures at 662 to 676 MPa, one runout at 655 and one at 662.",
+   "sources": [
+    "cliffs",
+    "boeing"
+   ]
+  },
+  "7075-T651": {
+   "E_MPa": 71700,
+   "nu": 0.33,
+   "density_g_cm3": 2.81,
+   "yield_MPa": 372,
+   "ultimate_MPa": 462,
+   "yield_basis": "Lowest minimum in the Alcoa plate range 372 to 462 yield, 462 to 538 ultimate, 6.35 to 101.6 mm, long transverse. Plate near 12 mm sits toward the top of the range. Use the certificate for the bought thickness.",
+   "fatigue_smooth_MPa": 159,
+   "fatigue_basis": "Typical, 5e8 cycles, fully reversed, secondary listing. Not a minimum.",
+   "elastic_basis": "Handbook typical E and Poisson ratio from distributor listing, not in the Alcoa sheet.",
+   "sources": [
+    "alcoa",
+    "kmac"
+   ]
+  }
+ },
+ "sources": {
+  "cliffs": {
+   "title": "Cleveland-Cliffs 17-4 PH product data, 05.2021",
+   "url": "https://www.clevelandcliffs.com/_assets/_7ca91e985ad569110b88b94b8ef0eae3/clevelandcliffs/db/1190/10503/file/CLF_ProductData_17-4-PHSS_052021.pdf",
+   "used": "E 197 GPa, Poisson 0.272, density, H900 yield 1194/1248/1289 MPa in separate tables, chloride cracking table 12",
+   "sha256": "d84b055f52745f4daa2c94a1fd32e5f9f9f58feefe3352b00a3b9a5532c0968c"
+  },
+  "boeing": {
+   "title": "Boeing 1968 rotating bending data, 17-4PH H900, AD0691794, tabulated by University of Waterloo",
+   "url": "https://fde.uwaterloo.ca/Fde/Materials/SSteel/17-4_16-4_15-5PH/boeing17-4PH-H900.html",
+   "used": "yield 1103 MPa, ultimate 1343 MPa, R = -1 lives"
+  },
+  "alcoa": {
+   "title": "Alcoa Mill Products, Alloy 7075 plate and sheet",
+   "url": "https://www.voestalpine.com/highperformancemetals/usa/app/uploads/sites/294/2025/11/alloy7075techsheet.pdf",
+   "used": "T651 minimum long-transverse strength range",
+   "sha256": "24586cf636cf81939500d5c55b9c94578c64314d7b8d22ae37183df458bdda60"
+  },
+  "kmac": {
+   "title": "KMAC 7075-T651 typical properties",
+   "url": "https://kmac-distribution.com/technical/7075-t651-aluminum.htm",
+   "used": "E, Poisson ratio, 159 MPa at 5e8 cycles"
+  }
+ },
+ "baseline_thumb": {
+  "part": "handcad/thumb.py thumb_opposition_yoke, not Slim",
+  "file_sha256": "9dd8848150fa04a54ecbfe8485522da2d575ae71b9435d1802360f86177e281c",
+  "force_N": 2,
+  "method": "beam stress on the real section, worst straight-thumb tip direction, no concentration",
+  "published": {
+   "worst_y": 10.75,
+   "area_mm2": 6.9,
+   "bending_MPa": 152,
+   "at_y_11": {
+    "area_mm2": 7.3,
+    "bending_MPa": 138
+   }
+  },
+  "trial_reliefs": [
+   {
+    "plate_end": 12.2,
+    "notch": "R1.4 at Y 11.6",
+    "worst_y": 11.5,
+    "area_mm2": 10.73,
+    "bending_MPa": 75,
+    "added_mm3": 8.7
+   },
+   {
+    "plate_end": 12.8,
+    "notch": "R1.0 at Y 12.2",
+    "worst_y": 12.0,
+    "area_mm2": 12.33,
+    "bending_MPa": 64,
+    "added_mm3": 16.7,
+    "gap_to_own_motors_mm": 1.5,
+    "gap_to_cmc_yoke_mm": 10.87
+   }
+  ],
+  "not_checked": "fingers, palm, covers, wires, driver access, print or machining",
+  "status": "Superseded. The parent thread reports 12.881 mm2 and 49.86 MPa at Y 11 in revision 4a92a334abbf. Not rechecked here."
+ }
+}

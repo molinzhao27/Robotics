@@ -1,0 +1,187 @@
+<mujoco model="HAND20 slim">
+  <!-- SI, radians. Assumed servos and contact proxies. See slim/simulation/README.md -->
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.001" integrator="implicitfast" cone="elliptic" impratio="3" gravity="0 0 -9.81">
+    <flag filterparent="disable" />
+  </option>
+  <statistic center="0 0.08 -0.02" extent="0.28" />
+  <default>
+    <geom condim="3" solimp="0.9 0.97 0.002" friction="0.25 0 0" solref="0.006 1" />
+    <default class="output">
+      <joint type="hinge" armature="0.00025" damping="0.006" frictionloss="0.004" solreflimit="0.004 1" />
+      <position kp="4" kv="0.085" gear="1" forcerange="-0.21 0.21" group="0" />
+    </default>
+  </default>
+  <worldbody>
+    <body name="palm">
+      <inertial mass="0.2057995485975" pos="-0.001835193172262 0.03776363137664 -0.001423442263077" fullinertia="0.000210559122968 0.0001369283493798 0.0003308351504288 -7.345195193012e-06 3.413362473833e-06 -4.876824160333e-07" />
+      <geom name="palm_core" rgba="0.74 0.74 0.72 1" contype="2" conaffinity="4194303" type="box" pos="0.011 0.026 -0.00015" size="0.031 0.024 0.01035" />
+      <geom name="wrist" rgba="0.74 0.74 0.72 1" contype="2" conaffinity="4194303" type="box" pos="0 -0.0125 0" size="0.03 0.0125 0.0145" />
+      <geom name="index_rail" rgba="0.74 0.74 0.72 1" contype="2" conaffinity="4194303" type="capsule" fromto="-0.02536 0.04 0.00063 -0.0317 0.06155 0.00063" size="0.0082" />
+      <geom name="middle_rail" rgba="0.74 0.74 0.72 1" contype="2" conaffinity="4194303" type="capsule" fromto="-0.006655086203596 0.04 0.00147 -0.008318857754495 0.06376365531625 0.00147" size="0.0082" />
+      <geom name="ring_rail" rgba="0.74 0.74 0.72 1" contype="2" conaffinity="4194303" type="capsule" fromto="0.01210208441992 0.04 0 0.01512760552491 0.05926865270381 0" size="0.0082" />
+      <geom name="little_rail" rgba="0.74 0.74 0.72 1" contype="2" conaffinity="4194303" type="capsule" fromto="0.03032168679069 0.04 -0.00368 0.03790210848837 0.04843511991217 -0.00368" size="0.0082" />
+      <body name="index_spread" pos="-0.0317 0.06855 0.00063" quat="1 0 0 0">
+        <inertial mass="0.03798442159811" pos="-0.0005749855044597 0.01878003282902 0.001716312189493" fullinertia="4.133799887955e-06 1.750523830146e-06 3.923940562423e-06 1.114143996918e-07 -3.626589602184e-08 9.688222225689e-07" />
+        <joint class="output" name="index_spread" axis="0 0 -1" range="-0.2617993877991 0.03490658503989" />
+        <geom name="index_spread_pad" rgba="0.38 0.62 0.77 1" contype="4" conaffinity="4194301" type="sphere" pos="0 0.012 0" size="0.0082" />
+        <body name="index_mcp" pos="0 0.024 0" quat="1 0 0 0">
+          <inertial mass="0.04082657160827" pos="0.0007744876613998 0.03513311944278 1.457914526194e-05" fullinertia="1.089757557123e-05 2.006598314221e-06 1.141593503408e-05 1.59864685823e-06 8.800842975949e-10 -1.473975424735e-08" />
+          <joint class="output" name="index_mcp" axis="-1 0 0" range="-0.08726646259972 1.658062789395" />
+          <geom name="index_mcp_pad" rgba="0.38 0.62 0.77 1" contype="8" conaffinity="4194299" type="capsule" fromto="0 0.013 0 0 0.033064 0" size="0.0082" />
+          <body name="index_pip" pos="0 0.046064 0" quat="1 0 0 0">
+            <inertial mass="0.03166345742055" pos="0.0005511235198316 0.02114848304864 5.505463756451e-05" fullinertia="3.150560067753e-06 1.515535518213e-06 3.591735941966e-06 7.953145581887e-07 -4.573222275924e-09 1.841372648608e-08" />
+            <joint class="output" name="index_pip" axis="-1 0 0" range="0 1.919862177194" />
+            <geom name="index_pip_pad" rgba="0.38 0.62 0.77 1" contype="16" conaffinity="4194295" type="sphere" pos="0 0.0126205 0" size="0.0082" />
+            <body name="index_dip" pos="0 0.025241 0" quat="1 0 0 0">
+              <inertial mass="0.006036281346463" pos="0.005701685112396 0.006610625875957 -0.0001410461712117" fullinertia="4.559073158599e-07 1.913111797107e-07 5.171245542454e-07 1.739991083159e-07 -2.912558432006e-09 6.790336938399e-09" />
+              <joint class="output" name="index_dip" axis="-1 0 0" range="0 1.396263401595" />
+              <geom name="index_dip_pad" rgba="0.38 0.62 0.77 1" contype="32" conaffinity="4194287" type="capsule" fromto="0 0.012305 0 0 0.01686 0" size="0.00775" />
+              <site name="index_tip" pos="0 0.02461 0" size="0.0012" rgba="0.98 0.95 0.85 1" group="3" />
+            </body>
+            <geom name="index_dip_housing" rgba="0.46 0.49 0.52 1" contype="16" conaffinity="4194271" type="capsule" fromto="-0.0023 0.025241 0 0.0023 0.025241 0" size="0.0089" />
+          </body>
+          <geom name="index_pip_housing" rgba="0.46 0.49 0.52 1" contype="8" conaffinity="4194287" type="capsule" fromto="-0.0023 0.046064 0 0.0023 0.046064 0" size="0.0089" />
+        </body>
+        <geom name="index_mcp_housing" rgba="0.46 0.49 0.52 1" contype="4" conaffinity="4194295" type="capsule" fromto="-0.0023 0.024 0 0.0023 0.024 0" size="0.0089" />
+      </body>
+      <geom name="index_spread_housing" rgba="0.46 0.49 0.52 1" contype="2" conaffinity="4194299" type="capsule" fromto="-0.0317 0.06855 -0.00167 -0.0317 0.06855 0.00293" size="0.0089" />
+      <body name="middle_spread" pos="-0.008318857754495 0.07076365531625 0.00147" quat="0.9999619230642 0 0 -0.008726535498374">
+        <inertial mass="0.03798442159811" pos="-0.0005749855044597 0.01878003282902 0.001716312189493" fullinertia="4.133799887955e-06 1.750523830146e-06 3.923940562423e-06 1.114143996918e-07 -3.626589602184e-08 9.688222225689e-07" />
+        <joint class="output" name="middle_spread" axis="0 0 -1" range="-0.1221730476396 0.1221730476396" />
+        <geom name="middle_spread_pad" rgba="0.34 0.66 0.59 1" contype="64" conaffinity="4194301" type="sphere" pos="0 0.012 0" size="0.0082" />
+        <body name="middle_mcp" pos="0 0.024 0" quat="1 0 0 0">
+          <inertial mass="0.04213921733926" pos="0.000791946694251 0.03768505888787 4.938509021266e-06" fullinertia="1.310586588166e-05 2.08855775604e-06 1.36359392064e-05 1.745761054977e-06 1.073854514231e-09 -2.116709712616e-08" />
+          <joint class="output" name="middle_mcp" axis="-1 0 0" range="-0.08726646259972 1.658062789395" />
+          <geom name="middle_mcp_pad" rgba="0.34 0.66 0.59 1" contype="128" conaffinity="4194239" type="capsule" fromto="0 0.013 0 0 0.036956 0" size="0.0082" />
+          <body name="middle_pip" pos="0 0.049956 0" quat="1 0 0 0">
+            <inertial mass="0.03297702937092" pos="0.0005965828593919 0.02256835439624 4.724329952077e-05" fullinertia="3.658008368832e-06 1.574471811861e-06 4.107894113959e-06 8.787207966766e-07 -4.38914092266e-09 2.025054977182e-08" />
+            <joint class="output" name="middle_pip" axis="-1 0 0" range="0 1.919862177194" />
+            <geom name="middle_pip_pad" rgba="0.34 0.66 0.59 1" contype="256" conaffinity="4194175" type="capsule" fromto="0 0.013 0 0 0.014344 0" size="0.0082" />
+            <body name="middle_dip" pos="0 0.027344 0" quat="1 0 0 0">
+              <inertial mass="0.006393285802286" pos="0.005385845603541 0.007432449983451 -0.0001485439409148" fullinertia="5.329652765857e-07 2.101847546299e-07 6.066451232482e-07 2.020963276482e-07 -3.172717919586e-09 7.569563416051e-09" />
+              <joint class="output" name="middle_dip" axis="-1 0 0" range="0 1.396263401595" />
+              <geom name="middle_dip_pad" rgba="0.34 0.66 0.59 1" contype="512" conaffinity="4194047" type="capsule" fromto="0 0.013 0 0 0.018437 0" size="0.00775" />
+              <site name="middle_tip" pos="0 0.026187 0" size="0.0012" rgba="0.98 0.95 0.85 1" group="3" />
+            </body>
+            <geom name="middle_dip_housing" rgba="0.46 0.49 0.52 1" contype="256" conaffinity="4193791" type="capsule" fromto="-0.0023 0.027344 0 0.0023 0.027344 0" size="0.0089" />
+          </body>
+          <geom name="middle_pip_housing" rgba="0.46 0.49 0.52 1" contype="128" conaffinity="4194047" type="capsule" fromto="-0.0023 0.049956 0 0.0023 0.049956 0" size="0.0089" />
+        </body>
+        <geom name="middle_mcp_housing" rgba="0.46 0.49 0.52 1" contype="64" conaffinity="4194175" type="capsule" fromto="-0.0023 0.024 0 0.0023 0.024 0" size="0.0089" />
+      </body>
+      <geom name="middle_spread_housing" rgba="0.46 0.49 0.52 1" contype="2" conaffinity="4194239" type="capsule" fromto="-0.008318857754495 0.07076365531625 -0.00083 -0.008318857754495 0.07076365531625 0.00377" size="0.0089" />
+      <body name="ring_spread" pos="0.01512760552491 0.06626865270381 0" quat="0.9997014897812 0 0 -0.02443217815265">
+        <inertial mass="0.03798442159811" pos="-0.0005749842024442 0.01878003337606 0.001716310613125" fullinertia="4.13379967361e-06 1.750523317893e-06 3.92394061462e-06 1.114148343674e-07 -3.626630796388e-08 9.688218543458e-07" />
+        <joint class="output" name="ring_spread" axis="0 0 -1" range="-0.1221730476396 0.1396263401595" />
+        <geom name="ring_spread_pad" rgba="0.80 0.62 0.36 1" contype="1024" conaffinity="4194301" type="sphere" pos="0 0.012 0" size="0.0082" />
+        <body name="ring_mcp" pos="0 0.024 0" quat="1 0 0 0">
+          <inertial mass="0.04073004090542" pos="0.0007731003370032 0.03494396774138 1.531806626188e-05" fullinertia="1.074613351998e-05 2.000557944737e-06 1.126360796429e-05 1.587861500574e-06 8.595800652912e-10 -1.4273143951e-08" />
+          <joint class="output" name="ring_mcp" axis="-1 0 0" range="-0.08726646259972 1.658062789395" />
+          <geom name="ring_mcp_pad" rgba="0.80 0.62 0.36 1" contype="2048" conaffinity="4193279" type="capsule" fromto="0 0.013 0 0 0.032778 0" size="0.0082" />
+          <body name="ring_pip" pos="0 0.045778 0" quat="1 0 0 0">
+            <inertial mass="0.03181782678015" pos="0.0005565789566862 0.02131759410207 5.419366539059e-05" fullinertia="3.207140834567e-06 1.522457023086e-06 3.649346683545e-06 8.050855300585e-07 -4.563009262314e-09 1.865354469829e-08" />
+            <joint class="output" name="ring_pip" axis="-1 0 0" range="0 1.919862177194" />
+            <geom name="ring_pip_pad" rgba="0.80 0.62 0.36 1" contype="4096" conaffinity="4192255" type="sphere" pos="0 0.0127445 0" size="0.0082" />
+            <body name="ring_dip" pos="0 0.025489 0" quat="1 0 0 0">
+              <inertial mass="0.005865938073455" pos="0.00586594126155 0.006215877190664 -0.0001392664408539" fullinertia="4.216218521469e-07 1.818126329198e-07 4.764279700333e-07 1.605016832743e-07 -2.849534444241e-09 6.56616378819e-09" />
+              <joint class="output" name="ring_dip" axis="-1 0 0" range="0 1.396263401595" />
+              <geom name="ring_dip_pad" rgba="0.80 0.62 0.36 1" contype="8192" conaffinity="4190207" type="capsule" fromto="0 0.0119285 0 0 0.016107 0" size="0.00775" />
+              <site name="ring_tip" pos="0 0.023857 0" size="0.0012" rgba="0.98 0.95 0.85 1" group="3" />
+            </body>
+            <geom name="ring_dip_housing" rgba="0.46 0.49 0.52 1" contype="4096" conaffinity="4186111" type="capsule" fromto="-0.0023 0.025489 0 0.0023 0.025489 0" size="0.0089" />
+          </body>
+          <geom name="ring_pip_housing" rgba="0.46 0.49 0.52 1" contype="2048" conaffinity="4190207" type="capsule" fromto="-0.0023 0.045778 0 0.0023 0.045778 0" size="0.0089" />
+        </body>
+        <geom name="ring_mcp_housing" rgba="0.46 0.49 0.52 1" contype="1024" conaffinity="4192255" type="capsule" fromto="-0.0023 0.024 0 0.0023 0.024 0" size="0.0089" />
+      </body>
+      <geom name="ring_spread_housing" rgba="0.46 0.49 0.52 1" contype="2" conaffinity="4193279" type="capsule" fromto="0.01512760552491 0.06626865270381 -0.0023 0.01512760552491 0.06626865270381 0.0023" size="0.0089" />
+      <body name="little_spread" pos="0.03790210848837 0.05543511991217 -0.00368" quat="0.9996341006404 0 0 -0.02704930381533">
+        <inertial mass="0.03798442159811" pos="-0.0005749855044597 0.01878003282902 0.001716312189493" fullinertia="4.133799887955e-06 1.750523830146e-06 3.923940562423e-06 1.114143996918e-07 -3.626589602184e-08 9.688222225689e-07" />
+        <joint class="output" name="little_spread" axis="0 0 -1" range="-0.05235987755983 0.2792526803191" />
+        <geom name="little_spread_pad" rgba="0.73 0.46 0.44 1" contype="16384" conaffinity="4194301" type="sphere" pos="0 0.012 0" size="0.0082" />
+        <body name="little_mcp" pos="0 0.024 0" quat="1 0 0 0">
+          <inertial mass="0.03522403452894" pos="0.0006840065062613 0.0250129999935 5.875383815552e-05" fullinertia="4.792743616111e-06 1.675382665991e-06 5.263997594035e-06 1.042484267921e-06 -6.682070846056e-11 8.950242896992e-09" />
+          <joint class="output" name="little_mcp" axis="-1 0 0" range="-0.08726646259972 1.658062789395" />
+          <geom name="little_mcp_pad" rgba="0.73 0.46 0.44 1" contype="32768" conaffinity="4177919" type="capsule" fromto="0 0.013 0 0 0.018165 0" size="0.0082" />
+          <body name="little_pip" pos="0 0.031165 0" quat="1 0 0 0">
+            <inertial mass="0.03002796032871" pos="0.0004916743465781 0.01929794432628 5.793015313893e-05" fullinertia="2.596946121312e-06 1.443017655528e-06 3.026128132497e-06 6.920407229721e-07 -4.235154626483e-09 1.468882844451e-08" />
+            <joint class="output" name="little_pip" axis="-1 0 0" range="0 1.919862177194" />
+            <geom name="little_pip_pad" rgba="0.73 0.46 0.44 1" contype="65536" conaffinity="4161535" type="sphere" pos="0 0.0112885 0" size="0.0082" />
+            <body name="little_dip" pos="0 0.022577 0" quat="1 0 0 0">
+              <inertial mass="0.005141223366628" pos="0.0065500754812 0.004714400876917 -8.97730719131e-05" fullinertia="3.094408570862e-07 1.388594246767e-07 3.397476728973e-07 1.127475642054e-07 -1.555103550508e-09 3.846324571016e-09" />
+              <joint class="output" name="little_dip" axis="-1 0 0" range="0 1.396263401595" />
+              <geom name="little_dip_pad" rgba="0.73 0.46 0.44 1" contype="131072" conaffinity="4128767" type="capsule" fromto="0 0.0107275 0 0 0.013705 0" size="0.00775" />
+              <site name="little_tip" pos="0 0.021455 0" size="0.0012" rgba="0.98 0.95 0.85 1" group="3" />
+            </body>
+            <geom name="little_dip_housing" rgba="0.46 0.49 0.52 1" contype="65536" conaffinity="4063231" type="capsule" fromto="-0.0023 0.022577 0 0.0023 0.022577 0" size="0.0089" />
+          </body>
+          <geom name="little_pip_housing" rgba="0.46 0.49 0.52 1" contype="32768" conaffinity="4128767" type="capsule" fromto="-0.0023 0.031165 0 0.0023 0.031165 0" size="0.0089" />
+        </body>
+        <geom name="little_mcp_housing" rgba="0.46 0.49 0.52 1" contype="16384" conaffinity="4161535" type="capsule" fromto="-0.0023 0.024 0 0.0023 0.024 0" size="0.0089" />
+      </body>
+      <geom name="little_spread_housing" rgba="0.46 0.49 0.52 1" contype="2" conaffinity="4177919" type="capsule" fromto="0.03790210848837 0.05543511991217 -0.00598 0.03790210848837 0.05543511991217 -0.00138" size="0.0089" />
+      <body name="thumb_opposition" pos="-0.034 0.021 -0.004" quat="0.9254165783983 -0.05939117461388 0.1631759111665 0.3368240888335">
+        <inertial mass="0.03060329634589" pos="-0.0007133607517011 0.02020928414824 -0.009737539709868" fullinertia="2.903550162638e-06 1.145833876548e-06 3.098511999924e-06 7.552959611214e-08 -5.065342494215e-09 1.181157467332e-07" />
+        <joint class="output" name="thumb_opposition" axis="0 0 -1" range="-0.3490658503989 1.483529864195" />
+        <geom name="thumb_opposition_pad" rgba="0.59 0.53 0.75 1" contype="262144" conaffinity="4194301" type="sphere" pos="0 0.012 -0.01" size="0.007" />
+        <body name="thumb_cmc" pos="0 0.024 -0.01" quat="1 0 0 0">
+          <inertial mass="0.03877507051169" pos="0.002107515001527 0.01889778965249 -0.0004708671491315" fullinertia="4.078374977123e-06 1.908096315701e-06 4.442012914945e-06 1.165098406666e-06 -7.876787241123e-08 1.248497122782e-07" />
+          <joint class="output" name="thumb_cmc" axis="-1 0 0" range="-0.2617993877991 1.134464013796" />
+          <geom name="thumb_cmc_pad" rgba="0.59 0.53 0.75 1" contype="524288" conaffinity="3932159" type="sphere" pos="0 0.012189 0" size="0.007" />
+          <body name="thumb_mcp" pos="0 0.024378 0" quat="0.819152044289 0 -0.573576436351 0">
+            <inertial mass="0.03219214869672" pos="0.0008967654162101 0.02549167209532 2.040791839097e-07" fullinertia="4.374423705439e-06 1.522786181993e-06 4.855286312922e-06 1.104934237168e-06 1.131308414204e-10 1.705257930249e-10" />
+            <joint class="output" name="thumb_mcp" axis="-1 0 0" range="0 1.308996938996" />
+            <geom name="thumb_mcp_pad" rgba="0.59 0.53 0.75 1" contype="1048576" conaffinity="3670015" type="capsule" fromto="0 0.013 0 0 0.017815 0" size="0.007" />
+            <body name="thumb_ip" pos="0 0.030815 0" quat="1 0 0 0">
+              <inertial mass="0.007059878239211" pos="0.005511405509798 0.008849980365409 -0.0004512547864876" fullinertia="6.721094152773e-07 2.206016587556e-07 7.481937551806e-07 2.152207338335e-07 -9.766356205739e-09 3.111008717124e-08" />
+              <joint class="output" name="thumb_ip" axis="-1 0 0" range="0 1.396263401595" />
+              <geom name="thumb_ip_pad" rgba="0.59 0.53 0.75 1" contype="2097152" conaffinity="3145727" type="capsule" fromto="0 0.013 0 0 0.020896 0" size="0.0075" />
+              <site name="thumb_tip" pos="0 0.028396 0" size="0.0012" rgba="0.98 0.95 0.85 1" group="3" />
+            </body>
+            <geom name="thumb_ip_housing" rgba="0.46 0.49 0.52 1" contype="1048576" conaffinity="2097151" type="capsule" fromto="-0.0023 0.030815 -2.000062889088e-18 0.0023 0.030815 -2.169573045809e-18" size="0.0089" />
+          </body>
+          <geom name="thumb_mcp_housing" rgba="0.46 0.49 0.52 1" contype="524288" conaffinity="3145727" type="capsule" fromto="-0.000786646329649 0.024378 -0.002161293027808 0.000786646329649 0.024378 0.002161293027808" size="0.0089" />
+        </body>
+        <geom name="thumb_cmc_housing" rgba="0.46 0.49 0.52 1" contype="262144" conaffinity="3670015" type="capsule" fromto="-0.0023 0.024 -0.01 0.0023 0.024 -0.01" size="0.0089" />
+      </body>
+      <geom name="thumb_opposition_housing" rgba="0.46 0.49 0.52 1" contype="2" conaffinity="3932159" type="capsule" fromto="-0.03339739395047 0.0215056465139 -0.001838706972192 -0.03460260604953 0.0204943534861 -0.006161293027808" size="0.0089" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position class="output" name="index_spread_target" joint="index_spread" ctrlrange="-0.2617993877991 0.03490658503989" />
+    <position class="output" name="index_mcp_target" joint="index_mcp" ctrlrange="-0.08726646259972 1.658062789395" />
+    <position class="output" name="index_pip_target" joint="index_pip" ctrlrange="0 1.919862177194" />
+    <position class="output" name="index_dip_target" joint="index_dip" ctrlrange="0 1.396263401595" />
+    <position class="output" name="middle_spread_target" joint="middle_spread" ctrlrange="-0.1221730476396 0.1221730476396" />
+    <position class="output" name="middle_mcp_target" joint="middle_mcp" ctrlrange="-0.08726646259972 1.658062789395" />
+    <position class="output" name="middle_pip_target" joint="middle_pip" ctrlrange="0 1.919862177194" />
+    <position class="output" name="middle_dip_target" joint="middle_dip" ctrlrange="0 1.396263401595" />
+    <position class="output" name="ring_spread_target" joint="ring_spread" ctrlrange="-0.1221730476396 0.1396263401595" />
+    <position class="output" name="ring_mcp_target" joint="ring_mcp" ctrlrange="-0.08726646259972 1.658062789395" />
+    <position class="output" name="ring_pip_target" joint="ring_pip" ctrlrange="0 1.919862177194" />
+    <position class="output" name="ring_dip_target" joint="ring_dip" ctrlrange="0 1.396263401595" />
+    <position class="output" name="little_spread_target" joint="little_spread" ctrlrange="-0.05235987755983 0.2792526803191" />
+    <position class="output" name="little_mcp_target" joint="little_mcp" ctrlrange="-0.08726646259972 1.658062789395" />
+    <position class="output" name="little_pip_target" joint="little_pip" ctrlrange="0 1.919862177194" />
+    <position class="output" name="little_dip_target" joint="little_dip" ctrlrange="0 1.396263401595" />
+    <position class="output" name="thumb_opposition_target" joint="thumb_opposition" ctrlrange="-0.3490658503989 1.483529864195" />
+    <position class="output" name="thumb_cmc_target" joint="thumb_cmc" ctrlrange="-0.2617993877991 1.134464013796" />
+    <position class="output" name="thumb_mcp_target" joint="thumb_mcp" ctrlrange="0 1.308996938996" />
+    <position class="output" name="thumb_ip_target" joint="thumb_ip" ctrlrange="0 1.396263401595" />
+  </actuator>
+  <keyframe>
+    <key name="rest" qpos="-0 0.3118903373314 0.5078908123303 0.2176425577237 0 0.383274303738 0.5457644570986 0.2359685148696 -0 0.4009021291831 0.5527457741066 0.2387610416728 -0 0.3529055747533 0.6487388829663 0.3138101995086 0.4071853144903 0.1048942880449 0.5099852074327 0.005585053606382" ctrl="-0 0.3118903373314 0.5078908123303 0.2176425577237 0 0.383274303738 0.5457644570986 0.2359685148696 -0 0.4009021291831 0.5527457741066 0.2387610416728 -0 0.3529055747533 0.6487388829663 0.3138101995086 0.4071853144903 0.1048942880449 0.5099852074327 0.005585053606382" />
+    <key name="neutral" qpos="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" ctrl="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" />
+    <key name="personal" qpos="-0.002617993877991 0 0 0 0.003490658503989 0 0 0 0.001570796326795 0 0 0 0.0005235987755983 0 0 0 0.4619886530029 0.1806415775814 0.1649336143135 0.1022762941669" ctrl="-0.002617993877991 0 0 0 0.003490658503989 0 0 0 0.001570796326795 0 0 0 0.0005235987755983 0 0 0 0.4619886530029 0.1806415775814 0.1649336143135 0.1022762941669" />
+    <key name="spread" qpos="-0.1778490507782 0 0 0 -0.05166174585903 0 0 0 0.03368485456349 0 0 0 0.1572541656047 0 0 0 0.007330382858376 -0.09407324668249 0.2834414705239 0.2789036144687" ctrl="-0.1778490507782 0 0 0 -0.05166174585903 0 0 0 0.03368485456349 0 0 0 0.1572541656047 0 0 0 0.007330382858376 -0.09407324668249 0.2834414705239 0.2789036144687" />
+    <key name="pinch_index" qpos="-0.01623156204355 0.541750199819 0.8723155601468 1.127831762639 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.7175048554949 0.1453859266911 0.008726646259972 0.008726646259972" ctrl="-0.01623156204355 0.541750199819 0.8723155601468 1.127831762639 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.7175048554949 0.1453859266911 0.008726646259972 0.008726646259972" />
+    <key name="pinch_middle" qpos="0 0.2617993877991 0.3490658503989 0.1745329251994 0.0322885911619 0.5251695719251 1.214923692313 0.8970992355251 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.9660397409789 0.08447393579653 0.008726646259972 0.008726646259972" ctrl="0 0.2617993877991 0.3490658503989 0.1745329251994 0.0322885911619 0.5251695719251 1.214923692313 0.8970992355251 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.9660397409789 0.08447393579653 0.008726646259972 0.008726646259972" />
+    <key name="pinch_ring" qpos="0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.007504915783576 0.6911503837898 1.1157889908 0.7761479183619 0 0.2617993877991 0.3490658503989 0.1745329251994 1.212654764286 0.07661995416255 0.008726646259972 0.008726646259972" ctrl="0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.007504915783576 0.6911503837898 1.1157889908 0.7761479183619 0 0.2617993877991 0.3490658503989 0.1745329251994 1.212654764286 0.07661995416255 0.008726646259972 0.008726646259972" />
+    <key name="pinch_little" qpos="0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.2792526803191 0.6068509809184 1.363102145808 0.5803219762881 1.467647368002 -0.1574286985299 0.177674517853 0.008726646259972" ctrl="0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.2792526803191 0.6068509809184 1.363102145808 0.5803219762881 1.467647368002 -0.1574286985299 0.177674517853 0.008726646259972" />
+    <key name="fist" qpos="0 1.029744258677 1.640609496875 1.064650843717 0 1.256637061436 1.675516081915 1.082104136236 0 1.326450231516 1.570796326795 0.9599310885969 0 1.256637061436 1.483529864195 0.8726646259972 0.8236208740161 0.5169665244407 1.02415920507 0" ctrl="0 1.029744258677 1.640609496875 1.064650843717 0 1.256637061436 1.675516081915 1.082104136236 0 1.326450231516 1.570796326795 0.9599310885969 0 1.256637061436 1.483529864195 0.8726646259972 0.8236208740161 0.5169665244407 1.02415920507 0" />
+    <key name="pinch" qpos="-0.01623156204355 0.541750199819 0.8723155601468 1.127831762639 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.7175048554949 0.1453859266911 0.008726646259972 0.008726646259972" ctrl="-0.01623156204355 0.541750199819 0.8723155601468 1.127831762639 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0 0.2617993877991 0.3490658503989 0.1745329251994 0.7175048554949 0.1453859266911 0.008726646259972 0.008726646259972" />
+    <key name="hero" qpos="-0.1047197551197 0.06981317007977 0.2268928027593 0.1570796326795 -0.03490658503989 0.2617993877991 0.3665191429188 0.2443460952792 0.01745329251994 0.5585053606382 0.6981317007977 0.3839724354388 0.07853981633974 0.7504915783576 0.8377580409573 0.4886921905584 0.4071853144903 0.1048942880449 0.5099852074327 0.005585053606382" ctrl="-0.1047197551197 0.06981317007977 0.2268928027593 0.1570796326795 -0.03490658503989 0.2617993877991 0.3665191429188 0.2443460952792 0.01745329251994 0.5585053606382 0.6981317007977 0.3839724354388 0.07853981633974 0.7504915783576 0.8377580409573 0.4886921905584 0.4071853144903 0.1048942880449 0.5099852074327 0.005585053606382" />
+    <key name="open" qpos="-0.1396263401595 0 0 0 -0.03490658503989 0 0 0 0.03839724354388 0 0 0 0.1204277183876 0 0 0 0.007330382858376 -0.09407324668249 0.2834414705239 0.2789036144687" ctrl="-0.1396263401595 0 0 0 -0.03490658503989 0 0 0 0.03839724354388 0 0 0 0.1204277183876 0 0 0 0.007330382858376 -0.09407324668249 0.2834414705239 0.2789036144687" />
+  </keyframe>
+</mujoco>

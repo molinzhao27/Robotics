@@ -1,0 +1,363 @@
+{
+  "schema": "contour.tip_fasteners.audit.v3",
+  "status": "Candidate sizing and geometric audit against final Opus fork CAD (b1809453 / 004dcacc). NO physical qualification, torque cap approval, or adhesive qualification.",
+  "candidate_count": 5,
+  "scenarios": {
+    "S1_opus_final_thread_milled_to_2p55_nominal": {
+      "cbore_diametral_clear_mm": 0.16,
+      "cbore_radial_clear_mm": 0.08,
+      "mouth_dia_mm": 2.2,
+      "fillet_diametral_clear_mm": 0.2,
+      "radial_bearing_land_dw_min_mm": 0.26,
+      "bearing_area_dw_min_mm2": 2.009,
+      "nominal_engagement_mm": 1.9,
+      "effective_full_thread_eng_mm": 1.55,
+      "effective_full_pitches": 4.43,
+      "raw_pilot_bottom_margin_mm": 0.65,
+      "lead_thread_margin_mm": 0.35,
+      "near_tensioner_wall_mm": 0.66,
+      "driver_diametral_clear_mm": 0.3,
+      "checks": {
+        "cbore_pass": true,
+        "fillet_pass": true,
+        "bearing_land_pass": true,
+        "blind_bottom_pass": true,
+        "min_engagement_pass": true,
+        "wall_pass": true,
+        "driver_access_pass": true
+      },
+      "overall_pass": true
+    },
+    "S2_opus_final_thread_milled_to_2p55_lmax3p20_fmin1p05": {
+      "cbore_diametral_clear_mm": 0.16,
+      "cbore_radial_clear_mm": 0.08,
+      "mouth_dia_mm": 2.2,
+      "fillet_diametral_clear_mm": 0.2,
+      "radial_bearing_land_dw_min_mm": 0.26,
+      "bearing_area_dw_min_mm2": 2.009,
+      "nominal_engagement_mm": 2.15,
+      "effective_full_thread_eng_mm": 1.8,
+      "effective_full_pitches": 5.14,
+      "raw_pilot_bottom_margin_mm": 0.4,
+      "lead_thread_margin_mm": 0.1,
+      "near_tensioner_wall_mm": 0.66,
+      "driver_diametral_clear_mm": 0.3,
+      "checks": {
+        "cbore_pass": true,
+        "fillet_pass": true,
+        "bearing_land_pass": true,
+        "blind_bottom_pass": true,
+        "min_engagement_pass": true,
+        "wall_pass": true,
+        "driver_access_pass": true
+      },
+      "overall_pass": true
+    },
+    "S3_opus_final_2p20_thread_step_literal_nominal": {
+      "cbore_diametral_clear_mm": 0.16,
+      "cbore_radial_clear_mm": 0.08,
+      "mouth_dia_mm": 2.2,
+      "fillet_diametral_clear_mm": 0.2,
+      "radial_bearing_land_dw_min_mm": 0.26,
+      "bearing_area_dw_min_mm2": 2.009,
+      "nominal_engagement_mm": 1.9,
+      "effective_full_thread_eng_mm": 1.55,
+      "effective_full_pitches": 4.43,
+      "raw_pilot_bottom_margin_mm": 0.65,
+      "lead_thread_margin_mm": 0.0,
+      "near_tensioner_wall_mm": 0.66,
+      "driver_diametral_clear_mm": 0.3,
+      "checks": {
+        "cbore_pass": true,
+        "fillet_pass": true,
+        "bearing_land_pass": true,
+        "blind_bottom_pass": false,
+        "min_engagement_pass": true,
+        "wall_pass": true,
+        "driver_access_pass": true
+      },
+      "overall_pass": false
+    },
+    "S4_opus_final_2p20_thread_step_literal_lmax3p20_FAILS": {
+      "cbore_diametral_clear_mm": 0.16,
+      "cbore_radial_clear_mm": 0.08,
+      "mouth_dia_mm": 2.2,
+      "fillet_diametral_clear_mm": 0.2,
+      "radial_bearing_land_dw_min_mm": 0.26,
+      "bearing_area_dw_min_mm2": 2.009,
+      "nominal_engagement_mm": 2.1,
+      "effective_full_thread_eng_mm": 1.75,
+      "effective_full_pitches": 5.0,
+      "raw_pilot_bottom_margin_mm": 0.45,
+      "lead_thread_margin_mm": -0.2,
+      "near_tensioner_wall_mm": 0.66,
+      "driver_diametral_clear_mm": 0.3,
+      "checks": {
+        "cbore_pass": true,
+        "fillet_pass": true,
+        "bearing_land_pass": true,
+        "blind_bottom_pass": false,
+        "min_engagement_pass": true,
+        "wall_pass": true,
+        "driver_access_pass": true
+      },
+      "overall_pass": false
+    },
+    "S5_opus_final_form_c_tap_2p5P_nominal_FAILS": {
+      "cbore_diametral_clear_mm": 0.16,
+      "cbore_radial_clear_mm": 0.08,
+      "mouth_dia_mm": 2.2,
+      "fillet_diametral_clear_mm": 0.2,
+      "radial_bearing_land_dw_min_mm": 0.26,
+      "bearing_area_dw_min_mm2": 2.009,
+      "nominal_engagement_mm": 1.9,
+      "effective_full_thread_eng_mm": 1.55,
+      "effective_full_pitches": 4.43,
+      "raw_pilot_bottom_margin_mm": 0.65,
+      "lead_thread_margin_mm": -0.225,
+      "near_tensioner_wall_mm": 0.66,
+      "driver_diametral_clear_mm": 0.3,
+      "checks": {
+        "cbore_pass": true,
+        "fillet_pass": true,
+        "bearing_land_pass": true,
+        "blind_bottom_pass": false,
+        "min_engagement_pass": true,
+        "wall_pass": true,
+        "driver_access_pass": true
+      },
+      "overall_pass": false
+    },
+    "S6_opus_final_worst_hole_1p85_csk0p20_bearing_land": {
+      "cbore_diametral_clear_mm": 0.16,
+      "cbore_radial_clear_mm": 0.08,
+      "mouth_dia_mm": 2.25,
+      "fillet_diametral_clear_mm": 0.25,
+      "radial_bearing_land_dw_min_mm": 0.235,
+      "bearing_area_dw_min_mm2": 1.835,
+      "nominal_engagement_mm": 1.9,
+      "effective_full_thread_eng_mm": 1.55,
+      "effective_full_pitches": 4.43,
+      "raw_pilot_bottom_margin_mm": 0.65,
+      "lead_thread_margin_mm": 0.35,
+      "near_tensioner_wall_mm": 0.66,
+      "driver_diametral_clear_mm": 0.3,
+      "checks": {
+        "cbore_pass": true,
+        "fillet_pass": true,
+        "bearing_land_pass": true,
+        "blind_bottom_pass": true,
+        "min_engagement_pass": true,
+        "wall_pass": true,
+        "driver_access_pass": true
+      },
+      "overall_pass": true
+    }
+  },
+  "negative_controls": {
+    "NC1_knurled_head_3p14_in_undersized_cbore_3p10": {
+      "expected_fail": "cbore_pass",
+      "observed": {
+        "cbore_diametral_clear_mm": -0.04,
+        "cbore_radial_clear_mm": -0.02,
+        "mouth_dia_mm": 2.2,
+        "fillet_diametral_clear_mm": 0.2,
+        "radial_bearing_land_dw_min_mm": 0.26,
+        "bearing_area_dw_min_mm2": 2.009,
+        "nominal_engagement_mm": 1.9,
+        "effective_full_thread_eng_mm": 1.55,
+        "effective_full_pitches": 4.43,
+        "raw_pilot_bottom_margin_mm": 0.65,
+        "lead_thread_margin_mm": 0.35,
+        "near_tensioner_wall_mm": 0.66,
+        "driver_diametral_clear_mm": 0.1,
+        "checks": {
+          "cbore_pass": false,
+          "fillet_pass": true,
+          "bearing_land_pass": true,
+          "blind_bottom_pass": true,
+          "min_engagement_pass": true,
+          "wall_pass": true,
+          "driver_access_pass": true
+        },
+        "overall_pass": false
+      },
+      "caught_as_expected": true
+    },
+    "NC2_unchamfered_1p80_tip_hole_binds_da_max_2p00": {
+      "expected_fail": "fillet_pass",
+      "observed": {
+        "cbore_diametral_clear_mm": 0.16,
+        "cbore_radial_clear_mm": 0.08,
+        "mouth_dia_mm": 1.8,
+        "fillet_diametral_clear_mm": -0.2,
+        "radial_bearing_land_dw_min_mm": 0.46,
+        "bearing_area_dw_min_mm2": 3.266,
+        "nominal_engagement_mm": 1.9,
+        "effective_full_thread_eng_mm": 1.55,
+        "effective_full_pitches": 4.43,
+        "raw_pilot_bottom_margin_mm": 0.65,
+        "lead_thread_margin_mm": 0.35,
+        "near_tensioner_wall_mm": 0.66,
+        "driver_diametral_clear_mm": 0.3,
+        "checks": {
+          "cbore_pass": true,
+          "fillet_pass": false,
+          "bearing_land_pass": true,
+          "blind_bottom_pass": true,
+          "min_engagement_pass": true,
+          "wall_pass": true,
+          "driver_access_pass": true
+        },
+        "overall_pass": false
+      },
+      "caught_as_expected": true
+    },
+    "NC3_over_chamfered_csk_0p35_collapses_dw_min_land": {
+      "expected_fail": "bearing_land_pass",
+      "observed": {
+        "cbore_diametral_clear_mm": 0.16,
+        "cbore_radial_clear_mm": 0.08,
+        "mouth_dia_mm": 2.55,
+        "fillet_diametral_clear_mm": 0.55,
+        "radial_bearing_land_dw_min_mm": 0.085,
+        "bearing_area_dw_min_mm2": 0.704,
+        "nominal_engagement_mm": 1.9,
+        "effective_full_thread_eng_mm": 1.55,
+        "effective_full_pitches": 4.43,
+        "raw_pilot_bottom_margin_mm": 0.65,
+        "lead_thread_margin_mm": 0.35,
+        "near_tensioner_wall_mm": 0.66,
+        "driver_diametral_clear_mm": 0.3,
+        "checks": {
+          "cbore_pass": true,
+          "fillet_pass": true,
+          "bearing_land_pass": false,
+          "blind_bottom_pass": true,
+          "min_engagement_pass": true,
+          "wall_pass": true,
+          "driver_access_pass": true
+        },
+        "overall_pass": false
+      },
+      "caught_as_expected": true
+    },
+    "NC4_form_c_tap_2p5P_blind_bind_in_2p55_hole": {
+      "expected_fail": "blind_bottom_pass",
+      "observed": {
+        "cbore_diametral_clear_mm": 0.16,
+        "cbore_radial_clear_mm": 0.08,
+        "mouth_dia_mm": 2.2,
+        "fillet_diametral_clear_mm": 0.2,
+        "radial_bearing_land_dw_min_mm": 0.26,
+        "bearing_area_dw_min_mm2": 2.009,
+        "nominal_engagement_mm": 1.9,
+        "effective_full_thread_eng_mm": 1.55,
+        "effective_full_pitches": 4.43,
+        "raw_pilot_bottom_margin_mm": 0.65,
+        "lead_thread_margin_mm": -0.225,
+        "near_tensioner_wall_mm": 0.66,
+        "driver_diametral_clear_mm": 0.3,
+        "checks": {
+          "cbore_pass": true,
+          "fillet_pass": true,
+          "bearing_land_pass": true,
+          "blind_bottom_pass": false,
+          "min_engagement_pass": true,
+          "wall_pass": true,
+          "driver_access_pass": true
+        },
+        "overall_pass": false
+      },
+      "caught_as_expected": true
+    },
+    "NC5_lmax_3p20_fmin_1p05_against_2p20_step_with_dead_zone": {
+      "expected_fail": "blind_bottom_pass",
+      "observed": {
+        "cbore_diametral_clear_mm": 0.16,
+        "cbore_radial_clear_mm": 0.08,
+        "mouth_dia_mm": 2.2,
+        "fillet_diametral_clear_mm": 0.2,
+        "radial_bearing_land_dw_min_mm": 0.26,
+        "bearing_area_dw_min_mm2": 2.009,
+        "nominal_engagement_mm": 2.15,
+        "effective_full_thread_eng_mm": 1.8,
+        "effective_full_pitches": 5.14,
+        "raw_pilot_bottom_margin_mm": 0.4,
+        "lead_thread_margin_mm": -0.25,
+        "near_tensioner_wall_mm": 0.66,
+        "driver_diametral_clear_mm": 0.3,
+        "checks": {
+          "cbore_pass": true,
+          "fillet_pass": true,
+          "bearing_land_pass": true,
+          "blind_bottom_pass": false,
+          "min_engagement_pass": true,
+          "wall_pass": true,
+          "driver_access_pass": true
+        },
+        "overall_pass": false
+      },
+      "caught_as_expected": true
+    },
+    "NC6_iso_lmin_2p80_fmax_1p15_short_engagement": {
+      "expected_fail": "min_engagement_pass",
+      "observed": {
+        "cbore_diametral_clear_mm": 0.16,
+        "cbore_radial_clear_mm": 0.08,
+        "mouth_dia_mm": 2.2,
+        "fillet_diametral_clear_mm": 0.2,
+        "radial_bearing_land_dw_min_mm": 0.26,
+        "bearing_area_dw_min_mm2": 2.009,
+        "nominal_engagement_mm": 1.65,
+        "effective_full_thread_eng_mm": 1.3,
+        "effective_full_pitches": 3.71,
+        "raw_pilot_bottom_margin_mm": 0.9,
+        "lead_thread_margin_mm": 0.6,
+        "near_tensioner_wall_mm": 0.66,
+        "driver_diametral_clear_mm": 0.3,
+        "checks": {
+          "cbore_pass": true,
+          "fillet_pass": true,
+          "bearing_land_pass": true,
+          "blind_bottom_pass": true,
+          "min_engagement_pass": false,
+          "wall_pass": true,
+          "driver_access_pass": true
+        },
+        "overall_pass": false
+      },
+      "caught_as_expected": true
+    },
+    "NC7_oversized_3p40_driver_shaft_in_3p30_cbore": {
+      "expected_fail": "driver_access_pass",
+      "observed": {
+        "cbore_diametral_clear_mm": 0.16,
+        "cbore_radial_clear_mm": 0.08,
+        "mouth_dia_mm": 2.2,
+        "fillet_diametral_clear_mm": 0.2,
+        "radial_bearing_land_dw_min_mm": 0.26,
+        "bearing_area_dw_min_mm2": 2.009,
+        "nominal_engagement_mm": 1.9,
+        "effective_full_thread_eng_mm": 1.55,
+        "effective_full_pitches": 4.43,
+        "raw_pilot_bottom_margin_mm": 0.65,
+        "lead_thread_margin_mm": 0.35,
+        "near_tensioner_wall_mm": 0.66,
+        "driver_diametral_clear_mm": -0.1,
+        "checks": {
+          "cbore_pass": true,
+          "fillet_pass": true,
+          "bearing_land_pass": true,
+          "blind_bottom_pass": true,
+          "min_engagement_pass": true,
+          "wall_pass": true,
+          "driver_access_pass": false
+        },
+        "overall_pass": false
+      },
+      "caught_as_expected": true
+    }
+  },
+  "all_negative_controls_caught": true
+}

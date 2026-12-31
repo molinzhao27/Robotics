@@ -1,0 +1,32 @@
+{
+  "scope": "Input identity and transformation checks only. Requires independent mesh sweeps for playback.",
+  "variant": "working",
+  "profile": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+  "wire_stamp": "0ba8aacb2a20a409",
+  "guard": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+  "table": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "source_entries": 41,
+  "targets": 40,
+  "native_routes": 44,
+  "unique_legs": 38,
+  "signed_leg_instances": 640,
+  "negative_controls": 18,
+  "transform_readback": {
+    "rigid_frames": 840,
+    "moving_strands": 2400,
+    "static_strands": 1600,
+    "centerline_vertices": 311411,
+    "max_frame_element_error_gltf": 5.551115123125783e-17,
+    "max_centerline_coordinate_error_mm": 1.1368683772161603e-13
+  },
+  "viewer_readback": {
+    "directions": 88,
+    "near_occurrences": 80,
+    "sampled_positions": 1336,
+    "max_error_deg": 4.97145087052786e-06,
+    "unguarded_playbacks": 0,
+    "display_name_collisions": 0
+  },
+  "motor_approval": false,
+  "physical_release": false
+}

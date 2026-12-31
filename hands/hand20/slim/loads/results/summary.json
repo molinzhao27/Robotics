@@ -1,0 +1,663 @@
+{
+ "scope": "complete, bare mechanism",
+ "released": false,
+ "live_cad_checked": true,
+ "manifest_sha256": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+ "reach_verify_sha256": "9837afb6c2f39d019ecdc6ef32ca0ffa44ee68f8b05c92f334a307c3ebd80ed2",
+ "reach_contacts_sha256": "74e453d0499a321e2645542fbc68ec689218caa57317d8991ecb775a278d0f6f",
+ "waypoints_sha256": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+ "reach_binding_sha256": "8f1a1859c20b5b6a6be14f323f637636a0151caf421d27bbd6d06f3177a46e2c",
+ "wire_stamp": "0ba8aacb2a20a409",
+ "profile_sha256": "065c7ac18f44363fc9144e2e4ec0b74dd28e2f8f62b390d5ad4f671f95edc6c5",
+ "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+ "reach_geometry_key": "55246f209a0b5f165742d7a86aae989973b92efd29ecc894e9ee30917466ec93",
+ "reach_pinch_status": "complete",
+ "rejected_reach_pinches": {},
+ "material_advisories": [
+  "wrist_loom_band: conflicting finish text in 'waxed lacing tape (A-A-52081-C-3 Size 3, unconfirmed)' \u2014 CID A-A-52081 Finish C specifies synthetic rubber/elastomer finish (Finish B specifies microcrystalline wax); 1.38 g/cm3 is a conservative solid-PET design estimate over modeled CAD volume, not a guaranteed maximum for filled/knotted ties (lot-weigh required)"
+ ],
+ "torque_Nm": {
+  "40pct": 0.14,
+  "60pct": 0.21,
+  "rated": 0.35,
+  "peak": 0.9
+ },
+ "massed_parts": 357,
+ "total_mass_g": 843.31,
+ "mass_g_by_group": {
+  "drive": 520.0,
+  "finger": 210.15,
+  "palm": 82.721,
+  "thumb": 27.342,
+  "electronics": 3.0978
+ },
+ "mass_g_from_assumed_density": {
+  "7075-T6 aluminium": 44.552,
+  "PETG": 84.284,
+  "17-4PH H900 stainless steel": 169.15,
+  "Stainless steel": 1.6281,
+  "Brass": 4.3981,
+  "Steel": 4.5814,
+  "PET sheet": 0.041707,
+  "Polyurethane elastomer, nominal Shore A 40": 1.0693,
+  "1.4567 stainless steel, A2-50": 0.46266,
+  "FR-4": 3.0234,
+  "waxed lacing tape (A-A-52081-C-3 Size 3, unconfirmed)": 0.074339
+ },
+ "density_g_cm3_used": {
+  "7075-T6 aluminium": 2.81,
+  "PETG": 1.23,
+  "17-4PH H900 stainless steel": 7.8,
+  "Stainless steel": 7.9,
+  "Brass": 8.5,
+  "Steel": 7.9,
+  "PET sheet": 1.38,
+  "Polyurethane elastomer, nominal Shore A 40": 1.15,
+  "1.4567 stainless steel, A2-50": 7.9,
+  "FR-4": 1.85,
+  "waxed lacing tape (A-A-52081-C-3 Size 3, unconfirmed)": 1.38
+ },
+ "moving_g": {
+  "index": 135.47,
+  "middle": 139.86,
+  "ring": 135.31,
+  "little": 121.1,
+  "thumb": 107.74
+ },
+ "hard_tip_mm": {
+  "index": {
+   "end": 26.11,
+   "palmar": -6.1999
+  },
+  "little": {
+   "end": 23.455,
+   "palmar": -5.6979
+  },
+  "middle": {
+   "end": 27.687,
+   "palmar": -6.1999
+  },
+  "ring": {
+   "end": 25.607,
+   "palmar": -6.1999
+  },
+  "thumb": {
+   "end": 23.396,
+   "palmar": -4.4211
+  }
+ },
+ "soft_layer_mm": 2.0,
+ "pad_radius_mm": 8.5,
+ "unweighed_reference_parts": 55,
+ "omitted_reference_by_role": {
+  "digit": {
+   "count": 5,
+   "volume_mm3": 666.0
+  },
+  "loom": {
+   "count": 25,
+   "volume_mm3": 1304.5
+  },
+  "rear tap": {
+   "count": 20,
+   "volume_mm3": 1940.2
+  },
+  "wrist": {
+   "count": 5,
+   "volume_mm3": 666.0
+  }
+ },
+ "omitted_reference_names": [
+  "interposer_j1",
+  "interposer_j10",
+  "interposer_j2",
+  "interposer_j3",
+  "interposer_j4",
+  "interposer_j5",
+  "interposer_j6",
+  "interposer_j7",
+  "interposer_j8",
+  "interposer_j9",
+  "loom_index_dip",
+  "loom_index_mcp",
+  "loom_index_pip",
+  "loom_index_spread",
+  "loom_j1",
+  "loom_j2",
+  "loom_j3",
+  "loom_j4",
+  "loom_j5",
+  "loom_little_dip",
+  "loom_little_mcp",
+  "loom_little_pip",
+  "loom_little_spread",
+  "loom_middle_dip",
+  "loom_middle_mcp",
+  "loom_middle_pip",
+  "loom_middle_spread",
+  "loom_ring_dip",
+  "loom_ring_mcp",
+  "loom_ring_pip",
+  "loom_ring_spread",
+  "loom_thumb_cmc",
+  "loom_thumb_ip",
+  "loom_thumb_mcp",
+  "loom_thumb_opposition",
+  "tap_index_dip",
+  "tap_index_mcp",
+  "tap_index_pip",
+  "tap_index_spread",
+  "tap_little_dip",
+  "tap_little_mcp",
+  "tap_little_pip",
+  "tap_little_spread",
+  "tap_middle_dip",
+  "tap_middle_mcp",
+  "tap_middle_pip",
+  "tap_middle_spread",
+  "tap_ring_dip",
+  "tap_ring_mcp",
+  "tap_ring_pip",
+  "tap_ring_spread",
+  "tap_thumb_cmc",
+  "tap_thumb_ip",
+  "tap_thumb_mcp",
+  "tap_thumb_opposition"
+ ],
+ "worst_gravity_Nm": {
+  "index_spread": [
+   0.073752,
+   "open"
+  ],
+  "index_mcp": [
+   0.043801,
+   "neutral"
+  ],
+  "index_pip": [
+   0.0084183,
+   "personal"
+  ],
+  "index_dip": [
+   0.00038228,
+   "fist"
+  ],
+  "middle_spread": [
+   0.080264,
+   "spread"
+  ],
+  "middle_mcp": [
+   0.049277,
+   "personal"
+  ],
+  "middle_pip": [
+   0.0094335,
+   "spread"
+  ],
+  "middle_dip": [
+   0.00045333,
+   "open"
+  ],
+  "ring_spread": [
+   0.073524,
+   "open"
+  ],
+  "ring_mcp": [
+   0.04361,
+   "neutral"
+  ],
+  "ring_pip": [
+   0.0084697,
+   "neutral"
+  ],
+  "ring_dip": [
+   0.00036101,
+   "hook"
+  ],
+  "little_spread": [
+   0.055036,
+   "open"
+  ],
+  "little_mcp": [
+   0.02847,
+   "spread"
+  ],
+  "little_pip": [
+   0.00713,
+   "spread"
+  ],
+  "little_dip": [
+   0.00027963,
+   "open"
+  ],
+  "thumb_opposition": [
+   0.05104,
+   "neutral"
+  ],
+  "thumb_cmc": [
+   0.027031,
+   "neutral"
+  ],
+  "thumb_mcp": [
+   0.010615,
+   "rest"
+  ],
+  "thumb_ip": [
+   0.00053695,
+   "neutral"
+  ]
+ },
+ "worst_tilt_Nm": {
+  "gravity": {
+   "Nm": 0.082153,
+   "joint": "middle_spread",
+   "pose": "pinch_index"
+  },
+  "pad_2N": {
+   "Nm": 0.3277,
+   "joint": "middle_spread",
+   "pose": "reach"
+  },
+  "at_rated_tip": {
+   "Nm": 0.56178,
+   "joint": "little_spread",
+   "pose": "pinch_little",
+   "digit": "little",
+   "contact": "pinch_surface"
+  }
+ },
+ "lowest_tip": {
+  "end": {
+   "pose": "personal",
+   "digit": "middle",
+   "rated_N": 2.8108,
+   "rated_joint": "middle_mcp",
+   "rated_no_gravity_N": 3.2714,
+   "peak_N": 7.9516
+  },
+  "pad": {
+   "pose": "personal",
+   "digit": "middle",
+   "rated_N": 3.0534,
+   "rated_joint": "middle_mcp",
+   "rated_no_gravity_N": 3.5538,
+   "peak_N": 8.6379
+  },
+  "any": {
+   "pose": "neutral",
+   "digit": "middle",
+   "rated_N": 2.0593,
+   "rated_joint": "middle_spread",
+   "rated_no_gravity_N": 2.672,
+   "peak_N": 6.2581
+  }
+ },
+ "pinch": {
+  "pinch_index": {
+   "pose": "pinch_index",
+   "digit": "index",
+   "rated_N": 4.7584,
+   "rated_joint": "index_mcp",
+   "rated_no_gravity_N": 5.3714,
+   "peak_N": 13.199
+  },
+  "pinch_middle": {
+   "pose": "pinch_middle",
+   "digit": "middle",
+   "rated_N": 5.4384,
+   "rated_joint": "middle_mcp",
+   "rated_no_gravity_N": 6.2715,
+   "peak_N": 15.294
+  },
+  "pinch_ring": {
+   "pose": "pinch_ring",
+   "digit": "ring",
+   "rated_N": 5.4793,
+   "rated_joint": "ring_mcp",
+   "rated_no_gravity_N": 6.2079,
+   "peak_N": 15.235
+  },
+  "pinch_little": {
+   "pose": "pinch_little",
+   "digit": "thumb",
+   "rated_N": 7.1154,
+   "rated_joint": "thumb_cmc",
+   "rated_no_gravity_N": 7.6773,
+   "peak_N": 19.18
+  }
+ },
+ "pinch_surface": {
+  "pinch_index": {
+   "pair": [
+    "plate_index_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "contact_mode": "palmar_pinch",
+   "exact_gap_mm": 0.16809159630509138,
+   "world_point_mm": [
+    -38.53683434957537,
+    84.65195977220507,
+    -72.18462207595552
+   ],
+   "world_witness_mm": [
+    [
+     -38.476857161269464,
+     84.80897956644003,
+     -72.18310357349459
+    ],
+    [
+     -38.53683434957537,
+     84.65195977220507,
+     -72.18462207595552
+    ]
+   ],
+   "normal_finger_to_thumb": [
+    -0.35681253331098883,
+    -0.9341323283643487,
+    -0.009033779762368913
+   ],
+   "limiting": {
+    "pose": "pinch_index",
+    "digit": "index",
+    "rated_N": 4.7584,
+    "rated_joint": "index_mcp",
+    "rated_no_gravity_N": 5.3714,
+    "peak_N": 13.199
+   },
+   "by_digit": {
+    "index": {
+     "digit": "index",
+     "rated_N": 4.7584,
+     "rated_joint": "index_mcp",
+     "rated_no_gravity_N": 5.3714,
+     "peak_N": 13.199,
+     "tilt_at_rated_Nm": 0.45994,
+     "tilt_joint": "index_spread"
+    },
+    "thumb": {
+     "digit": "thumb",
+     "rated_N": 6.8854,
+     "rated_joint": "thumb_cmc",
+     "rated_no_gravity_N": 7.4215,
+     "peak_N": 18.548,
+     "tilt_at_rated_Nm": 0.48058,
+     "tilt_joint": "thumb_opposition"
+    }
+   },
+   "moment_arms_mm": {
+    "index": {
+     "index_spread": 13.381,
+     "index_mcp": 65.16,
+     "index_pip": 31.663,
+     "index_dip": 11.297
+    },
+    "thumb": {
+     "thumb_opposition": 13.826,
+     "thumb_cmc": 47.16,
+     "thumb_mcp": 27.276,
+     "thumb_ip": 5.146
+    }
+   },
+   "worst_tilt_at_rated_Nm": 0.48058,
+   "worst_tilt_joint": "thumb_opposition"
+  },
+  "pinch_middle": {
+   "pair": [
+    "plate_middle_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "contact_mode": "palmar_pinch",
+   "exact_gap_mm": 0.15972904231136126,
+   "world_point_mm": [
+    -12.897630330094454,
+    97.54968027143423,
+    -73.13668282514615
+   ],
+   "world_witness_mm": [
+    [
+     -12.800298340982971,
+     97.66874875375201,
+     -73.17984006523221
+    ],
+    [
+     -12.897630330094454,
+     97.54968027143423,
+     -73.13668282514615
+    ]
+   ],
+   "normal_finger_to_thumb": [
+    -0.609356869001649,
+    -0.7454404070468592,
+    0.27019031393134796
+   ],
+   "limiting": {
+    "pose": "pinch_middle",
+    "digit": "middle",
+    "rated_N": 5.4384,
+    "rated_joint": "middle_mcp",
+    "rated_no_gravity_N": 6.2715,
+    "peak_N": 15.294
+   },
+   "by_digit": {
+    "middle": {
+     "digit": "middle",
+     "rated_N": 5.4384,
+     "rated_joint": "middle_mcp",
+     "rated_no_gravity_N": 6.2715,
+     "peak_N": 15.294,
+     "tilt_at_rated_Nm": 0.4874,
+     "tilt_joint": "middle_spread"
+    },
+    "thumb": {
+     "digit": "thumb",
+     "rated_N": 9.147,
+     "rated_joint": "thumb_cmc",
+     "rated_no_gravity_N": 9.9101,
+     "peak_N": 24.72,
+     "tilt_at_rated_Nm": 0.41009,
+     "tilt_joint": "thumb_opposition"
+    }
+   },
+   "moment_arms_mm": {
+    "middle": {
+     "middle_spread": 21.868,
+     "middle_mcp": 55.808,
+     "middle_pip": 34.09,
+     "middle_dip": 12.201
+    },
+    "thumb": {
+     "thumb_opposition": 28.976,
+     "thumb_cmc": 35.318,
+     "thumb_mcp": 23.606,
+     "thumb_ip": 8.285
+    }
+   },
+   "worst_tilt_at_rated_Nm": 0.4874,
+   "worst_tilt_joint": "middle_spread"
+  },
+  "pinch_ring": {
+   "pair": [
+    "plate_ring_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "contact_mode": "palmar_pinch",
+   "exact_gap_mm": 0.16508275949400525,
+   "world_point_mm": [
+    9.719036827326963,
+    87.94304706682499,
+    -72.30733894564759
+   ],
+   "world_witness_mm": [
+    [
+     9.823725716575716,
+     88.06869872720009,
+     -72.32979365996327
+    ],
+    [
+     9.719036827326963,
+     87.94304706682499,
+     -72.30733894564759
+    ]
+   ],
+   "normal_finger_to_thumb": [
+    -0.6341600393017052,
+    -0.7611434456283183,
+    0.13602095327526237
+   ],
+   "limiting": {
+    "pose": "pinch_ring",
+    "digit": "ring",
+    "rated_N": 5.4793,
+    "rated_joint": "ring_mcp",
+    "rated_no_gravity_N": 6.2079,
+    "peak_N": 15.235
+   },
+   "by_digit": {
+    "ring": {
+     "digit": "ring",
+     "rated_N": 5.4793,
+     "rated_joint": "ring_mcp",
+     "rated_no_gravity_N": 6.2079,
+     "peak_N": 15.235,
+     "tilt_at_rated_Nm": 0.50119,
+     "tilt_joint": "ring_spread"
+    },
+    "thumb": {
+     "digit": "thumb",
+     "rated_N": 7.6073,
+     "rated_joint": "thumb_cmc",
+     "rated_no_gravity_N": 8.2425,
+     "peak_N": 20.56,
+     "tilt_at_rated_Nm": 0.41508,
+     "tilt_joint": "thumb_opposition"
+    }
+   },
+   "moment_arms_mm": {
+    "ring": {
+     "ring_spread": 20.24,
+     "ring_mcp": 56.379,
+     "ring_pip": 30.696,
+     "ring_dip": 10.491
+    },
+    "thumb": {
+     "thumb_opposition": 5.602,
+     "thumb_cmc": 42.463,
+     "thumb_mcp": 15.025,
+     "thumb_ip": 4.817
+    }
+   },
+   "worst_tilt_at_rated_Nm": 0.50119,
+   "worst_tilt_joint": "ring_spread"
+  },
+  "pinch_little": {
+   "pair": [
+    "plate_little_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "contact_mode": "lateral_opposition",
+   "exact_gap_mm": 0.16153589779245175,
+   "world_point_mm": [
+    34.32438494551316,
+    62.767973548837645,
+    -65.81334043947287
+   ],
+   "world_witness_mm": [
+    [
+     34.45903745482775,
+     62.85684123787577,
+     -65.80527310683311
+    ],
+    [
+     34.32438494551316,
+     62.767973548837645,
+     -65.81334043947287
+    ]
+   ],
+   "normal_finger_to_thumb": [
+    -0.8335763824310971,
+    -0.550142044292259,
+    -0.0499414232378224
+   ],
+   "limiting": {
+    "pose": "pinch_little",
+    "digit": "thumb",
+    "rated_N": 7.1154,
+    "rated_joint": "thumb_cmc",
+    "rated_no_gravity_N": 7.6773,
+    "peak_N": 19.18
+   },
+   "by_digit": {
+    "little": {
+     "digit": "little",
+     "rated_N": 7.1594,
+     "rated_joint": "little_mcp",
+     "rated_no_gravity_N": 7.7495,
+     "peak_N": 19.337,
+     "tilt_at_rated_Nm": 0.56178,
+     "tilt_joint": "little_spread"
+    },
+    "thumb": {
+     "digit": "thumb",
+     "rated_N": 7.1154,
+     "rated_joint": "thumb_cmc",
+     "rated_no_gravity_N": 7.6773,
+     "peak_N": 19.18,
+     "tilt_at_rated_Nm": 0.45422,
+     "tilt_joint": "thumb_opposition"
+    }
+   },
+   "moment_arms_mm": {
+    "little": {
+     "little_spread": 11.415,
+     "little_mcp": 45.164,
+     "little_pip": 23.017,
+     "little_dip": 8.771
+    },
+    "thumb": {
+     "thumb_opposition": 0.018,
+     "thumb_cmc": 45.589,
+     "thumb_mcp": 10.966,
+     "thumb_ip": 3.32
+    }
+   },
+   "worst_tilt_at_rated_Nm": 0.56178,
+   "worst_tilt_joint": "little_spread"
+  }
+ },
+ "pinch_model": "pinch summarizes the limiting digit of pinch_surface, using the verified CAD normal.",
+ "pinch_scope": "Unloaded gap. Equal and opposite hypothetical forces act at the two CAD witnesses. No elastic contact, grip force, pressure, bearing or motor approval.",
+ "sphere_control": {
+  "pinch_index": {
+   "mismatch_mm": 2.5141,
+   "tolerance_mm": 0.6,
+   "tangent": false
+  },
+  "pinch_middle": {
+   "mismatch_mm": 3.3167,
+   "tolerance_mm": 0.6,
+   "tangent": false
+  },
+  "pinch_ring": {
+   "mismatch_mm": 1.5076,
+   "tolerance_mm": 0.6,
+   "tangent": false
+  },
+  "pinch_little": {
+   "mismatch_mm": 1.0638,
+   "tolerance_mm": 0.6,
+   "tangent": false
+  }
+ },
+ "worst_wrist": {
+  "pose": "personal",
+  "scope": "complete",
+  "mass_g": 843.31,
+  "com_x_mm": -3.5951,
+  "com_y_mm": 89.852,
+  "com_z_mm": -3.6924,
+  "weight_N": 8.27,
+  "gravity_mount_Nm": 0.95079,
+  "gravity_crease_Nm": 0.7443,
+  "five_pads_force_bound_N": 23.938,
+  "five_pads_mount_bound_Nm": 3.9975
+ }
+}

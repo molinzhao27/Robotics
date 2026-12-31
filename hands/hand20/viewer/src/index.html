@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>HAND20</title>
+<style>{{STYLE}}</style>
+</head>
+<body data-ready="false">
+<canvas id="view" tabindex="0" role="application" aria-label="HAND20 in 3D. Drag or use the arrow keys to turn it, plus and minus to zoom, 0 to reset."></canvas>
+<div id="scrim"></div>
+<svg id="section" aria-hidden="true" hidden><g><path/></g></svg>
+<div id="labels" aria-hidden="true"></div>
+
+<header id="title">
+  <p class="mark" id="product">HAND20</p>
+  <h1 id="name">&nbsp;</h1>
+  <p id="line"></p>
+  <p id="plain" hidden>Simplified drawing, because this window has no 3D acceleration. For full detail, open this file in Chrome or Safari.</p>
+  <p id="shown" role="status" hidden></p>
+  <p id="replay-badge" role="status" hidden>Rigid hand · wiring and covers hidden</p>
+</header>
+
+<nav id="tabs" aria-label="Details">
+  <button data-panel="pose" aria-expanded="false" aria-controls="panel">Pose</button>
+  <button data-panel="joint" aria-expanded="false" aria-controls="panel">Joint</button>
+  <button data-panel="parts" aria-expanded="false" aria-controls="panel">Parts</button>
+  <button data-panel="notes" aria-expanded="false" aria-controls="panel">Notes</button>
+</nav>
+
+<section id="panel" hidden aria-labelledby="panel-title">
+  <div class="bar"><h2 id="panel-title" tabindex="-1"></h2><button id="close" aria-label="Close">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9"/></svg></button></div>
+  <div id="body"></div>
+</section>
+
+<div id="views" role="group" aria-label="Camera">
+  <button data-view="three">Three-quarter</button><button data-view="back">Back</button><button data-view="palm">Palm</button><button data-view="nails">Nails</button><button data-view="profile">Nail profile</button><button data-view="screws">Screw side</button><button data-view="wires">Wire side</button>
+</div>
+
+<div id="dock">
+  <div id="side"><i id="bar"></i><span>10 mm</span><button id="outline" aria-pressed="true">Approved outline</button></div>
+  <div id="looks" role="group" aria-label="Cover"></div>
+  <div id="fingers" role="group" aria-label="Nail" hidden></div>
+  <div id="sliders">
+    <label id="peel-row"><span>Cover</span><input id="peel" type="range" min="0" max="100" value="100" aria-valuetext="Fully on"></label>
+    <label id="layer-row"><span>Separate</span><input id="layer" type="range" min="0" max="100" value="0"></label>
+  </div>
+</div>
+
+<button id="status"></button>
+<div id="tip" hidden></div>
+<p id="hint">Drag to turn. Click any part.</p>
+<p id="wait" role="status">Unpacking the hand</p>
+<p id="say" class="quiet" role="status"></p>
+<template id="licenses">{{LICENSES}}</template>
+<script type="application/json" id="spec">{{SPEC}}</script>
+{{CHUNKS}}
+<script>{{THREE}}</script>
+<script>{{CODE}}</script>
+</body>
+</html>

@@ -1,0 +1,759 @@
+{
+ "manifest": {
+  "schema": "hand20.thumb_wire_jig.v1",
+  "status": "CAD only. Not sliced, printed or tested.",
+  "source_sha256": "53eb67d4cb99cb0d7b6d9fa2751d870692a50ec6560c51943db2eef2f25a008d",
+  "wire_stamp": "3f9ff38007a728e0",
+  "skeleton_sha256": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18",
+  "hardware": {
+   "M3x14 socket screw": 4,
+   "M3x18 socket screw": 3,
+   "M3 DIN 985 locknut": 6
+  },
+  "free_length_mm": [
+   33.7,
+   33.85,
+   34.01,
+   34.2
+  ],
+  "cut_length_mm": [
+   40.1,
+   40.25,
+   40.41,
+   40.6
+  ],
+  "plate": {
+   "file": "stl/plate_all_7.stl",
+   "sha256": "05b9dab404fd890324f2435f8d8d2c849b380df26e96b5ea951a22d72a8f7a0a",
+   "smallest_gap_mm": 10.2,
+   "inside_bed": true
+  }
+ },
+ "parts": {
+  "plate": {
+   "count": 1,
+   "size_mm": [
+    89.96,
+    83.58,
+    6.0
+   ],
+   "volume_cm3": 26.65,
+   "solid_grams": 33.9,
+   "step_ok": true,
+   "stl_watertight": true,
+   "stl_volume_error": 4e-06,
+   "bed_contact_mm2": 4434.7,
+   "stl_sha256": "349462bd668872ccc7660362f3a6601f40731059188fb49d29a5493827975676",
+   "step_sha256": "c6bfc589563a8068d719ce9857e23574f8625e54f2ca1afe17c773af0e191028"
+  },
+  "fixed_post": {
+   "count": 1,
+   "size_mm": [
+    39.0,
+    32.0,
+    32.45
+   ],
+   "volume_cm3": 13.5,
+   "solid_grams": 17.1,
+   "step_ok": true,
+   "stl_watertight": true,
+   "stl_volume_error": 0.0003,
+   "bed_contact_mm2": 578.2,
+   "stl_sha256": "68002b80fbbb234d3625f51030917289d70aa4111cec04f069f191029cf258fd",
+   "step_sha256": "90cbfede925d4d12218fda53fe6347c8f671f275368526999d99defd95b18b8a"
+  },
+  "arm": {
+   "count": 1,
+   "size_mm": [
+    69.75,
+    26.1,
+    6.0
+   ],
+   "volume_cm3": 6.16,
+   "solid_grams": 7.8,
+   "step_ok": true,
+   "stl_watertight": true,
+   "stl_volume_error": 8e-05,
+   "bed_contact_mm2": 1015.2,
+   "stl_sha256": "24ab6ced4bac43b28019630b0522ced74d4d97b3b187a90efe5fcaadf81b5007",
+   "step_sha256": "8b391609faa5ecdf0b1f7eeeba771f4a4f12247163b2d7b60dc9f9b1708ff934"
+  },
+  "moving_post": {
+   "count": 1,
+   "size_mm": [
+    26.5,
+    26.17,
+    18.95
+   ],
+   "volume_cm3": 6.68,
+   "solid_grams": 8.5,
+   "step_ok": true,
+   "stl_watertight": true,
+   "stl_volume_error": 0.0003,
+   "bed_contact_mm2": 363.2,
+   "stl_sha256": "ced7d72828874e294835ef0699503ec97fd852fa590ca41ac997c66a17a9d2da",
+   "step_sha256": "1a86b77bf567b6f4ec1409652419efb2d9fbc1d08e8f52a2b12438d4cf79b4e9"
+  },
+  "cap": {
+   "count": 2,
+   "size_mm": [
+    12.0,
+    8.0,
+    3.0
+   ],
+   "volume_cm3": 0.23,
+   "solid_grams": 0.3,
+   "step_ok": true,
+   "stl_watertight": true,
+   "stl_volume_error": 0.0001,
+   "bed_contact_mm2": 77.8,
+   "stl_sha256": "c952cb9390d2844ecd8029e332c2b551662d515b1cfcc42323bb82129bd29fd3",
+   "step_sha256": "70f7f0debee8cb110169cb2f8d917ea46adf31046613303ed4074702c6050aec"
+  },
+  "cutter": {
+   "count": 1,
+   "size_mm": [
+    52.0,
+    16.0,
+    3.0
+   ],
+   "volume_cm3": 2.2,
+   "solid_grams": 2.8,
+   "step_ok": true,
+   "stl_watertight": true,
+   "stl_volume_error": 3e-09,
+   "bed_contact_mm2": 832.0,
+   "stl_sha256": "29f6adbeeba9fce6d7acd017e6f4abe2afadbb0e9c33077c54d1b1d3541469ea",
+   "step_sha256": "3c2c4a28a359c5c2512affe287ec0b792535dd06446f02c7c0e38c8c46f3075e"
+  }
+ },
+ "endpoints": {
+  "slim": {
+   "cmc_degrees": 0.0,
+   "parts": 412,
+   "skeleton": "7961ee5f7b87",
+   "worst_wire_end_offset_mm": 0.0185
+  },
+  "hero": {
+   "cmc_degrees": 6.01,
+   "parts": 412,
+   "skeleton": "7961ee5f7b87",
+   "worst_wire_end_offset_mm": 0.0147
+  }
+ },
+ "motion": {
+  "overlaps": {},
+  "ways_off": [],
+  "blocked_when_fitting": {}
+ },
+ "predicted": {
+  "opening": {
+   "0": {
+    "radius": 10.67,
+    "wire": 3,
+    "node": 17,
+    "stands_out": [
+     1.98,
+     1.6
+    ],
+    "residual": 9e-05
+   },
+   "9": {
+    "radius": 9.81,
+    "wire": 2,
+    "node": 16,
+    "stands_out": [
+     1.8,
+     1.26
+    ],
+    "residual": 9e-05
+   },
+   "25": {
+    "radius": 8.06,
+    "wire": 2,
+    "node": 14,
+    "stands_out": [
+     1.52,
+     1.05
+    ],
+    "residual": 9e-05
+   },
+   "29": {
+    "radius": 7.76,
+    "wire": 2,
+    "node": 13,
+    "stands_out": [
+     1.49,
+     1.05
+    ],
+    "residual": 0.0001
+   },
+   "33": {
+    "radius": 7.47,
+    "wire": 2,
+    "node": 13,
+    "stands_out": [
+     1.46,
+     1.08
+    ],
+    "residual": 9e-05
+   },
+   "57": {
+    "radius": 6.43,
+    "wire": 1,
+    "node": 9,
+    "stands_out": [
+     1.69,
+     1.17
+    ],
+    "residual": 7e-05
+   },
+   "65": {
+    "radius": 5.73,
+    "wire": 1,
+    "node": 7,
+    "stands_out": [
+     1.74,
+     1.13
+    ],
+    "residual": 0.0001
+   }
+  },
+  "closing": {
+   "0": {
+    "radius": 10.67,
+    "wire": 3,
+    "node": 17,
+    "stands_out": [
+     1.98,
+     1.6
+    ],
+    "residual": 9e-05
+   },
+   "9": {
+    "radius": 9.18,
+    "wire": 4,
+    "node": 42,
+    "stands_out": [
+     1.82,
+     1.04
+    ],
+    "residual": 7e-05
+   },
+   "25": {
+    "radius": 7.92,
+    "wire": 2,
+    "node": 14,
+    "stands_out": [
+     1.47,
+     0.85
+    ],
+    "residual": 0.0001
+   },
+   "29": {
+    "radius": 7.56,
+    "wire": 2,
+    "node": 13,
+    "stands_out": [
+     1.43,
+     0.88
+    ],
+    "residual": 0.0001
+   },
+   "33": {
+    "radius": 7.22,
+    "wire": 2,
+    "node": 13,
+    "stands_out": [
+     1.44,
+     0.89
+    ],
+    "residual": 0.0001
+   },
+   "57": {
+    "radius": 6.21,
+    "wire": 2,
+    "node": 12,
+    "stands_out": [
+     1.68,
+     1.12
+    ],
+    "residual": 0.0001
+   },
+   "65": {
+    "radius": 5.86,
+    "wire": 1,
+    "node": 6,
+    "stands_out": [
+     1.74,
+     1.21
+    ],
+    "residual": 9e-05
+   }
+  },
+  "largest_difference_between_directions": {
+   "0": 0.0,
+   "9": 0.33,
+   "25": 0.35,
+   "29": 0.36,
+   "33": 0.39,
+   "57": 0.18,
+   "65": 0.25
+  },
+  "cad_with_planes": {
+   "0": {
+    "radius": 8.17,
+    "wire": 1,
+    "node": 16,
+    "stands_out": [
+     0.8,
+     0.79
+    ]
+   },
+   "9": {
+    "radius": 7.05,
+    "wire": 1,
+    "node": 15,
+    "stands_out": [
+     0.8,
+     0.8
+    ]
+   },
+   "25": {
+    "radius": 5.65,
+    "wire": 1,
+    "node": 13,
+    "stands_out": [
+     0.8,
+     0.8
+    ]
+   },
+   "29": {
+    "radius": 5.66,
+    "wire": 1,
+    "node": 13,
+    "stands_out": [
+     0.8,
+     0.8
+    ]
+   },
+   "33": {
+    "radius": 5.64,
+    "wire": 1,
+    "node": 13,
+    "stands_out": [
+     0.8,
+     0.8
+    ]
+   },
+   "57": {
+    "radius": 5.9,
+    "wire": 1,
+    "node": 6,
+    "stands_out": [
+     0.8,
+     0.8
+    ]
+   },
+   "65": {
+    "radius": 5.36,
+    "wire": 1,
+    "node": 5,
+    "stands_out": [
+     0.8,
+     0.8
+    ]
+   }
+  }
+ },
+ "views": {
+  "0 cad": {
+   "true_radius": 8.17,
+   "A": {
+    "same_spot_radius": 17.6,
+    "smallest_radius": 6.06,
+    "bend_plane_off_photo_deg": 67,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 6.68,
+    "smallest_radius": 6.48,
+    "bend_plane_off_photo_deg": 28,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   }
+  },
+  "0 closing": {
+   "true_radius": 10.67,
+   "A": {
+    "same_spot_radius": 22.98,
+    "smallest_radius": 8.03,
+    "bend_plane_off_photo_deg": 65,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 8.39,
+    "smallest_radius": 8.08,
+    "bend_plane_off_photo_deg": 28,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   }
+  },
+  "9 cad": {
+   "true_radius": 7.05,
+   "A": {
+    "same_spot_radius": 13.53,
+    "smallest_radius": 5.28,
+    "bend_plane_off_photo_deg": 63,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 5.48,
+    "smallest_radius": 5.48,
+    "bend_plane_off_photo_deg": 29,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   }
+  },
+  "9 closing": {
+   "true_radius": 9.18,
+   "A": {
+    "same_spot_radius": 44.9,
+    "smallest_radius": 7.42,
+    "bend_plane_off_photo_deg": 80,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 9.32,
+    "smallest_radius": 8.22,
+    "bend_plane_off_photo_deg": 10,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   }
+  },
+  "29 cad": {
+   "true_radius": 5.66,
+   "A": {
+    "same_spot_radius": 9.08,
+    "smallest_radius": 3.37,
+    "bend_plane_off_photo_deg": 55,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 4.2,
+    "smallest_radius": 4.2,
+    "bend_plane_off_photo_deg": 31,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   }
+  },
+  "29 closing": {
+   "true_radius": 7.56,
+   "A": {
+    "same_spot_radius": 8.98,
+    "smallest_radius": 5.08,
+    "bend_plane_off_photo_deg": 34,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 8.51,
+    "smallest_radius": 7.05,
+    "bend_plane_off_photo_deg": 37,
+    "tightest_wire_seen": 0.97,
+    "tight_spot_seen": true
+   }
+  },
+  "57 cad": {
+   "true_radius": 5.9,
+   "A": {
+    "same_spot_radius": 5.89,
+    "smallest_radius": 4.14,
+    "bend_plane_off_photo_deg": 2,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 14.71,
+    "smallest_radius": 4.52,
+    "bend_plane_off_photo_deg": 70,
+    "tightest_wire_seen": 0.93,
+    "tight_spot_seen": true
+   }
+  },
+  "57 closing": {
+   "true_radius": 6.21,
+   "A": {
+    "same_spot_radius": 7.1,
+    "smallest_radius": 3.98,
+    "bend_plane_off_photo_deg": 29,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 7.7,
+    "smallest_radius": 6.2,
+    "bend_plane_off_photo_deg": 41,
+    "tightest_wire_seen": 0.9,
+    "tight_spot_seen": true
+   }
+  },
+  "25 cad": {
+   "true_radius": 5.65,
+   "A": {
+    "same_spot_radius": 10.6,
+    "smallest_radius": 3.98,
+    "bend_plane_off_photo_deg": 61,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 4.2,
+    "smallest_radius": 4.2,
+    "bend_plane_off_photo_deg": 31,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   }
+  },
+  "25 closing": {
+   "true_radius": 7.92,
+   "A": {
+    "same_spot_radius": 9.86,
+    "smallest_radius": 5.26,
+    "bend_plane_off_photo_deg": 39,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 8.02,
+    "smallest_radius": 7.21,
+    "bend_plane_off_photo_deg": 33,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   }
+  },
+  "33 cad": {
+   "true_radius": 5.64,
+   "A": {
+    "same_spot_radius": 8.01,
+    "smallest_radius": 3.3,
+    "bend_plane_off_photo_deg": 48,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 4.24,
+    "smallest_radius": 4.22,
+    "bend_plane_off_photo_deg": 33,
+    "tightest_wire_seen": 0.97,
+    "tight_spot_seen": true
+   }
+  },
+  "33 closing": {
+   "true_radius": 7.22,
+   "A": {
+    "same_spot_radius": 8.49,
+    "smallest_radius": 4.96,
+    "bend_plane_off_photo_deg": 33,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 8.21,
+    "smallest_radius": 6.89,
+    "bend_plane_off_photo_deg": 38,
+    "tightest_wire_seen": 0.97,
+    "tight_spot_seen": true
+   }
+  },
+  "65 cad": {
+   "true_radius": 5.36,
+   "A": {
+    "same_spot_radius": 5.37,
+    "smallest_radius": 3.62,
+    "bend_plane_off_photo_deg": 2,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 12.01,
+    "smallest_radius": 4.1,
+    "bend_plane_off_photo_deg": 71,
+    "tightest_wire_seen": 0.93,
+    "tight_spot_seen": true
+   }
+  },
+  "65 closing": {
+   "true_radius": 5.86,
+   "A": {
+    "same_spot_radius": 5.65,
+    "smallest_radius": 3.66,
+    "bend_plane_off_photo_deg": 11,
+    "tightest_wire_seen": 1.0,
+    "tight_spot_seen": true
+   },
+   "B": {
+    "same_spot_radius": 13.16,
+    "smallest_radius": 4.32,
+    "bend_plane_off_photo_deg": 67,
+    "tightest_wire_seen": 0.93,
+    "tight_spot_seen": true
+   }
+  }
+ },
+ "wires": {
+  "0 cad": {
+   "fixed_post": -0.044,
+   "moving_post": 0.005,
+   "cap_fixed": 1.282,
+   "cap_moving": 1.283,
+   "seat not on jig": 4.788
+  },
+  "0 opening": {
+   "moving_post": 0.02,
+   "fixed_post": 0.032,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.277,
+   "seat not on jig": 6.355
+  },
+  "0 closing": {
+   "moving_post": 0.02,
+   "fixed_post": 0.032,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.277,
+   "seat not on jig": 6.355
+  },
+  "9 cad": {
+   "fixed_post": -0.071,
+   "moving_post": 0.004,
+   "cap_fixed": 1.282,
+   "cap_moving": 1.283,
+   "seat not on jig": 4.368
+  },
+  "9 opening": {
+   "moving_post": -0.022,
+   "fixed_post": 0.035,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.277,
+   "screw_cap_fixed": 6.376,
+   "seat not on jig": 6.421
+  },
+  "9 closing": {
+   "moving_post": -0.037,
+   "fixed_post": 0.035,
+   "cap_fixed": 1.276,
+   "cap_moving": 1.278,
+   "seat not on jig": 6.342
+  },
+  "29 cad": {
+   "fixed_post": -0.07,
+   "moving_post": 0.003,
+   "cap_fixed": 1.28,
+   "cap_moving": 1.282,
+   "seat not on jig": 3.668
+  },
+  "29 opening": {
+   "moving_post": -0.089,
+   "fixed_post": 0.018,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.277,
+   "seat not on jig": 5.641
+  },
+  "29 closing": {
+   "moving_post": -0.096,
+   "fixed_post": 0.013,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.279,
+   "seat not on jig": 5.36
+  },
+  "57 cad": {
+   "moving_post": -0.119,
+   "fixed_post": -0.002,
+   "cap_fixed": 1.281,
+   "cap_moving": 1.283,
+   "seat not on jig": 4.926
+  },
+  "57 opening": {
+   "moving_post": -0.106,
+   "fixed_post": -0.001,
+   "cap_fixed": 1.273,
+   "cap_moving": 1.275,
+   "seat not on jig": 5.063
+  },
+  "57 closing": {
+   "moving_post": -0.114,
+   "fixed_post": -0.0,
+   "cap_fixed": 1.273,
+   "cap_moving": 1.276,
+   "seat not on jig": 4.968
+  },
+  "25 cad": {
+   "fixed_post": -0.072,
+   "moving_post": 0.003,
+   "cap_fixed": 1.279,
+   "cap_moving": 1.282,
+   "seat not on jig": 3.459
+  },
+  "25 opening": {
+   "moving_post": -0.079,
+   "fixed_post": 0.021,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.277,
+   "seat not on jig": 5.84
+  },
+  "25 closing": {
+   "moving_post": -0.09,
+   "fixed_post": 0.017,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.279,
+   "seat not on jig": 5.583
+  },
+  "33 cad": {
+   "fixed_post": -0.067,
+   "moving_post": 0.004,
+   "cap_fixed": 1.281,
+   "cap_moving": 1.282,
+   "seat not on jig": 3.866
+  },
+  "33 opening": {
+   "moving_post": -0.094,
+   "fixed_post": 0.015,
+   "cap_fixed": 1.276,
+   "cap_moving": 1.277,
+   "seat not on jig": 5.479
+  },
+  "33 closing": {
+   "moving_post": -0.103,
+   "fixed_post": -0.026,
+   "cap_fixed": 1.277,
+   "cap_moving": 1.278,
+   "seat not on jig": 5.217
+  },
+  "65 cad": {
+   "moving_post": -0.123,
+   "fixed_post": -0.062,
+   "cap_fixed": 1.279,
+   "cap_moving": 1.283,
+   "seat not on jig": 4.748
+  },
+  "65 opening": {
+   "moving_post": -0.107,
+   "fixed_post": -0.064,
+   "cap_fixed": 1.271,
+   "cap_moving": 1.275,
+   "seat not on jig": 4.88
+  },
+  "65 closing": {
+   "moving_post": -0.108,
+   "fixed_post": -0.066,
+   "cap_fixed": 1.27,
+   "cap_moving": 1.273,
+   "seat not on jig": 4.852
+  }
+ }
+}

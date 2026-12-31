@@ -1,0 +1,1698 @@
+[
+ {
+  "pose": "hero",
+  "solver": "accepted",
+  "opposition": 23.3,
+  "outer": {
+   "web": {},
+   "other": {}
+  },
+  "inner": {
+   "web": {},
+   "other": {}
+  },
+  "knit_over_parts_mm": {
+   "thumb_cmc_yoke": {
+    "mm": 0.14,
+    "at": [
+     -32,
+     47,
+     -14
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.37,
+    "at": [
+     40,
+     86,
+     5
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.43,
+    "at": [
+     -37,
+     91,
+     -32
+    ]
+   },
+   "index_spread_yoke": {
+    "mm": 0.45,
+    "at": [
+     -39,
+     66,
+     12
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.49,
+    "at": [
+     45,
+     37,
+     -11
+    ]
+   },
+   "thumb_mcp_yoke": {
+    "mm": 0.53,
+    "at": [
+     -52,
+     69,
+     -10
+    ]
+   },
+   "loom_little_spread": {
+    "mm": 0.59,
+    "at": [
+     36,
+     39,
+     -14
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.05,
+   "p95": 1.42,
+   "p99": 2.28,
+   "most": 3.53,
+   "least_area": 0.09
+  },
+  "least_possible_stretch": 1.16,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.556,
+   "open_stl_edges": {}
+  }
+ },
+ {
+  "pose": "pinch_index",
+  "solver": "accepted",
+  "opposition": 42.5,
+  "outer": {
+   "web": {
+    "palm / thumb root": 220,
+    "palm / palm": 15,
+    "thumb root / thumb root": 19
+   },
+   "other": {
+    "finger / finger": 148,
+    "finger / thumb tip": 221
+   }
+  },
+  "inner": {
+   "web": {
+    "palm / thumb root": 193,
+    "thumb root / thumb root": 1,
+    "palm / palm": 22
+   },
+   "other": {
+    "finger / finger": 123
+   }
+  },
+  "knit_over_parts_mm": {
+   "thumb_opposition_yoke": {
+    "mm": -0.1,
+    "at": [
+     -33,
+     50,
+     -13
+    ]
+   },
+   "loom_little_spread": {
+    "mm": -0.04,
+    "at": [
+     36,
+     39,
+     -14
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": -0.01,
+    "at": [
+     -44,
+     78,
+     -39
+    ]
+   },
+   "thumb_cmc_yoke": {
+    "mm": 0.0,
+    "at": [
+     -24,
+     42,
+     -15
+    ]
+   },
+   "loom_index_spread": {
+    "mm": 0.0,
+    "at": [
+     -33,
+     54,
+     -10
+    ]
+   },
+   "drive_thumb_cmc_stator": {
+    "mm": 0.01,
+    "at": [
+     -25,
+     42,
+     -14
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.03,
+    "at": [
+     -33,
+     56,
+     -7
+    ]
+   },
+   "loom_index_mcp": {
+    "mm": 0.09,
+    "at": [
+     -41,
+     83,
+     -9
+    ]
+   },
+   "thumb_mcp_yoke": {
+    "mm": 0.17,
+    "at": [
+     -36,
+     69,
+     -14
+    ]
+   },
+   "tap_index_spread": {
+    "mm": 0.23,
+    "at": [
+     -35,
+     62,
+     -10
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.28,
+    "at": [
+     -38,
+     85,
+     -46
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.43,
+    "at": [
+     -24,
+     95,
+     -32
+    ]
+   },
+   "thumb_cmc_rotor_screw_2": {
+    "mm": 0.44,
+    "at": [
+     -25,
+     37,
+     -17
+    ]
+   },
+   "index_spread_yoke": {
+    "mm": 0.46,
+    "at": [
+     -39,
+     66,
+     12
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.55,
+    "at": [
+     40,
+     86,
+     5
+    ]
+   },
+   "thumb_cmc_ear_screw_1": {
+    "mm": 0.56,
+    "at": [
+     -32,
+     50,
+     -14
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.07,
+   "p95": 2.01,
+   "p99": 4.52,
+   "most": 7.19,
+   "least_area": 0.03
+  },
+  "least_possible_stretch": 1.15,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.556,
+   "open_stl_edges": {
+    "thumb root": 6
+   }
+  }
+ },
+ {
+  "pose": "pinch_little",
+  "solver": "accepted",
+  "opposition": 75.2,
+  "outer": {
+   "web": {
+    "palm / thumb root": 382,
+    "palm / palm": 72,
+    "palm / thumb mid": 39,
+    "thumb root / thumb root": 28
+   },
+   "other": {
+    "finger / thumb tip": 200,
+    "palm / palm": 20
+   }
+  },
+  "inner": {
+   "web": {
+    "palm / thumb root": 379,
+    "palm / palm": 69,
+    "palm / thumb mid": 33,
+    "thumb root / thumb root": 29
+   },
+   "other": {
+    "finger / thumb tip": 132
+   }
+  },
+  "knit_over_parts_mm": {
+   "loom_index_mcp": {
+    "mm": -0.06,
+    "at": [
+     -41,
+     83,
+     -9
+    ]
+   },
+   "loom_little_spread": {
+    "mm": -0.06,
+    "at": [
+     36,
+     40,
+     -15
+    ]
+   },
+   "thumb_opposition_yoke": {
+    "mm": -0.02,
+    "at": [
+     -26,
+     23,
+     -18
+    ]
+   },
+   "drive_index_spread_stator": {
+    "mm": 0.0,
+    "at": [
+     -32,
+     61,
+     -3
+    ]
+   },
+   "drive_thumb_cmc_rotor": {
+    "mm": 0.0,
+    "at": [
+     -20,
+     31,
+     -25
+    ]
+   },
+   "drive_thumb_cmc_stator": {
+    "mm": 0.0,
+    "at": [
+     -17,
+     41,
+     -18
+    ]
+   },
+   "drive_thumb_mcp_rotor": {
+    "mm": 0.0,
+    "at": [
+     -12,
+     54,
+     -24
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.0,
+    "at": [
+     -20,
+     46,
+     -6
+    ]
+   },
+   "thumb_cmc_ear_screw_2": {
+    "mm": 0.0,
+    "at": [
+     -24,
+     32,
+     -13
+    ]
+   },
+   "thumb_cmc_rotor_screw_5": {
+    "mm": 0.0,
+    "at": [
+     -14,
+     33,
+     -26
+    ]
+   },
+   "thumb_cmc_yoke": {
+    "mm": 0.0,
+    "at": [
+     -9,
+     38,
+     -22
+    ]
+   },
+   "thumb_mcp_yoke": {
+    "mm": 0.0,
+    "at": [
+     -12,
+     58,
+     -21
+    ]
+   },
+   "loom_index_spread": {
+    "mm": 0.0,
+    "at": [
+     -15,
+     49,
+     -8
+    ]
+   },
+   "drive_thumb_mcp_stator": {
+    "mm": 0.01,
+    "at": [
+     -18,
+     58,
+     -29
+    ]
+   },
+   "palm_index_spread_seat_1_insert": {
+    "mm": 0.01,
+    "at": [
+     -27,
+     54,
+     -2
+    ]
+   },
+   "palm_index_spread_seat_2_screw": {
+    "mm": 0.01,
+    "at": [
+     -36,
+     53,
+     -5
+    ]
+   },
+   "tap_index_spread": {
+    "mm": 0.01,
+    "at": [
+     -34,
+     64,
+     -9
+    ]
+   },
+   "thumb_cmc_rotor_screw_4": {
+    "mm": 0.01,
+    "at": [
+     -18,
+     29,
+     -27
+    ]
+   },
+   "thumb_ip_pad": {
+    "mm": 0.01,
+    "at": [
+     31,
+     70,
+     -61
+    ]
+   },
+   "loom_thumb_cmc": {
+    "mm": 0.01,
+    "at": [
+     -33,
+     41,
+     -10
+    ]
+   },
+   "loom_thumb_mcp": {
+    "mm": 0.01,
+    "at": [
+     -34,
+     41,
+     -19
+    ]
+   },
+   "drive_thumb_cmc_contacts": {
+    "mm": 0.02,
+    "at": [
+     -31,
+     44,
+     -26
+    ]
+   },
+   "palm_index_spread_seat_2_insert": {
+    "mm": 0.02,
+    "at": [
+     -38,
+     53,
+     -5
+    ]
+   },
+   "tap_thumb_cmc": {
+    "mm": 0.03,
+    "at": [
+     -32,
+     44,
+     -25
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": 0.03,
+    "at": [
+     -10,
+     62,
+     -50
+    ]
+   },
+   "drive_index_spread_contacts": {
+    "mm": 0.05,
+    "at": [
+     -27,
+     66,
+     -9
+    ]
+   },
+   "palm_index_spread_seat_1_screw": {
+    "mm": 0.05,
+    "at": [
+     -27,
+     54,
+     -2
+    ]
+   },
+   "palm_index_spread_seat": {
+    "mm": 0.19,
+    "at": [
+     -27,
+     58,
+     -1
+    ]
+   },
+   "palm_thumb_opposition_seat": {
+    "mm": 0.26,
+    "at": [
+     -44,
+     21,
+     1
+    ]
+   },
+   "index_spread_ear_screw_3": {
+    "mm": 0.28,
+    "at": [
+     -25,
+     61,
+     -2
+    ]
+   },
+   "thumb_mcp_rotor_screw_2": {
+    "mm": 0.31,
+    "at": [
+     -12,
+     56,
+     -24
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.33,
+    "at": [
+     38,
+     87,
+     5
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.34,
+    "at": [
+     10,
+     79,
+     -41
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.38,
+    "at": [
+     0,
+     62,
+     -58
+    ]
+   },
+   "index_spread_yoke": {
+    "mm": 0.47,
+    "at": [
+     -39,
+     66,
+     12
+    ]
+   },
+   "loom_middle_mcp": {
+    "mm": 0.54,
+    "at": [
+     -10,
+     74,
+     -9
+    ]
+   },
+   "thumb_cmc_ear_screw_4": {
+    "mm": 0.58,
+    "at": [
+     -23,
+     43,
+     -29
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.11,
+   "p95": 3.59,
+   "p99": 8.57,
+   "most": 17.2,
+   "least_area": 0.1
+  },
+  "least_possible_stretch": 1.39,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.558,
+   "open_stl_edges": {
+    "thumb root": 43,
+    "ring and little root": 28
+   }
+  }
+ },
+ {
+  "pose": "pinch_middle",
+  "solver": "accepted",
+  "opposition": 56.4,
+  "outer": {
+   "web": {
+    "thumb root / thumb root": 119,
+    "palm / thumb root": 245,
+    "palm / thumb mid": 109
+   },
+   "other": {
+    "finger / thumb tip": 229
+   }
+  },
+  "inner": {
+   "web": {
+    "thumb root / thumb root": 94,
+    "palm / thumb root": 238,
+    "palm / thumb mid": 101
+   },
+   "other": {}
+  },
+  "knit_over_parts_mm": {
+   "loom_middle_spread": {
+    "mm": -0.16,
+    "at": [
+     -8,
+     51,
+     -9
+    ]
+   },
+   "loom_little_spread": {
+    "mm": -0.04,
+    "at": [
+     35,
+     37,
+     -14
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": -0.01,
+    "at": [
+     -31,
+     76,
+     -42
+    ]
+   },
+   "drive_thumb_cmc_rotor": {
+    "mm": 0.0,
+    "at": [
+     -26,
+     34,
+     -21
+    ]
+   },
+   "drive_thumb_cmc_stator": {
+    "mm": 0.0,
+    "at": [
+     -37,
+     47,
+     -26
+    ]
+   },
+   "drive_thumb_mcp_rotor": {
+    "mm": 0.0,
+    "at": [
+     -20,
+     67,
+     -23
+    ]
+   },
+   "index_spread_ear_screw_2": {
+    "mm": 0.0,
+    "at": [
+     -40,
+     61,
+     -2
+    ]
+   },
+   "index_spread_ear_screw_3": {
+    "mm": 0.0,
+    "at": [
+     -26,
+     62,
+     -2
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.0,
+    "at": [
+     -26,
+     55,
+     -5
+    ]
+   },
+   "palm_index_spread_seat": {
+    "mm": 0.0,
+    "at": [
+     -27,
+     62,
+     -1
+    ]
+   },
+   "palm_index_spread_seat_2_insert": {
+    "mm": 0.0,
+    "at": [
+     -38,
+     54,
+     -4
+    ]
+   },
+   "tap_index_spread": {
+    "mm": 0.0,
+    "at": [
+     -27,
+     68,
+     -9
+    ]
+   },
+   "thumb_cmc_ear_screw_2": {
+    "mm": 0.0,
+    "at": [
+     -31,
+     36,
+     -11
+    ]
+   },
+   "thumb_cmc_rotor_screw_3": {
+    "mm": 0.0,
+    "at": [
+     -22,
+     33,
+     -23
+    ]
+   },
+   "thumb_cmc_yoke": {
+    "mm": 0.0,
+    "at": [
+     -21,
+     41,
+     -25
+    ]
+   },
+   "loom_index_mcp": {
+    "mm": 0.0,
+    "at": [
+     -32,
+     70,
+     -10
+    ]
+   },
+   "drive_index_spread_stator": {
+    "mm": 0.01,
+    "at": [
+     -27,
+     68,
+     -9
+    ]
+   },
+   "palm_index_spread_seat_1_insert": {
+    "mm": 0.01,
+    "at": [
+     -25,
+     54,
+     -5
+    ]
+   },
+   "tap_thumb_cmc": {
+    "mm": 0.01,
+    "at": [
+     -39,
+     44,
+     -11
+    ]
+   },
+   "thumb_cmc_rotor_screw_5": {
+    "mm": 0.01,
+    "at": [
+     -20,
+     42,
+     -26
+    ]
+   },
+   "thumb_mcp_rotor_screw_1": {
+    "mm": 0.01,
+    "at": [
+     -22,
+     69,
+     -22
+    ]
+   },
+   "thumb_mcp_yoke": {
+    "mm": 0.01,
+    "at": [
+     -18,
+     64,
+     -22
+    ]
+   },
+   "thumb_opposition_yoke": {
+    "mm": 0.01,
+    "at": [
+     -30,
+     36,
+     -11
+    ]
+   },
+   "loom_thumb_mcp": {
+    "mm": 0.01,
+    "at": [
+     -40,
+     51,
+     -27
+    ]
+   },
+   "loom_index_spread": {
+    "mm": 0.01,
+    "at": [
+     -30,
+     49,
+     -10
+    ]
+   },
+   "drive_thumb_mcp_stator": {
+    "mm": 0.02,
+    "at": [
+     -35,
+     59,
+     -30
+    ]
+   },
+   "palm_index_spread_seat_2_screw": {
+    "mm": 0.02,
+    "at": [
+     -37,
+     53,
+     -5
+    ]
+   },
+   "thumb_cmc_ear_screw_4": {
+    "mm": 0.02,
+    "at": [
+     -32,
+     47,
+     -27
+    ]
+   },
+   "thumb_mcp_ear_screw_3": {
+    "mm": 0.02,
+    "at": [
+     -21,
+     55,
+     -30
+    ]
+   },
+   "loom_thumb_cmc": {
+    "mm": 0.02,
+    "at": [
+     -40,
+     43,
+     -15
+    ]
+   },
+   "drive_index_spread_contacts": {
+    "mm": 0.05,
+    "at": [
+     -27,
+     68,
+     -9
+    ]
+   },
+   "palm_index_spread_seat_1_screw": {
+    "mm": 0.05,
+    "at": [
+     -27,
+     54,
+     -5
+    ]
+   },
+   "drive_thumb_cmc_contacts": {
+    "mm": 0.11,
+    "at": [
+     -39,
+     43,
+     -13
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.29,
+    "at": [
+     -22,
+     81,
+     -51
+    ]
+   },
+   "palm_thumb_opposition_seat": {
+    "mm": 0.34,
+    "at": [
+     -44,
+     21,
+     1
+    ]
+   },
+   "index_spread_yoke": {
+    "mm": 0.41,
+    "at": [
+     -39,
+     66,
+     12
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.42,
+    "at": [
+     -7,
+     89,
+     -36
+    ]
+   },
+   "tap_thumb_mcp": {
+    "mm": 0.46,
+    "at": [
+     -33,
+     58,
+     -37
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.54,
+    "at": [
+     40,
+     86,
+     5
+    ]
+   },
+   "tap_middle_spread": {
+    "mm": 0.56,
+    "at": [
+     -9,
+     64,
+     -9
+    ]
+   },
+   "loom_middle_mcp": {
+    "mm": 0.59,
+    "at": [
+     -12,
+     74,
+     -9
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.1,
+   "p95": 2.87,
+   "p99": 7.93,
+   "most": 14.21,
+   "least_area": 0.02
+  },
+  "least_possible_stretch": 1.25,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.557,
+   "open_stl_edges": {
+    "thumb root": 10
+   }
+  }
+ },
+ {
+  "pose": "pinch_ring",
+  "solver": "accepted",
+  "opposition": 70.9,
+  "outer": {
+   "web": {
+    "palm / thumb root": 375,
+    "thumb root / thumb root": 76,
+    "palm / palm": 66,
+    "palm / thumb mid": 39
+   },
+   "other": {
+    "finger / thumb tip": 252,
+    "finger / finger": 34
+   }
+  },
+  "inner": {
+   "web": {
+    "palm / thumb root": 374,
+    "thumb root / thumb root": 47,
+    "palm / palm": 49,
+    "palm / thumb mid": 38
+   },
+   "other": {
+    "finger / thumb tip": 190
+   }
+  },
+  "knit_over_parts_mm": {
+   "loom_index_mcp": {
+    "mm": -0.05,
+    "at": [
+     -41,
+     81,
+     -9
+    ]
+   },
+   "loom_little_spread": {
+    "mm": -0.04,
+    "at": [
+     35,
+     41,
+     -15
+    ]
+   },
+   "drive_thumb_cmc_stator": {
+    "mm": 0.0,
+    "at": [
+     -21,
+     28,
+     -19
+    ]
+   },
+   "palm_index_spread_seat": {
+    "mm": 0.0,
+    "at": [
+     -24,
+     59,
+     0
+    ]
+   },
+   "palm_index_spread_seat_1_insert": {
+    "mm": 0.0,
+    "at": [
+     -27,
+     54,
+     -2
+    ]
+   },
+   "tap_thumb_cmc": {
+    "mm": 0.0,
+    "at": [
+     -35,
+     43,
+     -26
+    ]
+   },
+   "thumb_cmc_rotor_screw_1": {
+    "mm": 0.0,
+    "at": [
+     -14,
+     37,
+     -21
+    ]
+   },
+   "thumb_cmc_yoke": {
+    "mm": 0.0,
+    "at": [
+     -19,
+     29,
+     -22
+    ]
+   },
+   "thumb_mcp_rotor_screw_2": {
+    "mm": 0.0,
+    "at": [
+     -13,
+     56,
+     -21
+    ]
+   },
+   "thumb_mcp_yoke": {
+    "mm": 0.0,
+    "at": [
+     -12,
+     54,
+     -21
+    ]
+   },
+   "thumb_opposition_yoke": {
+    "mm": 0.0,
+    "at": [
+     -26,
+     31,
+     -14
+    ]
+   },
+   "loom_thumb_mcp": {
+    "mm": 0.0,
+    "at": [
+     -36,
+     40,
+     -20
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": -0.0,
+    "at": [
+     -16,
+     66,
+     -45
+    ]
+   },
+   "drive_index_spread_stator": {
+    "mm": 0.01,
+    "at": [
+     -38,
+     65,
+     -9
+    ]
+   },
+   "drive_thumb_cmc_rotor": {
+    "mm": 0.01,
+    "at": [
+     -19,
+     33,
+     -27
+    ]
+   },
+   "drive_thumb_mcp_rotor": {
+    "mm": 0.01,
+    "at": [
+     -12,
+     53,
+     -22
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.01,
+    "at": [
+     -40,
+     50,
+     -6
+    ]
+   },
+   "palm_index_spread_seat_2_insert": {
+    "mm": 0.01,
+    "at": [
+     -37,
+     54,
+     -3
+    ]
+   },
+   "palm_index_spread_seat_2_screw": {
+    "mm": 0.01,
+    "at": [
+     -36,
+     53,
+     -3
+    ]
+   },
+   "tap_index_spread": {
+    "mm": 0.01,
+    "at": [
+     -37,
+     66,
+     -9
+    ]
+   },
+   "thumb_cmc_rotor_screw_3": {
+    "mm": 0.01,
+    "at": [
+     -21,
+     30,
+     -23
+    ]
+   },
+   "thumb_cmc_rotor_screw_5": {
+    "mm": 0.01,
+    "at": [
+     -16,
+     35,
+     -28
+    ]
+   },
+   "loom_thumb_cmc": {
+    "mm": 0.01,
+    "at": [
+     -35,
+     40,
+     -12
+    ]
+   },
+   "loom_index_spread": {
+    "mm": 0.01,
+    "at": [
+     -16,
+     49,
+     -9
+    ]
+   },
+   "drive_index_spread_contacts": {
+    "mm": 0.02,
+    "at": [
+     -37,
+     66,
+     -9
+    ]
+   },
+   "drive_thumb_mcp_stator": {
+    "mm": 0.02,
+    "at": [
+     -15,
+     60,
+     -20
+    ]
+   },
+   "index_spread_ear_screw_3": {
+    "mm": 0.02,
+    "at": [
+     -26,
+     62,
+     0
+    ]
+   },
+   "drive_thumb_cmc_contacts": {
+    "mm": 0.03,
+    "at": [
+     -35,
+     42,
+     -25
+    ]
+   },
+   "palm_index_spread_seat_1_screw": {
+    "mm": 0.03,
+    "at": [
+     -26,
+     52,
+     -3
+    ]
+   },
+   "thumb_cmc_rotor_screw_4": {
+    "mm": 0.03,
+    "at": [
+     -19,
+     33,
+     -26
+    ]
+   },
+   "thumb_cmc_rotor_screw_2": {
+    "mm": 0.14,
+    "at": [
+     -18,
+     30,
+     -19
+    ]
+   },
+   "thumb_cmc_ear_screw_2": {
+    "mm": 0.16,
+    "at": [
+     -29,
+     35,
+     -12
+    ]
+   },
+   "palm_thumb_opposition_seat": {
+    "mm": 0.27,
+    "at": [
+     -44,
+     21,
+     1
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.29,
+    "at": [
+     -6,
+     74,
+     -53
+    ]
+   },
+   "index_spread_ear_screw_2": {
+    "mm": 0.34,
+    "at": [
+     -37,
+     61,
+     -2
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.42,
+    "at": [
+     0,
+     87,
+     -32
+    ]
+   },
+   "thumb_ip_pad": {
+    "mm": 0.43,
+    "at": [
+     9,
+     94,
+     -61
+    ]
+   },
+   "index_spread_yoke": {
+    "mm": 0.48,
+    "at": [
+     -39,
+     67,
+     12
+    ]
+   },
+   "tap_thumb_mcp": {
+    "mm": 0.53,
+    "at": [
+     -23,
+     55,
+     -38
+    ]
+   },
+   "loom_middle_mcp": {
+    "mm": 0.53,
+    "at": [
+     -11,
+     72,
+     -9
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.58,
+    "at": [
+     40,
+     86,
+     5
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.11,
+   "p95": 3.48,
+   "p99": 7.91,
+   "most": 16.3,
+   "least_area": 0.01
+  },
+  "least_possible_stretch": 1.34,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.558,
+   "open_stl_edges": {
+    "thumb root": 3
+   }
+  }
+ },
+ {
+  "pose": "pinch_index",
+  "solver": "web",
+  "opposition": 42.5,
+  "outer": {
+   "web": {},
+   "other": {
+    "finger / finger": 148,
+    "finger / thumb tip": 221
+   }
+  },
+  "inner": {
+   "web": {},
+   "other": {
+    "finger / finger": 123
+   }
+  },
+  "knit_over_parts_mm": {
+   "loom_little_spread": {
+    "mm": -0.05,
+    "at": [
+     36,
+     39,
+     -14
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": 0.03,
+    "at": [
+     -41,
+     81,
+     -42
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.28,
+    "at": [
+     -38,
+     85,
+     -46
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.43,
+    "at": [
+     45,
+     37,
+     -11
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.43,
+    "at": [
+     -24,
+     95,
+     -32
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.55,
+    "at": [
+     40,
+     86,
+     5
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.11,
+   "p95": 1.55,
+   "p99": 2.43,
+   "most": 4.2,
+   "least_area": 0.18
+  },
+  "least_possible_stretch": 1.12,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.555,
+   "open_stl_edges": {
+    "finger": 3
+   }
+  }
+ },
+ {
+  "pose": "pinch_little",
+  "solver": "web",
+  "opposition": 75.2,
+  "outer": {
+   "web": {},
+   "other": {
+    "finger / thumb tip": 200,
+    "palm / palm": 22
+   }
+  },
+  "inner": {
+   "web": {},
+   "other": {
+    "finger / thumb tip": 132
+   }
+  },
+  "knit_over_parts_mm": {
+   "loom_little_spread": {
+    "mm": -0.05,
+    "at": [
+     35,
+     39,
+     -14
+    ]
+   },
+   "thumb_ip_pad": {
+    "mm": 0.01,
+    "at": [
+     31,
+     70,
+     -61
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": 0.17,
+    "at": [
+     -7,
+     64,
+     -53
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.33,
+    "at": [
+     38,
+     87,
+     5
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.35,
+    "at": [
+     11,
+     79,
+     -41
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.37,
+    "at": [
+     0,
+     62,
+     -58
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.48,
+    "at": [
+     45,
+     37,
+     -11
+    ]
+   },
+   "thumb_mcp_yoke": {
+    "mm": 0.54,
+    "at": [
+     6,
+     82,
+     -55
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.15,
+   "p95": 1.9,
+   "p99": 3.04,
+   "most": 4.8,
+   "least_area": 0.11
+  },
+  "least_possible_stretch": 1.28,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.555,
+   "open_stl_edges": {
+    "ring and little root": 12
+   }
+  }
+ },
+ {
+  "pose": "pinch_middle",
+  "solver": "web",
+  "opposition": 56.4,
+  "outer": {
+   "web": {},
+   "other": {
+    "finger / thumb tip": 229
+   }
+  },
+  "inner": {
+   "web": {},
+   "other": {}
+  },
+  "knit_over_parts_mm": {
+   "loom_little_spread": {
+    "mm": -0.03,
+    "at": [
+     35,
+     40,
+     -15
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": 0.06,
+    "at": [
+     -27,
+     77,
+     -45
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.28,
+    "at": [
+     -22,
+     81,
+     -51
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.43,
+    "at": [
+     45,
+     37,
+     -11
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.43,
+    "at": [
+     -18,
+     95,
+     -29
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.54,
+    "at": [
+     40,
+     86,
+     5
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.12,
+   "p95": 1.67,
+   "p99": 2.81,
+   "most": 4.49,
+   "least_area": 0.14
+  },
+  "least_possible_stretch": 1.19,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.555,
+   "open_stl_edges": {}
+  }
+ },
+ {
+  "pose": "pinch_ring",
+  "solver": "web",
+  "opposition": 70.9,
+  "outer": {
+   "web": {},
+   "other": {
+    "finger / thumb tip": 252,
+    "finger / finger": 34
+   }
+  },
+  "inner": {
+   "web": {},
+   "other": {
+    "finger / thumb tip": 190
+   }
+  },
+  "knit_over_parts_mm": {
+   "loom_little_spread": {
+    "mm": -0.02,
+    "at": [
+     35,
+     41,
+     -15
+    ]
+   },
+   "loom_thumb_ip": {
+    "mm": 0.06,
+    "at": [
+     -12,
+     71,
+     -48
+    ]
+   },
+   "tap_thumb_ip": {
+    "mm": 0.28,
+    "at": [
+     -6,
+     74,
+     -53
+    ]
+   },
+   "thumb_ip_blade": {
+    "mm": 0.43,
+    "at": [
+     0,
+     87,
+     -32
+    ]
+   },
+   "thumb_ip_pad": {
+    "mm": 0.43,
+    "at": [
+     9,
+     94,
+     -61
+    ]
+   },
+   "palm_frame": {
+    "mm": 0.48,
+    "at": [
+     45,
+     37,
+     -11
+    ]
+   },
+   "little_spread_yoke": {
+    "mm": 0.58,
+    "at": [
+     40,
+     86,
+     5
+    ]
+   }
+  },
+  "stretch": {
+   "half": 1.14,
+   "p95": 1.81,
+   "p99": 2.99,
+   "most": 4.62,
+   "least_area": 0.07
+  },
+  "least_possible_stretch": 1.26,
+  "solid": {
+   "valid": true,
+   "closed": true,
+   "wall_mm": 0.555,
+   "open_stl_edges": {}
+  }
+ }
+]

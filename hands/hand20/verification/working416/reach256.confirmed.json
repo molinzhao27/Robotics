@@ -1,0 +1,1075 @@
+{
+  "geometry": {
+    "slim/architecture/profile.json": "4dd41061916bfba55f35142b2d93909bc1cc63aefa193535b7ca29fde3f087f5",
+    "slim/profile.py": "85401675aad6b11430091d92f962a61e7e2d0baa33983d4d9cdffbec99c4dad1",
+    "slim/thumb.py": "c62b3e0c058dc9abf371126fabf0ef564e41d4e6a8c562e538b28abfc81c8817"
+  },
+  "step_sha256": "0febdece51c3c6b12e24ea10410f43aae3e6113ed990a2c5782cf61840da1f55",
+  "regen_manifest_sha256": "4e1dc713670ee359625c7fb94527c007204d013bfc81593e442a94fc39a83bd7",
+  "mesh_sources": {
+    "plate_index_dip_cup": "ac87f2b0713ce3c1ac940ca19bd681859f06ff63b1448e57828ca151f520ec51",
+    "thumb_ip_pad": "4ac1d59c344c15ae827fbd9783c7c8d40b81e51c5ee6c20bafc27e822c132663",
+    "plate_middle_dip_cup": "12ec226018c11ea871458e16141de39d5e9455e91a919dac680deaee0e2a1524",
+    "plate_ring_dip_cup": "017489ff9bce1c01b782e0dbfa1cce424b864c2eee586e63ba8a7861069fd87b",
+    "plate_little_dip_cup": "234e1982eea35817e188a0b033b3bb4f9421020a5181f6134e1131afa488d8b0"
+  },
+  "current_source": "main256 neutral regenerated mesh with canonical q. Frozen R120 L8 STEP. 416-part endpoint and all moving wires on the frozen study bank. Path rerun pending final export.",
+  "frozen_method": {
+    "scene": "fe5852bf01f031adbd70213b70034c0d08057c7fdd04d50ae00103d1da68e75a",
+    "method": "7aef1173f30959c6e9c780ca8b91b9858cebfa84d2999fcf37ad71eae3336bb8",
+    "counts": {
+      "parts": 416,
+      "bodies": 112,
+      "multi_joint_pairs": 5010,
+      "single_joint_pairs": 820,
+      "hinges": 20,
+      "factory_exemptions": 50
+    },
+    "targets": {
+      "rigid": 0.4,
+      "hinge": 0.2,
+      "loom": 0.1,
+      "loom_hinge": 0.02,
+      "pads": 0.0
+    },
+    "plate_curl_mm": 2.2,
+    "limits": [
+      "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+      "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+      "Parts on the same link are not checked against each other. That is an assembly check.",
+      "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+      "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+      "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+      "Pads are undeformed. No contact force, grip or squash.",
+      "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+      "Only the Plate cover. The Seam and Pearl skins are not covered.",
+      "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+    ],
+    "method_limits": {
+      "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+      "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+      "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+    },
+    "guard_sha256": "913f6fa14afc719ab3b7013a095d037e505473da9eae3b8fd17caa5e92509cdb",
+    "max_rss_kib": 1953428
+  },
+  "wire_bank": "2810c798e54550bc",
+  "poses": {
+    "pinch_index": {
+      "q": {
+        "index_spread": -5.536700101860105,
+        "index_mcp": 53.72791285079244,
+        "index_pip": 61.39281205026907,
+        "index_dip": 29.47702630680265,
+        "middle_spread": 0.0,
+        "middle_mcp": 15.0,
+        "middle_pip": 20.0,
+        "middle_dip": 10.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 15.0,
+        "ring_pip": 20.0,
+        "ring_dip": 10.0,
+        "little_spread": 0.0,
+        "little_mcp": 15.0,
+        "little_pip": 20.0,
+        "little_dip": 10.0,
+        "thumb_opposition": 25.16633778443662,
+        "thumb_cmc": 57.69287289659157,
+        "thumb_mcp": 32.94067341852262,
+        "thumb_ip": 34.55075163958177
+      },
+      "STEP": {
+        "gap_mm": 0.16809159633372034,
+        "world_mm": [
+          [
+            -38.47685716122866,
+            84.80897956642971,
+            -72.1831035735651
+          ],
+          [
+            -38.53683434954387,
+            84.65195977216767,
+            -72.18462207602697
+          ]
+        ],
+        "support": [
+          "IsInFace",
+          "IsOnEdge"
+        ],
+        "containment": false,
+        "extrema_count": 1,
+        "pair": [
+          "plate_index_dip_cup",
+          "thumb_ip_pad"
+        ],
+        "finger_to_thumb": [
+          -0.35681253330555024,
+          -0.934132328366387,
+          -0.009033779766410092
+        ],
+        "finger": {
+          "local_mm": [
+            -4.838828442652225,
+            23.906312148236832,
+            -1.2603120516951385
+          ],
+          "normal": [
+            -0.44527605037827955,
+            0.735035884677136,
+            -0.5113232707362535
+          ],
+          "lateral_deg": -26.441001740159262,
+          "pitch_deg": 55.17582813817944,
+          "angular_reserve_deg": 18.558998259840738
+        },
+        "thumb": {
+          "local_mm": [
+            7.4093380465000385,
+            24.18626284962418,
+            -2.4626726731332194
+          ],
+          "normal": [
+            0.4646460835885379,
+            0.8339552036427862,
+            -0.29769570927870664
+          ],
+          "lateral_deg": 27.687319593399653,
+          "pitch_deg": 70.35503803424352,
+          "angular_reserve_deg": 9.64496196575648
+        },
+        "angle_reserve_deg": 9.64496196575648
+      },
+      "regenerated_mesh": {
+        "gap": 0.17000001360600198,
+        "contact": [
+          -38.50512984535371,
+          84.73072302319764,
+          -72.17815515797608
+        ],
+        "thumb_local_mm": [
+          7.411857128143302,
+          24.18384933471678,
+          -2.4654960632324285
+        ],
+        "cup_local_mm": [
+          -4.834332741602359,
+          23.90245443959895,
+          -1.2662469260256513
+        ],
+        "thumb_normal_local": [
+          0.4452703153439925,
+          0.8336295676813159,
+          -0.32679671075597344
+        ],
+        "cup_normal_local": [
+          -0.47278740986124174,
+          0.732438285242905,
+          -0.4899043002333528
+        ],
+        "normal_world": [
+          0.38559702023897624,
+          0.9223288754338583,
+          0.024987667432888876
+        ],
+        "axis_angle_deg": 76.10975815301146
+      },
+      "mesh_angles_deg": [
+        [
+          -28.215386000866854,
+          56.22271486998445
+        ],
+        [
+          26.440634758721213,
+          68.59399126548195
+        ]
+      ],
+      "pre_gap_mm": 8.170000013635612,
+      "near_gap_mm": 0.8109097785053561,
+      "strict": true,
+      "study_guard": {
+        "screen": [],
+        "below_target": [],
+        "nearest_by_kind": {
+          "rigid": {
+            "gap_mm": 1.9142028222503058,
+            "pair": [
+              "index_dip_tip",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 1.4642028222503058,
+            "required_mm": 0.4,
+            "mesh_mm": 0.05,
+            "kind": "rigid"
+          },
+          "loom": {
+            "gap_mm": 0.42107497951925577,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.29107497951925576,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "pads": {
+            "gap_mm": 0.17000001360605768,
+            "pair": [
+              "plate_index_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.09550001360605767,
+            "required_mm": 0.0,
+            "mesh_mm": 0.07450000000000001,
+            "kind": "pads"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.4438634533106256,
+            "pair": [
+              "drive_little_mcp_stator",
+              "loom_little_mcp"
+            ],
+            "reserve_mm": 0.38386345331062555,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.40000009536741965,
+            "pair": [
+              "little_pip_link",
+              "little_pip_ear_screw_4"
+            ],
+            "reserve_mm": 0.10540009536741962,
+            "required_mm": 0.2,
+            "mesh_mm": 0.09459999999999999,
+            "kind": "hinge"
+          }
+        },
+        "thumb_nearest_by_kind": {
+          "rigid": {
+            "gap_mm": 1.9142028222503058,
+            "pair": [
+              "index_dip_tip",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 1.4642028222503058,
+            "required_mm": 0.4,
+            "mesh_mm": 0.05,
+            "kind": "rigid"
+          },
+          "pads": {
+            "gap_mm": 0.17000001360605768,
+            "pair": [
+              "plate_index_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.09550001360605767,
+            "required_mm": 0.0,
+            "mesh_mm": 0.07450000000000001,
+            "kind": "pads"
+          },
+          "loom": {
+            "gap_mm": 0.42107497951925577,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.29107497951925576,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.47782133926161613,
+            "pair": [
+              "drive_thumb_cmc_stator",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.4178213392616161,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.3999988374512048,
+            "pair": [
+              "drive_thumb_opposition_stator",
+              "thumb_opposition_yoke"
+            ],
+            "reserve_mm": 0.14999883745120474,
+            "required_mm": 0.2,
+            "mesh_mm": 0.05,
+            "kind": "hinge"
+          }
+        },
+        "clear_at_sample": true,
+        "report_within_mm": 3.0,
+        "inside": null
+      },
+      "approach_deg": 7.077572398104106e-05
+    },
+    "pinch_middle": {
+      "q": {
+        "index_spread": 0.0,
+        "index_mcp": 15.0,
+        "index_pip": 20.0,
+        "index_dip": 10.0,
+        "middle_spread": 1.3715479945341011,
+        "middle_mcp": 51.52635254618219,
+        "middle_pip": 46.610224204196314,
+        "middle_dip": 51.35601497145087,
+        "ring_spread": 0.0,
+        "ring_mcp": 15.0,
+        "ring_pip": 20.0,
+        "ring_dip": 10.0,
+        "little_spread": 0.0,
+        "little_mcp": 15.0,
+        "little_pip": 20.0,
+        "little_dip": 10.0,
+        "thumb_opposition": 58.298511589947495,
+        "thumb_cmc": 25.098705953922536,
+        "thumb_mcp": 7.385614758086606,
+        "thumb_ip": 5.269943500637488
+      },
+      "STEP": {
+        "gap_mm": 0.15972904233308005,
+        "world_mm": [
+          [
+            -12.800298340995699,
+            97.66874875373688,
+            -73.1798400653238
+          ],
+          [
+            -12.89763033012068,
+            97.54968027140283,
+            -73.13668282523265
+          ]
+        ],
+        "support": [
+          "IsInFace",
+          "IsOnEdge"
+        ],
+        "containment": false,
+        "extrema_count": 1,
+        "pair": [
+          "plate_middle_dip_cup",
+          "thumb_ip_pad"
+        ],
+        "finger_to_thumb": [
+          -0.609356869003302,
+          -0.7454404070472794,
+          0.27019031392646015
+        ],
+        "finger": {
+          "local_mm": [
+            -5.73574989474094,
+            22.407400643982456,
+            -3.3709478486087487
+          ],
+          "normal": [
+            -0.5779890022438069,
+            0.526256361672155,
+            -0.623684980647117
+          ],
+          "lateral_deg": -35.309223721666264,
+          "pitch_deg": 40.15718873719338,
+          "angular_reserve_deg": 9.690776278333736
+        },
+        "thumb": {
+          "local_mm": [
+            7.24710319610637,
+            24.335739860437016,
+            -2.285350907523058
+          ],
+          "normal": [
+            0.3083977906856336,
+            0.8532258796497533,
+            -0.42059053840537713
+          ],
+          "lateral_deg": 17.962700419825364,
+          "pitch_deg": 63.759394177001084,
+          "angular_reserve_deg": 16.240605822998916
+        },
+        "angle_reserve_deg": 9.690776278333736
+      },
+      "regenerated_mesh": {
+        "gap": 0.17000001663069142,
+        "contact": [
+          -12.746016663727882,
+          97.62529619239979,
+          -72.88948126256633
+        ],
+        "thumb_local_mm": [
+          7.411857128143306,
+          24.183849334716797,
+          -2.4654960632324188
+        ],
+        "cup_local_mm": [
+          -5.631475993635333,
+          22.249308849977037,
+          -3.589407724807877
+        ],
+        "thumb_normal_local": [
+          0.32733582092346836,
+          0.8493081785531452,
+          -0.41415803527530154
+        ],
+        "cup_normal_local": [
+          -0.5675372458551791,
+          0.5430716286573193,
+          -0.618849481469125
+        ],
+        "normal_world": [
+          0.5994119708763078,
+          0.7578952702986858,
+          -0.25748795783310435
+        ],
+        "axis_angle_deg": 78.030389493719
+      },
+      "mesh_angles_deg": [
+        [
+          -34.578668351134176,
+          41.268583894707895
+        ],
+        [
+          19.107150202136836,
+          64.00420961075109
+        ]
+      ],
+      "pre_gap_mm": 8.170000016648851,
+      "near_gap_mm": 0.8887669843924393,
+      "strict": true,
+      "study_guard": {
+        "screen": [],
+        "below_target": [],
+        "nearest_by_kind": {
+          "rigid": {
+            "gap_mm": 1.7912737784407622,
+            "pair": [
+              "middle_mcp_link",
+              "tap_ring_mcp"
+            ],
+            "reserve_mm": 1.3412737784407622,
+            "required_mm": 0.4,
+            "mesh_mm": 0.05,
+            "kind": "rigid"
+          },
+          "loom": {
+            "gap_mm": 0.3997661997093001,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.26976619970930005,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "pads": {
+            "gap_mm": 0.17000001663069472,
+            "pair": [
+              "plate_middle_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.10650001663069472,
+            "required_mm": 0.0,
+            "mesh_mm": 0.0635,
+            "kind": "pads"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.4438634533106256,
+            "pair": [
+              "drive_little_mcp_stator",
+              "loom_little_mcp"
+            ],
+            "reserve_mm": 0.38386345331062555,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.40000009536741965,
+            "pair": [
+              "little_pip_link",
+              "little_pip_ear_screw_4"
+            ],
+            "reserve_mm": 0.10540009536741962,
+            "required_mm": 0.2,
+            "mesh_mm": 0.09459999999999999,
+            "kind": "hinge"
+          }
+        },
+        "thumb_nearest_by_kind": {
+          "rigid": {
+            "gap_mm": 1.9410324376765216,
+            "pair": [
+              "middle_dip_tip",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 1.4910324376765218,
+            "required_mm": 0.4,
+            "mesh_mm": 0.05,
+            "kind": "rigid"
+          },
+          "pads": {
+            "gap_mm": 0.17000001663069472,
+            "pair": [
+              "plate_middle_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.10650001663069472,
+            "required_mm": 0.0,
+            "mesh_mm": 0.0635,
+            "kind": "pads"
+          },
+          "loom": {
+            "gap_mm": 0.3997661997093001,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.26976619970930005,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.48561433748933786,
+            "pair": [
+              "drive_thumb_cmc_stator",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.4256143374893378,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.39999883745120646,
+            "pair": [
+              "drive_thumb_opposition_stator",
+              "thumb_opposition_yoke"
+            ],
+            "reserve_mm": 0.1499988374512064,
+            "required_mm": 0.2,
+            "mesh_mm": 0.05,
+            "kind": "hinge"
+          }
+        },
+        "clear_at_sample": true,
+        "report_within_mm": 3.0,
+        "inside": null
+      },
+      "approach_deg": 5.562648172137509e-05
+    },
+    "pinch_ring": {
+      "q": {
+        "index_spread": 0.0,
+        "index_mcp": 15.0,
+        "index_pip": 20.0,
+        "index_dip": 10.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 15.0,
+        "middle_pip": 20.0,
+        "middle_dip": 10.0,
+        "ring_spread": -0.8738184512575087,
+        "ring_mcp": 54.84186651520149,
+        "ring_pip": 47.983748240574265,
+        "ring_dip": 42.273570525380194,
+        "little_spread": 0.0,
+        "little_mcp": 15.0,
+        "little_pip": 20.0,
+        "little_dip": 10.0,
+        "thumb_opposition": 73.49418075910688,
+        "thumb_cmc": 21.207771849924264,
+        "thumb_mcp": 6.4743204250902044,
+        "thumb_ip": 2.729997476620713
+      },
+      "STEP": {
+        "gap_mm": 0.1650827595197662,
+        "world_mm": [
+          [
+            9.823725716665786,
+            88.06869872717039,
+            -72.32979365973293
+          ],
+          [
+            9.719036827402519,
+            87.94304706677448,
+            -72.30733894541194
+          ]
+        ],
+        "support": [
+          "IsInFace",
+          "IsOnEdge"
+        ],
+        "containment": false,
+        "extrema_count": 1,
+        "pair": [
+          "plate_ring_dip_cup",
+          "thumb_ip_pad"
+        ],
+        "finger_to_thumb": [
+          -0.6341600392906686,
+          -0.7611434456355686,
+          0.13602095328614552
+        ],
+        "finger": {
+          "local_mm": [
+            -6.159667937971151,
+            21.616049003394398,
+            -2.825818726656181
+          ],
+          "normal": [
+            -0.6082182536916552,
+            0.5635505129968684,
+            -0.5590003355788257
+          ],
+          "lateral_deg": -37.46078231051982,
+          "pitch_deg": 45.23224296218885,
+          "angular_reserve_deg": 7.539217689480182
+        },
+        "thumb": {
+          "local_mm": [
+            7.642806394837162,
+            23.949242098712244,
+            -2.734463849963877
+          ],
+          "normal": [
+            0.5139701654499167,
+            0.8061491511216344,
+            -0.29318631477825396
+          ],
+          "lateral_deg": 30.928644226108283,
+          "pitch_deg": 70.0143092291918,
+          "angular_reserve_deg": 9.985690770808205
+        },
+        "angle_reserve_deg": 7.539217689480182
+      },
+      "regenerated_mesh": {
+        "gap": 0.17000000000677143,
+        "contact": [
+          9.778603356235728,
+          88.0066416165237,
+          -72.2983626298379
+        ],
+        "thumb_local_mm": [
+          7.654656887054444,
+          23.93642616271973,
+          -2.7488439083099396
+        ],
+        "cup_local_mm": [
+          -6.152182445234646,
+          21.6021942562456,
+          -2.8392392240968647
+        ],
+        "thumb_normal_local": [
+          0.5144080424676845,
+          0.8125078919328478,
+          -0.27425406358230153
+        ],
+        "cup_normal_local": [
+          -0.5940764853328239,
+          0.5644953889522041,
+          -0.5730777307017777
+        ],
+        "normal_world": [
+          0.6203230350273131,
+          0.7704432098618272,
+          -0.14702582287580468
+        ],
+        "axis_angle_deg": 86.29032796802673
+      },
+      "mesh_angles_deg": [
+        [
+          -36.446824799018266,
+          44.567744153870784
+        ],
+        [
+          30.95789592604981,
+          71.3483943194524
+        ]
+      ],
+      "pre_gap_mm": 8.170000000006764,
+      "near_gap_mm": 0.8118716814623167,
+      "strict": true,
+      "study_guard": {
+        "screen": [],
+        "below_target": [],
+        "nearest_by_kind": {
+          "rigid": {
+            "gap_mm": 1.6914199478482597,
+            "pair": [
+              "index_mcp_link",
+              "tap_middle_mcp"
+            ],
+            "reserve_mm": 1.2373199478482597,
+            "required_mm": 0.4,
+            "mesh_mm": 0.0541,
+            "kind": "rigid"
+          },
+          "loom": {
+            "gap_mm": 0.39324287005625,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.26324287005625,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "pads": {
+            "gap_mm": 0.17000000000676796,
+            "pair": [
+              "plate_ring_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.10420000000676796,
+            "required_mm": 0.0,
+            "mesh_mm": 0.0658,
+            "kind": "pads"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.4438634533106256,
+            "pair": [
+              "drive_little_mcp_stator",
+              "loom_little_mcp"
+            ],
+            "reserve_mm": 0.38386345331062555,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.40000009536741965,
+            "pair": [
+              "little_pip_link",
+              "little_pip_ear_screw_4"
+            ],
+            "reserve_mm": 0.10540009536741962,
+            "required_mm": 0.2,
+            "mesh_mm": 0.09459999999999999,
+            "kind": "hinge"
+          }
+        },
+        "thumb_nearest_by_kind": {
+          "pads": {
+            "gap_mm": 0.17000000000676796,
+            "pair": [
+              "plate_ring_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.10420000000676796,
+            "required_mm": 0.0,
+            "mesh_mm": 0.0658,
+            "kind": "pads"
+          },
+          "rigid": {
+            "gap_mm": 2.491384336474147,
+            "pair": [
+              "ring_dip_tip",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 2.041384336474147,
+            "required_mm": 0.4,
+            "mesh_mm": 0.05,
+            "kind": "rigid"
+          },
+          "loom": {
+            "gap_mm": 0.39324287005625,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.26324287005625,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.4849709636067829,
+            "pair": [
+              "drive_thumb_cmc_stator",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.4249709636067828,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.3999988374512048,
+            "pair": [
+              "drive_thumb_opposition_stator",
+              "thumb_opposition_yoke"
+            ],
+            "reserve_mm": 0.14999883745120474,
+            "required_mm": 0.2,
+            "mesh_mm": 0.05,
+            "kind": "hinge"
+          }
+        },
+        "clear_at_sample": true,
+        "report_within_mm": 3.0,
+        "inside": null
+      },
+      "approach_deg": 6.409560295679102e-05
+    },
+    "pinch_little": {
+      "q": {
+        "index_spread": 0.0,
+        "index_mcp": 15.0,
+        "index_pip": 20.0,
+        "index_dip": 10.0,
+        "middle_spread": 0.0,
+        "middle_mcp": 15.0,
+        "middle_pip": 20.0,
+        "middle_dip": 10.0,
+        "ring_spread": 0.0,
+        "ring_mcp": 15.0,
+        "ring_pip": 20.0,
+        "ring_dip": 10.0,
+        "little_spread": 11.1206972359506,
+        "little_mcp": 69.99960194523045,
+        "little_pip": 47.588022938069535,
+        "little_dip": 7.000004482041593,
+        "thumb_opposition": 82.9999995725099,
+        "thumb_cmc": 26.999495145542205,
+        "thumb_mcp": 31.84953066296806,
+        "thumb_ip": 1.0000009946592494
+      },
+      "STEP": {
+        "gap_mm": 0.16153589780692193,
+        "world_mm": [
+          [
+            34.45903745483336,
+            62.85684123787321,
+            -65.80527310686465
+          ],
+          [
+            34.32438494550699,
+            62.7679735488267,
+            -65.81334043950527
+          ]
+        ],
+        "support": [
+          "IsInFace",
+          "IsOnEdge"
+        ],
+        "containment": false,
+        "extrema_count": 1,
+        "pair": [
+          "plate_little_dip_cup",
+          "thumb_ip_pad"
+        ],
+        "finger_to_thumb": [
+          -0.8335763824293124,
+          -0.5501420442948822,
+          -0.04994142323871509
+        ],
+        "finger": {
+          "local_mm": [
+            -6.143396158234527,
+            18.496952638979913,
+            -4.224371525340673
+          ],
+          "normal": [
+            -0.6728862724961125,
+            0.4600852817507696,
+            -0.579262978104593
+          ],
+          "lateral_deg": -42.29022145529177,
+          "pitch_deg": 38.45870281664402,
+          "angular_reserve_deg": 2.7097785447082288
+        },
+        "thumb": {
+          "local_mm": [
+            7.82886738967172,
+            23.73788183169324,
+            -2.9676781864363786
+          ],
+          "normal": [
+            0.6058156167296762,
+            0.7601416859826307,
+            -0.23488732566472315
+          ],
+          "lateral_deg": 37.28755590376549,
+          "pitch_deg": 72.82860708966314,
+          "angular_reserve_deg": 7.171392910336863
+        },
+        "angle_reserve_deg": 2.7097785447082288
+      },
+      "regenerated_mesh": {
+        "gap": 0.1700000000084086,
+        "contact": [
+          34.38891712899341,
+          62.81319365971307,
+          -65.69942343772937
+        ],
+        "thumb_local_mm": [
+          7.882146835327151,
+          23.672990798950188,
+          -3.0376300811767623
+        ],
+        "cup_local_mm": [
+          -6.144878552640943,
+          18.40334018932106,
+          -4.283535929408811
+        ],
+        "thumb_normal_local": [
+          0.6228039124040666,
+          0.7499560220424012,
+          -0.22289291531254432
+        ],
+        "cup_normal_local": [
+          -0.6560806292692173,
+          0.47373097034062883,
+          -0.5874837662760004
+        ],
+        "normal_world": [
+          0.8208512015814351,
+          0.5683397505736014,
+          0.05650869650107691
+        ],
+        "axis_angle_deg": 103.1294944319411
+      },
+      "mesh_angles_deg": [
+        [
+          -41.001639862849096,
+          38.881762586406644
+        ],
+        [
+          38.52118137671398,
+          73.44763059663453
+        ]
+      ],
+      "pre_gap_mm": 8.170000000008384,
+      "near_gap_mm": 0.8128938121799006,
+      "strict": true,
+      "study_guard": {
+        "screen": [],
+        "below_target": [],
+        "nearest_by_kind": {
+          "rigid": {
+            "gap_mm": 1.6914199478482597,
+            "pair": [
+              "index_mcp_link",
+              "tap_middle_mcp"
+            ],
+            "reserve_mm": 1.2373199478482597,
+            "required_mm": 0.4,
+            "mesh_mm": 0.0541,
+            "kind": "rigid"
+          },
+          "loom": {
+            "gap_mm": 0.3860059369276558,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.2560059369276557,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "pads": {
+            "gap_mm": 0.17000000000839213,
+            "pair": [
+              "plate_little_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.07940000000839212,
+            "required_mm": 0.0,
+            "mesh_mm": 0.09060000000000001,
+            "kind": "pads"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.45106197328049413,
+            "pair": [
+              "drive_ring_mcp_stator",
+              "loom_ring_mcp"
+            ],
+            "reserve_mm": 0.3910619732804941,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.4000000953674133,
+            "pair": [
+              "little_pip_link",
+              "little_pip_ear_screw_4"
+            ],
+            "reserve_mm": 0.1054000953674133,
+            "required_mm": 0.2,
+            "mesh_mm": 0.09459999999999999,
+            "kind": "hinge"
+          }
+        },
+        "thumb_nearest_by_kind": {
+          "rigid": {
+            "gap_mm": 2.4955114611456755,
+            "pair": [
+              "little_dip_tip",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 2.0455114611456757,
+            "required_mm": 0.4,
+            "mesh_mm": 0.05,
+            "kind": "rigid"
+          },
+          "pads": {
+            "gap_mm": 0.17000000000839213,
+            "pair": [
+              "plate_little_dip_cup",
+              "thumb_ip_pad"
+            ],
+            "reserve_mm": 0.07940000000839212,
+            "required_mm": 0.0,
+            "mesh_mm": 0.09060000000000001,
+            "kind": "pads"
+          },
+          "loom": {
+            "gap_mm": 0.3860059369276558,
+            "pair": [
+              "loom_thumb_cmc",
+              "loom_thumb_mcp"
+            ],
+            "reserve_mm": 0.2560059369276557,
+            "required_mm": 0.1,
+            "mesh_mm": 0.03,
+            "kind": "loom"
+          },
+          "loom_hinge": {
+            "gap_mm": 0.485053319911744,
+            "pair": [
+              "drive_thumb_opposition_stator",
+              "loom_thumb_cmc"
+            ],
+            "reserve_mm": 0.42505331991174394,
+            "required_mm": 0.02,
+            "mesh_mm": 0.04,
+            "kind": "loom_hinge"
+          },
+          "hinge": {
+            "gap_mm": 0.39999922703420576,
+            "pair": [
+              "drive_thumb_opposition_stator",
+              "thumb_opposition_yoke"
+            ],
+            "reserve_mm": 0.1499992270342057,
+            "required_mm": 0.2,
+            "mesh_mm": 0.05,
+            "kind": "hinge"
+          }
+        },
+        "clear_at_sample": true,
+        "report_within_mm": 3.0,
+        "inside": null
+      },
+      "approach_deg": 0.00015106486668925562
+    }
+  }
+}

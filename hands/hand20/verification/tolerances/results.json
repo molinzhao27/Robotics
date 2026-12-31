@@ -1,0 +1,1621 @@
+{
+ "contract": "hand20.slim.v0.2",
+ "physical_test": false,
+ "sha256": {
+  "slim/profile.py": "75342809438f91b803f2d1d2dcfdea3019b5c0960a56439540e3a62f2f4b72c5",
+  "slim/architecture/profile.json": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+  "slim/architecture/stack.py": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+  "slim/links.py": "37832cfabc4f21163c1666b113fabc6e190fe1bbfa5881387af0237e30fe991b",
+  "slim/fingers.py": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+  "slim/thumb.py": "eee78cd630313518f26116e8dc1ac1b03476663ff2b1260f2a86078c0af762c6",
+  "slim/tipshape.py": "1ab8d26659feeea5e393a9d550dd67ce731a2813a3d4a844f15212b8e9c861c6",
+  "slim/palm.py": "eae92437ff705726647fa5c8ad3607ea4f4d21b66edf1ded0457d0060f9cf34b",
+  "slim/drives.py": "1c51624b771b71a59c751322eda80b73b784be348becb2dc121a656ac2041166",
+  "handcad/drives.py": "542ac70f84d1e4503eb406831fdfc1e4e039a79037cc2bc05a137744fd582756"
+ },
+ "cad_dims": {
+  "cheek_tap": 3.2,
+  "cheek_floor": 1.8,
+  "finger_slide": 0.2,
+  "finger_tongue_z": 1.3,
+  "thumb_blade_z": [
+   -2.4,
+   0.8
+  ],
+  "thumb_blade_end": 19.6,
+  "thumb_screw_l": 5.0,
+  "thumb_head_seat": 2.6,
+  "thumb_slot_side": 0.2,
+  "thumb_slot_below": 0.4,
+  "thumb_slot_end": 20.0,
+  "thumb_lead": 0.4,
+  "tab_side": 0.2,
+  "seat_hole": 2.4,
+  "cuff_side": 0.35,
+  "guard_recess": 0.1
+ },
+ "cases": {
+  "open": {
+   "root_shift": {
+    "holes only": 0.277,
+    "cup +Y": 0.272,
+    "cup -Y": 0.137,
+    "cup Z": 0.095
+   },
+   "moving, holes only": [
+    {
+     "stack": "root land to fixed bezel",
+     "nominal": 0.409,
+     "worst": 0.06,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": -0.35,
+     "tilt_to_contact_deg": 0.52,
+     "verdict": "thin",
+     "radial_left": 0.0,
+     "axial_left": 0.11
+    },
+    {
+     "stack": "collar over fixed rim",
+     "nominal": 0.5,
+     "worst": 0.36,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 2.04,
+     "tilt_to_contact_deg": 2.83,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear",
+     "nominal": 0.4,
+     "worst": 0.1,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": -0.0,
+     "tilt_to_contact_deg": 0.53,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear screw tip",
+     "nominal": 0.4,
+     "worst": -0.34,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": -2.42,
+     "tilt_to_contact_deg": -1.87,
+     "verdict": "closes",
+     "tip_past_ear": 0.44,
+     "thread_least": 1.16
+    },
+    {
+     "stack": "inner sleeve to motor barrel",
+     "nominal": 0.5,
+     "worst": 0.123,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 0.19,
+     "tilt_to_contact_deg": 1.02,
+     "verdict": "holds"
+    },
+    {
+     "stack": "printed cheek to seat lug",
+     "nominal": 0.8,
+     "worst": 0.193,
+     "reserve": 0.15,
+     "tilt_to_reserve_deg": 0.22,
+     "tilt_to_contact_deg": 0.98,
+     "verdict": "holds"
+    }
+   ],
+   "moving, cup, root held back": [
+    {
+     "stack": "root land to fixed bezel",
+     "nominal": 0.409,
+     "worst": 0.144,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 0.38,
+     "tilt_to_contact_deg": 1.26,
+     "verdict": "holds",
+     "radial_left": 0.093,
+     "axial_left": 0.11
+    },
+    {
+     "stack": "collar over fixed rim",
+     "nominal": 0.5,
+     "worst": 0.36,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 2.04,
+     "tilt_to_contact_deg": 2.83,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear",
+     "nominal": 0.4,
+     "worst": 0.1,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": -0.0,
+     "tilt_to_contact_deg": 0.53,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear screw tip",
+     "nominal": 0.4,
+     "worst": -0.34,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": -2.42,
+     "tilt_to_contact_deg": -1.87,
+     "verdict": "closes",
+     "tip_past_ear": 0.44,
+     "thread_least": 1.16
+    },
+    {
+     "stack": "inner sleeve to motor barrel",
+     "nominal": 0.5,
+     "worst": 0.263,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 1.35,
+     "tilt_to_contact_deg": 2.18,
+     "verdict": "holds"
+    },
+    {
+     "stack": "printed cheek to seat lug",
+     "nominal": 0.8,
+     "worst": 0.333,
+     "reserve": 0.15,
+     "tilt_to_reserve_deg": 0.93,
+     "tilt_to_contact_deg": 1.69,
+     "verdict": "holds"
+    }
+   ],
+   "screws": [
+    {
+     "stack": "rotor screw to 2.2 depth limit",
+     "nominal": 0.3,
+     "worst": 0.0,
+     "reserve": 0.0,
+     "verdict": "closes",
+     "engaged": [
+      1.6,
+      2.2
+     ]
+    },
+    {
+     "stack": "cheek screw to end of tap",
+     "nominal": 1.0,
+     "worst": 0.56,
+     "reserve": 0.35,
+     "verdict": "holds",
+     "engaged_max": 2.64,
+     "tap_1p5_chamfer": 0.525
+    },
+    {
+     "stack": "finger tip screw to pocket floor",
+     "nominal": 0.48,
+     "worst": 0.04,
+     "reserve": 0.0,
+     "verdict": "holds"
+    },
+    {
+     "stack": "thumb tip screw to slot floor",
+     "nominal": 0.4,
+     "worst": -0.04,
+     "reserve": 0.0,
+     "verdict": "closes",
+     "engaged_in_blade": [
+      2.76,
+      3.2
+     ]
+    },
+    {
+     "stack": "thumb tip screw to pad button (soft)",
+     "nominal": 0.25,
+     "worst": -0.19,
+     "reserve": 0.0,
+     "verdict": "closes",
+     "contact_class": "soft"
+    }
+   ],
+   "fits": [
+    {
+     "stack": "palm slot around seat tab, total",
+     "nominal": 0.4,
+     "worst": -0.2,
+     "reserve": 0.15,
+     "verdict": "closes",
+     "loosest": 1.0
+    },
+    {
+     "stack": "finger tip pocket on tongue, total",
+     "nominal": 0.4,
+     "worst": -0.2,
+     "reserve": 0.15,
+     "verdict": "closes",
+     "loosest": 1.0
+    },
+    {
+     "stack": "thumb core slot on 3.2 blade, below",
+     "nominal": 0.4,
+     "worst": -0.2,
+     "reserve": 0.15,
+     "verdict": "closes",
+     "loosest": 1.0
+    },
+    {
+     "stack": "thumb core slot on 9.4 blade, sides total",
+     "nominal": 0.4,
+     "worst": -0.2,
+     "reserve": 0.15,
+     "verdict": "closes",
+     "loosest": 1.0
+    },
+    {
+     "stack": "thumb core slot to blade end, axial",
+     "nominal": 0.4,
+     "worst": -0.2,
+     "reserve": 0.15,
+     "verdict": "closes",
+     "loosest": 1.0
+    },
+    {
+     "stack": "cuff tongue in wrist, per side",
+     "nominal": 0.35,
+     "worst": -0.15,
+     "reserve": 0.15,
+     "verdict": "closes"
+    },
+    {
+     "stack": "seat M2 holes to printed inserts",
+     "nominal": 0.2,
+     "worst": -0.141,
+     "reserve": 0.0,
+     "verdict": "closes"
+    },
+    {
+     "stack": "guard M2 countersink head flushness",
+     "nominal": 0.1,
+     "worst": -0.2,
+     "reserve": 0.0,
+     "verdict": "closes",
+     "allow_flush": true
+    },
+    {
+     "stack": "wrist stand holes on M3",
+     "nominal": 0.3,
+     "worst": -0.09,
+     "reserve": 0.0,
+     "verdict": "closes"
+    }
+   ],
+   "walls": [
+    {
+     "stack": "land outside rotor hole",
+     "nominal": 0.57,
+     "worst": 0.35,
+     "reserve": 0.4,
+     "verdict": "thin"
+    },
+    {
+     "stack": "collar outside screw recess",
+     "nominal": 0.875,
+     "worst": 0.655,
+     "reserve": 0.6,
+     "verdict": "holds"
+    },
+    {
+     "stack": "wire zone left after joint and 0.80 wire",
+     "nominal": 0.4,
+     "worst": 0.2,
+     "reserve": 0.2,
+     "verdict": "holds"
+    }
+   ],
+   "clocking": {
+    "seat_deg": 1.32,
+    "root_deg": 2.49,
+    "joint_deg": 3.82
+   },
+   "neighbours": {
+    "personal": {
+     "index-middle": {
+      "nominal": 1.307,
+      "worst": -18.842
+     },
+     "middle-ring": {
+      "nominal": 1.641,
+      "worst": -18.507
+     },
+     "ring-little": {
+      "nominal": 0.927,
+      "worst": -17.074
+     }
+    },
+    "spread": {
+     "index-middle": {
+      "nominal": 3.376,
+      "worst": -16.674
+     },
+     "middle-ring": {
+      "nominal": 3.195,
+      "worst": -16.89
+     },
+     "ring-little": {
+      "nominal": 4.194,
+      "worst": -13.716
+     }
+    },
+    "rest": {
+     "index-middle": {
+      "nominal": 1.209,
+      "worst": -17.953
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -17.261
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -15.867
+     }
+    },
+    "pinch_index": {
+     "index-middle": {
+      "nominal": 0.614,
+      "worst": -17.786
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -18.169
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -16.771
+     }
+    },
+    "pinch_middle": {
+     "index-middle": {
+      "nominal": 1.828,
+      "worst": -15.584
+     },
+     "middle-ring": {
+      "nominal": 0.621,
+      "worst": -16.8
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -16.771
+     }
+    },
+    "pinch_ring": {
+     "index-middle": {
+      "nominal": 1.209,
+      "worst": -18.636
+     },
+     "middle-ring": {
+      "nominal": 1.826,
+      "worst": -15.484
+     },
+     "ring-little": {
+      "nominal": 0.621,
+      "worst": -14.565
+     }
+    },
+    "pinch_little": {
+     "index-middle": {
+      "nominal": 1.209,
+      "worst": -18.636
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -18.169
+     },
+     "ring-little": {
+      "nominal": 0.566,
+      "worst": -13.929
+     }
+    },
+    "fist": {
+     "index-middle": {
+      "nominal": 1.141,
+      "worst": -9.884
+     },
+     "middle-ring": {
+      "nominal": 1.223,
+      "worst": -8.896
+     },
+     "ring-little": {
+      "nominal": 0.862,
+      "worst": -8.337
+     }
+    },
+    "pinch": {
+     "index-middle": {
+      "nominal": 0.614,
+      "worst": -17.786
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -18.169
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -16.771
+     }
+    },
+    "hero": {
+     "index-middle": {
+      "nominal": 2.459,
+      "worst": -17.507
+     },
+     "middle-ring": {
+      "nominal": 2.588,
+      "worst": -16.118
+     },
+     "ring-little": {
+      "nominal": 2.618,
+      "worst": -12.328
+     }
+    },
+    "open": {
+     "index-middle": {
+      "nominal": 3.027,
+      "worst": -17.047
+     },
+     "middle-ring": {
+      "nominal": 3.017,
+      "worst": -17.077
+     },
+     "ring-little": {
+      "nominal": 3.284,
+      "worst": -14.68
+     }
+    }
+   },
+   "worst_personal_neighbour": {
+    "pair": "index-middle",
+    "nominal": 1.307,
+    "worst": -18.842
+   },
+   "middle tip contributors": {
+    "spread zero": 7.926,
+    "link parallelism": 3.086,
+    "link steps": 0.8,
+    "palm place": 0.5
+   },
+   "neighbour loss per degree of bearing tilt at every joint": {
+    "index-middle": 6.94,
+    "middle-ring": 6.95,
+    "ring-little": 6.04
+   },
+   "curl": {
+    "index": {
+     "nominal": 1.327,
+     "worst": -1.679,
+     "zero_error_deg": 3.82
+    },
+    "middle": {
+     "nominal": 2.792,
+     "worst": -0.46,
+     "zero_error_deg": 3.82
+    },
+    "ring": {
+     "nominal": 1.665,
+     "worst": -1.382,
+     "zero_error_deg": 3.82
+    },
+    "little": {
+     "nominal": 0.55,
+     "worst": -3.449,
+     "zero_error_deg": 3.82
+    }
+   },
+   "thumb tip": {
+    "pose": "fist",
+    "tip_mm": 20.04,
+    "mm_per_deg": 4.49
+   },
+   "pinch_play": {
+    "pinch_index": {
+     "nominal_skin_tip_dist_mm": 12.94,
+     "thumb_wander_mm": 21.79,
+     "finger_wander_mm": 14.69,
+     "combined_wander_mm": 36.48,
+     "thumb_mm_per_deg": 4.89,
+     "finger_mm_per_deg": 3.29,
+     "combined_mm_per_deg": 8.18
+    },
+    "pinch_middle": {
+     "nominal_skin_tip_dist_mm": 14.6,
+     "thumb_wander_mm": 21.79,
+     "finger_wander_mm": 15.93,
+     "combined_wander_mm": 37.72,
+     "thumb_mm_per_deg": 4.89,
+     "finger_mm_per_deg": 3.57,
+     "combined_mm_per_deg": 8.46
+    },
+    "pinch_ring": {
+     "nominal_skin_tip_dist_mm": 15.62,
+     "thumb_wander_mm": 21.79,
+     "finger_wander_mm": 15.87,
+     "combined_wander_mm": 37.66,
+     "thumb_mm_per_deg": 4.89,
+     "finger_mm_per_deg": 3.56,
+     "combined_mm_per_deg": 8.44
+    },
+    "pinch_little": {
+     "nominal_skin_tip_dist_mm": 13.69,
+     "thumb_wander_mm": 20.78,
+     "finger_wander_mm": 14.28,
+     "combined_wander_mm": 35.07,
+     "thumb_mm_per_deg": 4.66,
+     "finger_mm_per_deg": 3.2,
+     "combined_mm_per_deg": 7.86
+    }
+   }
+  },
+  "held": {
+   "root_shift": {
+    "holes only": 0.207,
+    "cup +Y": 0.272,
+    "cup -Y": 0.137,
+    "cup Z": 0.095
+   },
+   "moving, holes only": [
+    {
+     "stack": "root land to fixed bezel",
+     "nominal": 0.409,
+     "worst": 0.156,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 0.49,
+     "tilt_to_contact_deg": 1.36,
+     "verdict": "holds",
+     "radial_left": 0.11,
+     "axial_left": 0.11
+    },
+    {
+     "stack": "collar over fixed rim",
+     "nominal": 0.5,
+     "worst": 0.435,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 2.63,
+     "tilt_to_contact_deg": 3.41,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear",
+     "nominal": 0.4,
+     "worst": 0.3,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 1.07,
+     "tilt_to_contact_deg": 1.6,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear screw tip",
+     "nominal": 0.4,
+     "worst": 0.25,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 0.83,
+     "tilt_to_contact_deg": 1.38,
+     "verdict": "holds",
+     "tip_past_ear": 0.05,
+     "thread_least": 1.25
+    },
+    {
+     "stack": "inner sleeve to motor barrel",
+     "nominal": 0.5,
+     "worst": 0.243,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 1.19,
+     "tilt_to_contact_deg": 2.02,
+     "verdict": "holds"
+    },
+    {
+     "stack": "printed cheek to seat lug",
+     "nominal": 0.8,
+     "worst": 0.413,
+     "reserve": 0.15,
+     "tilt_to_reserve_deg": 1.33,
+     "tilt_to_contact_deg": 2.09,
+     "verdict": "holds"
+    }
+   ],
+   "moving, cup, root held back": [
+    {
+     "stack": "root land to fixed bezel",
+     "nominal": 0.409,
+     "worst": 0.211,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 0.97,
+     "tilt_to_contact_deg": 1.84,
+     "verdict": "holds",
+     "radial_left": 0.181,
+     "axial_left": 0.11
+    },
+    {
+     "stack": "collar over fixed rim",
+     "nominal": 0.5,
+     "worst": 0.435,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 2.63,
+     "tilt_to_contact_deg": 3.41,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear",
+     "nominal": 0.4,
+     "worst": 0.3,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 1.07,
+     "tilt_to_contact_deg": 1.6,
+     "verdict": "holds"
+    },
+    {
+     "stack": "inner step to ear screw tip",
+     "nominal": 0.4,
+     "worst": 0.25,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 0.83,
+     "tilt_to_contact_deg": 1.38,
+     "verdict": "holds",
+     "tip_past_ear": 0.05,
+     "thread_least": 1.25
+    },
+    {
+     "stack": "inner sleeve to motor barrel",
+     "nominal": 0.5,
+     "worst": 0.313,
+     "reserve": 0.1,
+     "tilt_to_reserve_deg": 1.77,
+     "tilt_to_contact_deg": 2.6,
+     "verdict": "holds"
+    },
+    {
+     "stack": "printed cheek to seat lug",
+     "nominal": 0.8,
+     "worst": 0.483,
+     "reserve": 0.15,
+     "tilt_to_reserve_deg": 1.69,
+     "tilt_to_contact_deg": 2.45,
+     "verdict": "holds"
+    }
+   ],
+   "screws": [
+    {
+     "stack": "rotor screw to 2.2 depth limit",
+     "nominal": 0.3,
+     "worst": 0.15,
+     "reserve": 0.0,
+     "verdict": "holds",
+     "engaged": [
+      1.65,
+      2.05
+     ]
+    },
+    {
+     "stack": "cheek screw to end of tap",
+     "nominal": 1.0,
+     "worst": 0.7,
+     "reserve": 0.35,
+     "verdict": "holds",
+     "engaged_max": 2.5,
+     "tap_1p5_chamfer": 0.525
+    },
+    {
+     "stack": "finger tip screw to pocket floor",
+     "nominal": 0.48,
+     "worst": 0.18,
+     "reserve": 0.0,
+     "verdict": "holds"
+    },
+    {
+     "stack": "thumb tip screw to slot floor",
+     "nominal": 0.4,
+     "worst": 0.1,
+     "reserve": 0.0,
+     "verdict": "holds",
+     "engaged_in_blade": [
+      2.8,
+      3.2
+     ]
+    },
+    {
+     "stack": "thumb tip screw to pad button (soft)",
+     "nominal": 0.25,
+     "worst": -0.05,
+     "reserve": 0.0,
+     "verdict": "closes",
+     "contact_class": "soft"
+    }
+   ],
+   "fits": [
+    {
+     "stack": "palm slot around seat tab, total",
+     "nominal": 0.4,
+     "worst": 0.15,
+     "reserve": 0.15,
+     "verdict": "holds",
+     "loosest": 0.65
+    },
+    {
+     "stack": "finger tip pocket on tongue, total",
+     "nominal": 0.4,
+     "worst": 0.15,
+     "reserve": 0.15,
+     "verdict": "holds",
+     "loosest": 0.65
+    },
+    {
+     "stack": "thumb core slot on 3.2 blade, below",
+     "nominal": 0.4,
+     "worst": 0.15,
+     "reserve": 0.15,
+     "verdict": "holds",
+     "loosest": 0.65
+    },
+    {
+     "stack": "thumb core slot on 9.4 blade, sides total",
+     "nominal": 0.4,
+     "worst": 0.15,
+     "reserve": 0.15,
+     "verdict": "holds",
+     "loosest": 0.65
+    },
+    {
+     "stack": "thumb core slot to blade end, axial",
+     "nominal": 0.4,
+     "worst": 0.15,
+     "reserve": 0.15,
+     "verdict": "holds",
+     "loosest": 0.65
+    },
+    {
+     "stack": "cuff tongue in wrist, per side",
+     "nominal": 0.35,
+     "worst": 0.15,
+     "reserve": 0.15,
+     "verdict": "holds"
+    },
+    {
+     "stack": "seat M2 holes to printed inserts",
+     "nominal": 0.2,
+     "worst": 0.084,
+     "reserve": 0.0,
+     "verdict": "holds"
+    },
+    {
+     "stack": "guard M2 countersink head flushness",
+     "nominal": 0.1,
+     "worst": 0.0,
+     "reserve": 0.0,
+     "verdict": "holds",
+     "allow_flush": true
+    },
+    {
+     "stack": "wrist stand holes on M3",
+     "nominal": 0.3,
+     "worst": 0.11,
+     "reserve": 0.0,
+     "verdict": "holds"
+    }
+   ],
+   "walls": [
+    {
+     "stack": "land outside rotor hole",
+     "nominal": 0.57,
+     "worst": 0.508,
+     "reserve": 0.4,
+     "verdict": "holds"
+    },
+    {
+     "stack": "collar outside screw recess",
+     "nominal": 0.875,
+     "worst": 0.812,
+     "reserve": 0.6,
+     "verdict": "holds"
+    },
+    {
+     "stack": "wire zone left after joint and 0.80 wire",
+     "nominal": 0.4,
+     "worst": 0.3,
+     "reserve": 0.2,
+     "verdict": "holds"
+    }
+   ],
+   "clocking": {
+    "seat_deg": 1.21,
+    "root_deg": 2.27,
+    "joint_deg": 3.47
+   },
+   "neighbours": {
+    "personal": {
+     "index-middle": {
+      "nominal": 1.307,
+      "worst": -1.29
+     },
+     "middle-ring": {
+      "nominal": 1.641,
+      "worst": -0.956
+     },
+     "ring-little": {
+      "nominal": 0.927,
+      "worst": -1.444
+     }
+    },
+    "spread": {
+     "index-middle": {
+      "nominal": 3.376,
+      "worst": 0.793
+     },
+     "middle-ring": {
+      "nominal": 3.195,
+      "worst": 0.606
+     },
+     "ring-little": {
+      "nominal": 4.194,
+      "worst": 1.845
+     }
+    },
+    "rest": {
+     "index-middle": {
+      "nominal": 1.209,
+      "worst": -1.465
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -1.0
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -1.478
+     }
+    },
+    "pinch_index": {
+     "index-middle": {
+      "nominal": 0.614,
+      "worst": -2.003
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -1.015
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -1.503
+     }
+    },
+    "pinch_middle": {
+     "index-middle": {
+      "nominal": 1.828,
+      "worst": -0.724
+     },
+     "middle-ring": {
+      "nominal": 0.621,
+      "worst": -1.933
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -1.503
+     }
+    },
+    "pinch_ring": {
+     "index-middle": {
+      "nominal": 1.209,
+      "worst": -1.477
+     },
+     "middle-ring": {
+      "nominal": 1.826,
+      "worst": -0.746
+     },
+     "ring-little": {
+      "nominal": 0.621,
+      "worst": -1.71
+     }
+    },
+    "pinch_little": {
+     "index-middle": {
+      "nominal": 1.209,
+      "worst": -1.477
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -1.015
+     },
+     "ring-little": {
+      "nominal": 0.566,
+      "worst": -1.699
+     }
+    },
+    "fist": {
+     "index-middle": {
+      "nominal": 1.141,
+      "worst": -0.835
+     },
+     "middle-ring": {
+      "nominal": 1.223,
+      "worst": -0.689
+     },
+     "ring-little": {
+      "nominal": 0.862,
+      "worst": -0.917
+     }
+    },
+    "pinch": {
+     "index-middle": {
+      "nominal": 0.614,
+      "worst": -2.003
+     },
+     "middle-ring": {
+      "nominal": 1.672,
+      "worst": -1.015
+     },
+     "ring-little": {
+      "nominal": 0.943,
+      "worst": -1.503
+     }
+    },
+    "hero": {
+     "index-middle": {
+      "nominal": 2.459,
+      "worst": -0.202
+     },
+     "middle-ring": {
+      "nominal": 2.588,
+      "worst": -0.063
+     },
+     "ring-little": {
+      "nominal": 2.618,
+      "worst": 0.276
+     }
+    },
+    "open": {
+     "index-middle": {
+      "nominal": 3.027,
+      "worst": 0.44
+     },
+     "middle-ring": {
+      "nominal": 3.017,
+      "worst": 0.427
+     },
+     "ring-little": {
+      "nominal": 3.284,
+      "worst": 0.918
+     }
+    }
+   },
+   "worst_personal_neighbour": {
+    "pair": "ring-little",
+    "nominal": 0.927,
+    "worst": -1.444
+   },
+   "middle tip contributors": {
+    "link parallelism": 0.772,
+    "spread zero": 0.415,
+    "link steps": 0.3,
+    "palm place": 0.1
+   },
+   "neighbour loss per degree of bearing tilt at every joint": {
+    "index-middle": 6.94,
+    "middle-ring": 6.95,
+    "ring-little": 6.04
+   },
+   "curl": {
+    "index": {
+     "nominal": 1.327,
+     "worst": 1.168,
+     "zero_error_deg": 0.2
+    },
+    "middle": {
+     "nominal": 2.792,
+     "worst": 2.62,
+     "zero_error_deg": 0.2
+    },
+    "ring": {
+     "nominal": 1.665,
+     "worst": 1.503,
+     "zero_error_deg": 0.2
+    },
+    "little": {
+     "nominal": 0.55,
+     "worst": 0.331,
+     "zero_error_deg": 0.2
+    }
+   },
+   "thumb tip": {
+    "pose": "fist",
+    "tip_mm": 1.62,
+    "mm_per_deg": 4.49
+   },
+   "pinch_play": {
+    "pinch_index": {
+     "nominal_skin_tip_dist_mm": 12.94,
+     "thumb_wander_mm": 1.76,
+     "finger_wander_mm": 1.19,
+     "combined_wander_mm": 2.94,
+     "thumb_mm_per_deg": 4.89,
+     "finger_mm_per_deg": 3.29,
+     "combined_mm_per_deg": 8.18
+    },
+    "pinch_middle": {
+     "nominal_skin_tip_dist_mm": 14.6,
+     "thumb_wander_mm": 1.76,
+     "finger_wander_mm": 1.29,
+     "combined_wander_mm": 3.05,
+     "thumb_mm_per_deg": 4.89,
+     "finger_mm_per_deg": 3.57,
+     "combined_mm_per_deg": 8.46
+    },
+    "pinch_ring": {
+     "nominal_skin_tip_dist_mm": 15.62,
+     "thumb_wander_mm": 1.76,
+     "finger_wander_mm": 1.28,
+     "combined_wander_mm": 3.04,
+     "thumb_mm_per_deg": 4.89,
+     "finger_mm_per_deg": 3.56,
+     "combined_mm_per_deg": 8.44
+    },
+    "pinch_little": {
+     "nominal_skin_tip_dist_mm": 13.69,
+     "thumb_wander_mm": 1.68,
+     "finger_wander_mm": 1.15,
+     "combined_wander_mm": 2.83,
+     "thumb_mm_per_deg": 4.66,
+     "finger_mm_per_deg": 3.2,
+     "combined_mm_per_deg": 7.86
+    }
+   }
+  },
+  "friction": {
+   "0.10 N.m per screw": {
+    "root": 1.2,
+    "seat": 1.8
+   },
+   "0.07 N.m per screw": {
+    "root": 0.84,
+    "seat": 1.26
+   },
+   "0.05 N.m per screw": {
+    "root": 0.6,
+    "seat": 0.9
+   },
+   "motor peak": 0.9,
+   "units": "N.m; 0.10 is plain SNZCXS-M1.6 max, 0.05 is nylon-patch -ALK max (unsuitable for rotors)"
+  },
+  "wrist stand": {
+   "turn_deg": 1.06,
+   "middle_tip_mm": 4.1
+  }
+ },
+ "cad": {
+  "index_spread": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -15.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -15.0,
+    "displaced": 0.3001
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -15.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": -15.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": -15.0
+   }
+  },
+  "index_mcp": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -5.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -5.0,
+    "displaced": 0.2938
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -5.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 20.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 20.0
+   }
+  },
+  "index_pip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 13.8,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 27.5,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 27.5
+   }
+  },
+  "index_dip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 10.0
+   }
+  },
+  "middle_spread": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -7.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -7.0,
+    "displaced": 0.2945
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -7.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4222,
+    "at_deg": -7.0,
+    "displaced": 0.2842
+   },
+   "screw 4.24": {
+    "gap": 0.2094,
+    "at_deg": -7.0
+   }
+  },
+  "middle_mcp": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -5.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -5.0,
+    "displaced": 0.2938
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -5.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 20.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 20.0
+   }
+  },
+  "middle_pip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 13.8,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 27.5,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 27.5
+   }
+  },
+  "middle_dip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 10.0
+   }
+  },
+  "ring_spread": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -7.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -7.0,
+    "displaced": 0.2945
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -7.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4014,
+    "at_deg": 8.0,
+    "displaced": 0.2522
+   },
+   "screw 4.24": {
+    "gap": 0.1634,
+    "at_deg": 8.0
+   }
+  },
+  "ring_mcp": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -5.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -5.0,
+    "displaced": 0.2938
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -5.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 20.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 20.0
+   }
+  },
+  "ring_pip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 13.8,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 27.5,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 27.5
+   }
+  },
+  "ring_dip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 10.0
+   }
+  },
+  "little_spread": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -3.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -3.0,
+    "displaced": 0.2933
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 6.5,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 8.9,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 8.9
+   }
+  },
+  "little_mcp": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -5.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -5.0,
+    "displaced": 0.2938
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -5.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 20.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 20.0
+   }
+  },
+  "little_pip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 13.8,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 27.5,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 27.5
+   }
+  },
+  "little_dip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": 10.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": 10.0
+   }
+  },
+  "thumb_opposition": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -20.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -20.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4,
+    "at_deg": -20.0,
+    "displaced": 0.3
+   },
+   "screw 4.00": {
+    "gap": 0.4,
+    "at_deg": -20.0,
+    "displaced": 0.25
+   },
+   "screw 4.24": {
+    "gap": 0.16,
+    "at_deg": -20.0
+   }
+  },
+  "thumb_cmc": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": -15.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": -15.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 1.2548,
+    "at_deg": 45.0,
+    "displaced": 1.2548
+   },
+   "screw 4.00": {
+    "gap": 1.2,
+    "at_deg": 45.0,
+    "displaced": 1.2
+   },
+   "screw 4.24": {
+    "gap": 1.2,
+    "at_deg": 45.0
+   }
+  },
+  "thumb_mcp": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 1.2599,
+    "at_deg": 46.9,
+    "displaced": 1.2599
+   },
+   "screw 4.00": {
+    "gap": 1.2051,
+    "at_deg": 46.9,
+    "displaced": 1.2051
+   },
+   "screw 4.24": {
+    "gap": 1.2051,
+    "at_deg": 46.9
+   }
+  },
+  "thumb_ip": {
+   "bezel": {
+    "gap": 0.4085,
+    "at_deg": 0.0,
+    "displaced": 0.205
+   },
+   "barrel": {
+    "gap": 0.5,
+    "at_deg": 0.0,
+    "displaced": 0.293
+   },
+   "ears": {
+    "gap": 0.4266,
+    "at_deg": 40.0,
+    "displaced": 0.3347
+   },
+   "screw 4.00": {
+    "gap": 0.634,
+    "at_deg": 40.0,
+    "displaced": 0.5309
+   },
+   "screw 4.24": {
+    "gap": 0.469,
+    "at_deg": 40.0
+   }
+  }
+ },
+ "cad_features": {
+  "thumb_tip": {
+   "blade_to_slot_floor_mm": 0.4,
+   "blade_to_slot_end_mm": 0.4,
+   "screw_500_to_plastic_below_mm": 0.4665,
+   "screw_510_to_plastic_below_mm": 0.3842,
+   "screw_500_to_pad_button_mm": 0.25,
+   "screw_510_to_pad_button_mm": 0.15
+  },
+  "palm": {
+   "frame_to_motors_mm": 1.7,
+   "guard_to_motors_mm": 6.5635,
+   "tab_fit_mm": 0.2,
+   "cuff_fit_mm": 0.35
+  }
+ }
+}

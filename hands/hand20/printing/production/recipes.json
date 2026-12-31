@@ -1,0 +1,19 @@
+{
+  "schema": "hand20.recipes.v1",
+  "sets": [
+    {
+      "name": "small",
+      "match": ["*_tip", "*_bridge", "palm_guard"],
+      "down": "-z",
+      "support": "none",
+      "why": "Flat palmar land on the bed. Bolt bores need self-supporting roofs or a short bridge."
+    },
+    {
+      "name": "palm",
+      "match": ["palm_frame"],
+      "down": "-y",
+      "support": "part",
+      "why": "Arm face on the bed. The lid towers hang over the wrist where bed-only trees stop short."
+    }
+  ]
+}

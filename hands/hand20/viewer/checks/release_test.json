@@ -1,0 +1,184 @@
+{
+  "release_sha256": "696bce0fa6a28483e06f910e1e8b3313f636890a8177af33b9cecbc9f815acf7",
+  "table": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "sources": {
+    "verified_meshes": 416,
+    "solved_looms": 25,
+    "study_files": 23,
+    "manifest_sha256": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+    "inventory_sha256": "82c68eb651d7b20aaf57c763ee90f94483829aa17ca5114e3a346624b5c70b59"
+  },
+  "native_attachment": {
+    "directions": 88,
+    "near_occurrences": 80,
+    "sampled_positions": 1336,
+    "max_error_deg": 4.97145087052786e-06,
+    "unguarded_playbacks": 0,
+    "display_name_collisions": 0,
+    "guarded_playbacks": 88,
+    "negative_playback_controls": 352,
+    "near_mutation_rejected": true,
+    "live_bundles": 15,
+    "build_sha256": "bf3ab0a8432a403a8210a5bebf22bca078fc0bacc36f214ac76e9bd43e9747f3",
+    "attachment_sha256": "a85dea1204c6a6867e524375a78497b28a20ab77b6fda17f80a5e6ce68741596"
+  },
+  "signed_legs_compared": 724,
+  "signed_segments_compared": 2172,
+  "dwells": 232,
+  "ready_ok_frames": {
+    "rigid_frames": 21,
+    "moving_strands": 60,
+    "static_strands": 40,
+    "centerline_vertices": 7734,
+    "max_frame_element_error_gltf": 2.7755575615628914e-17,
+    "max_centerline_coordinate_error_mm": 8.526512829121202e-14
+  },
+  "blocked_timing_exposed": false,
+  "movement_cases": 336,
+  "positions": 5404,
+  "max_reversal_error_deg": 2.842170943040401e-14,
+  "max_native_player_error_deg": 7.105427357601002e-15,
+  "rejections": {
+    "wrong_fan": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "fan"
+    },
+    "unregistered_stress": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "only -10, 0 and +10 are checked"
+    },
+    "noninteger_stress": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "only -10, 0 and +10 are checked"
+    },
+    "unregistered_pair": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "no verified route round_ok>fist"
+    },
+    "unknown_endpoint": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "no verified route open>near_index"
+    },
+    "unknown_pose": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered pose"
+    },
+    "bad_progress": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "progress must be finite and within [0, 1]"
+    },
+    "nan_progress": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "progress must be finite and within [0, 1]"
+    },
+    "wrong_manifest": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong native manifest"
+    },
+    "wrong_bank": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "foreign wire bank"
+    },
+    "working_as_plate": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong profile, variant, pose or guard"
+    },
+    "changed_angles": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unverified program data"
+    },
+    "mutated_program": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "program changed in memory"
+    },
+    "altered_release.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unrecognized release"
+    },
+    "altered_program256.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input program256.json"
+    },
+    "altered_active.hinges.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input active.hinges.json"
+    },
+    "altered_active.viewer.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input active.viewer.json"
+    },
+    "altered_active.display.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input active.display.json"
+    },
+    "altered_active.contacts.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input active.contacts.json"
+    },
+    "altered_native.synchronized.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input native.synchronized.json"
+    },
+    "altered_production_files.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input production_files.json"
+    },
+    "altered_native_readback.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input native_readback.json"
+    },
+    "altered_round_ok.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input round_ok.json"
+    },
+    "changed_native_mesh": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unsafe, stale or missing STL drive_index_dip_contacts"
+    },
+    "renamed_variant": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong profile, variant, pose or guard"
+    },
+    "wrong_profile": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong profile, variant, pose or guard"
+    },
+    "missing_loom": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "incomplete or repeated names"
+    },
+    "repeated_part": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "incomplete or repeated names"
+    }
+  },
+  "motor_approval": false
+}

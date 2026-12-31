@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "HAND20")(type "KiCad")(uri "${KIPRJMOD}/../lib/HAND20.pretty")(options "")(descr "HAND20 prototype footprints"))
+)

@@ -1,0 +1,474 @@
+{
+ "name": "Staged guarded transitions: open -> pinch_index -> open -> fist -> open",
+ "source": "slim.architecture.motion_guard.staged_move (motion_allowlist.json + slim.reach)",
+ "skeleton_sha256": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18",
+ "inventory_sha256": "c5e6b8bb8055c86f0e5eb8fb5aae662ccbb8bce869829c2f201660d62034d3f4",
+ "allowlist_schema": "hand20.slim.motion_allowlist.v1",
+ "qualification_boundary": "plate_allowlist_clear_waypoints_bare_visual_playback_only",
+ "all_transitions_plate_clear": true,
+ "motor_approval": false,
+ "fan": "slim",
+ "fps": 30,
+ "seconds": 10.8,
+ "start": {
+  "index_spread": -8.0,
+  "index_mcp": 0.0,
+  "index_pip": 0.0,
+  "index_dip": 0.0,
+  "middle_spread": -2.0,
+  "middle_mcp": 0.0,
+  "middle_pip": 0.0,
+  "middle_dip": 0.0,
+  "ring_spread": 2.2,
+  "ring_mcp": 0.0,
+  "ring_pip": 0.0,
+  "ring_dip": 0.0,
+  "little_spread": 6.9,
+  "little_mcp": 0.0,
+  "little_pip": 0.0,
+  "little_dip": 0.0,
+  "thumb_opposition": 0.42,
+  "thumb_cmc": -5.39,
+  "thumb_mcp": 16.24,
+  "thumb_ip": 15.98
+ },
+ "transitions": [
+  {
+   "path_id": "open>contact_index",
+   "verdict": "clear",
+   "cause": null,
+   "waypoints_sha256": "103f607dd547700f48aeaee2432f522d4e9f5cbfdc690548524e552f991b8b80",
+   "qualification_status": "plate_allowlist_clear",
+   "plate_assured": true
+  },
+  {
+   "path_id": "contact_index>open",
+   "verdict": "clear",
+   "cause": null,
+   "waypoints_sha256": "103f607dd547700f48aeaee2432f522d4e9f5cbfdc690548524e552f991b8b80",
+   "qualification_status": "plate_allowlist_clear",
+   "plate_assured": true
+  },
+  {
+   "path_id": "open>fist",
+   "verdict": "clear",
+   "cause": null,
+   "waypoints_sha256": "026da780403543774c2faaf2328ea67a95913d5733ccb152e2c7de744529f6c5",
+   "qualification_status": "plate_allowlist_clear",
+   "plate_assured": true
+  },
+  {
+   "path_id": "fist>open",
+   "verdict": "clear",
+   "cause": null,
+   "waypoints_sha256": "026da780403543774c2faaf2328ea67a95913d5733ccb152e2c7de744529f6c5",
+   "qualification_status": "plate_allowlist_clear",
+   "plate_assured": true
+  }
+ ],
+ "moves": [
+  {
+   "start": 0.3,
+   "end": 1.03,
+   "deg": {
+    "index_spread": -3.4,
+    "index_mcp": 15.16,
+    "index_pip": 22.84,
+    "index_dip": 35.03,
+    "middle_spread": -1.0,
+    "middle_mcp": 7.5,
+    "middle_pip": 10.0,
+    "middle_dip": 5.0,
+    "ring_spread": 1.1,
+    "ring_mcp": 7.5,
+    "ring_pip": 10.0,
+    "ring_dip": 5.0,
+    "little_spread": 3.45,
+    "little_mcp": 7.5,
+    "little_pip": 10.0,
+    "little_dip": 5.0,
+    "thumb_opposition": 20.76,
+    "thumb_cmc": 12.0,
+    "thumb_mcp": 16.24,
+    "thumb_ip": 15.98
+   },
+   "waypoint_from": "open",
+   "waypoint_to": "via1",
+   "path_id": "open>contact_index",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 1.03,
+   "end": 1.76,
+   "deg": {
+    "index_spread": 1.2,
+    "index_mcp": 30.33,
+    "index_pip": 45.68,
+    "index_dip": 70.07,
+    "middle_spread": 0.0,
+    "middle_mcp": 15.0,
+    "middle_pip": 20.0,
+    "middle_dip": 10.0,
+    "ring_spread": 0.0,
+    "ring_mcp": 15.0,
+    "ring_pip": 20.0,
+    "ring_dip": 10.0,
+    "little_spread": 0.0,
+    "little_mcp": 15.0,
+    "little_pip": 20.0,
+    "little_dip": 10.0,
+    "thumb_opposition": 41.09,
+    "thumb_cmc": 8.25,
+    "thumb_mcp": 0.5,
+    "thumb_ip": 0.5
+   },
+   "waypoint_from": "via1",
+   "waypoint_to": "pregrasp_index",
+   "path_id": "open>contact_index",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 1.76,
+   "end": 2.39,
+   "deg": {
+    "index_spread": 1.21,
+    "index_mcp": 28.05,
+    "index_pip": 56.61,
+    "index_dip": 79.5,
+    "middle_spread": 0.0,
+    "middle_mcp": 15.0,
+    "middle_pip": 20.0,
+    "middle_dip": 10.0,
+    "ring_spread": 0.0,
+    "ring_mcp": 15.0,
+    "ring_pip": 20.0,
+    "ring_dip": 10.0,
+    "little_spread": 0.0,
+    "little_mcp": 15.0,
+    "little_pip": 20.0,
+    "little_dip": 10.0,
+    "thumb_opposition": 42.54,
+    "thumb_cmc": 5.5,
+    "thumb_mcp": 0.5,
+    "thumb_ip": 0.5
+   },
+   "waypoint_from": "pregrasp_index",
+   "waypoint_to": "contact_index",
+   "path_id": "open>contact_index",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 2.89,
+   "end": 3.52,
+   "deg": {
+    "index_spread": 1.2,
+    "index_mcp": 30.33,
+    "index_pip": 45.68,
+    "index_dip": 70.07,
+    "middle_spread": 0.0,
+    "middle_mcp": 15.0,
+    "middle_pip": 20.0,
+    "middle_dip": 10.0,
+    "ring_spread": 0.0,
+    "ring_mcp": 15.0,
+    "ring_pip": 20.0,
+    "ring_dip": 10.0,
+    "little_spread": 0.0,
+    "little_mcp": 15.0,
+    "little_pip": 20.0,
+    "little_dip": 10.0,
+    "thumb_opposition": 41.09,
+    "thumb_cmc": 8.25,
+    "thumb_mcp": 0.5,
+    "thumb_ip": 0.5
+   },
+   "waypoint_from": "contact_index",
+   "waypoint_to": "pregrasp_index",
+   "path_id": "contact_index>open",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 3.52,
+   "end": 4.25,
+   "deg": {
+    "index_spread": -3.4,
+    "index_mcp": 15.16,
+    "index_pip": 22.84,
+    "index_dip": 35.03,
+    "middle_spread": -1.0,
+    "middle_mcp": 7.5,
+    "middle_pip": 10.0,
+    "middle_dip": 5.0,
+    "ring_spread": 1.1,
+    "ring_mcp": 7.5,
+    "ring_pip": 10.0,
+    "ring_dip": 5.0,
+    "little_spread": 3.45,
+    "little_mcp": 7.5,
+    "little_pip": 10.0,
+    "little_dip": 5.0,
+    "thumb_opposition": 20.76,
+    "thumb_cmc": 12.0,
+    "thumb_mcp": 16.24,
+    "thumb_ip": 15.98
+   },
+   "waypoint_from": "pregrasp_index",
+   "waypoint_to": "via1",
+   "path_id": "contact_index>open",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 4.25,
+   "end": 4.98,
+   "deg": {
+    "index_spread": -8.0,
+    "index_mcp": 0.0,
+    "index_pip": 0.0,
+    "index_dip": 0.0,
+    "middle_spread": -2.0,
+    "middle_mcp": 0.0,
+    "middle_pip": 0.0,
+    "middle_dip": 0.0,
+    "ring_spread": 2.2,
+    "ring_mcp": 0.0,
+    "ring_pip": 0.0,
+    "ring_dip": 0.0,
+    "little_spread": 6.9,
+    "little_mcp": 0.0,
+    "little_pip": 0.0,
+    "little_dip": 0.0,
+    "thumb_opposition": 0.42,
+    "thumb_cmc": -5.39,
+    "thumb_mcp": 16.24,
+    "thumb_ip": 15.98
+   },
+   "waypoint_from": "via1",
+   "waypoint_to": "open",
+   "path_id": "contact_index>open",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 5.48,
+   "end": 6.74,
+   "deg": {
+    "index_spread": -4.0,
+    "index_mcp": 29.5,
+    "index_pip": 47.0,
+    "index_dip": 30.5,
+    "middle_spread": -1.0,
+    "middle_mcp": 36.0,
+    "middle_pip": 48.0,
+    "middle_dip": 31.0,
+    "ring_spread": 1.1,
+    "ring_mcp": 38.0,
+    "ring_pip": 45.0,
+    "ring_dip": 27.5,
+    "little_spread": 3.45,
+    "little_mcp": 36.0,
+    "little_pip": 42.5,
+    "little_dip": 25.0,
+    "thumb_opposition": 23.8,
+    "thumb_cmc": 55.0,
+    "thumb_mcp": 58.68,
+    "thumb_ip": 0.0
+   },
+   "waypoint_from": "open",
+   "waypoint_to": "via1",
+   "path_id": "open>fist",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 6.74,
+   "end": 7.74,
+   "deg": {
+    "index_spread": 0.0,
+    "index_mcp": 59.0,
+    "index_pip": 94.0,
+    "index_dip": 61.0,
+    "middle_spread": 0.0,
+    "middle_mcp": 72.0,
+    "middle_pip": 96.0,
+    "middle_dip": 62.0,
+    "ring_spread": 0.0,
+    "ring_mcp": 76.0,
+    "ring_pip": 90.0,
+    "ring_dip": 55.0,
+    "little_spread": 0.0,
+    "little_mcp": 72.0,
+    "little_pip": 85.0,
+    "little_dip": 50.0,
+    "thumb_opposition": 47.19,
+    "thumb_cmc": 29.62,
+    "thumb_mcp": 58.68,
+    "thumb_ip": 0.0
+   },
+   "waypoint_from": "via1",
+   "waypoint_to": "fist",
+   "path_id": "open>fist",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 8.24,
+   "end": 9.24,
+   "deg": {
+    "index_spread": -4.0,
+    "index_mcp": 29.5,
+    "index_pip": 47.0,
+    "index_dip": 30.5,
+    "middle_spread": -1.0,
+    "middle_mcp": 36.0,
+    "middle_pip": 48.0,
+    "middle_dip": 31.0,
+    "ring_spread": 1.1,
+    "ring_mcp": 38.0,
+    "ring_pip": 45.0,
+    "ring_dip": 27.5,
+    "little_spread": 3.45,
+    "little_mcp": 36.0,
+    "little_pip": 42.5,
+    "little_dip": 25.0,
+    "thumb_opposition": 23.8,
+    "thumb_cmc": 55.0,
+    "thumb_mcp": 58.68,
+    "thumb_ip": 0.0
+   },
+   "waypoint_from": "fist",
+   "waypoint_to": "via1",
+   "path_id": "fist>open",
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "start": 9.24,
+   "end": 10.5,
+   "deg": {
+    "index_spread": -8.0,
+    "index_mcp": 0.0,
+    "index_pip": 0.0,
+    "index_dip": 0.0,
+    "middle_spread": -2.0,
+    "middle_mcp": 0.0,
+    "middle_pip": 0.0,
+    "middle_dip": 0.0,
+    "ring_spread": 2.2,
+    "ring_mcp": 0.0,
+    "ring_pip": 0.0,
+    "ring_dip": 0.0,
+    "little_spread": 6.9,
+    "little_mcp": 0.0,
+    "little_pip": 0.0,
+    "little_dip": 0.0,
+    "thumb_opposition": 0.42,
+    "thumb_cmc": -5.39,
+    "thumb_mcp": 16.24,
+    "thumb_ip": 15.98
+   },
+   "waypoint_from": "via1",
+   "waypoint_to": "open",
+   "path_id": "fist>open",
+   "qualification_status": "plate_allowlist_clear"
+  }
+ ],
+ "segments": [
+  {
+   "path_id": "open>contact_index",
+   "from": "open",
+   "to": "via1",
+   "t": [
+    0.3,
+    1.03
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "open>contact_index",
+   "from": "via1",
+   "to": "pregrasp_index",
+   "t": [
+    1.03,
+    1.76
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "open>contact_index",
+   "from": "pregrasp_index",
+   "to": "contact_index",
+   "t": [
+    1.76,
+    2.39
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "contact_index>open",
+   "from": "contact_index",
+   "to": "pregrasp_index",
+   "t": [
+    2.89,
+    3.52
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "contact_index>open",
+   "from": "pregrasp_index",
+   "to": "via1",
+   "t": [
+    3.52,
+    4.25
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "contact_index>open",
+   "from": "via1",
+   "to": "open",
+   "t": [
+    4.25,
+    4.98
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "open>fist",
+   "from": "open",
+   "to": "via1",
+   "t": [
+    5.48,
+    6.74
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "open>fist",
+   "from": "via1",
+   "to": "fist",
+   "t": [
+    6.74,
+    7.74
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "fist>open",
+   "from": "fist",
+   "to": "via1",
+   "t": [
+    8.24,
+    9.24
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  },
+  {
+   "path_id": "fist>open",
+   "from": "via1",
+   "to": "open",
+   "t": [
+    9.24,
+    10.5
+   ],
+   "qualification_status": "plate_allowlist_clear"
+  }
+ ],
+ "note": "Simulated kinematic waypoint playback only; bare 412 visual motion is distinct from 446-part Plate clearance assurance. Not a time law, strain proof, or motor command."
+}

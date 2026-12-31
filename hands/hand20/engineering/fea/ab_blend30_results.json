@@ -1,0 +1,502 @@
+{
+ "schema": "hand20.engineering.fea.ab.v1",
+ "date": "2026-12-30",
+ "recommendation": "REJECT blend30 (24b5b62c); RETAIN mech29 (4b840fff) baseline until palmar runout is redesigned without the R0.3/R0.5 intersection pinch and 0.0027 mm2 residual end-cap sliver.",
+ "inputs": {
+  "A_prior_links_py_sha256": "4b840fff1dc6c2898e88fd3fde67b1afe0960e26baa4f209e07a528edf273396",
+  "B_candidate_links_py_sha256": "24b5b62c5b4aead18d915c7b1efa546700d1a0e03a1c19da48279e680e71ec89",
+  "unchanged_verified": [
+   "middle_spread (vol 1475.1374 mm3)",
+   "slim/thumb.py (c7c5c04e)",
+   "slim/architecture/stack.py (29ef8470)"
+  ]
+ },
+ "middle_mcp_10N_side_AB": {
+  "A_mech29": [
+   {
+    "h_mm": 0.15,
+    "h_palmar_end_mm": 0.09,
+    "dofs": 275337,
+    "cad_volume_mm3": 4112.9581,
+    "mesh_volume_mm3": 4113.1174,
+    "min_sicn": 0.0022,
+    "relative_residual": 7.331176389983061e-10,
+    "force_balance_error": 8.13855201980962e-10,
+    "land_fillet_MPa": 628.0,
+    "arm_raw_MPa": 786.6,
+    "arm_peak_at_xyz": [
+     9.83,
+     8.32,
+     -5.84
+    ],
+    "arm_palmar_end_MPa": 786.6,
+    "arm_palmar_end_at_xyz": [
+     9.83,
+     8.32,
+     -5.84
+    ],
+    "arm_dorsal_end_MPa": 554.6,
+    "arm_interior_MPa": 616.6,
+    "tip_mm": 1.3271
+   },
+   {
+    "h_mm": 0.1,
+    "h_palmar_end_mm": 0.06,
+    "dofs": 438453,
+    "cad_volume_mm3": 4112.9581,
+    "mesh_volume_mm3": 4113.1049,
+    "min_sicn": 0.0022,
+    "relative_residual": 7.215194993635616e-10,
+    "force_balance_error": 7.750681750917791e-10,
+    "land_fillet_MPa": 651.1,
+    "arm_raw_MPa": 806.1,
+    "arm_peak_at_xyz": [
+     9.83,
+     8.33,
+     -5.79
+    ],
+    "arm_palmar_end_MPa": 806.1,
+    "arm_palmar_end_at_xyz": [
+     9.83,
+     8.33,
+     -5.79
+    ],
+    "arm_dorsal_end_MPa": 567.0,
+    "arm_interior_MPa": 612.4,
+    "tip_mm": 1.3287
+   },
+   {
+    "h_mm": 0.08,
+    "h_palmar_end_mm": 0.048,
+    "dofs": 505737,
+    "cad_volume_mm3": 4112.9581,
+    "mesh_volume_mm3": 4113.106,
+    "min_sicn": -0.005,
+    "relative_residual": 3.796078479676369e-09,
+    "force_balance_error": 1.5723475793941177e-09,
+    "land_fillet_MPa": 647.7,
+    "arm_raw_MPa": 834.8,
+    "arm_peak_at_xyz": [
+     9.94,
+     8.28,
+     -5.84
+    ],
+    "arm_palmar_end_MPa": 834.8,
+    "arm_palmar_end_at_xyz": [
+     9.94,
+     8.28,
+     -5.84
+    ],
+    "arm_dorsal_end_MPa": 564.5,
+    "arm_interior_MPa": 616.4,
+    "tip_mm": 1.3302
+   }
+  ],
+  "B_blend30": [
+   {
+    "h_mm": 0.15,
+    "h_palmar_end_mm": 0.09,
+    "dofs": 274188,
+    "cad_volume_mm3": 4112.9648,
+    "mesh_volume_mm3": 4113.1289,
+    "min_sicn": -0.0127,
+    "relative_residual": 5.634440687573062e-09,
+    "force_balance_error": 7.038147287197205e-10,
+    "land_fillet_MPa": 618.6,
+    "arm_raw_MPa": 843.0,
+    "arm_peak_at_xyz": [
+     9.72,
+     8.42,
+     -5.85
+    ],
+    "arm_palmar_end_MPa": 843.0,
+    "arm_palmar_end_at_xyz": [
+     9.72,
+     8.42,
+     -5.85
+    ],
+    "arm_dorsal_end_MPa": 550.2,
+    "arm_interior_MPa": 619.0,
+    "tip_mm": 1.3265
+   },
+   {
+    "h_mm": 0.1,
+    "h_palmar_end_mm": 0.06,
+    "dofs": 434106,
+    "cad_volume_mm3": 4112.9648,
+    "mesh_volume_mm3": 4113.1147,
+    "min_sicn": 0.002,
+    "relative_residual": 5.633836223616021e-09,
+    "force_balance_error": 3.11251643764221e-10,
+    "land_fillet_MPa": 644.0,
+    "arm_raw_MPa": 827.3,
+    "arm_peak_at_xyz": [
+     9.72,
+     8.42,
+     -5.85
+    ],
+    "arm_palmar_end_MPa": 827.3,
+    "arm_palmar_end_at_xyz": [
+     9.72,
+     8.42,
+     -5.85
+    ],
+    "arm_dorsal_end_MPa": 568.2,
+    "arm_interior_MPa": 617.5,
+    "tip_mm": 1.3288
+   },
+   {
+    "h_mm": 0.08,
+    "h_palmar_end_mm": 0.048,
+    "dofs": 500217,
+    "cad_volume_mm3": 4112.9648,
+    "mesh_volume_mm3": 4113.1171,
+    "min_sicn": -0.0052,
+    "relative_residual": 5.634469583970898e-09,
+    "force_balance_error": 7.490023046230476e-10,
+    "land_fillet_MPa": 649.2,
+    "arm_raw_MPa": 850.3,
+    "arm_peak_at_xyz": [
+     9.71,
+     8.43,
+     -5.85
+    ],
+    "arm_palmar_end_MPa": 850.3,
+    "arm_palmar_end_at_xyz": [
+     9.71,
+     8.43,
+     -5.85
+    ],
+    "arm_dorsal_end_MPa": 570.8,
+    "arm_interior_MPa": 629.2,
+    "tip_mm": 1.3289
+   }
+  ]
+ },
+ "middle_pip_10N_side_AB": {
+  "A_mech29": [
+   {
+    "h_mm": 0.15,
+    "h_palmar_end_mm": 0.09,
+    "dofs": 228435,
+    "cad_volume_mm3": 1911.3253,
+    "mesh_volume_mm3": 1911.4381,
+    "min_sicn": -0.0053,
+    "relative_residual": 9.42577237213367e-10,
+    "force_balance_error": 6.529398410837217e-10,
+    "land_fillet_MPa": 352.2,
+    "arm_raw_MPa": 414.2,
+    "arm_peak_at_xyz": [
+     9.92,
+     8.25,
+     -4.33
+    ],
+    "arm_palmar_end_MPa": 414.2,
+    "arm_palmar_end_at_xyz": [
+     9.92,
+     8.25,
+     -4.33
+    ],
+    "arm_dorsal_end_MPa": 251.3,
+    "arm_interior_MPa": 290.4,
+    "tip_mm": 0.7986
+   },
+   {
+    "h_mm": 0.1,
+    "h_palmar_end_mm": 0.06,
+    "dofs": 384342,
+    "cad_volume_mm3": 1911.3253,
+    "mesh_volume_mm3": 1911.4242,
+    "min_sicn": 0.0113,
+    "relative_residual": 9.433662536054198e-10,
+    "force_balance_error": 1.3086548733554082e-10,
+    "land_fillet_MPa": 346.8,
+    "arm_raw_MPa": 421.7,
+    "arm_peak_at_xyz": [
+     9.93,
+     8.24,
+     -4.33
+    ],
+    "arm_palmar_end_MPa": 421.7,
+    "arm_palmar_end_at_xyz": [
+     9.93,
+     8.24,
+     -4.33
+    ],
+    "arm_dorsal_end_MPa": 248.0,
+    "arm_interior_MPa": 305.6,
+    "tip_mm": 0.8003
+   }
+  ],
+  "B_blend30": [
+   {
+    "h_mm": 0.15,
+    "h_palmar_end_mm": 0.09,
+    "dofs": 227247,
+    "cad_volume_mm3": 1911.3324,
+    "mesh_volume_mm3": 1911.45,
+    "min_sicn": -0.0041,
+    "relative_residual": 5.00370929648939e-10,
+    "force_balance_error": 7.512345606697224e-11,
+    "land_fillet_MPa": 330.1,
+    "arm_raw_MPa": 413.9,
+    "arm_peak_at_xyz": [
+     9.72,
+     8.42,
+     -4.34
+    ],
+    "arm_palmar_end_MPa": 413.9,
+    "arm_palmar_end_at_xyz": [
+     9.72,
+     8.42,
+     -4.34
+    ],
+    "arm_dorsal_end_MPa": 241.1,
+    "arm_interior_MPa": 312.3,
+    "tip_mm": 0.7979
+   },
+   {
+    "h_mm": 0.1,
+    "h_palmar_end_mm": 0.06,
+    "dofs": 382638,
+    "cad_volume_mm3": 1911.3324,
+    "mesh_volume_mm3": 1911.4381,
+    "min_sicn": 0.0137,
+    "relative_residual": 4.898780794013316e-10,
+    "force_balance_error": 1.8281326674696175e-10,
+    "land_fillet_MPa": 346.5,
+    "arm_raw_MPa": 412.2,
+    "arm_peak_at_xyz": [
+     9.72,
+     8.42,
+     -4.34
+    ],
+    "arm_palmar_end_MPa": 412.2,
+    "arm_palmar_end_at_xyz": [
+     9.72,
+     8.42,
+     -4.34
+    ],
+    "arm_dorsal_end_MPa": 249.6,
+    "arm_interior_MPa": 309.8,
+    "tip_mm": 0.7998
+   }
+  ]
+ },
+ "B_blend30_calculix_middle_mcp": {
+  "solver": "CalculiX Version 2.24, Copyright(C) 1998-2026 Guido Dhondt",
+  "joint": "middle_mcp",
+  "part_material": "17-4PH H900",
+  "links_py_sha256": "24b5b62c5b4aead18d915c7b1efa546700d1a0e03a1c19da48279e680e71ec89",
+  "fillet_check": {
+   "native_land_fillet_mm": 0.3,
+   "native_arm_fillet_mm": 0.5,
+   "native_arm_end_blend_mm": 0.3,
+   "added_fillets": false,
+   "sharp_arm_edges": 0,
+   "arm_fillet_faces": 1,
+   "arm_end_blend_faces": 1,
+   "land_fillet_faces": 1,
+   "re_fuse_land_volume_delta_mm3": 0.0,
+   "arm_strip_z": [
+    -6.142,
+    6.6
+   ],
+   "verified": true
+  },
+  "h_fillet_mm": 0.15,
+  "dofs": 274188,
+  "force_N": 10.0,
+  "direction": "side",
+  "support": "land nodes fixed, ear patch linear wrench",
+  "relative_residual": 1.0180264993128997e-09,
+  "ours_vm_MPa": {
+   "land_fillet": 684.8716105210067,
+   "arm_fillet": 857.3503091570184,
+   "neck_front": 355.18214523489576,
+   "screw_recess": 209.24344674592288
+  },
+  "calculix_vm_MPa": {
+   "land_fillet": 684.8671507988383,
+   "arm_fillet": 857.343954033333,
+   "neck_front": 355.17976303204233,
+   "screw_recess": 209.24180005718262
+  },
+  "peak_difference": {
+   "land_fillet": 6.511806214026805e-06,
+   "arm_fillet": 7.4125718803053076e-06,
+   "neck_front": 6.707034300390546e-06,
+   "screw_recess": 7.869788636094555e-06
+  },
+  "max_displacement_mm": [
+   0.719814503311362,
+   0.719814876079931
+  ],
+  "displacement_field_difference": 1.0033423712236062e-06,
+  "total_s": 25.2
+ },
+ "B_blend30_contact_middle_mcp_7N": [
+  {
+   "model": "published solid, compression-only land (frictionless), 5 elastic M1.6 screws",
+   "joint": "middle_mcp",
+   "part_material": "17-4PH H900",
+   "links_py_sha256": "24b5b62c5b4aead18d915c7b1efa546700d1a0e03a1c19da48279e680e71ec89",
+   "direction": "side",
+   "pose": "neutral",
+   "friction": "frictionless",
+   "force_N": 7.0,
+   "preload_N_each": 150.0,
+   "h_fillet_mm": 0.15,
+   "dofs": 274188,
+   "iterations": 6,
+   "converged": true,
+   "relative_residual": 1.6465159648058194e-10,
+   "axial_balance_N": 1.9456365407677367e-09,
+   "shear_balance_N": 1.0001891339595567e-09,
+   "screw_tension_N": [
+    157.1,
+    109.9,
+    110.5,
+    106.5,
+    156.7
+   ],
+   "screw_max_tension_N": 157.08979732111368,
+   "land_normal_force_N": 633.65,
+   "land_shear_N": 0.0,
+   "screw_shear_N": 0.0,
+   "mu_required_no_slip": null,
+   "land_closed_fraction": 0.815364153289949,
+   "tip_mm": [
+    1.0827,
+    0.1047,
+    -0.0027
+   ],
+   "tip_norm_mm": 1.0878,
+   "peak_vm_MPa": {
+    "land_fillet": 361.25060057914584,
+    "arm_fillet": 553.3437977004116,
+    "screw_recess": 262.46968423945543,
+    "neck_front": 218.16865876152656,
+    "contact_edge_artefact": 298.27819635493364,
+    "load_face_artefact": 139.34249124828017
+   },
+   "arm_away_from_strip_ends_vm_MPa": 418.24061271017746,
+   "peak_at_xyz": {
+    "land_fillet": [
+     9.93,
+     6.77,
+     0.16
+    ],
+    "arm_fillet": [
+     9.72,
+     8.42,
+     -5.85
+    ],
+    "screw_recess": [
+     9.68,
+     4.72,
+     3.4
+    ],
+    "neck_front": [
+     11.2,
+     6.94,
+     0.32
+    ],
+    "contact_edge_artefact": [
+     9.55,
+     4.78,
+     1.73
+    ],
+    "load_face_artefact": [
+     -1.75,
+     42.78,
+     7.6
+    ]
+   },
+   "total_s": 39.4
+  },
+  {
+   "model": "published solid, compression-only land (tied), 5 elastic M1.6 screws",
+   "joint": "middle_mcp",
+   "part_material": "17-4PH H900",
+   "links_py_sha256": "24b5b62c5b4aead18d915c7b1efa546700d1a0e03a1c19da48279e680e71ec89",
+   "direction": "side",
+   "pose": "neutral",
+   "friction": "tied",
+   "force_N": 7.0,
+   "preload_N_each": 150.0,
+   "h_fillet_mm": 0.15,
+   "dofs": 274188,
+   "iterations": 7,
+   "converged": true,
+   "relative_residual": 1.220543372565133e-09,
+   "axial_balance_N": -4.962885213899426e-09,
+   "shear_balance_N": 2.434675809572834e-09,
+   "screw_tension_N": [
+    149.5,
+    111.4,
+    111.8,
+    108.6,
+    148.7
+   ],
+   "screw_max_tension_N": 149.49509699103106,
+   "land_normal_force_N": 622.97,
+   "land_shear_N": 56.266,
+   "screw_shear_N": 56.266,
+   "mu_required_no_slip": 0.0903,
+   "land_closed_fraction": 0.839879219755951,
+   "tip_mm": [
+    1.0737,
+    0.1036,
+    -0.0023
+   ],
+   "tip_norm_mm": 1.0787,
+   "peak_vm_MPa": {
+    "land_fillet": 365.51319036515395,
+    "arm_fillet": 553.0356733767903,
+    "screw_recess": 275.35184106361515,
+    "neck_front": 216.8460455491517,
+    "contact_edge_artefact": 319.10080965467967,
+    "load_face_artefact": 139.34252731306646
+   },
+   "arm_away_from_strip_ends_vm_MPa": 417.822748542308,
+   "peak_at_xyz": {
+    "land_fillet": [
+     9.93,
+     6.77,
+     0.16
+    ],
+    "arm_fillet": [
+     9.72,
+     8.42,
+     -5.85
+    ],
+    "screw_recess": [
+     9.68,
+     4.54,
+     -1.66
+    ],
+    "neck_front": [
+     11.2,
+     7.05,
+     -0.03
+    ],
+    "contact_edge_artefact": [
+     9.55,
+     4.43,
+     1.65
+    ],
+    "load_face_artefact": [
+     -1.75,
+     42.78,
+     7.6
+    ]
+   },
+   "total_s": 46.4
+  }
+ ],
+ "brep_pinch_finding": {
+  "cause": "ARM_END_FILLET=0.30 cylinder (X in [9.65, 9.95]) is shallower in X than ARM_FILLET=0.50 (X in [9.45, 9.95]), creating a sharp non-tangent cylinder-cylinder crease at [9.71, 8.43, -5.85] (MCP) / [9.72, 8.42, -4.34] (PIP) and leaving a 0.0027 mm2 unblended flat end-cap sliver at X=[9.45,9.65], Y=[8.458,8.500].",
+  "manufacturability": "Non-machinable sharp internal cusp and 0.042 mm flat sliver; a 0.6 mm ball endmill cannot cut the CAD cusp as modeled."
+ }
+}

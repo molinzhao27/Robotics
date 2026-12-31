@@ -1,0 +1,27 @@
+{
+ "name": "Finger wave, then a staged index pinch approach, and back to open",
+ "fps": 30,
+ "seconds": 9.6,
+ "start": "open",
+ "moves": [
+  {"start": 0.50, "end": 1.80, "axes": ["little_*"], "pose": "fist"},
+  {"start": 0.75, "end": 2.05, "axes": ["ring_*"], "pose": "fist"},
+  {"start": 1.00, "end": 2.30, "axes": ["middle_*"], "pose": "fist"},
+  {"start": 1.25, "end": 2.55, "axes": ["index_*"], "pose": "fist"},
+  {"start": 2.75, "end": 4.05, "axes": ["index_*"], "pose": "open"},
+  {"start": 3.00, "end": 4.30, "axes": ["middle_*"], "pose": "open"},
+  {"start": 3.25, "end": 4.55, "axes": ["ring_*"], "pose": "open"},
+  {"start": 3.50, "end": 4.80, "axes": ["little_*"], "pose": "open"},
+
+  {"start": 4.80, "end": 5.70, "axes": ["index_*", "middle_*", "ring_*", "little_*"], "pose": "pinch_index"},
+  {"start": 4.80, "end": 5.40, "deg": {"thumb_cmc": 12}},
+  {"start": 5.40, "end": 6.40, "axes": ["thumb_opposition"], "pose": "pinch_index"},
+  {"start": 6.20, "end": 6.90, "axes": ["thumb_mcp", "thumb_ip", "thumb_cmc"], "pose": "pinch_index"},
+
+  {"start": 7.40, "end": 8.10, "axes": ["thumb_mcp", "thumb_ip"], "pose": "open"},
+  {"start": 7.40, "end": 7.90, "deg": {"thumb_cmc": 12}},
+  {"start": 7.90, "end": 8.80, "axes": ["thumb_opposition"], "pose": "open"},
+  {"start": 8.80, "end": 9.30, "axes": ["thumb_cmc"], "pose": "open"},
+  {"start": 8.10, "end": 9.20, "axes": ["index_*", "middle_*", "ring_*", "little_*"], "pose": "open"}
+ ]
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>HAND20 Contour, alternate tendon-driven hand</title>
+<style>{{STYLE}}</style>
+</head>
+<body data-ready="false">
+<canvas id="view" tabindex="0" role="application" aria-label="HAND20 Contour in 3D. Drag or use the arrow keys to turn it, shift-drag to move it, plus and minus to zoom, 0 to reset."></canvas>
+<div id="scrim"></div>
+
+<header id="title">
+  <p class="mark"><b>HAND20 Contour</b> <span id="edition"></span></p>
+  <h1 id="name">&nbsp;</h1>
+  <p id="line"></p>
+  <p id="plain" hidden>Simplified CPU drawing, because this window has no WebGL 2. Open in Chrome or Safari for hardware 3D.</p>
+</header>
+
+<nav id="tabs" aria-label="Details">
+  <button data-panel="glove" aria-expanded="false" aria-controls="panel" hidden>Glove</button>
+  <button data-panel="layers" aria-expanded="false" aria-controls="panel">Layers</button>
+  <button data-panel="parts" aria-expanded="false" aria-controls="panel">Parts</button>
+  <button data-panel="info" aria-expanded="false" aria-controls="panel">About</button>
+</nav>
+
+<section id="panel" hidden aria-labelledby="panel-title">
+  <div class="bar"><h2 id="panel-title" tabindex="-1"></h2><button id="close" aria-label="Close">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9"/></svg></button></div>
+  <div id="body"></div>
+</section>
+
+<div id="views" role="group" aria-label="Saved views">
+  <button data-view="three">Three-quarter</button>
+  <button data-view="back">Back</button>
+  <button data-view="palm">Palm</button>
+  <button data-view="side">Side</button>
+  <button data-view="detail">Fingers</button>
+  <button data-view="nails" class="near" hidden>Nails</button>
+  <button data-view="profile" class="near" hidden>Nail profile</button>
+  <button id="home-btn" data-action="home">Reset</button>
+</div>
+
+<div id="dock">
+  <div id="cover" role="group" aria-label="Cover" hidden></div>
+  <div id="poses" role="group" aria-label="Named poses"></div>
+  <div id="digits" role="group" aria-label="Show one finger"></div>
+</div>
+
+<button id="status"></button>
+<div id="tip" hidden></div>
+<p id="hint">Drag to turn. Click any part.</p>
+<p id="wait" role="status">Opening Contour</p>
+<p id="say" class="quiet" role="status"></p>
+<template id="licenses">{{LICENSES}}</template>
+<script type="application/json" id="spec">{{SPEC}}</script>
+{{CHUNKS}}
+<script>{{THREE}}</script>
+<script>{{CODE}}</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+  "simulation_only": true,
+  "motor_or_safety_approval": false,
+  "fault": "Hand actuator group disabled at 3.550 s. Powered wrist remains commanded.",
+  "interpretation": "Last in-range sample only. Table return and subsequent motion unknown.",
+  "trials": [
+    {
+      "case": "fit_stop_75_nominal",
+      "initial_native_checks": false,
+      "finger_pair": [
+        "thumb",
+        "index"
+      ],
+      "first_unopposed_ms": 8,
+      "first_zero_normal_ms": 9,
+      "opposition_returned": false,
+      "single_pad_recontacts": [
+        {
+          "ms": 23,
+          "normal_by_part_N": {
+            "plate_index_dip_cup": 0.8998665
+          },
+          "upward_N": 0.22447211
+        },
+        {
+          "ms": 24,
+          "normal_by_part_N": {
+            "plate_index_dip_cup": 0.6170429
+          },
+          "upward_N": 0.15400001
+        },
+        {
+          "ms": 32,
+          "normal_by_part_N": {
+            "thumb_ip_pad": 0.9635638
+          },
+          "upward_N": 0.26871484
+        },
+        {
+          "ms": 33,
+          "normal_by_part_N": {
+            "thumb_ip_pad": 0.6712258
+          },
+          "upward_N": 0.18732192
+        },
+        {
+          "ms": 39,
+          "normal_by_part_N": {
+            "plate_index_dip_cup": 1.331516
+          },
+          "upward_N": 0.33791849
+        }
+      ],
+      "last_in_range_ms": 49,
+      "object_descent_mm": 10.95084416,
+      "motion_relative_to_tip_midpoint_mm": 9.53811188,
+      "same_time_powered_relative_mm": 0.01060799,
+      "last_in_range_table_gap_mm": 47.42547562,
+      "table_return_observed": false,
+      "first_out_of_range_ms": 50,
+      "joint": "middle_spread",
+      "limit_deg": -7,
+      "observed_deg": -7.0663517,
+      "continued_hold_ms": 1000,
+      "continued_hold_min_table_gap_mm": 58.2098207373488
+    },
+    {
+      "case": "fit_strip_32_nominal",
+      "initial_native_checks": true,
+      "finger_pair": [
+        "thumb",
+        "middle"
+      ],
+      "first_unopposed_ms": 6,
+      "first_zero_normal_ms": 10,
+      "opposition_returned": false,
+      "single_pad_recontacts": [],
+      "last_in_range_ms": 17,
+      "object_descent_mm": 1.27529627,
+      "motion_relative_to_tip_midpoint_mm": 0.75923387,
+      "same_time_powered_relative_mm": 0.00594634,
+      "last_in_range_table_gap_mm": 57.14140274,
+      "table_return_observed": false,
+      "first_out_of_range_ms": 18,
+      "joint": "index_spread",
+      "limit_deg": 2,
+      "observed_deg": 2.07779084,
+      "continued_hold_ms": 1000,
+      "continued_hold_min_table_gap_mm": 58.069427789290415
+    }
+  ]
+}

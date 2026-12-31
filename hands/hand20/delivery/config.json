@@ -1,0 +1,458 @@
+{
+  "name": "HAND20",
+  "source_links": true,
+  "profile": "slim",
+  "profile_file": "slim/architecture/profile.json",
+  "notes": "viewer/notes-slim.json",
+  "viewer": "dist/viewer/hand20.html",
+  "variants": "dist/slim",
+  "baseline": "dist/baseline",
+  "parts": "dist/parts",
+  "match_render_models": true,
+  "renders": ["dist/renders/**/*.png", "dist/renders/**/*.jpg", "dist/renders/**/*.jpeg", "dist/renders/**/*.webp"],
+  "refused_render_words": ["diagnostic", "draft", "preview", "debug", "concept"],
+  "preferred_render_words": ["portrait", "hero"],
+  "preferred_poses": ["open", "rest", "neutral"],
+  "print_library": "dist/print",
+  "film": {
+    "file": "dist/motion/hand20_slim_motion.mp4",
+    "poster": "dist/motion/pinch.png",
+    "title": "Motion",
+    "label": "Simulated kinematics, Slim",
+    "note": "The bare hand and its routed wires, animated from the CAD model. It shows no motors running, load, real speed or cover. No hand has been built."
+  },
+  "contour": {
+    "folder": "dist/contour",
+    "title": "Contour",
+    "menu": "Contour, alternate",
+    "kind": "Tendon-driven alternate, revised fork",
+    "note": "An alternate design study with its own layout and joint positions. It is not the HAND20 Slim hand above: do not mix their parts, kinematics or pictures.",
+    "viewers": {
+      "contour-fork.html": ["Inspect Contour", "Revised fork, the current version"],
+      "contour-v42.html": ["Earlier v4.2", "Original forks. Not for the new glove"],
+      "contour-fitted.html": ["Earlier fitted tips", "Superseded. Not for the new glove"]
+    },
+    "glove": "See the white glove",
+    "bom": ["BOM_fork_revision_399.csv", "BOM.csv", "BOM_fitted_399.csv"],
+    "buckets": {
+      "machined_metal": "machined metal",
+      "custom_precision_gears": "custom gears",
+      "sourced_cots_mechanical": "bought hardware",
+      "electronic_and_loom": "electronics and wiring (16 are reference bodies)",
+      "polymer_kobra_x_test": "printable, for fit only",
+      "reference_only": "reference only"
+    },
+    "limits": [
+      [
+        "Never built",
+        "Every pose is a drawing. No part has been machined, moved or load tested, and no path between the five poses has been checked."
+      ],
+      [
+        "Pinch stops short",
+        "In the pinch approach pose the thumb pad and index fingertip stay 4.51 mm apart in the model, and the metal fork 4.31 mm. It is not a closed grip."
+      ],
+      ["Reference bodies", "The board, ten plugs and five wire bundles are unmeasured space claims. Do not make or order from them."],
+      ["One matched set", "The new glove is a drawing for the revised fork only, in Neutral, Graceful and Rest. Nobody has made it or put it on a hand. Do not put it on v4.2 parts, or mix forks, caps and screws between versions."]
+    ],
+    "labels": {
+      "viewer": "3D viewer",
+      "fcstd": "FreeCAD assemblies",
+      "step": "STEP assemblies",
+      "glb": "GLB models, one per pose",
+      "drawings": "Drawings",
+      "config": "Kinematics and settings",
+      "kinematics": "Kinematics",
+      "contourcad": "Source",
+      "source": "Source",
+      "cad": "CAD",
+      "renders": "Pictures",
+      "reference": "Reference data",
+      "provenance": "Provenance",
+      "tests": "Tests",
+      "digit": "Finger study",
+      "BOM.csv": "Bill of materials, earlier v4.2",
+      "BOM_fitted_399.csv": "Bill of materials, earlier fitted tips",
+      "BOM_fork_revision_399.csv": "Bill of materials, revised fork"
+    },
+    "drive": "Twenty Mosrac J1506 drives, the same model as Slim, but placed in the palm, fingers and thumb. Rods spread the fingers, gears bend the knuckles and middle joints, and cables bend the end joints."
+  },
+  "looks": [
+    {"variant": "balanced", "note_key": "balanced", "name": "Seam", "kind": "Precision knit", "words": ["balanced", "seam"]},
+    {"variant": "organic", "note_key": "organic", "name": "Pearl", "kind": "Smooth organic skin", "words": ["organic", "pearl"]},
+    {"variant": "mechanical", "note_key": "mechanical", "name": "Plate", "kind": "Fitted shells", "words": ["mechanical", "plate"]},
+    {
+      "variant": "mechanism",
+      "note_key": "bare",
+      "name": "Mechanism",
+      "kind": "Exposed, no covering",
+      "words": ["mechanism", "bare"],
+      "viewer_look": "bare",
+      "keep_name": true
+    }
+  ],
+  "working_hand": {
+    "variant": "working",
+    "folder": "dist/slim/working",
+    "title": "Working hand (416 parts, R120 L8)",
+    "menu": "Working hand",
+    "kind": "Exposed functional prototype — R120 L8 bare 412 mechanism + 4 removable cast finger cups (M2×6 guard screws + thumb pad)",
+    "warning": "Exposed functional prototype ONLY — NOT a cover and NOT a release variant. Composed of the R120 L8 412-part bare mechanism (M2×6 guard screws; M2×8 belongs to Plate only) plus 4 removable cast finger cups (index, middle, ring, little; thumb_ip_pad included). Cast cup retention, stretch, tear, wear, and grip are unmeasured (no cup has been cast). Motion audits of the bare 412 or Plate 443 hand do NOT carry over to this 416-part hand. No certification, manufacturing, hardware, or release claims.",
+    "viewer": "dist/working/hand20-working-416.html",
+    "renders": [
+      "dist/working/renders/slim_working_hero_portrait.png",
+      "dist/working/renders/slim_working_neutral_portrait.png"
+    ],
+    "film": {
+      "file": "dist/working/rig/hand20_slim_working416_motion_1440.mp4",
+      "poster": "dist/working/rig/proof_frames/0073.png",
+      "label": "Simulated kinematics, Working hand (416, R120 L8)",
+      "note": "Animated from the R120 L8 416-part CAD model (15 deforming looms; pinch_index is a pre-contact approach pose). Kinematic playback only — not a physical contact, force, strain, or motor proof."
+    },
+    "blend": "dist/native/hand20_slim_working416_staged_rig.blend",
+    "white_blend": "dist/native/hand20_slim_working416_white.blend",
+    "freecad": "dist/native/hand20-slim-working-pose.FCStd",
+    "intake_files": [
+      "dist/intake/hand20-j1506-intake-A4.pdf",
+      "dist/intake/j1506_leaded_sample_request_en.txt"
+    ],
+    "yoke_r120": {
+      "machining_step": "dist/machining/R120_L8_CMC_yoke_17-4PH_H900_mm.step",
+      "surrogate_stl": "dist/fit-only/R120_L8_CMC_yoke_UNPOWERED_mm.stl",
+      "surrogate_3mf_glob": "dist/fit-only/*.3mf"
+    },
+    "a2_relief": {
+      "folder": "dist/slim/working_little_relief",
+      "title": "Revised A2 little-cup trial (416 parts, R120 L8, separate export)",
+      "note": "415 parts and kinematics identical to R120 L8 416; only plate_little_dip_cup is replaced by plate_little_dip_cup_relief (-17.6 mm³ crescent trim). Main 416/443 motion readers refuse this export and no motion pins are borrowed; both the trimmed little cup and the 415 unchanged parts require independent loaded physical testing."
+    },
+    "grip_reports": [
+      "dist/working/grip/SUMMARY.md",
+      "dist/working/grip/ERRATA.md"
+    ],
+    "engineering_reports": [
+      "dist/working/reports/SEATPROOF236_REPORT.md",
+      "dist/working/reports/WITHDRAW236_REPORT.md"
+    ],
+    "extras": [
+      "dist/working/**/*",
+      "dist/slim/working/*.FCStd",
+      "dist/slim/working/*.fcstd",
+      "dist/slim/working/motion_*.json"
+    ],
+    "docs": [
+      "tools/working_hand/README.md",
+      "tools/working_grip/README.md",
+      "tools/working_protection/README.md"
+    ]
+  },
+  "required": {
+    "editable CAD and art files": ["dist/native/**/*"],
+    "drawing PDF": ["dist/drawings/**/*.pdf"],
+    "3MF print project": ["dist/print/**/*.3mf"],
+    "STL print kit": ["dist/print/**/*.stl"],
+    "print kit library, made by delivery/library.py": ["dist/print/MANIFEST.json"]
+  },
+  "sections": [
+    {
+      "id": "cad",
+      "title": "CAD",
+      "groups": [
+        {"title": "Single fabricated parts", "parts": true},
+        {"title": "Editable CAD and Blender files", "files": ["dist/native/**/*"]},
+        {
+          "title": "Parametric source",
+          "folders": [
+            ["Slim CAD (CadQuery)", "slim", "**/*.py"],
+            ["Shared CAD library", "handcad", "**/*.py"],
+            ["Skeleton and printer settings", "config", "**/*.json"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print",
+      "title": "Print",
+      "groups": [
+        {"title": "Slicer projects, 3MF", "files": ["dist/print/**/*.3mf", "printing/kit/**/*.3mf", "prototype/plates/**/*.3mf"]},
+        {
+          "title": "STL kits",
+          "folders": [
+            ["Print kit", "dist/print", "**/*.stl"],
+            ["Fit and gauge kit", "qualification", "**/*.stl"],
+            ["One-joint bench kit", "prototype/joint", "**/*.stl"],
+            ["Index finger bench kit", "prototype/index", "**/*.stl"]
+          ]
+        },
+        {
+          "title": "Read before printing",
+          "files": [
+            "dist/print/**/*.md",
+            "printing/README.md",
+            "docs/first-print.md",
+            "qualification/README.md",
+            "qualification/GAUGES.md",
+            "prototype/README.md",
+            "prototype/INDEX.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drawings",
+      "title": "Drawings",
+      "groups": [
+        {"title": "Sheets", "files": ["dist/drawings/**/*.pdf"]},
+        {"title": "Vector and profile files", "files": ["dist/drawings/**/*.dxf", "dist/drawings/**/*.svg"]}
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "Simulation",
+      "note": "Read each model and summary for which hand profile it covers. Some simulation results still describe the earlier baseline.",
+      "groups": [
+        {
+          "title": "URDF and kinematics",
+          "files": ["dist/urdf/**/*.urdf", "dist/urdf/**/*.xacro", "dist/urdf/**/*.json", "dist/urdf/**/*.md"],
+          "folders": [["URDF STL meshes", "dist/urdf", "**/*.stl"], ["URDF GLB meshes", "dist/urdf", "**/*.glb"]]
+        },
+        {
+          "title": "MuJoCo and physics",
+          "files": [
+            "dist/physics/**/*.xml",
+            "dist/physics/**/*.json",
+            "dist/physics/**/*.md",
+            "dist/simulation/**/*.xml",
+            "dist/simulation/**/*.json",
+            "dist/simulation/**/*.md",
+            "slim/loads/README.md",
+            "slim/loads/results/summary.json",
+            "simulation/results/hand.xml",
+            "simulation/results/summary.json",
+            "simulation/README.md"
+          ],
+          "folders": [["Physics meshes", "dist/physics", "**/*.stl"], ["Simulation source", "simulation", "**/*.py"]]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Checks",
+      "note": "Every result is a calculation or a CAD check. Nothing has been built or measured. Each report says which hand it covers.",
+      "groups": [
+        {"title": "Release reports", "files": ["dist/validation/**/*"]},
+        {
+          "title": "Slim",
+          "files": [
+            "verification/assembly/SEQUENCE.md",
+            "verification/assembly/README.md",
+            "verification/clearance/README.md",
+            "verification/fingertips/README.md",
+            "verification/machining/README.md",
+            "verification/tolerances/README.md",
+            "engineering/fea/README.md",
+            "engineering/silhouette/README.md",
+            "verification/assembly/diagrams/*.svg"
+          ]
+        },
+        {
+          "title": "Drives, heat and electrical",
+          "files": [
+            "dist/intake/**/*",
+            "electronics/factory-leads.md",
+            "verification/electrical/README.md",
+            "electronics/README.md",
+            "electronics/limits.md",
+            "electronics/qualification.md",
+            "engineering/thermal/README.md",
+            "engineering/compact_actuators/README.md"
+          ]
+        },
+        {"title": "Other studies", "files": ["verification/*/README.md", "engineering/*/README.md"]},
+        {
+          "title": "Evidence",
+          "files": ["dist/evidence/**/*", "docs/evidence/*.md", "config/actuator-evidence.json", "verification/electrical/evidence.json"]
+        },
+        {"title": "Hardware", "files": ["hardware/CHECKLIST.md", "hardware/README.md", "hardware/crosswalk.csv"]}
+      ]
+    },
+    {
+      "id": "guides",
+      "title": "Guides",
+      "groups": [
+        {"title": "Slim", "files": ["slim/docs/*.md", "slim/architecture/README.md", "slim/architecture/contract.md"]},
+        {"title": "Build", "files": ["docs/build-sequence.md", "docs/hardware-decisions.md", "docs/build.md", "viewer/README.md"]},
+        {"title": "Baseline hand", "files": ["docs/architecture.md", "docs/mechanics/*.md"]}
+      ]
+    }
+  ],
+  "print_groups": [
+    {
+      "title": "Start here",
+      "note": "No motor needed.",
+      "kits": {
+        "0-fingertip-sample": "Fingertip sample, full size",
+        "1-printer-check": "Printer check",
+        "2-passive-hand": "Unpowered hand, 23 printed parts"
+      }
+    },
+    {
+      "title": "Bench tools",
+      "note": "Unpowered. They hold, sort or measure real parts.",
+      "kits": {
+        "3-bench-jigs": "Setup and sorting jigs",
+        "4-wiring-fit": "Wiring fit rehearsal",
+        "5-play-fixture": "Drive free-play fixture",
+        "6-motor-gauges": "Motor fit gauges",
+        "7-wrist-stand": "Wrist stand"
+      }
+    },
+    {
+      "title": "Slim, printed pieces",
+      "note": "On hold until one motor passes its bench test. The motor hand also needs machined, cast and bought parts that are not in this kit.",
+      "kits": {
+        "8-slim-powered-parts": "All 15 printed Slim parts",
+        "8a-palm-insert-coupons": "Palm insert coupons (post-661e74ac frame crop)"
+      }
+    },
+    {
+      "title": "Cover trials",
+      "note": "Shape and process trials. The nails and casting tool are older and do not fit the new gloves.",
+      "kits": {
+        "2b-cold-sleeve-form": "Cold sleeve form, middle finger",
+        "8b-plate-palm-covers": "Plate palm covers, unpowered fit trial",
+        "9-plate-cosmetic-nails": "Plate nails",
+        "10-tip-mold-demo": "Fingertip casting tool"
+      }
+    },
+    {
+      "title": "Other hands",
+      "note": "Never mix these with Slim parts.",
+      "kits": {
+        "11-contour-prototype": "Contour fit prototype",
+        "12-baseline-bench": "Baseline bench pieces"
+      }
+    }
+  ],
+  "appendix": {
+    "id": "appendix",
+    "title": "Engineering study appendix",
+    "menu": "Appendix",
+    "studies": [
+      {
+        "id": "astra-fit245",
+        "folder": "dist/appendix/astra-fit245",
+        "title": "Finger assembly & J10 service addendum (astra-fit245 — J10, lead & little finger only)",
+        "kind": "Optional portable bench-CAD addendum (J10, motor lead, and little finger regions unaffected by R120 L8 thumb change) — trial designs ONLY (no print, power, mating, or OEM claims)",
+        "warning": "Trial designs ONLY — NOT part of stock HAND20 Slim, NOT sliced or printed, and NOT power- or mating-verified. Do NOT mingle its trial jig STLs (geometry/print/*.stl) or alternative wires (geometry/reference/loom_little_spread.*) with stock dist/print/ or dist/slim/. J10 service (legacy B5-S1 trial): an alternative fixed straight-exit feed nominally clears in CAD with all 12 board mounts retained, whereas the loose housing body alone is not enough (stock +30° body-only turn cuts 1.294 mm³ into the PCB once four straight exits are included); no OEM connector or motor determination, mating trial, or physical fit is claimed.",
+        "files": [
+          ["views/inspection.pdf", "5-sheet inspection PDF (factory outlet, J10 transfer, feed, board, A2 tip)", "Trial CAD views only"],
+          ["README.md", "Engineering study README (receiving limits, J10 sequence, caveats)", "Bench CAD only"],
+          ["METHOD.md", "Reproduction method & proof boundaries", "Portable study code & proof"],
+          ["geometry/factory_held.step", "Motor held dry-assembly STEP (little DIP)", "Trial CAD; plug absent"],
+          ["geometry/factory_flat.step", "Motor laid-flat dry-assembly STEP", "Trial CAD; plug absent"],
+          ["geometry/j10_loose_registered.step", "J10 loose registered STEP (legacy B5-S1 trial)", "Trial CAD; latch undefined"],
+          ["geometry/j10_marked_threading.step", "J10 marked board-down threading STEP (12 mounts retained)", "Trial CAD; alternative fixed feed"],
+          ["geometry/board_down_blade.step", "Board-down empty-passage blade STEP", "Trial fixture CAD only"],
+          ["geometry/bay_coupon.step", "Rehearsal bay mockup STEP", "Trial mockup CAD only"],
+          ["geometry/lean_coupon.step", "Centered pin-fixture comparison STEP", "Trial mockup CAD only"],
+          ["geometry/reference/loom_little_spread.step", "Alternative four-jacket fixed feed STEP (do not mingle with stock)", "Trial wire feed ONLY"],
+          ["SHA256SUMS", "Study checksums (94 files, portable & self-contained)", "Verify offline"]
+        ]
+      }
+    ]
+  },
+  "made": [["print", "printed"], ["machine", "machined"], ["cast", "cast"], ["textile", "sewn"], ["buy", "bought"], ["reference", "reference only"]],
+  "names": {
+    "verification/assembly/SEQUENCE.md": "Build and service sequence",
+    "verification/assembly/README.md": "Assembly, tools and wire threading",
+    "verification/clearance/README.md": "Clearance checks",
+    "verification/fingertips/README.md": "Fingertip shape audit",
+    "verification/machining/README.md": "Middle finger machining review",
+    "verification/tolerances/README.md": "Tolerance review",
+    "engineering/fea/README.md": "Strength study",
+    "engineering/silhouette/README.md": "Silhouette check",
+    "verification/electrical/README.md": "Electrical and packaging review",
+    "electronics/README.md": "Electrical design study",
+    "electronics/limits.md": "Electrical limits",
+    "electronics/qualification.md": "Powered bench requirements",
+    "engineering/thermal/README.md": "Heat study",
+    "engineering/compact_actuators/README.md": "Smaller actuator options",
+    "engineering/spread_support/README.md": "Spread support concept",
+    "engineering/loads/README.md": "Static load screen",
+    "engineering/packaging/README.md": "Packaging review, baseline hand",
+    "engineering/reach/README.md": "Reach audit, baseline hand",
+    "docs/evidence/actuator.md": "J1506 actuator",
+    "docs/evidence/printer.md": "Kobra X printer and slicing",
+    "config/actuator-evidence.json": "Actuator data",
+    "verification/electrical/evidence.json": "Electrical data",
+    "hardware/CHECKLIST.md": "Order checklist",
+    "hardware/README.md": "Shopping guide",
+    "hardware/crosswalk.csv": "Shopping list",
+    "slim/docs/build.md": "Export Slim CAD",
+    "slim/docs/drives.md": "Drives",
+    "slim/docs/fingers.md": "Fingers",
+    "slim/docs/mechanical.md": "Plate cover",
+    "slim/docs/palm.md": "Palm",
+    "slim/docs/thumb.md": "Thumb",
+    "slim/docs/tip_corners.md": "Fingertip corners",
+    "slim/docs/wiring.md": "Wiring",
+    "slim/architecture/README.md": "Architecture",
+    "slim/architecture/contract.md": "Geometry contract s0.2",
+    "docs/architecture.md": "Architecture",
+    "docs/build-sequence.md": "Build sequence",
+    "docs/build.md": "Export CAD",
+    "docs/hardware-decisions.md": "Hardware decisions",
+    "docs/mechanics/drives.md": "J1506 drive model",
+    "docs/mechanics/fingers.md": "Long fingers",
+    "docs/mechanics/harness.md": "Wrist and finger harness",
+    "docs/mechanics/palm.md": "Palm and wrist",
+    "docs/mechanics/thumb.md": "Thumb",
+    "docs/mechanics/transmission.md": "Output coupling",
+    "viewer/README.md": "3D viewer",
+    "simulation/results/hand.xml": "MuJoCo model, baseline hand",
+    "simulation/results/summary.json": "Results, baseline hand",
+    "simulation/README.md": "Method, baseline hand",
+    "tools/working_hand/README.md": "Exposed working hand (416 parts) specification and proof",
+    "tools/working_grip/README.md": "Working grip offline replay and envelope checks",
+    "tools/working_protection/README.md": "Working hand protection and CMC guard notes",
+    "dist/working/pickup_replay.html": "Offline pickup replay viewer (416 parts, diagnostic)",
+    "dist/working/replay_agreement.json": "Pickup replay 416-part frame agreement record",
+    "dist/working/replay_notes.txt": "Pickup replay scope and limitations",
+    "dist/working/motion_allowlist.json": "416 working-hand motion allowlist (20 hinges, 44 moves)",
+    "dist/working/motion_inventory.json": "416 working-hand motion mesh & source inventory",
+    "dist/working/plate_motion_allowlist.json": "443 Plate motion allowlist (20 hinges, 44 moves — separate from 416)",
+    "dist/working/plate_motion_inventory.json": "443 Plate motion mesh & source inventory (separate from 416)",
+    "dist/working/moving_wires_report.md": "Moving wires in recorded pickups (archived pre-R120 record; do not cite as R120 L8 proof)",
+    "dist/working/moving_wires.json": "Moving-wire per-frame clearance data",
+    "dist/working/moving_wires_rigid_vs_shaped.json": "Rigid vs shaped moving-wire comparison",
+    "dist/working/pinch_tap_report.md": "416 soft-contact pinch tap & release audit (analysis only)",
+    "dist/working/pinch_tap_results.json": "416 soft-contact pinch tap & release metrics",
+    "dist/working/working_hand_sheet.png": "Working hand & middle finger side view sheet (CAD render)",
+    "dist/working/working_hand_sheet.json": "Working hand sheet render provenance",
+    "dist/working/hand20-working-416.html": "416 working-hand 3D motion viewer (audited, offline)",
+    "dist/native/hand20_slim_working416_staged_rig.blend": "Animated native Blender rig (416 working hand, R120 L8)",
+    "dist/native/hand20_slim_working416_white.blend": "Warm-white finish native Blender rig (416 working hand, R120 L8)",
+    "dist/intake/j1506_leaded_sample_request_en.txt": "J1506 factory-leaded sample request (English)",
+    "dist/intake/j1506_leaded_sample_request_zh.txt": "J1506 factory-leaded sample request (Chinese)",
+    "dist/intake/hand20-j1506-intake-A4.pdf": "J1506 first-article intake sheet (A4)",
+    "dist/intake/hand20-j1506-intake-Letter.pdf": "J1506 first-article intake sheet (US Letter)",
+    "dist/intake/j1506_first_article_intake.csv": "J1506 first-article intake log template (CSV)",
+    "electronics/factory-leads.md": "J1506 factory-leaded sample specification & intake guide",
+    "slim/loads/README.md": "Slim static load screen & torque ceiling summary (formal analysis, not a hardware rating)",
+    "slim/loads/results/summary.json": "Slim static load screen summary data (JSON)",
+    "dist/native/hand20-slim-working-pose.FCStd": "Editable FreeCAD pose assembly (416 working hand, R120 L8)",
+    "dist/native/working-pose-check.json": "FreeCAD 416 pose assembly verification record",
+    "dist/working/rig/SUMMARY.json": "Blender rig build & continuity summary (416 working hand, R120 L8)",
+    "dist/working/rig/check_working416_rig.json": "Blender rig 416-part wire & guard verification (R120 L8)",
+    "dist/working/rig/mp4_verify.json": "MP4 decode verification record",
+    "dist/working/rig/mp4_verify_continuity.json": "MP4 324-frame continuity verification",
+    "dist/working/rig/proof_contactsheet.png": "Blender rig proof contact sheet (open, pinch approach, fist)",
+    "dist/working/grip/SUMMARY.md": "Matched mu=0.25 grip comparison (ball232 vs M4_side231, incl. failed trials)",
+    "dist/working/grip/ERRATA.md": "Friction-label errata (replaces stale compare236 mu=0.35 prose)",
+    "dist/working/grip/friction238_summary.json": "Matched mu=0.25 MuJoCo pair-friction audit data",
+    "dist/working/grip/m4_wide32_true_mu025.csv": "M4_side231 wide ±2.2 mm 32-case results at true mu=0.25 (20/32, 3 stand hits)",
+    "dist/working/grip/m4clear237_spot_true_mu025.csv": "M4_clear237 spot checks at true mu=0.25",
+    "dist/working/reports/SEATPROOF236_REPORT.md": "A2 little-cup seating proof report (seatproof236)",
+    "dist/working/reports/WITHDRAW236_REPORT.md": "A2 bead withdrawal & companion mandrel report (withdraw236/fittool237)"
+  }
+}

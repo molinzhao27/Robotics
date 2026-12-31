@@ -1,0 +1,820 @@
+[
+  {
+    "level": "review",
+    "code": "flexible_fit",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "soft"
+    ],
+    "a": "thumb_ip_blade",
+    "b": "thumb_ip_pad",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.015064065521588836,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "flexible_fit",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "soft"
+    ],
+    "a": "thumb_ip_pad",
+    "b": "thumb_ip_tip_screw_1",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.24999999999999292,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "flexible_fit",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "soft"
+    ],
+    "a": "thumb_ip_pad",
+    "b": "thumb_ip_tip_screw_2",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.24999999999999412,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j1",
+    "b": "loom_j1",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0031194139372338735
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j10",
+    "b": "loom_little_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.006975117466027401
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j2",
+    "b": "loom_j2",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.003403772014664647
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j3",
+    "b": "loom_j3",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0010210201411703737
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j4",
+    "b": "loom_j4",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0034037825157946016
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j5",
+    "b": "loom_j5",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0031193167230757213
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j6",
+    "b": "loom_thumb_opposition",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0036064953796910515
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j7",
+    "b": "loom_index_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0053444260260926794
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j8",
+    "b": "loom_middle_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0020548728977980903
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "interposer_j9",
+    "b": "loom_ring_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.006392619487516878
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_index_dip",
+    "b": "tap_index_pip",
+    "pose_count": 8,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0015998965238327313
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_index_mcp",
+    "b": "tap_index_mcp",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0008015644582821768
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_index_spread",
+    "b": "tap_index_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0013703025966111998
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_little_dip",
+    "b": "tap_little_pip",
+    "pose_count": 8,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.002974063233239583
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_little_mcp",
+    "b": "tap_little_mcp",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.003504302667675112
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_little_mcp",
+    "b": "tap_little_spread",
+    "pose_count": 1,
+    "first_pose": "spread",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 5.0344390977697694e-06
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_little_pip",
+    "b": "tap_little_mcp",
+    "pose_count": 9,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0008718975260671874
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_little_pip",
+    "b": "tap_little_pip",
+    "pose_count": 9,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0005990364071580942
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_little_spread",
+    "b": "tap_little_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.012184089517435943
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_middle_dip",
+    "b": "tap_middle_pip",
+    "pose_count": 5,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.000864895255045801
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_middle_mcp",
+    "b": "tap_middle_mcp",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0021840237089279222
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_middle_spread",
+    "b": "tap_middle_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 5.770823304566803e-06
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_ring_dip",
+    "b": "tap_ring_pip",
+    "pose_count": 8,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0013261254645087835
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_ring_mcp",
+    "b": "tap_ring_mcp",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0020843331367319863
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_ring_pip",
+    "b": "tap_ring_mcp",
+    "pose_count": 1,
+    "first_pose": "fist",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 1.9162220180431936e-06
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_ring_spread",
+    "b": "tap_ring_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 6.824456080609051e-06
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_thumb_cmc",
+    "b": "tap_thumb_cmc",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0003816743720945606
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_thumb_cmc",
+    "b": "tap_thumb_opposition",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.0006354628707448638
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_thumb_ip",
+    "b": "tap_thumb_ip",
+    "pose_count": 7,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.000454960585318935
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_thumb_ip",
+    "b": "tap_thumb_mcp",
+    "pose_count": 10,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.001382313935679328
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_thumb_mcp",
+    "b": "tap_thumb_cmc",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.00042802711591539164
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_thumb_mcp",
+    "b": "tap_thumb_mcp",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 2.7205589421558563e-05
+  },
+  {
+    "level": "review",
+    "code": "interference",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_thumb_opposition",
+    "b": "tap_thumb_opposition",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 0.04256217272095773
+  },
+  {
+    "level": "review",
+    "code": "missing_mate",
+    "interface": "saddle_slot",
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "palm_frame",
+    "b": "wrist_loom_band",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.5,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "route_disconnect",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_little_mcp",
+    "b": "tap_little_spread",
+    "pose_count": 11,
+    "first_pose": "neutral",
+    "min_gap_mm": 1.0416448878558526e-05,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "route_disconnect",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_middle_mcp",
+    "b": "tap_middle_spread",
+    "pose_count": 11,
+    "first_pose": "neutral",
+    "min_gap_mm": 1.0366863756772204e-05,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "route_disconnect",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_ring_mcp",
+    "b": "tap_ring_spread",
+    "pose_count": 10,
+    "first_pose": "neutral",
+    "min_gap_mm": 1.0190532183429468e-05,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_index_spread",
+    "b": "loom_middle_spread",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.1485588010647098,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j1",
+    "b": "loom_j2",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.2591614492985071,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "loom_j1",
+    "b": "palm_frame",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.03447913777157163,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j2",
+    "b": "loom_j3",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.2652236825873765,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "loom_j2",
+    "b": "palm_frame",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.10583636483867487,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j3",
+    "b": "loom_j4",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.25244851667496626,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "loom_j3",
+    "b": "palm_frame",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.09836320723203537,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j4",
+    "b": "loom_j5",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.25839821376215016,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "loom_j4",
+    "b": "palm_frame",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.09919956847517408,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "loom_j5",
+    "b": "palm_frame",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.035802564645199375,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": null,
+    "channels": [
+      "rigid",
+      "routing"
+    ],
+    "a": "loom_little_spread",
+    "b": "palm_frame",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.3648109078062397,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": "saddle_strap",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j1",
+    "b": "wrist_loom_band",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.11502797055704712,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": "saddle_strap",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j2",
+    "b": "wrist_loom_band",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.10737190638469916,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": "saddle_strap",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j3",
+    "b": "wrist_loom_band",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.1556881120806479,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": "saddle_strap",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j4",
+    "b": "wrist_loom_band",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.10544769842617861,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "running_clearance",
+    "interface": "saddle_strap",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_j5",
+    "b": "wrist_loom_band",
+    "pose_count": 12,
+    "first_pose": "neutral",
+    "min_gap_mm": 0.10772340160099503,
+    "max_common_mm3": 0.0
+  },
+  {
+    "level": "review",
+    "code": "trace_overlap",
+    "interface": "route_terminal",
+    "channels": [
+      "routing"
+    ],
+    "a": "loom_ring_pip",
+    "b": "tap_ring_pip",
+    "pose_count": 1,
+    "first_pose": "fist",
+    "min_gap_mm": 0.0,
+    "max_common_mm3": 8.777986279711626e-08
+  }
+]

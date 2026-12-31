@@ -1,0 +1,481 @@
+{
+ "schema": "cuff_release.retention.v2",
+ "status": "STUDY. CAD and arithmetic only. Not sewn, printed, worn or pulled.",
+ "failures": [],
+ "sources": {
+  "slim/palm.py": "661e74ac8016be14eecaf2ace075d9b3901c4c00dd033c3158d5e64a51bf4956",
+  "slim/profile.py": "f7a753f8704224dc692ce3862eff609e90281b9c71d56a3e72cf52ffbc73abd5",
+  "slim/architecture/profile.json": "ece28c7a6544778cd8ac1f73fe6442ad8ed321ced54e6c809fa430fd55c2b26b",
+  "qualification/cuff_release/collar.py": "b10c656f900834fcf10a566cb22f0ac0b8e66d881b4b89e4ee5772bd36382f64",
+  "qualification/cuff_release/fit.py": "69e5cd2ee91ded5be78f4e61d0fed55c64e4f3aeeec0194e0ac2812a37d9eebe",
+  "qualification/cuff_release/flex.py": "92488206e05dfa54d46e8d6268d774039204fa724a4d6060290adcbf11e85e12",
+  "qualification/cuff_release/retention/layout.py": "b5622acfd9135f5613ad0cf96996ff3ad5a2381c4e9946b5791928ea472c2b03",
+  "qualification/cuff_release/retention/exports.py": "d7fe4c21536d18f82a39c1c095ec8f543d87b1d04629b38cf4e211dfe10a7302"
+ },
+ "exports": {
+  "seam_neutral": {
+   "parts": 431,
+   "manifest_sha256": "f31e220ccb38278ffad98ca3fa81f6b3bf47ceba1afdf62498fbe1282d67f7ef",
+   "glove_sha256": "18e7a160dd88fd6fd46623bed8a0ab0dd74272afcbb6642568d9c220e2573c31",
+   "collar_sha256": "8d647bc3e0e1e6bc992dc48d2ade9048884665499eec4c917079ec7cdddb921b"
+  },
+  "seam_hero": {
+   "parts": 431,
+   "manifest_sha256": "9ccd87af7c3871bf8b0200a3f40da99affbfaf6481eaee60a08c0a156abfef7c",
+   "glove_sha256": "841254387ecb4e2d27dea0181df1b4814b3e4b8a0bc3593b4f3df2292d5ec7fb",
+   "collar_sha256": "8d647bc3e0e1e6bc992dc48d2ade9048884665499eec4c917079ec7cdddb921b"
+  },
+  "seam_open": {
+   "parts": 19,
+   "manifest_sha256": "001834eb0b55e3b08f7ae4c2cd7f25b37bca04221a34f8136de8c97e8203ad16",
+   "glove_sha256": "6488b963df719a7269e69410ec2eba64d237e74f9725be59ac3df8c6751468ae",
+   "collar_sha256": "8d647bc3e0e1e6bc992dc48d2ade9048884665499eec4c917079ec7cdddb921b"
+  },
+  "seam_rest": {
+   "parts": 19,
+   "manifest_sha256": "ebd33100e15cd55e6cee873a63e9962a45d5ce59472da79e65c535e2a0799264",
+   "glove_sha256": "7b5df70f89b5d9da0d0473712fdf1b4c751de9255e0493f89f85c434e9730077",
+   "collar_sha256": "8d647bc3e0e1e6bc992dc48d2ade9048884665499eec4c917079ec7cdddb921b"
+  }
+ },
+ "mechanism_parts": 412,
+ "ends": {
+  "0.8": {
+   "upper": {
+    "palm_frame": 0.175,
+    "collar": 0.22,
+    "palm_thumb_opposition_seat_1_screw": 0.476
+   },
+   "lower": {
+    "palm_frame": 0.181,
+    "collar": 0.317,
+    "palm_thumb_opposition_seat_1_screw": 1.624
+   },
+   "between": 0.296
+  },
+  "1.0": {
+   "upper": {
+    "palm_frame": 0.075,
+    "collar": 0.12,
+    "palm_thumb_opposition_seat_1_screw": 0.376
+   },
+   "lower": {
+    "palm_frame": 0.081,
+    "collar": 0.217,
+    "palm_thumb_opposition_seat_1_screw": 1.524
+   },
+   "between": 0.096
+  }
+ },
+ "control_straight_end": {
+  "upper": {
+   "palm_thumb_opposition_seat": -0.4,
+   "palm_thumb_opposition_seat_1_screw": -0.4,
+   "palm_frame": 0.15
+  },
+  "lower": {
+   "palm_thumb_opposition_seat": -0.4,
+   "palm_thumb_opposition_seat_1_screw": -0.4,
+   "palm_frame": 0.15
+  },
+  "between": -0.8
+ },
+ "seated": {
+  "cord": {
+   "palm": 0,
+   "collar": 0
+  },
+  "strip_back": {
+   "palm": 0,
+   "collar": 0
+  },
+  "strip_palm": {
+   "palm": 0,
+   "collar": 0
+  }
+ },
+ "cloth": {
+  "strips": {
+   "upper": {
+    "strip_back": -0.0,
+    "strip_palm": 2.084
+   },
+   "lower": {
+    "strip_back": 5.74,
+    "strip_palm": -0.0
+   }
+  },
+  "cut_back": {
+   "upper": 4.0,
+   "lower": 3.6,
+   "knot": 1.0
+  }
+ },
+ "closing": {
+  "slide": [
+   4,
+   3.101,
+   "cord"
+  ],
+  "back_arm": [
+   0,
+   0.222,
+   "end_upper"
+  ],
+  "palm_arm": [
+   0,
+   0.318,
+   "end_lower"
+  ]
+ },
+ "knot": {
+  "fixed": [
+   1.0,
+   "collar"
+  ],
+  "moving": {
+   "neutral": [
+    6.295,
+    "thumb_opposition_yoke"
+   ],
+   "personal": [
+    6.298,
+    "thumb_opposition_yoke"
+   ],
+   "spread": [
+    6.297,
+    "thumb_opposition_yoke"
+   ],
+   "rest": [
+    6.296,
+    "thumb_opposition_yoke"
+   ],
+   "pinch_index": [
+    6.294,
+    "thumb_opposition_yoke"
+   ],
+   "pinch_middle": [
+    6.295,
+    "thumb_opposition_yoke"
+   ],
+   "pinch_ring": [
+    6.295,
+    "thumb_opposition_yoke"
+   ],
+   "pinch_little": [
+    6.297,
+    "thumb_opposition_yoke"
+   ],
+   "fist": [
+    6.296,
+    "thumb_opposition_yoke"
+   ],
+   "pinch": [
+    6.294,
+    "thumb_opposition_yoke"
+   ],
+   "hero": [
+    6.296,
+    "thumb_opposition_yoke"
+   ],
+   "open": [
+    6.297,
+    "thumb_opposition_yoke"
+   ]
+  },
+  "glove": {
+   "seam_neutral": 0.806,
+   "seam_hero": 2.07,
+   "seam_open": 0.822,
+   "seam_rest": 2.056
+  }
+ },
+ "tails": {
+  "length_mm": [
+   14.6,
+   14.6
+  ],
+  "fixed": [
+   0.17,
+   "palm_frame"
+  ],
+  "between_mm": 0.607,
+  "moving": [
+   8.731,
+   "drive_thumb_opposition_rotor",
+   "fist"
+  ],
+  "glove": {
+   "seam_neutral": 0.782,
+   "seam_hero": 0.788,
+   "seam_open": 0.788,
+   "seam_rest": 0.785
+  }
+ },
+ "control_tails_forward": {
+  "length_mm": [
+   14.8,
+   14.8
+  ],
+  "fixed": [
+   1.988,
+   "collar"
+  ],
+  "between_mm": 0.586,
+  "moving": [
+   0.0,
+   "drive_thumb_opposition_rotor",
+   "fist"
+  ],
+  "glove": {}
+ },
+ "thickness": {
+  "slot_mm": 0.55,
+  "groove_depth_mm": 1.55,
+  "groove_width_mm": 1.7,
+  "one_layer_mm": 0.25,
+  "folded_edge_with_thread_mm": 0.8,
+  "empty_edge_with_thread_mm": 0.55,
+  "bundle_mm": {
+   "0.8": 1.35,
+   "1.0": 1.55
+  },
+  "needle_rows_in_groove": true
+ },
+ "collar_contact": {
+  "seam_neutral": {
+   "volume_mm3": 0.0,
+   "depth_mm": 0.0,
+   "gap_mm": 0.1442,
+   "at": [
+    -24.21,
+    3.28,
+    13.87
+   ]
+  },
+  "seam_hero": {
+   "volume_mm3": 0.0,
+   "depth_mm": 0.0,
+   "gap_mm": 0.1356,
+   "at": [
+    -24.18,
+    3.31,
+    13.85
+   ]
+  },
+  "seam_open": {
+   "volume_mm3": 0.0,
+   "depth_mm": 0.0,
+   "gap_mm": 0.2905,
+   "at": [
+    -24.3,
+    3.27,
+    14.01
+   ]
+  },
+  "seam_rest": {
+   "volume_mm3": 0.0,
+   "depth_mm": 0.0,
+   "gap_mm": 0.1279,
+   "at": [
+    -25.22,
+    2.92,
+    13.39
+   ]
+  }
+ },
+ "same_collar": {
+  "seam_neutral": true,
+  "seam_hero": true,
+  "seam_open": true,
+  "seam_rest": true
+ },
+ "inside": {
+  "seam": {
+   "y": [
+    -22.9,
+    -22.0,
+    -21.0,
+    -20.0,
+    -19.0,
+    -18.0,
+    -17.0,
+    -16.0,
+    -15.0,
+    -14.0,
+    -13.0,
+    -12.0,
+    -11.0,
+    -10.0,
+    -9.0,
+    -8.0,
+    -7.0,
+    -6.0,
+    -5.0,
+    -4.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    21.0,
+    22.0,
+    23.0,
+    24.0,
+    25.0,
+    26.0,
+    27.0,
+    28.0,
+    29.0,
+    30.0,
+    31.0,
+    32.0,
+    33.0,
+    34.0,
+    35.0,
+    36.0,
+    37.0,
+    38.0,
+    39.0,
+    40.0,
+    41.0,
+    42.0,
+    43.0,
+    44.0
+   ],
+   "mm": [
+    181.3,
+    180.5,
+    179.7,
+    179.0,
+    178.2,
+    177.5,
+    176.9,
+    176.4,
+    175.9,
+    175.6,
+    175.3,
+    175.0,
+    174.8,
+    174.6,
+    174.4,
+    174.3,
+    174.1,
+    173.9,
+    173.6,
+    173.3,
+    173.0,
+    172.7,
+    172.4,
+    172.1,
+    171.8,
+    171.7,
+    171.7,
+    171.9,
+    172.7,
+    173.9,
+    175.6,
+    177.8,
+    180.2,
+    182.9,
+    185.8,
+    188.8,
+    192.0,
+    195.3,
+    198.7,
+    202.2,
+    205.7,
+    209.4,
+    213.1,
+    216.9,
+    220.8,
+    224.6,
+    228.5,
+    232.2,
+    235.8,
+    239.3,
+    242.5,
+    245.6,
+    248.6,
+    251.3,
+    254.0,
+    256.5,
+    258.8,
+    261.1,
+    263.3,
+    265.5,
+    267.6,
+    269.6,
+    271.7,
+    273.8,
+    275.9,
+    278.0,
+    280.4,
+    283.0
+   ]
+  }
+ },
+ "skirt_edge_stretch": {
+  "closed": 1.025,
+  "end_y_28": {
+   "v_60": 0.645,
+   "v_70": 0.589,
+   "v_90": 0.488,
+   "v_120": 0.368
+  },
+  "end_y_40": {
+   "v_60": 0.483,
+   "v_70": 0.404,
+   "v_90": 0.259,
+   "v_120": 0.087
+  },
+  "end_y_45": {
+   "v_60": 0.416,
+   "v_70": 0.326,
+   "v_90": 0.164,
+   "v_120": 0
+  }
+ },
+ "hold": {
+  "supported_edge_mm": 136.3,
+  "pull_N": [
+   4.2,
+   8.4
+  ],
+  "collar_study_pull_N": [
+   5.6,
+   11.2
+  ]
+ },
+ "cord_mm": {
+  "cut_length": 285.0,
+  "end_for_tying": 60.0,
+  "tail_after_trimming": 15.0,
+  "to_the_knot": 24.7,
+  "in_groove": 140.3,
+  "turns_deg": 759
+ },
+ "strips_mm": {
+  "back": 68.4,
+  "palm": 67.9
+ }
+}

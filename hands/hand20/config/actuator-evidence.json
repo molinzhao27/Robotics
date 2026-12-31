@@ -1,0 +1,272 @@
+{
+  "status": "Packaging evidence only. No sample measured. Fit, control and thermal release blocked.",
+  "candidate": "Mosrac J1506, J15 series cycloidal module, outline J01506-00000 V1.0 (2026-11-28)",
+  "source": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.pdf",
+  "confidence": "High for published module dimensions and ratings as transcribed. Medium for STEP details and interface roles. Unknown for as-built tolerances, wiring, controls and sustained performance.",
+  "diameter_mm": 16,
+  "length_mm": 19.1,
+  "alternative_sizes_mm": [
+    {
+      "width": 16,
+      "height": 16,
+      "length": 19.1,
+      "basis": "reference box at shown clocking with ears, excludes wires"
+    },
+    {
+      "diameter": 16,
+      "length": 19,
+      "basis": "rounded catalogue size"
+    },
+    {
+      "diameter": 15,
+      "length": 6,
+      "basis": "conflicting download labels only, reject for packaging"
+    },
+    {
+      "diameter": 15,
+      "length": 17.7,
+      "basis": "separate DQ1508 motor, exclude from joint sizing"
+    },
+    {
+      "diameter": 22.63,
+      "length": 19.1,
+      "basis": "circumscribe 16 square for arbitrary clocking, reference only, no wire allowance"
+    },
+    {
+      "diameter": 18,
+      "length": 22,
+      "basis": "invented sensitivity case for barrel only, still add ears"
+    }
+  ],
+  "missing_interface_dimensions": [
+    "toleranced overall length, ear outline and shoulder location",
+    "usable thread engagement and fastener access",
+    "output register, concentricity, face runout and clocking at zero",
+    "contact locations, termination, lead or plug size, strain relief and dynamic bend radius"
+  ],
+  "ratio": 100,
+  "voltage_V": 24,
+  "bus": "RS485",
+  "rated_torque_Nm": 0.35,
+  "max_torque_Nm": 0.9,
+  "max_speed_rpm": 200,
+  "mass_g": 26,
+  "encoder": null,
+  "control_modes": null,
+  "rated_speed_rpm": 150,
+  "rated_current_A": 1.5,
+  "output": "Rotary flange on front. STEP NAUO6 is named output flange. No protruding drive shaft.",
+  "mount": "Four likely stationary threaded ears on the front end cover. Fixed seating face is a design choice.",
+  "wire": "Rear view as drawn, two groups of four callouts. No lead or connector envelope.",
+  "step_url": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.zip",
+  "step_conflict": "J1506 downloads in both locales have an internal DQ1508 motor-with-reducer name and CD-1606-100-2 reducer. Same outline. Bare DQ1508 specs do not establish J1506 internals.",
+  "ear_band_from_output_mm": [
+    7.3,
+    8.8
+  ],
+  "ear_sweep_diameter_mm": 21.49033,
+  "output_holes_xy_mm": [
+    [
+      4.41673,
+      2.55
+    ],
+    [
+      -4.41673,
+      2.55
+    ],
+    [
+      -4.41673,
+      -2.55
+    ],
+    [
+      0,
+      -5.1
+    ],
+    [
+      4.41673,
+      -2.55
+    ]
+  ],
+  "wuji_2_3": "Right URDF proximal to distal MCP flex then MCP abd then PIP then DIP. Thumb CMC flex then CMC abd then MCP then IP. Centered 16 mm cylinders overlap at 14.50 mm finger and 14.49 mm thumb base separations. Increase pitch or stagger.",
+  "wuji_urdf_url": "https://github.com/wuji-technology/wuji-description/blob/21af8a041ede95e8e8c9993db85a2dd7c4646e72/hand2/hand2_3/body/urdf/right.urdf",
+  "accessed": "2026-12-30",
+  "gear_type": "cycloidal",
+  "brake": false,
+  "hollow_bore": false,
+  "accuracy_arcmin": 0.7,
+  "backlash_arcmin": 3,
+  "ip_rating": "IP51",
+  "internal_motor_od_mm": null,
+  "sources": {
+    "product": "https://www.mosrac.com/products/dexterous-hand-modules/j15-series-cycloidal-module.html",
+    "drawing": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.pdf",
+    "catalogue": "https://www.mosrac.com/uploads/pdf/lists/mosrac-j15-module-motor-catalog.pdf",
+    "step_zip": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.zip",
+    "cn": "https://www.mosrac.cn/products/cycloidal-module/J15-series-module.html",
+    "cn_step_zip": "https://www.mosrac.cn/uploads/stp/j1506-module-motor.zip",
+    "bare_motor": "https://www.mosrac.com/products/micro-pmsm-motor/dq15-series-pmsm.html",
+    "wuji_urdf": "https://github.com/wuji-technology/wuji-description/blob/21af8a041ede95e8e8c9993db85a2dd7c4646e72/hand2/hand2_3/body/urdf/right.urdf",
+    "wuji_specs": "https://docs.wuji.tech/en/wuji-hand2/v2.3/specs",
+    "wuji_joint_table": "https://docs.wuji.tech/en/wuji-hand2/v2.3/joint-table",
+    "wuji_skin": "https://docs.wuji.tech/en/wuji-hand2/v2.3/skin",
+    "wuji_layers": "https://docs.wuji.tech/en/wuji-hand2/v2.3/about",
+    "wuji_models": "https://docs.wuji.tech/en/wuji-hand2/v2.3/resources",
+    "wuji_original": "https://www.wuji.tech/en/hand",
+    "wuji_thumb_claim_11": "https://patents.google.com/patent/WO2026119324A2/en"
+  },
+  "sha256": {
+    "drawing": "0a5d18944022e5075d96b9d3a0c033bf63990f572025dd0f6e356516122e7dd1",
+    "uncompressed_step": "2a90dc3420b6638193f092cee0d0e0f7db1235bea46f42d0ed7d9ae257e9f48c",
+    "wuji_urdf": "56d49c9ba07391131cf5ad64abd6aa5b1e0d939ffb99014ea0c85839bc7cd6a1"
+  },
+  "drawing_mm": {
+    "body_od_range": [
+      15.99,
+      16
+    ],
+    "length_reference_including_projection": 19.1,
+    "length_tolerance": null,
+    "front_shoulder_to_rear_seam": [
+      14.7,
+      14.9
+    ],
+    "front_section_range": [
+      4.93,
+      5.0
+    ],
+    "flange_od_range": [
+      13.395,
+      13.4
+    ],
+    "projection_range": [
+      0.06,
+      0.105
+    ],
+    "output_pcd": [
+      10.19,
+      10.21
+    ],
+    "output_thread": "5 x M1.6 x 0.35",
+    "thread_depth_max": 2.2,
+    "ear_pcd": [
+      19.19,
+      19.21
+    ],
+    "ear_thread": "4 x M1.6 through",
+    "ear_thickness": 1.5,
+    "front_shoulder_to_near_ear": 7.2
+  },
+  "step_check": {
+    "solid_count": 8,
+    "bbox_mm": [
+      16,
+      16,
+      19.1
+    ],
+    "raw_z_mm": [
+      -0.6,
+      18.5
+    ],
+    "mapping": "drive (X,Y,Z) = (8.95 - step_z, -step_x, step_y) mm for +X output and +Z blank. output_holes_xy_mm is front-view right and up, i.e. drive Y and Z.",
+    "ear_centres_abs_yz_mm": [
+      6.788225,
+      6.788225
+    ],
+    "ear_drive_x_mm": [
+      0.75,
+      2.25
+    ],
+    "ear_tip_arc_center_abs_yz_mm": [
+      6.627417,
+      6.627417
+    ],
+    "ear_tip_radius_mm": 1.372583,
+    "output_blank_angle_deg_from_plus_y_toward_plus_z": 90,
+    "output_holes_deg_from_plus_y_toward_plus_z": [
+      30,
+      150,
+      210,
+      270,
+      330
+    ],
+    "clocking_verified_on_hardware": false
+  },
+  "contacts_rear_view_left_to_right": {
+    "upper": [
+      "green 485-",
+      "yellow 485+",
+      "black power-",
+      "red power+"
+    ],
+    "lower": [
+      "red power+",
+      "black power-",
+      "yellow 485+",
+      "green 485-"
+    ],
+    "termination": null,
+    "through_bus_confirmed": null
+  },
+  "unverified": [
+    "driver inclusion and protocol",
+    "position feedback, encoder type, location, resolution and homing",
+    "current or torque commands, telemetry, limits and watchdog",
+    "continuous enclosed torque, speed under load, cooling and duty",
+    "backdrive, bearing loads, allowable moments, life, electrical peak",
+    "price, availability, minimum order"
+  ],
+  "derived": {
+    "modules_20_g": 520,
+    "per_module_max_rad_s_1_to_1": 20.944,
+    "per_module_rated_rad_s_1_to_1": 15.708
+  },
+  "wuji_reference": {
+    "version": "2.3 right bare",
+    "active_revolute_joints": 20,
+    "mimic_joints": 0,
+    "axes_local": [
+      "X",
+      "Y",
+      "X",
+      "X"
+    ],
+    "fingers": [
+      "mcp_flex",
+      "mcp_abd",
+      "pip",
+      "dip"
+    ],
+    "thumb": [
+      "cmc_flex",
+      "cmc_abd",
+      "mcp",
+      "ip"
+    ],
+    "adjacent_axis_line_distances_mm_at_zero": {
+      "index_middle_ring": [
+        14.5,
+        37.6,
+        29.5
+      ],
+      "little": [
+        14.5,
+        33.6,
+        27.5
+      ],
+      "thumb": [
+        14.487,
+        32.327,
+        35
+      ]
+    },
+    "base_axis_angle_deg": {
+      "fingers": 90,
+      "thumb": 83.877
+    },
+    "screening_model": "At zero pose place one diameter 16 mm x 19.1 mm solid cylinder centered on each of first two joint origins along transformed axes. Boolean common volumes rounded. Excludes ears and other hardware. Applies only to this hypothetical substitution.",
+    "overlap_mm3": {
+      "index": 53.88,
+      "thumb": 55.1
+    }
+  }
+}

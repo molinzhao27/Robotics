@@ -1,0 +1,1134 @@
+{
+  "named_poses": {
+    "neutral": {
+      "index": {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.076
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "middle": {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.00205,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.078,
+              -5.835
+            ],
+            "y": [
+              -32.1,
+              -31.238
+            ],
+            "z": [
+              8.339,
+              8.375
+            ]
+          },
+          "world_bbox_mm": [
+            0.135,
+            0.378,
+            62.66,
+            63.522,
+            9.809,
+            9.845
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "ring": {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.099
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "little": {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.241,
+              -6.159
+            ],
+            "y": [
+              -20.595,
+              -20.2
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "world_bbox_mm": [
+            31.059,
+            31.141,
+            58.805,
+            59.2,
+            4.684,
+            4.729
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.00015,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.062,
+              -6.758
+            ],
+            "y": [
+              -34.7,
+              -20.2
+            ],
+            "z": [
+              -8.409,
+              -8.364
+            ]
+          },
+          "world_bbox_mm": [
+            30.238,
+            30.542,
+            44.7,
+            59.2,
+            -12.089,
+            -12.044
+          ],
+          "dist_mm": 0.0
+        }
+      }
+    },
+    "graceful": {
+      "index": {
+        "spread_deg": -7.5,
+        "strand_D": {
+          "overlap_mm3": 0.08337,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.84,
+              -4.923
+            ],
+            "y": [
+              -32.141,
+              -28.252
+            ],
+            "z": [
+              8.449,
+              8.6
+            ]
+          },
+          "world_bbox_mm": [
+            -21.208,
+            -20.793,
+            60.326,
+            64.195,
+            9.079,
+            9.23
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "middle": {
+        "spread_deg": -2.0,
+        "strand_D": {
+          "overlap_mm3": 0.00434,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.826,
+              -5.448
+            ],
+            "y": [
+              -32.112,
+              -31.216
+            ],
+            "z": [
+              8.339,
+              8.6
+            ]
+          },
+          "world_bbox_mm": [
+            0.031,
+            0.379,
+            62.628,
+            63.513,
+            9.809,
+            10.07
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "ring": {
+        "spread_deg": 1.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.099
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "little": {
+        "spread_deg": 4.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.258,
+              -6.142
+            ],
+            "y": [
+              -20.597,
+              -20.197
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "world_bbox_mm": [
+            31.307,
+            31.395,
+            58.776,
+            59.171,
+            4.684,
+            4.729
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.00476,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.327,
+              -5.756
+            ],
+            "y": [
+              -34.719,
+              -20.197
+            ],
+            "z": [
+              -8.409,
+              -8.33
+            ]
+          },
+          "world_bbox_mm": [
+            30.238,
+            30.797,
+            44.694,
+            59.213,
+            -12.089,
+            -12.01
+          ],
+          "dist_mm": 0.0
+        }
+      }
+    },
+    "fist": {
+      "index": {
+        "spread_deg": -8.0,
+        "strand_D": {
+          "overlap_mm3": 0.08363,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.831,
+              -4.858
+            ],
+            "y": [
+              -32.134,
+              -28.04
+            ],
+            "z": [
+              8.449,
+              8.6
+            ]
+          },
+          "world_bbox_mm": [
+            -21.202,
+            -20.792,
+            60.323,
+            64.4,
+            9.079,
+            9.23
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "middle": {
+        "spread_deg": -9.0,
+        "strand_D": {
+          "overlap_mm3": 0.10615,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.785,
+              -4.66
+            ],
+            "y": [
+              -31.449,
+              -26.915
+            ],
+            "z": [
+              8.407,
+              8.6
+            ]
+          },
+          "world_bbox_mm": [
+            0.137,
+            0.56,
+            63.18,
+            67.704,
+            9.877,
+            10.07
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "ring": {
+        "spread_deg": -2.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.099
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "little": {
+        "spread_deg": -3.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.254,
+              -6.147
+            ],
+            "y": [
+              -20.597,
+              -20.198
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "world_bbox_mm": [
+            30.867,
+            30.954,
+            58.816,
+            59.211,
+            4.684,
+            4.729
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.00478,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.601,
+              -6.594
+            ],
+            "y": [
+              -34.713,
+              -20.197
+            ],
+            "z": [
+              -8.409,
+              -8.329
+            ]
+          },
+          "world_bbox_mm": [
+            30.26,
+            30.508,
+            44.657,
+            59.18,
+            -12.089,
+            -12.009
+          ],
+          "dist_mm": 0.0
+        }
+      }
+    },
+    "pinch_index": {
+      "index": {
+        "spread_deg": -9.31,
+        "strand_D": {
+          "overlap_mm3": 0.06398,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.81,
+              -4.69
+            ],
+            "y": [
+              -32.11,
+              -27.585
+            ],
+            "z": [
+              8.471,
+              8.6
+            ]
+          },
+          "world_bbox_mm": [
+            -21.185,
+            -20.791,
+            60.317,
+            64.838,
+            9.101,
+            9.23
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "middle": {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.00205,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.078,
+              -5.835
+            ],
+            "y": [
+              -32.1,
+              -31.238
+            ],
+            "z": [
+              8.339,
+              8.375
+            ]
+          },
+          "world_bbox_mm": [
+            0.135,
+            0.378,
+            62.66,
+            63.522,
+            9.809,
+            9.845
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "ring": {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.099
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "little": {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.241,
+              -6.159
+            ],
+            "y": [
+              -20.595,
+              -20.2
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "world_bbox_mm": [
+            31.059,
+            31.141,
+            58.805,
+            59.2,
+            4.684,
+            4.729
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.00015,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.062,
+              -6.758
+            ],
+            "y": [
+              -34.7,
+              -20.2
+            ],
+            "z": [
+              -8.409,
+              -8.364
+            ]
+          },
+          "world_bbox_mm": [
+            30.238,
+            30.542,
+            44.7,
+            59.2,
+            -12.089,
+            -12.044
+          ],
+          "dist_mm": 0.0
+        }
+      }
+    },
+    "spread": {
+      "index": {
+        "spread_deg": -12.22,
+        "strand_D": {
+          "overlap_mm3": 0.02185,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.74,
+              -4.689
+            ],
+            "y": [
+              -30.31,
+              -26.912
+            ],
+            "z": [
+              8.52,
+              8.6
+            ]
+          },
+          "world_bbox_mm": [
+            -21.15,
+            -20.811,
+            62.069,
+            65.473,
+            9.15,
+            9.23
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "middle": {
+        "spread_deg": -3.13,
+        "strand_D": {
+          "overlap_mm3": 0.04175,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.766,
+              -5.287
+            ],
+            "y": [
+              -32.119,
+              -29.688
+            ],
+            "z": [
+              8.338,
+              8.6
+            ]
+          },
+          "world_bbox_mm": [
+            0.031,
+            0.379,
+            62.606,
+            65.022,
+            9.808,
+            10.07
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "ring": {
+        "spread_deg": 4.41,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.1
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      "little": {
+        "spread_deg": 12.36,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.299,
+              -6.101
+            ],
+            "y": [
+              -20.599,
+              -20.195
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "world_bbox_mm": [
+            31.806,
+            31.923,
+            58.662,
+            59.049,
+            4.684,
+            4.729
+          ],
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.13155,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.931,
+              -3.871
+            ],
+            "y": [
+              -33.731,
+              -20.193
+            ],
+            "z": [
+              -8.6,
+              -8.364
+            ]
+          },
+          "world_bbox_mm": [
+            30.163,
+            31.339,
+            45.577,
+            59.179,
+            -12.28,
+            -12.044
+          ],
+          "dist_mm": 0.0
+        }
+      }
+    }
+  },
+  "spread_rom_sweep": {
+    "index": [
+      {
+        "spread_deg": -16.0,
+        "strand_D": {
+          "overlap_mm3": 0.02463,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.592,
+              -3.644
+            ],
+            "y": [
+              -32.202,
+              -26.545
+            ],
+            "z": [
+              8.442,
+              8.6
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": -8.0,
+        "strand_D": {
+          "overlap_mm3": 0.08363,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.831,
+              -4.858
+            ],
+            "y": [
+              -32.134,
+              -28.04
+            ],
+            "z": [
+              8.449,
+              8.6
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.076
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 3.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.078
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 6.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.075
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      }
+    ],
+    "middle": [
+      {
+        "spread_deg": -9.0,
+        "strand_D": {
+          "overlap_mm3": 0.10615,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.785,
+              -4.66
+            ],
+            "y": [
+              -31.449,
+              -26.915
+            ],
+            "z": [
+              8.407,
+              8.6
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": -4.5,
+        "strand_D": {
+          "overlap_mm3": 0.12486,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.774,
+              -5.091
+            ],
+            "y": [
+              -32.132,
+              -28.587
+            ],
+            "z": [
+              8.337,
+              8.6
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.00205,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.078,
+              -5.835
+            ],
+            "y": [
+              -32.1,
+              -31.238
+            ],
+            "z": [
+              8.339,
+              8.375
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 4.5,
+        "strand_D": {
+          "overlap_mm3": 0.0004,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.647,
+              -6.404
+            ],
+            "y": [
+              -32.109,
+              -31.232
+            ],
+            "z": [
+              8.361,
+              8.375
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 9.0,
+        "strand_D": {
+          "overlap_mm3": 0.0024,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.362,
+              -6.968
+            ],
+            "y": [
+              -32.139,
+              -31.172
+            ],
+            "z": [
+              8.337,
+              8.375
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      }
+    ],
+    "ring": [
+      {
+        "spread_deg": -6.0,
+        "strand_D": {
+          "overlap_mm3": 0.01423,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -5.711,
+              -5.285
+            ],
+            "y": [
+              -32.122,
+              -30.07
+            ],
+            "z": [
+              8.474,
+              8.6
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": -3.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.099
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.099
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 6.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.098
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      },
+      {
+        "spread_deg": 12.0,
+        "strand_D": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.147
+        },
+        "strand_P": {
+          "overlap_mm3": 0.0,
+          "dist_mm": 0.3
+        }
+      }
+    ],
+    "little": [
+      {
+        "spread_deg": -3.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.254,
+              -6.147
+            ],
+            "y": [
+              -20.597,
+              -20.198
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.00478,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.601,
+              -6.594
+            ],
+            "y": [
+              -34.713,
+              -20.197
+            ],
+            "z": [
+              -8.409,
+              -8.329
+            ]
+          },
+          "dist_mm": 0.0
+        }
+      },
+      {
+        "spread_deg": -1.5,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.248,
+              -6.153
+            ],
+            "y": [
+              -20.596,
+              -20.199
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.00461,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.343,
+              -6.694
+            ],
+            "y": [
+              -34.707,
+              -20.195
+            ],
+            "z": [
+              -8.409,
+              -8.33
+            ]
+          },
+          "dist_mm": 0.0
+        }
+      },
+      {
+        "spread_deg": 0.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.242,
+              -6.158
+            ],
+            "y": [
+              -20.595,
+              -20.2
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.00015,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.062,
+              -6.758
+            ],
+            "y": [
+              -34.7,
+              -20.2
+            ],
+            "z": [
+              -8.409,
+              -8.364
+            ]
+          },
+          "dist_mm": 0.0
+        }
+      },
+      {
+        "spread_deg": 9.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.282,
+              -6.117
+            ],
+            "y": [
+              -20.598,
+              -20.194
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.15451,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -7.737,
+              -4.494
+            ],
+            "y": [
+              -34.769,
+              -20.194
+            ],
+            "z": [
+              -8.6,
+              -8.327
+            ]
+          },
+          "dist_mm": 0.0
+        }
+      },
+      {
+        "spread_deg": 18.0,
+        "strand_D": {
+          "overlap_mm3": 5e-05,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -6.329,
+              -6.069
+            ],
+            "y": [
+              -20.599,
+              -20.191
+            ],
+            "z": [
+              8.364,
+              8.409
+            ]
+          },
+          "dist_mm": 0.0
+        },
+        "strand_P": {
+          "overlap_mm3": 0.19914,
+          "local_carrier_bbox_mm": {
+            "x": [
+              -8.262,
+              -2.183
+            ],
+            "y": [
+              -34.839,
+              -20.191
+            ],
+            "z": [
+              -8.6,
+              -8.315
+            ]
+          },
+          "dist_mm": 0.0
+        }
+      }
+    ]
+  }
+}

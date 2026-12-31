@@ -1,0 +1,41 @@
+{
+  "schema": "hand20.slim.grasps.option_c.v0.1",
+  "qualification": "option_c_collision_verified_presets_non_publishable",
+  "note": "Explicitly separated Option C (geometry_id 3e7b1111...) collision-verified presets. Historical pre-C grasps.json (317bffc4...) is NOT modified or rehashed. Full grip224 sphere retention was verified under +18 deg oblique wrist tilt on 416 working mechanism (30/32 blind32 clean), NOT stock tilt=0 grasp.simulate(). Independent Option C solves are still required for stock cylinder, lateral, sphere (tilt=0), and sphere_side.",
+  "geometry_id": "3e7b1111a0535f3cf3ea1d770d86519e9b2accd2e0aff1cbe5befc954b696e9e",
+  "missing_option_c_solves": [
+    {"name": "cylinder", "shape": "cylinder", "size_mm": [20, 72], "mass_g": 95, "stand_mm": 0, "reason": "No Option C solve exists yet; pre-C grasps.json is 317bffc4."},
+    {"name": "lateral", "shape": "box", "across": false, "reason": "No Option C stock lateral key/card solve exists yet (grip225 solved standing 10x24x90 mm block on 416 with tilted wrist)."},
+    {"name": "sphere", "shape": "sphere", "size_mm": [20], "mass_g": 32, "stand_mm": 95, "reason": "sim221 and grip224 verified sphere under +18 deg oblique wrist tilt, not stock tilt=0 grasp.simulate()."},
+    {"name": "sphere_side", "shape": "sphere", "reason": "No Option C solve exists yet; pre-C grasps.json is 317bffc4."}
+  ],
+  "trials": {
+    "slim": [
+      {
+        "name": "sphere",
+        "shape": "sphere",
+        "size_mm": [20],
+        "mass_g": 32,
+        "center_mm": [-24.994, 85.707, -78.152],
+        "pre": [
+          [-11.735, 47.402, 31.507, 10.303],
+          [-1.907, 44.254, 43.978, 2.057],
+          [-2.633, 5.102, 5.976, 7.772],
+          [0.058, 6.567, 16.273, 0.0],
+          [10.309, 58.5, 39.524, 0.405]
+        ],
+        "grip": [
+          [-4.464, 57.709, 33.211, 8.677],
+          [-4.503, 54.164, 52.254, 1.964],
+          [-1.46, 5.102, 5.976, 7.772],
+          [0.032, 6.567, 16.273, 0.0],
+          [18.498, 54.228, 49.487, 3.248]
+        ],
+        "digits": ["index", "middle", "thumb"],
+        "across": true,
+        "stand_mm": 95,
+        "geometry_id": "3e7b1111a0535f3cf3ea1d770d86519e9b2accd2e0aff1cbe5befc954b696e9e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+exports/
+__pycache__/
+*.pyc
+*.step
+*.stl
+*.png
+*.pdf

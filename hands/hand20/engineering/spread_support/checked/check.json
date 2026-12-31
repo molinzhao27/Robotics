@@ -1,0 +1,235 @@
+{
+  "stock_records": 430,
+  "step_solids": 6,
+  "access_mm": {
+    "rotor_vs_carrier_and_arm": 0.5,
+    "tab_vs_carrier_and_arm": 0.75,
+    "bridge_vs_cap_and_sleeve": 0.05
+  },
+  "dorsal_mm": {
+    "world_top": 18.22,
+    "minimum_inner_world": 19.02,
+    "height_over_C_assumed_plane": 3.05,
+    "bridge_above_plane_outside_16_opening_mm3": 102.862
+  },
+  "static": {
+    "reach_mm": 127.487,
+    "tipping_Nmm": 637.435,
+    "mcp_Nmm": 517.435,
+    "full_moment_sensitivity": [
+      {
+        "assumed_span_mm": 4.0,
+        "radial_N": 159.36,
+        "mean_projected_MPa": 14.76,
+        "pin_bending_MPa": 62.14,
+        "centre_gap_angle_deg": 0.4297
+      },
+      {
+        "assumed_span_mm": 5.55,
+        "radial_N": 114.85,
+        "mean_projected_MPa": 10.63,
+        "pin_bending_MPa": 44.78,
+        "centre_gap_angle_deg": 0.3097
+      },
+      {
+        "assumed_span_mm": 8.0,
+        "radial_N": 79.68,
+        "mean_projected_MPa": 7.38,
+        "pin_bending_MPa": 31.07,
+        "centre_gap_angle_deg": 0.2149
+      }
+    ]
+  },
+  "imposed_tilt_deg": {
+    "0.0": {
+      "gap_mm": 0.03,
+      "overlap_mm3": 0.0
+    },
+    "0.2": {
+      "gap_mm": 0.005927,
+      "overlap_mm3": 0.0
+    },
+    "0.24": {
+      "gap_mm": 0.001115,
+      "overlap_mm3": 0.0
+    },
+    "0.3": {
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.004609
+    }
+  },
+  "swing": {
+    "samples": [
+      "neutral",
+      "personal",
+      "spread",
+      "rest",
+      "pinch",
+      "fist",
+      "bank_-18",
+      "bank_-15",
+      "bank_-12",
+      "bank_-9",
+      "bank_-6",
+      "bank_-3",
+      "bank_0",
+      "bank_3",
+      "bank_6",
+      "bank_9",
+      "bank_12",
+      "bank_15",
+      "bank_18"
+    ],
+    "exact_distances": 552,
+    "zero_distance_booleans": 26,
+    "neutral_spot_checks_mm": {
+      "trial_carrier/index_spread_yoke": 14.50833,
+      "trial_carrier/loom_middle_spread": 1.17621,
+      "trial_carrier/ring_spread_yoke": 14.10563,
+      "trial_yoke/index_spread_yoke": 13.8903,
+      "trial_yoke/loom_middle_spread": 5.24787,
+      "trial_yoke/ring_spread_yoke": 14.17573,
+      "trial_bridge/index_spread_yoke": 16.2661,
+      "trial_bridge/loom_middle_spread": 3.28382,
+      "trial_bridge/ring_spread_yoke": 16.35321
+    },
+    "minima_within_1_mm": {
+      "trial_carrier/trial_bridge": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/trial_bolt_1": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/trial_bolt_2": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/drive_middle_spread_stator": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/middle_spread_ear_screw_1": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/middle_spread_ear_screw_2": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/middle_spread_ear_screw_3": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/middle_spread_ear_screw_4": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/palm_frame": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/palm_middle_spread_1_insert": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/palm_middle_spread_1_screw": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/palm_middle_spread_2_insert": [
+        0.0,
+        "neutral"
+      ],
+      "trial_carrier/palm_middle_spread_2_screw": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/trial_bridge": [
+        1.0,
+        "neutral"
+      ],
+      "trial_yoke/trial_sleeve": [
+        0.03,
+        "neutral"
+      ],
+      "trial_yoke/drive_middle_mcp_stator": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_mcp_ear_screw_1": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_mcp_ear_screw_2": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_mcp_ear_screw_3": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_mcp_ear_screw_4": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_spread_rotor_adapter": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_spread_rotor_screw_1": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_spread_rotor_screw_2": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_spread_rotor_screw_3": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_spread_rotor_screw_4": [
+        0.0,
+        "neutral"
+      ],
+      "trial_yoke/middle_spread_rotor_screw_5": [
+        0.0,
+        "neutral"
+      ],
+      "trial_bridge/trial_sleeve": [
+        0.12,
+        "neutral"
+      ],
+      "trial_bridge/trial_bolt_1": [
+        0.0,
+        "neutral"
+      ],
+      "trial_bridge/trial_bolt_2": [
+        0.0,
+        "neutral"
+      ],
+      "trial_bridge/middle_spread_rotor_screw_1": [
+        0.6,
+        "neutral"
+      ],
+      "trial_bridge/middle_spread_rotor_screw_2": [
+        0.6,
+        "neutral"
+      ],
+      "trial_bridge/middle_spread_rotor_screw_3": [
+        0.6,
+        "neutral"
+      ],
+      "trial_bridge/middle_spread_rotor_screw_4": [
+        0.6,
+        "neutral"
+      ],
+      "trial_bridge/middle_spread_rotor_screw_5": [
+        0.6,
+        "neutral"
+      ]
+    }
+  }
+}

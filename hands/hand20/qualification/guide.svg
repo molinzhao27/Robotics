@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="830" font-family="Helvetica,Arial,sans-serif" fill="#182e3d" font-size="18" viewBox="0 0 1120 830">
+<title>HAND20 dry fit kit, reference dimensions in millimetres</title>
+<desc>Top view of the test plate with its independent lever on the left, clamp land and open seat. Below, a section shows the assembled two-piece dummy and shoulder locations.</desc>
+
+<rect width="1120" height="830" fill="#fafbfa"/>
+<text font-size="30" font-weight="bold" x="40" y="49">HAND20  /  Dry fit kit</text>
+<text x="1080" y="47" text-anchor="end">Reference profile  •  mm  •  diagram only</text>
+<path d="M40 68H1080 M40 460H1080" stroke="#bdccd1"/>
+<text font-size="17" font-weight="bold" letter-spacing="1.1" fill="#126865" x="40" y="101">04 + 05   /   OPEN SEAT AND FREE ARM</text>
+<text x="1080" y="101" text-anchor="end">84 × 34 × 4 plate</text>
+<!-- Plan, 7 units/mm. Seat and pivot centres are 50 apart. -->
+<g stroke="#182e3d" stroke-width="1.8" stroke-linejoin="round">
+<rect x="369" y="163" width="588" height="238" rx="28" fill="#dbe5e8"/>
+<rect x="593" y="163" width="140" height="238" fill="#fbe4bd" stroke="none"/>
+<path d="M593 163V401M733 163V401" stroke="#997437" stroke-width="5"/>
+<circle cx="838" cy="282" r="57.4" fill="white"/>
+<g fill="white" stroke-width="1.2">
+<circle cx="790.48" cy="234.48" r="6.65"/><circle cx="885.52" cy="234.48" r="6.65"/>
+<circle cx="790.48" cy="329.52" r="6.65"/><circle cx="885.52" cy="329.52" r="6.65"/>
+</g>
+<rect x="96" y="240" width="434" height="84" rx="35" fill="#a3d8cf"/>
+<circle cx="138" cy="282" r="7" fill="white"/>
+<circle cx="488" cy="282" r="8.05" fill="white"/>
+</g>
+<circle stroke="#567682" stroke-width="1.2" stroke-dasharray="6 4" fill="none" cx="838" cy="282" r="67.2"/>
+<path stroke="#425f72" stroke-width="1.3" fill="none" d="M138 266V169M488 266V169M138 181H488M132 175l12 12M482 175l12 12"/>
+<text font-size="17" font-weight="bold" x="313" y="170" text-anchor="middle">50 centres</text>
+<text x="310" y="288" text-anchor="middle">Loose arm only</text>
+<path stroke="#425f72" stroke-width="1.3" fill="none" d="M138 293V362H66M488 295V357H416M886 233L954 195H1070"/>
+<text font-size="17" font-weight="bold" x="65" y="385">Ø2 line eye</text>
+<text font-size="17" font-weight="bold" x="416" y="381">Ø2.3 pivot</text>
+<text x="1070" y="181" text-anchor="end">4 × Ø1.9</text>
+<text x="663" y="275" text-anchor="middle" font-size="17" font-weight="bold">Clamp</text>
+<text x="663" y="299" text-anchor="middle">20 wide</text>
+<text x="838" y="289" text-anchor="middle" font-size="17" font-weight="bold">Ø16.4</text>
+<text font-size="16" x="838" y="383" text-anchor="middle">Ø19.2 pitch circle</text>
+<text x="40" y="435">Place the bench edge at the right groove. Keep a hand under the seat during insertion and removal.</text>
+<text font-size="17" font-weight="bold" letter-spacing="1.1" fill="#126865" x="40" y="498">02 + 03   /   DUMMY SECTION</text>
+<text x="1080" y="498" text-anchor="end">Output up  •  through the middle of two opposite flats</text>
+<!-- Section 12 units/mm. Full round body means the ear corners are out of plane. -->
+<g stroke="#182e3d" stroke-width="1.8" stroke-linejoin="round">
+<path d="M264 544H315.6V649.6H264ZM404.4 544H456V649.6H404.4Z" fill="#a3d8cf"/>
+<path d="M264 649.6H318V601.6H342V773.2H264ZM456 649.6H402V601.6H378V773.2H456Z" fill="#bdc7dc"/>
+</g>
+<path stroke="#567682" stroke-width="1.2" stroke-dasharray="6 4" fill="none" d="M360 525V793M244 631.6H476M244 649.6H476"/>
+<path stroke="#425f72" stroke-width="1.3" fill="none" d="M250 544H140M250 773.2H140M155 544V773.2M149 538l12 12M149 767.2l12 12
+ M302 565H550M445 641H550M445 707H550M379 760H550"/>
+<text font-size="17" font-weight="bold" x="144" y="656" text-anchor="end">19.1</text>
+<text font-size="16" x="144" y="677" text-anchor="end">overall</text>
+<text font-size="17" font-weight="bold" x="569" y="563">02   Front, 8.8 long   /   Ø7.4 through</text>
+<text x="569" y="589">The first 7.3 is round, Ø16 to the output end.</text>
+<text font-size="17" font-weight="bold" x="569" y="639">16 × 16 square ear band, 1.5 thick</text>
+<text x="569" y="665">Corners outside this section rest on the plate.</text>
+<text font-size="17" font-weight="bold" x="569" y="712">03   Rear, 10.3 long   /   Ø7 × 4 peg enters 02</text>
+<text font-size="17" font-weight="bold" x="569" y="764">Ø3 retrieval passage in 03</text>
+<text x="569" y="790">Only the dummy has this passage.</text>
+</svg>

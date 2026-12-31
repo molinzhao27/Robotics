@@ -1,0 +1,280 @@
+{
+  "schema": "hand20.assembly.tip_screw_stack.v1",
+  "git_base": "d5d92a2bd954458253e3b18a8c614eb00cf96bbb",
+  "revision": "199cd8400c",
+  "cad_constants_mm": {
+    "tongue_z_half": 1.3,
+    "tongue_thickness": 2.6,
+    "slide": 0.2,
+    "petg_seat": 1.48,
+    "seat_z": 2.98,
+    "pocket_floor_z": -1.5
+  },
+  "reconciliation_note": "F1 past_tip=0.48 mm measures screw tip (-1.02) to PETG pocket floor (-1.50) because the metal tongue (z=+1.30..-1.30, 2.60 mm) is through-tapped; 0.28 mm is the nominal distance from screw tip (-1.02) to metal tongue bottom (-1.30). When pulled tight (+0.20 slide), metal_below_tip shrinks to +0.08 nominal, +0.03 at L=4.05, and protrudes -0.16 past metal at ISO max L=4.24 (and bottoms into PETG floor at -0.16 if seat is -0.20 thin).",
+  "cases": [
+    {
+      "screw_case": "iso_js15_min",
+      "L_mm": 3.76,
+      "stack_state": "centered_nom",
+      "z_tip_mm": -0.78,
+      "engaged_metal_mm": 2.08,
+      "pitches_m1p6": 5.94,
+      "metal_below_tip_mm": 0.52,
+      "clear_to_petg_floor_mm": 0.72,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "iso_js15_min",
+      "L_mm": 3.76,
+      "stack_state": "pulled_up_to_roof (+0.20 slide)",
+      "z_tip_mm": -0.78,
+      "engaged_metal_mm": 2.28,
+      "pitches_m1p6": 6.51,
+      "metal_below_tip_mm": 0.32,
+      "clear_to_petg_floor_mm": 0.72,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "iso_js15_min",
+      "L_mm": 3.76,
+      "stack_state": "dropped_to_floor (-0.20 slide)",
+      "z_tip_mm": -0.78,
+      "engaged_metal_mm": 1.88,
+      "pitches_m1p6": 5.37,
+      "metal_below_tip_mm": 0.72,
+      "clear_to_petg_floor_mm": 0.72,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "iso_js15_min",
+      "L_mm": 3.76,
+      "stack_state": "pulled_up + thin_petg (-0.20 seat)",
+      "z_tip_mm": -0.98,
+      "engaged_metal_mm": 2.48,
+      "pitches_m1p6": 7.09,
+      "metal_below_tip_mm": 0.12,
+      "clear_to_petg_floor_mm": 0.52,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_min",
+      "L_mm": 3.8,
+      "stack_state": "centered_nom",
+      "z_tip_mm": -0.82,
+      "engaged_metal_mm": 2.12,
+      "pitches_m1p6": 6.06,
+      "metal_below_tip_mm": 0.48,
+      "clear_to_petg_floor_mm": 0.68,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_min",
+      "L_mm": 3.8,
+      "stack_state": "pulled_up_to_roof (+0.20 slide)",
+      "z_tip_mm": -0.82,
+      "engaged_metal_mm": 2.32,
+      "pitches_m1p6": 6.63,
+      "metal_below_tip_mm": 0.28,
+      "clear_to_petg_floor_mm": 0.68,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_min",
+      "L_mm": 3.8,
+      "stack_state": "dropped_to_floor (-0.20 slide)",
+      "z_tip_mm": -0.82,
+      "engaged_metal_mm": 1.92,
+      "pitches_m1p6": 5.49,
+      "metal_below_tip_mm": 0.68,
+      "clear_to_petg_floor_mm": 0.68,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_min",
+      "L_mm": 3.8,
+      "stack_state": "pulled_up + thin_petg (-0.20 seat)",
+      "z_tip_mm": -1.02,
+      "engaged_metal_mm": 2.52,
+      "pitches_m1p6": 7.2,
+      "metal_below_tip_mm": 0.08,
+      "clear_to_petg_floor_mm": 0.48,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "nominal",
+      "L_mm": 4.0,
+      "stack_state": "centered_nom",
+      "z_tip_mm": -1.02,
+      "engaged_metal_mm": 2.32,
+      "pitches_m1p6": 6.63,
+      "metal_below_tip_mm": 0.28,
+      "clear_to_petg_floor_mm": 0.48,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "nominal",
+      "L_mm": 4.0,
+      "stack_state": "pulled_up_to_roof (+0.20 slide)",
+      "z_tip_mm": -1.02,
+      "engaged_metal_mm": 2.52,
+      "pitches_m1p6": 7.2,
+      "metal_below_tip_mm": 0.08,
+      "clear_to_petg_floor_mm": 0.48,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "nominal",
+      "L_mm": 4.0,
+      "stack_state": "dropped_to_floor (-0.20 slide)",
+      "z_tip_mm": -1.02,
+      "engaged_metal_mm": 2.12,
+      "pitches_m1p6": 6.06,
+      "metal_below_tip_mm": 0.48,
+      "clear_to_petg_floor_mm": 0.48,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "nominal",
+      "L_mm": 4.0,
+      "stack_state": "pulled_up + thin_petg (-0.20 seat)",
+      "z_tip_mm": -1.22,
+      "engaged_metal_mm": 2.6,
+      "pitches_m1p6": 7.43,
+      "metal_below_tip_mm": -0.12,
+      "clear_to_petg_floor_mm": 0.28,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_governing_max",
+      "L_mm": 4.05,
+      "stack_state": "centered_nom",
+      "z_tip_mm": -1.07,
+      "engaged_metal_mm": 2.37,
+      "pitches_m1p6": 6.77,
+      "metal_below_tip_mm": 0.23,
+      "clear_to_petg_floor_mm": 0.43,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_governing_max",
+      "L_mm": 4.05,
+      "stack_state": "pulled_up_to_roof (+0.20 slide)",
+      "z_tip_mm": -1.07,
+      "engaged_metal_mm": 2.57,
+      "pitches_m1p6": 7.34,
+      "metal_below_tip_mm": 0.03,
+      "clear_to_petg_floor_mm": 0.43,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_governing_max",
+      "L_mm": 4.05,
+      "stack_state": "dropped_to_floor (-0.20 slide)",
+      "z_tip_mm": -1.07,
+      "engaged_metal_mm": 2.17,
+      "pitches_m1p6": 6.2,
+      "metal_below_tip_mm": 0.43,
+      "clear_to_petg_floor_mm": 0.43,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_governing_max",
+      "L_mm": 4.05,
+      "stack_state": "pulled_up + thin_petg (-0.20 seat)",
+      "z_tip_mm": -1.27,
+      "engaged_metal_mm": 2.6,
+      "pitches_m1p6": 7.43,
+      "metal_below_tip_mm": -0.17,
+      "clear_to_petg_floor_mm": 0.23,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_general_tip_max",
+      "L_mm": 4.1,
+      "stack_state": "centered_nom",
+      "z_tip_mm": -1.12,
+      "engaged_metal_mm": 2.42,
+      "pitches_m1p6": 6.91,
+      "metal_below_tip_mm": 0.18,
+      "clear_to_petg_floor_mm": 0.38,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_general_tip_max",
+      "L_mm": 4.1,
+      "stack_state": "pulled_up_to_roof (+0.20 slide)",
+      "z_tip_mm": -1.12,
+      "engaged_metal_mm": 2.6,
+      "pitches_m1p6": 7.43,
+      "metal_below_tip_mm": -0.02,
+      "clear_to_petg_floor_mm": 0.38,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_general_tip_max",
+      "L_mm": 4.1,
+      "stack_state": "dropped_to_floor (-0.20 slide)",
+      "z_tip_mm": -1.12,
+      "engaged_metal_mm": 2.22,
+      "pitches_m1p6": 6.34,
+      "metal_below_tip_mm": 0.38,
+      "clear_to_petg_floor_mm": 0.38,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "sorted_general_tip_max",
+      "L_mm": 4.1,
+      "stack_state": "pulled_up + thin_petg (-0.20 seat)",
+      "z_tip_mm": -1.32,
+      "engaged_metal_mm": 2.6,
+      "pitches_m1p6": 7.43,
+      "metal_below_tip_mm": -0.22,
+      "clear_to_petg_floor_mm": 0.18,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "iso_js15_max",
+      "L_mm": 4.24,
+      "stack_state": "centered_nom",
+      "z_tip_mm": -1.26,
+      "engaged_metal_mm": 2.56,
+      "pitches_m1p6": 7.31,
+      "metal_below_tip_mm": 0.04,
+      "clear_to_petg_floor_mm": 0.24,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "iso_js15_max",
+      "L_mm": 4.24,
+      "stack_state": "pulled_up_to_roof (+0.20 slide)",
+      "z_tip_mm": -1.26,
+      "engaged_metal_mm": 2.6,
+      "pitches_m1p6": 7.43,
+      "metal_below_tip_mm": -0.16,
+      "clear_to_petg_floor_mm": 0.24,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "iso_js15_max",
+      "L_mm": 4.24,
+      "stack_state": "dropped_to_floor (-0.20 slide)",
+      "z_tip_mm": -1.26,
+      "engaged_metal_mm": 2.36,
+      "pitches_m1p6": 6.74,
+      "metal_below_tip_mm": 0.24,
+      "clear_to_petg_floor_mm": 0.24,
+      "bottoms_petg_floor": false
+    },
+    {
+      "screw_case": "iso_js15_max",
+      "L_mm": 4.24,
+      "stack_state": "pulled_up + thin_petg (-0.20 seat)",
+      "z_tip_mm": -1.46,
+      "engaged_metal_mm": 2.6,
+      "pitches_m1p6": 7.43,
+      "metal_below_tip_mm": -0.36,
+      "clear_to_petg_floor_mm": 0.04,
+      "bottoms_petg_floor": false
+    }
+  ]
+}

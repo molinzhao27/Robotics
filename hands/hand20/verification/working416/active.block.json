@@ -1,0 +1,871 @@
+{
+  "batch": "block",
+  "scene": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+  "method": "166c4117d7058d1bfa3507548890986188dce09f4821f2969efbd5b555b07a59",
+  "hinge_sha256": "49a2c61666fc8158b3504413fd5ca4e279305b6cb4b2536741b4e9d3c1eee0f7",
+  "checks": {
+    "open>block_pre": {
+      "q0": {
+        "index_spread": -8.0,
+        "index_mcp": 0.0,
+        "index_pip": 0.0,
+        "index_dip": 0.0,
+        "middle_spread": -2.0,
+        "middle_mcp": 0.0,
+        "middle_pip": 0.0,
+        "middle_dip": 0.0,
+        "ring_spread": 2.2,
+        "ring_mcp": 0.0,
+        "ring_pip": 0.0,
+        "ring_dip": 0.0,
+        "little_spread": 6.9,
+        "little_mcp": 0.0,
+        "little_pip": 0.0,
+        "little_dip": 0.0,
+        "thumb_opposition": -0.09170372785645932,
+        "thumb_cmc": 2.4172120231242538,
+        "thumb_mcp": 23.929102592116763,
+        "thumb_ip": 6.37440046210185
+      },
+      "q1": {
+        "index_spread": -12.066424522293623,
+        "index_mcp": 19.632601579272475,
+        "index_pip": 52.11321670807595,
+        "index_dip": 9.282151390172077,
+        "middle_spread": -1.907,
+        "middle_mcp": 15.0,
+        "middle_pip": 20.0,
+        "middle_dip": 10.0,
+        "ring_spread": -2.633,
+        "ring_mcp": 5.102,
+        "ring_pip": 5.976,
+        "ring_dip": 7.772,
+        "little_spread": 0.058,
+        "little_mcp": 6.567,
+        "little_pip": 16.273,
+        "little_dip": 0.0,
+        "thumb_opposition": -2.18965097309793,
+        "thumb_cmc": 57.36777276908516,
+        "thumb_mcp": 58.717326534270114,
+        "thumb_ip": 0.4503249571547417
+      },
+      "identifier": "b43039fc7fe34f3689a6454bd524f003df4b6a9a7aa54b5552efafb2fd6887ff",
+      "pad": null,
+      "signed": {
+        "-1": {
+          "q": [
+            [
+              -8.0,
+              0.0,
+              0.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0,
+              2.2,
+              0.0,
+              0.0,
+              0.0,
+              6.9,
+              0.0,
+              0.0,
+              0.0,
+              -0.09170372785645932,
+              2.4172120231242538,
+              23.929102592116763,
+              6.37440046210185
+            ],
+            [
+              -8.406642452229363,
+              1.9632601579272475,
+              5.211321670807595,
+              0.9282151390172076,
+              -1.9907,
+              1.5,
+              2.0,
+              1.0,
+              1.7167000000000001,
+              0.5102,
+              0.5976,
+              0.7772,
+              6.2158,
+              0.6567000000000001,
+              1.6273,
+              0.0,
+              -0.09170372785645932,
+              2.4172120231242538,
+              23.929102592116763,
+              6.37440046210185
+            ],
+            [
+              -12.066424522293623,
+              19.632601579272475,
+              52.11321670807595,
+              9.282151390172077,
+              -1.907,
+              15.0,
+              20.0,
+              10.0,
+              -2.633,
+              5.102,
+              5.976,
+              7.772,
+              0.058,
+              6.567,
+              16.273,
+              0.0,
+              -1.979856248573783,
+              51.87271669448908,
+              55.238504140054786,
+              1.0427325076494527
+            ],
+            [
+              -12.066424522293623,
+              19.632601579272475,
+              52.11321670807595,
+              9.282151390172077,
+              -1.907,
+              15.0,
+              20.0,
+              10.0,
+              -2.633,
+              5.102,
+              5.976,
+              7.772,
+              0.058,
+              6.567,
+              16.273,
+              0.0,
+              -2.18965097309793,
+              57.36777276908516,
+              58.717326534270114,
+              0.4503249571547417
+            ]
+          ],
+          "reverse_sign": 1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 13.9662,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 1.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 13.9662,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 25.5618,
+                  "pair": [
+                    "index_spread_yoke",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 7
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 24.4952,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        },
+        "1": {
+          "q": [
+            [
+              -8.0,
+              0.0,
+              0.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0,
+              2.2,
+              0.0,
+              0.0,
+              0.0,
+              6.9,
+              0.0,
+              0.0,
+              0.0,
+              -0.09170372785645932,
+              2.4172120231242538,
+              23.929102592116763,
+              6.37440046210185
+            ],
+            [
+              -8.0,
+              0.0,
+              0.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0,
+              2.2,
+              0.0,
+              0.0,
+              0.0,
+              6.9,
+              0.0,
+              0.0,
+              0.0,
+              -0.3014984523806064,
+              7.912268097720345,
+              27.407924986332098,
+              5.781992911607139
+            ],
+            [
+              -11.659782070064262,
+              17.66934142134523,
+              46.90189503726835,
+              8.353936251154868,
+              -1.9163000000000001,
+              13.5,
+              18.0,
+              9.0,
+              -2.1497,
+              4.591800000000001,
+              5.3784,
+              6.994800000000001,
+              0.7422000000000001,
+              5.9103,
+              14.6457,
+              0.0,
+              -2.18965097309793,
+              57.36777276908516,
+              58.717326534270114,
+              0.4503249571547417
+            ],
+            [
+              -12.066424522293623,
+              19.632601579272475,
+              52.11321670807595,
+              9.282151390172077,
+              -1.907,
+              15.0,
+              20.0,
+              10.0,
+              -2.633,
+              5.102,
+              5.976,
+              7.772,
+              0.058,
+              6.567,
+              16.273,
+              0.0,
+              -2.18965097309793,
+              57.36777276908516,
+              58.717326534270114,
+              0.4503249571547417
+            ]
+          ],
+          "reverse_sign": -1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 14.0567,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 15.4166,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 25.575,
+                  "pair": [
+                    "index_spread_yoke",
+                    "thumb_cmc_yoke"
+                  ],
+                  "t": 0.5
+                }
+              },
+              "samples": 5
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 25.407,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 1.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "synchronized": {
+        "verdict": "clear",
+        "reasons": [],
+        "legs": [
+          {
+            "state": "clear",
+            "cause": null,
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.6959,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 0.0
+              },
+              "rigid": {
+                "gap_mm": 2.396,
+                "pair": [
+                  "middle_mcp_link",
+                  "tap_ring_mcp"
+                ],
+                "t": 0.875
+              }
+            },
+            "samples": 129
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": null,
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": true
+      }
+    },
+    "block_pre>block_grip": {
+      "q0": {
+        "index_spread": -12.066424522293623,
+        "index_mcp": 19.632601579272475,
+        "index_pip": 52.11321670807595,
+        "index_dip": 9.282151390172077,
+        "middle_spread": -1.907,
+        "middle_mcp": 15.0,
+        "middle_pip": 20.0,
+        "middle_dip": 10.0,
+        "ring_spread": -2.633,
+        "ring_mcp": 5.102,
+        "ring_pip": 5.976,
+        "ring_dip": 7.772,
+        "little_spread": 0.058,
+        "little_mcp": 6.567,
+        "little_pip": 16.273,
+        "little_dip": 0.0,
+        "thumb_opposition": -2.18965097309793,
+        "thumb_cmc": 57.36777276908516,
+        "thumb_mcp": 58.717326534270114,
+        "thumb_ip": 0.4503249571547417
+      },
+      "q1": {
+        "index_spread": -6.69198050788596,
+        "index_mcp": 41.24232824989764,
+        "index_pip": 74.61324518361167,
+        "index_dip": 18.481811882563633,
+        "middle_spread": -4.503,
+        "middle_mcp": 15.0,
+        "middle_pip": 20.0,
+        "middle_dip": 10.0,
+        "ring_spread": -1.46,
+        "ring_mcp": 5.102,
+        "ring_pip": 5.976,
+        "ring_dip": 7.772,
+        "little_spread": 0.032,
+        "little_mcp": 6.567,
+        "little_pip": 16.273,
+        "little_dip": 0.0,
+        "thumb_opposition": 5.6072266274011175,
+        "thumb_cmc": 54.417909334369725,
+        "thumb_mcp": 66.72483435766316,
+        "thumb_ip": 8.82967371071505e-09
+      },
+      "identifier": "55647dd26d5c66b07dd9baa0b37531aaf668afbcd1e2910304bbd758c4631c1c",
+      "pad": null,
+      "signed": {
+        "-1": {
+          "q": [
+            [
+              -12.066424522293623,
+              19.632601579272475,
+              52.11321670807595,
+              9.282151390172077,
+              -1.907,
+              15.0,
+              20.0,
+              10.0,
+              -2.633,
+              5.102,
+              5.976,
+              7.772,
+              0.058,
+              6.567,
+              16.273,
+              0.0,
+              -2.18965097309793,
+              57.36777276908516,
+              58.717326534270114,
+              0.4503249571547417
+            ],
+            [
+              -11.528980120852857,
+              21.79357424633499,
+              54.36321955562952,
+              10.202117439411232,
+              -2.1666,
+              15.0,
+              20.0,
+              10.0,
+              -2.5157,
+              5.102,
+              5.976,
+              7.772,
+              0.055400000000000005,
+              6.567,
+              16.273,
+              0.0,
+              -2.18965097309793,
+              57.36777276908516,
+              58.717326534270114,
+              0.4503249571547417
+            ],
+            [
+              -6.69198050788596,
+              41.24232824989764,
+              74.61324518361167,
+              18.481811882563633,
+              -4.503,
+              15.0,
+              20.0,
+              10.0,
+              -1.46,
+              5.102,
+              5.976,
+              7.772,
+              0.032,
+              6.567,
+              16.273,
+              0.0,
+              4.827538867351213,
+              54.71289567784127,
+              65.92408357532386,
+              0.045032503662180506
+            ],
+            [
+              -6.69198050788596,
+              41.24232824989764,
+              74.61324518361167,
+              18.481811882563633,
+              -4.503,
+              15.0,
+              20.0,
+              10.0,
+              -1.46,
+              5.102,
+              5.976,
+              7.772,
+              0.032,
+              6.567,
+              16.273,
+              0.0,
+              5.6072266274011175,
+              54.417909334369725,
+              66.72483435766316,
+              8.82967371071505e-09
+            ]
+          ],
+          "reverse_sign": 1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 25.407,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 19.7747,
+                  "pair": [
+                    "thumb_ip_pad",
+                    "loom_index_dip"
+                  ],
+                  "t": 0.75
+                },
+                "rigid": {
+                  "gap_mm": 7.2063,
+                  "pair": [
+                    "plate_index_dip_cup",
+                    "thumb_ip_pad"
+                  ],
+                  "t": 1.0
+                }
+              },
+              "samples": 9
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 21.7401,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 1.0
+                },
+                "rigid": {
+                  "gap_mm": 6.2042,
+                  "pair": [
+                    "plate_index_dip_cup",
+                    "thumb_ip_pad"
+                  ],
+                  "t": 1.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        },
+        "1": {
+          "q": [
+            [
+              -12.066424522293623,
+              19.632601579272475,
+              52.11321670807595,
+              9.282151390172077,
+              -1.907,
+              15.0,
+              20.0,
+              10.0,
+              -2.633,
+              5.102,
+              5.976,
+              7.772,
+              0.058,
+              6.567,
+              16.273,
+              0.0,
+              -2.18965097309793,
+              57.36777276908516,
+              58.717326534270114,
+              0.4503249571547417
+            ],
+            [
+              -12.066424522293623,
+              19.632601579272475,
+              52.11321670807595,
+              9.282151390172077,
+              -1.907,
+              15.0,
+              20.0,
+              10.0,
+              -2.633,
+              5.102,
+              5.976,
+              7.772,
+              0.058,
+              6.567,
+              16.273,
+              0.0,
+              -1.4099632130480253,
+              57.072786425613614,
+              59.51807731660942,
+              0.4052924623222349
+            ],
+            [
+              -7.229424909326727,
+              39.08135558283512,
+              72.3632423360581,
+              17.56184583332448,
+              -4.243399999999999,
+              15.0,
+              20.0,
+              10.0,
+              -1.5773,
+              5.102,
+              5.976,
+              7.772,
+              0.034600000000000006,
+              6.567,
+              16.273,
+              0.0,
+              5.6072266274011175,
+              54.417909334369725,
+              66.72483435766316,
+              8.82967371071505e-09
+            ],
+            [
+              -6.69198050788596,
+              41.24232824989764,
+              74.61324518361167,
+              18.481811882563633,
+              -4.503,
+              15.0,
+              20.0,
+              10.0,
+              -1.46,
+              5.102,
+              5.976,
+              7.772,
+              0.032,
+              6.567,
+              16.273,
+              0.0,
+              5.6072266274011175,
+              54.417909334369725,
+              66.72483435766316,
+              8.82967371071505e-09
+            ]
+          ],
+          "reverse_sign": -1,
+          "same_geometry_in_reverse": true,
+          "mixed_pair_count": 1296,
+          "mixed_wire_pairs": 396,
+          "stages": [
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 24.9503,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 1.0
+                }
+              },
+              "samples": 3
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 20.7902,
+                  "pair": [
+                    "thumb_ip_pad",
+                    "loom_index_dip"
+                  ],
+                  "t": 0.75
+                },
+                "rigid": {
+                  "gap_mm": 13.1677,
+                  "pair": [
+                    "plate_index_dip_cup",
+                    "thumb_ip_pad"
+                  ],
+                  "t": 0.875
+                }
+              },
+              "samples": 7
+            },
+            {
+              "state": "clear",
+              "cause": null,
+              "below_target": [],
+              "tight": {
+                "loom": {
+                  "gap_mm": 21.6602,
+                  "pair": [
+                    "loom_index_mcp",
+                    "loom_thumb_mcp"
+                  ],
+                  "t": 0.0
+                },
+                "rigid": {
+                  "gap_mm": 6.2042,
+                  "pair": [
+                    "plate_index_dip_cup",
+                    "thumb_ip_pad"
+                  ],
+                  "t": 1.0
+                }
+              },
+              "samples": 3
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "synchronized": {
+        "verdict": "clear",
+        "reasons": [],
+        "legs": [
+          {
+            "state": "clear",
+            "cause": null,
+            "below_target": [],
+            "tight": {
+              "loom": {
+                "gap_mm": 0.7591,
+                "pair": [
+                  "loom_little_dip",
+                  "loom_little_pip"
+                ],
+                "t": 1.0
+              },
+              "rigid": {
+                "gap_mm": 2.7892,
+                "pair": [
+                  "index_mcp_link",
+                  "tap_middle_mcp"
+                ],
+                "t": 0.875
+              }
+            },
+            "samples": 65
+          }
+        ],
+        "meets": [
+          null,
+          null
+        ],
+        "cause": null,
+        "evidence": {
+          "rigid": "Bounded between samples from joint rates, on the exported meshes. The mesh allowance is sampled against the CAD.",
+          "wires": "Sampled estimate, not a proof of continuous clearance. Solved shapes, and a wire speed measured every 0.5 degrees times 1.25.",
+          "screen": "Broad pose rules sampled every degree at most, not bounded between samples."
+        },
+        "required_gap_mm": {
+          "rigid": 0.4,
+          "hinge": 0.2,
+          "loom": 0.1,
+          "loom_hinge": 0.02,
+          "pads": 0.0
+        },
+        "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+        "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+        "parts_checked": 416,
+        "not_checked": [
+          "Nominal rigid solids. No tolerance, bending, play, wear or thermal change.",
+          "Joints are assumed to move in step along straight joint-space legs from the stated start.",
+          "Parts on the same link are not checked against each other. That is an assembly check.",
+          "Motor insides are not checked: rotor, contacts and rotor screws against their own stator.",
+          "Wires use the solved quasi-static shapes. No sag, vibration, snagging or connector plugs.",
+          "Wire clearance between samples is an estimate from a measured wire speed, not a proof.",
+          "Pads are undeformed. No contact force, grip or squash.",
+          "Finger strip, curl, Plate curl, CMC and drive-box rules are sampled along a leg, not proven between samples.",
+          "Only the Plate cover. The Seam and Pearl skins are not covered.",
+          "No speed, torque, control error, stops or emergency behaviour. Not a motor approval."
+        ],
+        "motor_approval": false,
+        "accepted": true
+      }
+    }
+  },
+  "controls": {}
+}

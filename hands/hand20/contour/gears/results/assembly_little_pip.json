@@ -1,0 +1,35 @@
+{
+ "rotor_driver_d3_vs_hub": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "rotor_driver_d3_vs_pinion_if_fitted_first": [
+  3.0055,
+  3.0055,
+  3.0055,
+  2.66,
+  3.0055
+ ],
+ "rotor_driver_d3_vs_housing": [
+  7.9975,
+  6.9441,
+  6.7749,
+  6.4844,
+  7.9975
+ ],
+ "pinion_bearing_insertion_vs_housing": 0.0,
+ "centre_driver_d3_vs_housing": 0.0,
+ "gear_pin_path_vs_housing": 0.0,
+ "wire_pin_path_vs_housing": 0.0,
+ "dowel_hole_child_metal_z": [
+  2.62,
+  4.8
+ ],
+ "drop_in_along_Y": {
+  "best_flexion_deg": 0,
+  "worst_overlap_mm3": 0.0
+ }
+}

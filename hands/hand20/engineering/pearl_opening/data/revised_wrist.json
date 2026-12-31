@@ -1,0 +1,690 @@
+{
+ "what": "Same measurement on the revised Pearl wrist (Pearl commit 82afe60d solved on the integrated base bdc22f9a, comparison only)",
+ "skin": {
+  "file": "rev_skin.step",
+  "sha256": "c96590a234a101c8489538568068339a27401473097471c673a708ea16c4ad0c",
+  "bytes": 2693752
+ },
+ "measure": {
+  "target_mm": 300.0,
+  "closed_lip": {
+   "lip_mm": 161.7,
+   "stretch_pct": 85.6
+  },
+  "one_cut_flat_pct": 18.5,
+  "two_cuts": [
+   {
+    "top_y": [
+     28.0,
+     28.0
+    ],
+    "cut_mm": {
+     "thumb": 43.0,
+     "little": 32.4
+    },
+    "uncut_above_mm": 243.3,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 16.9,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 32.3,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 27.0,
+        "where": "beside the cuts, Y 9"
+       },
+       "90": {
+        "pct": 22.8,
+        "where": "beside the cuts, Y 18"
+       },
+       "120": {
+        "pct": 20.3,
+        "where": "beside the cuts, Y 23"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 20.4,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 37.6,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 31.7,
+        "where": "beside the cuts, Y 8"
+       },
+       "90": {
+        "pct": 27.0,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 24.1,
+        "where": "beside the cuts, Y 21"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 23.3,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 41.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 35.6,
+        "where": "beside the cuts, Y 7"
+       },
+       "90": {
+        "pct": 30.4,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 27.3,
+        "where": "beside the cuts, Y 20"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 38.7,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 65.1,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 58.7,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 49.5,
+        "where": "beside the cuts, Y 11"
+       },
+       "120": {
+        "pct": 45.1,
+        "where": "beside the cuts, Y 18"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 42.9,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 71.4,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 64.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 54.9,
+        "where": "beside the cuts, Y 9"
+       },
+       "120": {
+        "pct": 50.0,
+        "where": "beside the cuts, Y 18"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 43.8,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 72.8,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 66.4,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 56.2,
+        "where": "beside the cuts, Y 9"
+       },
+       "120": {
+        "pct": 51.2,
+        "where": "beside the cuts, Y 18"
+       }
+      }
+     }
+    }
+   },
+   {
+    "top_y": [
+     40.0,
+     40.0
+    ],
+    "cut_mm": {
+     "thumb": 57.8,
+     "little": 45.2
+    },
+    "uncut_above_mm": 276.9,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 2.7,
+      "v_for_2_pct_more": 88.1,
+      "by_v": {
+       "60": {
+        "pct": 15.7,
+        "where": "beside the cuts, Y 7"
+       },
+       "70": {
+        "pct": 10.6,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 4.3,
+        "where": "beside the cuts, Y 20"
+       },
+       "120": {
+        "pct": 3.5,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 5.8,
+      "v_for_2_pct_more": 91.7,
+      "by_v": {
+       "60": {
+        "pct": 20.6,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 14.9,
+        "where": "beside the cuts, Y 14"
+       },
+       "90": {
+        "pct": 8.2,
+        "where": "beside the cuts, Y 19"
+       },
+       "120": {
+        "pct": 6.8,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 8.3,
+      "v_for_2_pct_more": 94.7,
+      "by_v": {
+       "60": {
+        "pct": 24.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 18.5,
+        "where": "beside the cuts, Y 13"
+       },
+       "90": {
+        "pct": 11.6,
+        "where": "beside the cuts, Y 19"
+       },
+       "120": {
+        "pct": 9.4,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 21.9,
+      "v_for_2_pct_more": 113.0,
+      "by_v": {
+       "60": {
+        "pct": 48.1,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 39.2,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 29.7,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 23.6,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 25.5,
+      "v_for_2_pct_more": 118.7,
+      "by_v": {
+       "60": {
+        "pct": 54.4,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 45.4,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 34.7,
+        "where": "beside the cuts, Y 16"
+       },
+       "120": {
+        "pct": 27.4,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 26.4,
+      "v_for_2_pct_more": 120.1,
+      "by_v": {
+       "60": {
+        "pct": 55.8,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 46.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 35.9,
+        "where": "beside the cuts, Y 16"
+       },
+       "120": {
+        "pct": 28.4,
+        "where": "beside the cuts, Y 20"
+       }
+      }
+     }
+    }
+   },
+   {
+    "top_y": [
+     40.0,
+     45.0
+    ],
+    "cut_mm": {
+     "thumb": 57.8,
+     "little": 50.3
+    },
+    "uncut_above_mm": 280.6,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 1.4,
+      "v_for_2_pct_more": 81.5,
+      "by_v": {
+       "60": {
+        "pct": 12.8,
+        "where": "beside the cuts, Y 8"
+       },
+       "70": {
+        "pct": 7.6,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 1.5,
+        "where": "beside the cuts, Y 35"
+       },
+       "120": {
+        "pct": 1.4,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 4.4,
+      "v_for_2_pct_more": 84.7,
+      "by_v": {
+       "60": {
+        "pct": 17.6,
+        "where": "beside the cuts, Y 7"
+       },
+       "70": {
+        "pct": 11.9,
+        "where": "beside the cuts, Y 15"
+       },
+       "90": {
+        "pct": 4.8,
+        "where": "beside the cuts, Y 20"
+       },
+       "120": {
+        "pct": 4.4,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 6.9,
+      "v_for_2_pct_more": 87.3,
+      "by_v": {
+       "60": {
+        "pct": 21.7,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 15.4,
+        "where": "beside the cuts, Y 14"
+       },
+       "90": {
+        "pct": 8.1,
+        "where": "beside the cuts, Y 20"
+       },
+       "120": {
+        "pct": 6.9,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 20.3,
+      "v_for_2_pct_more": 102.9,
+      "by_v": {
+       "60": {
+        "pct": 44.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 35.6,
+        "where": "beside the cuts, Y 7"
+       },
+       "90": {
+        "pct": 26.2,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 20.3,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 23.9,
+      "v_for_2_pct_more": 107.5,
+      "by_v": {
+       "60": {
+        "pct": 51.2,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 41.8,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 31.1,
+        "where": "beside the cuts, Y 16"
+       },
+       "120": {
+        "pct": 24.0,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 24.7,
+      "v_for_2_pct_more": 108.6,
+      "by_v": {
+       "60": {
+        "pct": 52.7,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 43.3,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 32.3,
+        "where": "beside the cuts, Y 16"
+       },
+       "120": {
+        "pct": 24.9,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     }
+    }
+   },
+   {
+    "top_y": [
+     45.0,
+     45.0
+    ],
+    "cut_mm": {
+     "thumb": 63.4,
+     "little": 50.3
+    },
+    "uncut_above_mm": 305.6,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 0.0,
+      "v_for_2_pct_more": 75.8,
+      "by_v": {
+       "60": {
+        "pct": 9.7,
+        "where": "beside the cuts, Y 9"
+       },
+       "70": {
+        "pct": 4.4,
+        "where": "beside the cuts, Y 17"
+       },
+       "90": {
+        "pct": 0.0,
+        "where": "above the cuts"
+       },
+       "120": {
+        "pct": 0.0,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 0.0,
+      "v_for_2_pct_more": 132.5,
+      "by_v": {
+       "60": {
+        "pct": 14.4,
+        "where": "beside the cuts, Y 8"
+       },
+       "70": {
+        "pct": 8.6,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 2.9,
+        "where": "beside the cuts, Y 40"
+       },
+       "120": {
+        "pct": 2.2,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 0.0,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 18.3,
+        "where": "beside the cuts, Y 7"
+       },
+       "70": {
+        "pct": 12.1,
+        "where": "beside the cuts, Y 15"
+       },
+       "90": {
+        "pct": 5.4,
+        "where": "beside the cuts, Y 40"
+       },
+       "120": {
+        "pct": 4.7,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 10.4,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 41.4,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 32.0,
+        "where": "beside the cuts, Y 8"
+       },
+       "90": {
+        "pct": 22.2,
+        "where": "beside the cuts, Y 18"
+       },
+       "120": {
+        "pct": 18.3,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 13.8,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 47.7,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 37.8,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 27.2,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 21.9,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 14.5,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 49.1,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 39.2,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 28.4,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 22.8,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "closed_palm": {
+   "narrowest_skin_mm": 222.6,
+   "at_y": 60.0,
+   "rest": {
+    "square_mm": 238.0,
+    "least_mm": 233.4,
+    "by_tilt": {
+     "-40": 233.4,
+     "-25": 235.0,
+     "-12": 233.6,
+     "0": 238.0,
+     "12": 251.0
+    },
+    "stretch_pct": 4.8,
+    "square_stretch_pct": 6.9
+   },
+   "neutral": {
+    "square_mm": 221.0,
+    "least_mm": 220.3,
+    "by_tilt": {
+     "-40": 226.4,
+     "-25": 223.5,
+     "-12": 221.8,
+     "0": 221.0,
+     "12": 220.3
+    },
+    "stretch_pct": 0,
+    "square_stretch_pct": 0
+   },
+   "whole_hand_rest_mm": 280.1
+  },
+  "strips": {
+   "thumb": {
+    "cut_z": -1.13,
+    "back_strip_ends_z": 3.65,
+    "palm_strip_ends_z": -4.2,
+    "free_corner_mm": [
+     4.78,
+     3.07
+    ],
+    "lip_depth_mm": 1.6
+   },
+   "little": {
+    "cut_z": -0.41,
+    "back_strip_ends_z": 2.0,
+    "palm_strip_ends_z": -2.0,
+    "free_corner_mm": [
+     2.41,
+     1.59
+    ],
+    "lip_depth_mm": 1.56
+   }
+  },
+  "thinnest_lip": {
+   "mm": 0.3,
+   "at_xz": [
+    -28.6,
+    10.6
+   ]
+  },
+  "cut_from_hem_mm": {
+   "thumb": 57.9,
+   "little": 45.3
+  },
+  "hole_centre_y": {
+   "thumb": 37.8,
+   "little": 37.6
+  }
+ }
+}

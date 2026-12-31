@@ -1,0 +1,5 @@
+# HAND20 testing and headless plotting track (CPython 3.12, macOS arm64 & Linux x86_64)
+# Rationale: pytest runner and Agg-backend diagnostic plots (printing/, engineering/fea/report.py).
+pytest==9.2.0
+matplotlib==3.11.2
+numpy==2.5.5

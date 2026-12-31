@@ -1,0 +1,360 @@
+{
+ "width_mm": {
+  "J1506": {
+   "hard": 22.45,
+   "covered": 23.65
+  },
+  "K1406": {
+   "hard": 17.8,
+   "covered": 19.0
+  },
+  "JRM-C1524.6": {
+   "hard": 15.0,
+   "covered": 16.2
+  },
+  "JRM-C1726.3": {
+   "hard": 17.0,
+   "covered": 18.2
+  },
+  "JRM-C2032": {
+   "hard": 20.0,
+   "covered": 21.2
+  },
+  "XJ10": {
+   "hard": 16.0,
+   "covered": 17.2
+  },
+  "X16S-IDC": {
+   "hard": 25.8,
+   "covered": 27.0
+  },
+  "X16S": {
+   "hard": 24.2,
+   "covered": 25.4
+  }
+ },
+ "length_margin_mm": {
+  "K1406": {
+   "proximal": {
+    "index": 12.72,
+    "middle": 16.62,
+    "ring": 12.44,
+    "little": -2.18
+   },
+   "middle": {
+    "index": -3.5,
+    "middle": -1.4,
+    "ring": -3.25,
+    "little": -6.16
+   },
+   "tip": {
+    "index": 1.27,
+    "middle": 2.85,
+    "ring": 0.52,
+    "little": -1.89
+   }
+  },
+  "JRM-C1524.6": {
+   "proximal": {
+    "index": 5.91,
+    "middle": 9.81,
+    "ring": 5.63,
+    "little": -8.98
+   },
+   "middle": {
+    "index": -9.81,
+    "middle": -7.71,
+    "ring": -9.56,
+    "little": -12.47
+   },
+   "tip": {
+    "index": -5.54,
+    "middle": -3.96,
+    "ring": -6.29,
+    "little": -8.7
+   }
+  },
+  "JRM-C1726.3": {
+   "proximal": {
+    "index": 3.76,
+    "middle": 7.66,
+    "ring": 3.48,
+    "little": -11.14
+   },
+   "middle": {
+    "index": -12.76,
+    "middle": -10.66,
+    "ring": -12.51,
+    "little": -15.42
+   },
+   "tip": {
+    "index": -7.69,
+    "middle": -6.11,
+    "ring": -8.44,
+    "little": -10.85
+   }
+  },
+  "JRM-C2032": {
+   "proximal": {
+    "index": -2.34,
+    "middle": 1.56,
+    "ring": -2.62,
+    "little": -17.23
+   },
+   "middle": {
+    "index": -17.66,
+    "middle": -15.56,
+    "ring": -17.41,
+    "little": -20.32
+   },
+   "tip": {
+    "index": -13.79,
+    "middle": -12.21,
+    "ring": -14.54,
+    "little": -16.95
+   }
+  },
+  "XJ10": {
+   "proximal": {
+    "index": -0.64,
+    "middle": 3.26,
+    "ring": -0.92,
+    "little": -15.54
+   },
+   "middle": {
+    "index": -15.06,
+    "middle": -12.96,
+    "ring": -14.81,
+    "little": -17.72
+   },
+   "tip": {
+    "index": -12.09,
+    "middle": -10.51,
+    "ring": -12.84,
+    "little": -15.25
+   }
+  }
+ },
+ "thumb_tip_margin_mm": {
+  "K1406": 5.06,
+  "JRM-C1524.6": -1.75,
+  "JRM-C1726.3": -3.9,
+  "JRM-C2032": -10.0,
+  "XJ10": -8.3
+ },
+ "k1406_pair": {
+  "min_air_between_bodies_mm": {
+   "index": 8.18,
+   "middle": 10.26,
+   "ring": 8.43
+  },
+  "max_horn_arm_width_mm": {
+   "pip": 7.2,
+   "dip": 13.2
+  },
+  "horn_flat_pressure_MPa": {
+   "rated": 314,
+   "peak": 754
+  },
+  "tip_width_covered_mm": 16.9,
+  "tip_body_end_fraction_of_length": {
+   "index": 0.87,
+   "middle": 0.81,
+   "ring": 0.89
+  }
+ },
+ "tip_force_N": {
+  "J1506 everywhere": {
+   "straight": {
+    "index": [
+     3.26,
+     "mcp"
+    ],
+    "middle": [
+     2.99,
+     "mcp"
+    ],
+    "ring": [
+     3.29,
+     "mcp"
+    ]
+   },
+   "hook": {
+    "index": [
+     8.74,
+     "pip"
+    ],
+    "middle": [
+     8.14,
+     "pip"
+    ],
+    "ring": [
+     8.88,
+     "pip"
+    ]
+   },
+   "fist": {
+    "index": [
+     9.28,
+     "pip"
+    ],
+    "middle": [
+     8.74,
+     "pip"
+    ],
+    "ring": [
+     8.88,
+     "pip"
+    ]
+   }
+  },
+  "K1406 second bend + K1406 in tip": {
+   "straight": {
+    "index": [
+     3.06,
+     "mcp"
+    ],
+    "middle": [
+     2.79,
+     "mcp"
+    ],
+    "ring": [
+     3.09,
+     "mcp"
+    ]
+   },
+   "hook": {
+    "index": [
+     6.03,
+     "pip"
+    ],
+    "middle": [
+     5.6,
+     "pip"
+    ],
+    "ring": [
+     6.12,
+     "pip"
+    ]
+   },
+   "fist": {
+    "index": [
+     6.4,
+     "pip"
+    ],
+    "middle": [
+     6.02,
+     "pip"
+    ],
+    "ring": [
+     6.12,
+     "pip"
+    ]
+   }
+  },
+  "C15 second bend + K1406 in tip": {
+   "straight": {
+    "index": [
+     1.69,
+     "pip"
+    ],
+    "middle": [
+     1.56,
+     "pip"
+    ],
+    "ring": [
+     1.71,
+     "pip"
+    ]
+   },
+   "hook": {
+    "index": [
+     2.19,
+     "pip"
+    ],
+    "middle": [
+     2.02,
+     "pip"
+    ],
+    "ring": [
+     2.22,
+     "pip"
+    ]
+   },
+   "fist": {
+    "index": [
+     2.33,
+     "pip"
+    ],
+    "middle": [
+     2.17,
+     "pip"
+    ],
+    "ring": [
+     2.22,
+     "pip"
+    ]
+   }
+  },
+  "C17 second bend + K1406 in tip": {
+   "straight": {
+    "index": [
+     1.89,
+     "pip"
+    ],
+    "middle": [
+     1.74,
+     "pip"
+    ],
+    "ring": [
+     1.91,
+     "pip"
+    ]
+   },
+   "hook": {
+    "index": [
+     2.44,
+     "pip"
+    ],
+    "middle": [
+     2.26,
+     "pip"
+    ],
+    "ring": [
+     2.48,
+     "pip"
+    ]
+   },
+   "fist": {
+    "index": [
+     2.6,
+     "pip"
+    ],
+    "middle": [
+     2.43,
+     "pip"
+    ],
+    "ring": [
+     2.48,
+     "pip"
+    ]
+   }
+  }
+ },
+ "seconds_for_110_deg": {
+  "J1506": 0.12,
+  "K1406": 0.18,
+  "JRM-C1524.6": 0.46,
+  "JRM-C1726.3": 0.38,
+  "JRM-C2032": 0.38,
+  "XJ10": 0.51,
+  "X16S-IDC": 0.46,
+  "X16S": 0.46
+ },
+ "added_mass_g_per_finger": {
+  "J1506 everywhere": 0,
+  "K1406 second bend + K1406 in tip": 34,
+  "C15 second bend + K1406 in tip": 16,
+  "C17 second bend + K1406 in tip": 18
+ }
+}

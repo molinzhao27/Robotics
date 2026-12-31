@@ -1,0 +1,1993 @@
+{
+  "schema": "hand20.clearance.route_digests.v1",
+  "snapshot": "base95",
+  "links_sha256": "37832cfabc4f21163c1666b113fabc6e190fe1bbfa5881387af0237e30fe991b",
+  "profile_sha256": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+  "waypoints_sha256": "31b4cd2a154b0e9ce3f5da287de5a88b10314259408b0a341c6b75ed2d258f86",
+  "changed_staged_count": 4,
+  "changed_direct_count": 0,
+  "staged_routes": [
+    {
+      "route_id": "open>contact_index",
+      "route_sha256": "2e1502e82cfd8c89774a28ffb2e3c9d6df71c93cfa0626de0e42668883802424",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_index"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index->contact_index@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "contact_index>open",
+      "route_sha256": "6a14c5b843bbee30912d409b9bc973e58da253ff8a698c29ac8c48b8549c1eae",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index",
+        "open"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index->pregrasp_index@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open+fan>contact_index+fan",
+      "route_sha256": "c9ccf5c34c627e51fd8959ad652871a8235aec511684819ec038f97e80f7cad5",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_index+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index+fan->contact_index+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "contact_index+fan>open+fan",
+      "route_sha256": "c915f62cb4227690e3e0c7f48b4d90c78f7577da63e82220a7ab6a2fc5124e01",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index+fan",
+        "open+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index+fan->pregrasp_index+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open>contact_middle",
+      "route_sha256": "cb27f513524950e8b7a8b47a3aefbabd9ceed5499a0b4f8cf30b1330c32a0681",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_middle"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4285,
+      "min_rigid_at": "via1->pregrasp_middle@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "contact_middle>open",
+      "route_sha256": "decdb305e385fbd2ea8e07a7d42c21068e5f1716cdeff5d006445cafcac5a0f1",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "open"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4285,
+      "min_rigid_at": "contact_middle->pregrasp_middle@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open+fan>contact_middle+fan",
+      "route_sha256": "a92dd58c61e6aeaac3e29481f94e4fc197f31fda9a75325462b17d234e985f3b",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_middle+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "via1->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "contact_middle+fan>open+fan",
+      "route_sha256": "05deda52f0c98c362824b150d44d3bd93df9fcd74f1c3ad639c611d8f82ebef8",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "open+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open>contact_ring",
+      "route_sha256": "3292f4ed92b846d658ab06d18af4bd1bbb6179b04259e99074cb75e962d26d4b",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_ring"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "via1->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "contact_ring>open",
+      "route_sha256": "c1d43077e4b082124dd3df503ce53a404401ec77cfc020d03b5f40955b696d37",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring",
+        "open"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "contact_ring->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open+fan>contact_ring+fan",
+      "route_sha256": "513ed48d618e046f2a6b1bd8fcf8959887e20bc450eb6a134acefa78adec8664",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_ring+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 3.3182,
+      "min_rigid_at": "via1->pregrasp_ring+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "contact_ring+fan>open+fan",
+      "route_sha256": "4adca231d8c3b11fab24dea58ce37734f08d1b34b618920b2c78ef337153c0fb",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring+fan",
+        "open+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 3.3182,
+      "min_rigid_at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open>contact_little",
+      "route_sha256": "3967789360b4b12645c1c787d3e32f67ccf647f69992c130245bda4e52020ad5",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_little"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "pregrasp_little->contact_little@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little>open",
+      "route_sha256": "86967f853ea23fd6ca89436533ad1ebc4274d45402dfb07b976b6ffc9fb8ba4c",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little",
+        "open"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "contact_little->pregrasp_little@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "open+fan>contact_little+fan",
+      "route_sha256": "e9b37680bca968fa6019ab0dc80c3a3fb07e43cb67a80bf0294a0fd720bfefc6",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_little+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "pregrasp_little+fan->contact_little+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little+fan>open+fan",
+      "route_sha256": "64c3c4fb5310ef37e6f78b85d29cef621b689391d178ad8d280dccc0dafc2f57",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little+fan",
+        "open+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "contact_little+fan->pregrasp_little+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "open>fist",
+      "route_sha256": "5fc04b79b58cdfd0796f4afbca01e08b69eb0cb72fb60e1d63070dd150c3b728",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "fist"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "via1->fist@1.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "fist>open",
+      "route_sha256": "2086109ca5ed56dae632effd79f743fc9c89e659376dec65db75f473f6b54f39",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist",
+        "open"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "fist->via1@0.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open+fan>fist+fan",
+      "route_sha256": "eae88505e1ac703117dd53d1f11ef5f9e4738bb414ebbec0f121d1c4784b0677",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "fist+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "via1->fist+fan@1.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "fist+fan>open+fan",
+      "route_sha256": "db522ec5f0fab3b3b587729bf3f9c959411c80b662cd3d640dae3114d5fbe102",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist+fan",
+        "open+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "fist+fan->via1@0.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "personal>contact_index",
+      "route_sha256": "803fd58917d2ef915b58cbf8a65669cbdbe2dbe81e10792c72108d652f3b44b9",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_index"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index->contact_index@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "contact_index>personal",
+      "route_sha256": "e61e069a8cbe0e1be0b260864a38c08b14d19c09078802de92da1efdfe3f785f",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index",
+        "personal"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index->pregrasp_index@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "personal+fan>contact_index+fan",
+      "route_sha256": "f7442cee4771ed712868bbadc277ed896c8f29c2570d9673c38e9bd1e4dd87f9",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_index+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index+fan->contact_index+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "contact_index+fan>personal+fan",
+      "route_sha256": "d04494dd9c195b2a8614c6bb2bd63d8e495772e8760fada5003e172c61903b42",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index+fan",
+        "personal+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index+fan->pregrasp_index+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "personal>contact_middle",
+      "route_sha256": "2747febc3abe4ffeaf745ec65cac1f922e74c5e5ccc66fc691368908f9a36d1f",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_middle"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4285,
+      "min_rigid_at": "personal->pregrasp_middle@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_middle>personal",
+      "route_sha256": "48e7940782a985d6c97f8698d7717941d59a6e0d8b4c62c4a7a8696db0d7880f",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "personal"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4285,
+      "min_rigid_at": "contact_middle->pregrasp_middle@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "personal+fan>contact_middle+fan",
+      "route_sha256": "7255c787fed54c6533df1733c3fe88e1546e9da757594bca364ebb6dce6e4f1f",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_middle+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "personal+fan->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_middle+fan>personal+fan",
+      "route_sha256": "33e3b8d846675ffc28400a31332e57f81e02cfd66e585c4a03371c69bd9e8824",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "personal+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "personal>contact_ring",
+      "route_sha256": "646ee3724294ccd8be03f154e396ba070f9a80798c177ed4435317219325bfe4",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_ring"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "personal->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_ring>personal",
+      "route_sha256": "314d2b5398a939730eee756ab72015e26d028f3b2620eed6e58ead75effb3936",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring",
+        "personal"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "contact_ring->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "personal+fan>contact_ring+fan",
+      "route_sha256": "2fcea94d060bbcc01b1a48d39446af1965d209f32b2f9be9cdd1b8bd18b7bad0",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_ring+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6521,
+      "min_rigid_at": "personal+fan->pregrasp_ring+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_ring+fan>personal+fan",
+      "route_sha256": "103e4f77dd695a667be036a1933f9c324668b1538a0eacfdabd597d0fb342c18",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring+fan",
+        "personal+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6521,
+      "min_rigid_at": "pregrasp_ring+fan->personal+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "personal>contact_little",
+      "route_sha256": "95772f3898afcbb5fbbcebfc050ca041e11634cddf8b39226ebe67539e3a72c0",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_little"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "pregrasp_little->contact_little@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little>personal",
+      "route_sha256": "9372edd30980c5e801e03a0913e74317bef0cfe82b8d4340b7d5ecceb2784cf6",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little",
+        "personal"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "contact_little->pregrasp_little@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "personal+fan>contact_little+fan",
+      "route_sha256": "af91fd514408ded85bfe40615aad7ba20af9d7bd8fc51de00b7a546ddbc0b27c",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_little+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "pregrasp_little+fan->contact_little+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little+fan>personal+fan",
+      "route_sha256": "1ad35c3315f89778b98ba2d78146d142e7d5496243f71422aeb14d07892b2921",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little+fan",
+        "personal+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "contact_little+fan->pregrasp_little+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "personal>fist",
+      "route_sha256": "126f90462eff17a0ffc7ebf388dbc303183c1b49a8589b21fc7b125dbc42dd61",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "fist"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "via1->fist@1.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "fist>personal",
+      "route_sha256": "87d6e6acfc054190ef601f564ad15ed1a82742cc82c0546b46868e91b3d6a350",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist",
+        "personal"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "fist->via1@0.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "personal+fan>fist+fan",
+      "route_sha256": "f39d2662db2548ab079c57853c957f8a48075f74ad73971b77f12a55fe5578a9",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "fist+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "via1->fist+fan@1.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "fist+fan>personal+fan",
+      "route_sha256": "e119a1fa639719aa65b603ec5306799971d23737c5e71fd7f68f7192386ccbea",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist+fan",
+        "personal+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "fist+fan->via1@0.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "rest>contact_index",
+      "route_sha256": "092cfdf51dbffe05e09869b3dcf29f80db1a330b410539cd5993ec0d25dc26d1",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_index"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index->contact_index@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "contact_index>rest",
+      "route_sha256": "443cb274d944d1bbf35541fafd617d2f9ced46268ba600c96c6829a81dc2056f",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index",
+        "rest"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index->pregrasp_index@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "rest+fan>contact_index+fan",
+      "route_sha256": "68f50d02518abb0cbfe2e6501d1f21d2713203ebe3cfd91ea8d6711836b370f1",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_index+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index+fan->contact_index+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_index+fan>rest+fan",
+      "route_sha256": "c92c6354c843032e2709885458d9b0c71d2802cbbf4859397942f0fedcf3071e",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index+fan",
+        "rest+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index+fan->pregrasp_index+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "rest>contact_middle",
+      "route_sha256": "166a1fdda084285fcf0feb639d1ba47ed0b14fbc42e49bd06ee3e525b6b16327",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_middle"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4285,
+      "min_rigid_at": "via1->pregrasp_middle@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_middle>rest",
+      "route_sha256": "a1a10881a6b1287bb3f7454cf118869b2d9f5c84a8d937957ee7c8b1e38132c4",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "rest"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4285,
+      "min_rigid_at": "contact_middle->pregrasp_middle@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "rest+fan>contact_middle+fan",
+      "route_sha256": "10c5bf2be2c0e20e67533fad32c3d44f9959743d22df072c7a68e23e75bfc999",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_middle+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "via1->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_middle+fan>rest+fan",
+      "route_sha256": "aa7720a5264f12f5b72aa3fb115650a833da8b573373015d586f94e194b3c569",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "rest+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "rest>contact_ring",
+      "route_sha256": "acaa0b9903e64676b844d77bf880df4ce30f6ed951ecf70131045931a89bf94f",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_ring"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "via1->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_ring>rest",
+      "route_sha256": "6b88f645849b207a0e68050ee4b0e21a500dd9fb07a6de81a55390b92bf54f30",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring",
+        "rest"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "contact_ring->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "rest+fan>contact_ring+fan",
+      "route_sha256": "cbccf8f61198c5388607e04019cb246aeb505b8bdbd30cb383f67f11fe428dee",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_ring+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 3.3182,
+      "min_rigid_at": "rest+fan->via1@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_ring+fan>rest+fan",
+      "route_sha256": "2b0eaf07abf4797e0402a1dd2b755fc88461a39cd1412665b0e6a6b1aa49e8bc",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring+fan",
+        "rest+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 3.3182,
+      "min_rigid_at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "rest>contact_little",
+      "route_sha256": "4e5bfa6cdabedc30b40437316ae94101529ea43fe06ff33a171282f857224111",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_little"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "pregrasp_little->contact_little@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little>rest",
+      "route_sha256": "f01b2a04e6cef558f076911d1757debb2b29b847ef6f898c1b454b65e6d69b9e",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little",
+        "rest"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "contact_little->pregrasp_little@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "rest+fan>contact_little+fan",
+      "route_sha256": "3e861834f809aa6e480f7e683fc5443136ec80d579562db7956de6cf0949d8a3",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_little+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "pregrasp_little+fan->contact_little+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little+fan>rest+fan",
+      "route_sha256": "57f5ce1f43b5100768e88b550611bf02b3ff92f4530fd786b6d5e9fca1aede6a",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little+fan",
+        "rest+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "contact_little+fan->pregrasp_little+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "rest>fist",
+      "route_sha256": "15ee3ad6503987f14484d552d237b55e46182dff4c0fad7e2820f408c8b0c8d1",
+      "changed_vs_precision58": true,
+      "endpoints": [
+        "rest",
+        "fist"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "via1->fist@1.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "fist>rest",
+      "route_sha256": "ab5e1ade26dbe3adfa7d2ac0fbd994ecff3624cad31235e490f3d92d898d63a3",
+      "changed_vs_precision58": true,
+      "endpoints": [
+        "fist",
+        "rest"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "fist->via1@0.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "rest+fan>fist+fan",
+      "route_sha256": "ecbe5f40e9ae8ff42e1e022b1028b9349f725852396fd1dcc70bcd5252ef45f4",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "fist+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "via1->fist+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "fist+fan>rest+fan",
+      "route_sha256": "63a62c514a36bebba528fa38bceac912826d97dc09621d2c6ae903baac3ca59a",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist+fan",
+        "rest+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "fist+fan->via1@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "contact_index>contact_middle",
+      "route_sha256": "f4f5b55bd4fa3a7b1124bff81809b5a867271fd5405f677595c4eef44c6711ba",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index",
+        "contact_middle"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index->pregrasp_index@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "contact_middle>contact_index",
+      "route_sha256": "0dec31ad84e0963ea4f40f95b8e4d6ebccd7b2186acfffc6b22937b1add8a569",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "contact_index"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index->contact_index@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "contact_index+fan>contact_middle+fan",
+      "route_sha256": "447fd2b7f7d040c42937c8439258b070fe8155e128746f0514161718053aab17",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index+fan",
+        "contact_middle+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "contact_index+fan->pregrasp_index+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "contact_middle+fan>contact_index+fan",
+      "route_sha256": "48a9e0467cd86fe8899b634d652ce25aff6ab8b8eef9612c33b1252b3a988118",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "contact_index+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_rigid_at": "pregrasp_index+fan->contact_index+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "contact_middle>contact_ring",
+      "route_sha256": "a33bd7c99683401f736260ec421d9b82dcda4e0b6e2867930bdd1b88b749d539",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "contact_ring"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "pregrasp_middle->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "contact_ring>contact_middle",
+      "route_sha256": "a295f5bab653a5932813110ca24d5d49b5f31b941ac85e6b56e423b34bd66969",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring",
+        "contact_middle"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4221,
+      "min_rigid_at": "contact_ring->pregrasp_ring@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "contact_middle+fan>contact_ring+fan",
+      "route_sha256": "dde6d7afca1df54c141a3ba28ddcd3622b86710bdf71055c65dcc8fd261159ab",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "contact_ring+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_ring+fan>contact_middle+fan",
+      "route_sha256": "06056c3d679f2aaa18a36e3081dd92941767e230b8f3661f2f1cf8faa47ec562",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring+fan",
+        "contact_middle+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3905,
+      "min_rigid_at": "pregrasp_ring+fan->pregrasp_middle+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "contact_ring>contact_little",
+      "route_sha256": "28879c1ea48025c0a7fb5da7047070861e099dbf1db30dd50c5968f8298b06ce",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring",
+        "contact_little"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "pregrasp_little->contact_little@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little>contact_ring",
+      "route_sha256": "c9a357eaa31f077d60b40ea1b1a76bb9d0b1564c55c95f741c981106d6a6d588",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little",
+        "contact_ring"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_rigid_at": "contact_little->pregrasp_little@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_ring+fan>contact_little+fan",
+      "route_sha256": "b2042734ac4a5c7aa10b7ce51ade45ca92a23a1f938737860fd5d0ad5a3d6a4d",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring+fan",
+        "contact_little+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "pregrasp_little+fan->contact_little+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_little+fan>contact_ring+fan",
+      "route_sha256": "ce355cfc290aa93235150b7848631dd42e446fdfcfb6be0a9c7c1af558c83b6f",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_little+fan",
+        "contact_ring+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_rigid_at": "contact_little+fan->pregrasp_little+fan@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "contact_index>fist",
+      "route_sha256": "8bcd58d0dae63db3c08b22695865e08f816cd7b6f52ccaf9bd7e7bf62355503d",
+      "changed_vs_precision58": true,
+      "endpoints": [
+        "contact_index",
+        "fist"
+      ],
+      "legs": 4,
+      "samples": 17,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "via2->fist@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4991
+    },
+    {
+      "route_id": "fist>contact_index",
+      "route_sha256": "f1110291597cde396792a3c05642aa87c47a42faf81875ec2917062878a713e9",
+      "changed_vs_precision58": true,
+      "endpoints": [
+        "fist",
+        "contact_index"
+      ],
+      "legs": 4,
+      "samples": 17,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "fist->via2@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4991
+    },
+    {
+      "route_id": "contact_index+fan>fist+fan",
+      "route_sha256": "410491a0af5a5ff302b2f7fc76b22c319f6104ee147b1d4c7fb29780d9982fe2",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index+fan",
+        "fist+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "via1->fist+fan@1.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "fist+fan>contact_index+fan",
+      "route_sha256": "780f6f75afc4c5fabcc3d2a0f5f9204175636bbd711605bd8feb592fb9129e13",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist+fan",
+        "contact_index+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "fist+fan->via1@0.00",
+      "min_ww_mov_mm": 0.5201,
+      "min_wr_mov_mm": 0.4943
+    },
+    {
+      "route_id": "contact_middle>fist",
+      "route_sha256": "1d9b2421843748833c092cfd0b6aac97bf0b5d9dd7a22d8b3ec6d5c4876da1f3",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "fist"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "via1->fist@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "fist>contact_middle",
+      "route_sha256": "17eb8f485eb0e1a852e134235c1cb78c8a5f5eefa5f871da9323ef5e09ba5413",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist",
+        "contact_middle"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.5405,
+      "min_rigid_at": "fist->via1@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "contact_middle+fan>fist+fan",
+      "route_sha256": "09cd79ed059c997cc933c5751efe14dfc0432a23edc7d71f562e51ff4b83b23b",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "fist+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "via1->fist+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "fist+fan>contact_middle+fan",
+      "route_sha256": "f72933f3b805c06cbbeb007851d7c6b190a4fd85c1768226dff08a90a4cb3625",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "fist+fan",
+        "contact_middle+fan"
+      ],
+      "legs": 3,
+      "samples": 13,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 1.4579,
+      "min_rigid_at": "fist+fan->via1@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "open>rest",
+      "route_sha256": "d8b32d062b339a0ed8e1b8406da310283756e5a043305c98666d20d7d567dcd5",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "rest"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6646,
+      "min_rigid_at": "via1->rest@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "rest>open",
+      "route_sha256": "b02209229834147f7de00b29ac576f23e22713599e4d4083058ed380eae65fec",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "open"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6646,
+      "min_rigid_at": "rest->via1@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open+fan>rest+fan",
+      "route_sha256": "13536c3c0e9dba274e19f10b121c703585197efac92aef5eff0c87a92fa2cd8b",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "rest+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 3.3182,
+      "min_rigid_at": "via1->rest+fan@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "rest+fan>open+fan",
+      "route_sha256": "6c5afd04f2eca2c9d5fce3c0d16bf2806d4929e9eb3dc530f7322470379095a4",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "open+fan"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 3.3182,
+      "min_rigid_at": "rest+fan->via1@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "open>hero",
+      "route_sha256": "7b24f1af54857f6de12fa81df261864a4ab5b2c4a992c4e70e2972df37fad944",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "hero"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 4.207,
+      "min_rigid_at": "via1->hero@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "hero>open",
+      "route_sha256": "9b7ff01b94178a28c185fa8ec1e073248e6d2c502032fe41867a533764b00f82",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "hero",
+        "open"
+      ],
+      "legs": 2,
+      "samples": 9,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 4.207,
+      "min_rigid_at": "hero->via1@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "rest>hero",
+      "route_sha256": "bd16dee82a74d4b30bbb74cad6873af87eb2f33a9c02788dce3d813073763691",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "hero"
+      ],
+      "legs": 1,
+      "samples": 5,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6646,
+      "min_rigid_at": "rest->hero@0.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "hero>rest",
+      "route_sha256": "8c39bf4d7cb2ae5982280cf67146dd9e1a6e498753945365e501e68fe6b35ccd",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "hero",
+        "rest"
+      ],
+      "legs": 1,
+      "samples": 5,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6646,
+      "min_rigid_at": "hero->rest@1.00",
+      "min_ww_mov_mm": 0.8924,
+      "min_wr_mov_mm": 0.4997
+    }
+  ],
+  "direct_routes": [
+    {
+      "route_id": "STRAIGHT:open>contact_index",
+      "route_sha256": "025bda7364a5d9ebfd08ceccba5b8fb7c3f246c877da1fcd26522742a6edd2e4",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_index"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 5,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open+fan>contact_index+fan",
+      "route_sha256": "887c84129516d2dc13b9e3acfa0cd77a1bc735c94dc0ba905f4be879c90c0b57",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_index+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 5,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open>contact_middle",
+      "route_sha256": "4860c4dd92f13e844bdb736e9b9d6ebf5eabb006562f69da27c446ff4636298c",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_middle"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 5,
+      "min_rigid_mm": 2.4339,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open+fan>contact_middle+fan",
+      "route_sha256": "107f39fcf10b12874cba037bee0a96d4cb6db1caf98effab166d539b61d20cc0",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_middle+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 5,
+      "min_rigid_mm": 2.4339,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open>contact_ring",
+      "route_sha256": "d4b29213e897c349ffd72d579db6f1feb51f80ed86a50f163b23c92ece48e9b7",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_ring"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 7,
+      "min_rigid_mm": 1.4783,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open+fan>contact_ring+fan",
+      "route_sha256": "64bc5f8f9b6cb7b635e485af45dd0116ce81b69695ca9bbe984153fdbc41e9b1",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_ring+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 7,
+      "min_rigid_mm": 1.4783,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open>contact_little",
+      "route_sha256": "9ac0404cdf55077e971906b629d0eefb297b8e86ab55bb226816d753df5d44e0",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "contact_little"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 4,
+      "min_rigid_mm": 2.3667,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:open+fan>contact_little+fan",
+      "route_sha256": "aecd73c70cd60fc84703a829709068dff69d42a3a509c5f7e4ff22f2c0017b71",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "contact_little+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 4,
+      "min_rigid_mm": 2.3667,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:open>fist",
+      "route_sha256": "e1830af0439c7e4a81fb69db1506efb0191225cd01d5bb25822cef6806647ced",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "fist"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 1,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open+fan>fist+fan",
+      "route_sha256": "7d7a4baf8a77a1d718f5e5f06bf8513974e7e670f0171ca554c9941a22666799",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "fist+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 1,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:personal>contact_index",
+      "route_sha256": "cd9583365fbd56c18b1e86390a416fb891b826e08362ad7401c743f62dd80967",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_index"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 3,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "STRAIGHT:personal+fan>contact_index+fan",
+      "route_sha256": "94020f8a8e8ecc7641ee502729663624ae26edf42bc0d6108b33cf03516466ae",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_index+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 3,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "STRAIGHT:personal>contact_middle",
+      "route_sha256": "3d7dffc9a8bdf6fed0f3ae5c9eb7ae78f0800af1c3e25bd8ee25342ca8083457",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_middle"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4725,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:personal+fan>contact_middle+fan",
+      "route_sha256": "5b7be0704e4277218968aeeee6d6353a34c0962ffe11b80a712371de60b64e99",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_middle+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4368,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:personal>contact_ring",
+      "route_sha256": "ad13dd9d9808608980da2277e3d7e6b40709f194271263f3e8455f9b6626fe3c",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_ring"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4237,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "STRAIGHT:personal+fan>contact_ring+fan",
+      "route_sha256": "37382135fe1c1cbe1db70fbe7fca515a49031720dcd9a67fb999024453c2f6f5",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_ring+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6521,
+      "min_wr_mov_mm": 0.4996
+    },
+    {
+      "route_id": "STRAIGHT:personal>contact_little",
+      "route_sha256": "cf5a3c67691be19c3cbb0294ad7ba8bb6bfe3b26491ba75acbb73c32e01f6a5a",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "contact_little"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:personal+fan>contact_little+fan",
+      "route_sha256": "e187113385565e6b80148a93f8b4b92fed022bbfe7e9464f00d31e8079fb41c0",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "contact_little+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:personal>fist",
+      "route_sha256": "19b4359ea8bc63c39beb1cc03e56d1d88956aaa45a83a48d7d5f6e4d35102c12",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal",
+        "fist"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4994
+    },
+    {
+      "route_id": "STRAIGHT:personal+fan>fist+fan",
+      "route_sha256": "f5753132db2a5eafc16a2bb756bc854e8baa263c3fd172673bb4bc35c360bb49",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "personal+fan",
+        "fist+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4994
+    },
+    {
+      "route_id": "STRAIGHT:rest>contact_index",
+      "route_sha256": "55c0cb493558e3f56be5bebc7bf8cb2d31da8c8900b46aee078f95c2c5bff6e3",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_index"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 3,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:rest+fan>contact_index+fan",
+      "route_sha256": "12b3f0febc4a86c03624ddb6150edac868ccc28ee7acc5a02065fecde46c1470",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_index+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 3,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:rest>contact_middle",
+      "route_sha256": "7a8a6762a41c7a2df0307853915a5a138f6248e2f053b245f055c731c6837934",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_middle"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 2,
+      "min_rigid_mm": 2.4725,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:rest+fan>contact_middle+fan",
+      "route_sha256": "e55907ce4e7d3974eb54501b7a757cbebb07e6974d7778c6c6e4cd9da012f9d7",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_middle+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 2,
+      "min_rigid_mm": 2.4368,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:rest>contact_ring",
+      "route_sha256": "e290440272de8c699b2ab549dc4125d80c0232b524dce81a517a3acc84f347ed",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_ring"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 1,
+      "min_rigid_mm": 2.4237,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:rest+fan>contact_ring+fan",
+      "route_sha256": "beeb0de657e4f0105ea223f0da34aa216b4d0ebe6482c4f6a4218a3ae751dfe2",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_ring+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 1,
+      "min_rigid_mm": 3.3182,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:rest>contact_little",
+      "route_sha256": "4f4872b68ac63ee0f97bc9ead19093c15397891b31fbddfa981f8d6b48fd4c8c",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "contact_little"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4002,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:rest+fan>contact_little+fan",
+      "route_sha256": "a14aa70619def1009f6b1db70e57ac209a9d30403482de0ee892d8fc89875481",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "contact_little+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:rest>fist",
+      "route_sha256": "32a2574b75687e8ea0724b2c2215ff2597f0d916b7b4f03529c32bfbaaf5dff3",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "fist"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "STRAIGHT:rest+fan>fist+fan",
+      "route_sha256": "a7b6ebf692a5038c35fe08b4534ed2ebc3e9aae60ca9af817ae2d3e7be942ea5",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest+fan",
+        "fist+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "STRAIGHT:contact_index>contact_middle",
+      "route_sha256": "28197869ec1caca51320b86825190595b04669ad3bcbf3d8d1749c4544de2bc8",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index",
+        "contact_middle"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "STRAIGHT:contact_index+fan>contact_middle+fan",
+      "route_sha256": "0f510812a31df9f023dd453dc7be31a03dfd26c48cc4f6031255d5967b71ea11",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index+fan",
+        "contact_middle+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3277,
+      "min_wr_mov_mm": 0.4998
+    },
+    {
+      "route_id": "STRAIGHT:contact_middle>contact_ring",
+      "route_sha256": "4492aec0a4fe520b4f9eaa3ff202bd03093f75b1decb5d8a5d06a8b44f1b3c60",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "contact_ring"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4237,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:contact_middle+fan>contact_ring+fan",
+      "route_sha256": "abb7b8f20ebe4ac1ad63a1123a2cbf69fba06e3b8d5bcfc81f8cf7aa30682ca5",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "contact_ring+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.4368,
+      "min_wr_mov_mm": 0.4997
+    },
+    {
+      "route_id": "STRAIGHT:contact_ring>contact_little",
+      "route_sha256": "0d7f6d9d257f0e0071e7fb3afb887c520fb370ce9cf2e0106e432875c29c0fc5",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring",
+        "contact_little"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.3779,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:contact_ring+fan>contact_little+fan",
+      "route_sha256": "b17094b2c3778ee03f3a150647e19937e6c9c2c7e39749a4e371c2ec457db205",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_ring+fan",
+        "contact_little+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.476,
+      "min_wr_mov_mm": 0.4924
+    },
+    {
+      "route_id": "STRAIGHT:contact_index>fist",
+      "route_sha256": "877c3825cc5468565a3fb6ce916d66a8e994c2363a41f8c798b9cfdfb2da0d44",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index",
+        "fist"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "STRAIGHT:contact_index+fan>fist+fan",
+      "route_sha256": "07deecabc6565fc4365336745b989f8d7ea09fe709accc2e7fbaf175a8b870ba",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_index+fan",
+        "fist+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "STRAIGHT:contact_middle>fist",
+      "route_sha256": "119326ee893cda74c540f10f4f4c71a52259018518e8362166ac7e8c1829f550",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle",
+        "fist"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 2,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "STRAIGHT:contact_middle+fan>fist+fan",
+      "route_sha256": "6b44f85729fd98680c49922393f5c97a24a049862fa77ff3c893d4ba267b8cc6",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "contact_middle+fan",
+        "fist+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 2,
+      "min_rigid_mm": 0.0,
+      "min_wr_mov_mm": 0.4995
+    },
+    {
+      "route_id": "STRAIGHT:open>rest",
+      "route_sha256": "5fe3602372ec097ed358a81e22c8a776c384ce8c717ba787b82d5dcdf9a2c6dd",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "rest"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 1,
+      "min_rigid_mm": 2.6646,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open+fan>rest+fan",
+      "route_sha256": "87f049059515ed097c5b71fe9c6f46db822778f22b7d576321a704687f7df218",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open+fan",
+        "rest+fan"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 1,
+      "min_rigid_mm": 3.3182,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:open>hero",
+      "route_sha256": "30e4097225e26011064d41d8e14c41cca8b9b504baf78a8bfee8299226404410",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "open",
+        "hero"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 1,
+      "min_rigid_mm": 4.207,
+      "min_wr_mov_mm": 0.4936
+    },
+    {
+      "route_id": "STRAIGHT:rest>hero",
+      "route_sha256": "0f97332101378cf6b711ccd3c027f3737d7f891efcf3630334cbc929cee7bdfc",
+      "changed_vs_precision58": false,
+      "endpoints": [
+        "rest",
+        "hero"
+      ],
+      "samples": 11,
+      "surrogate_warnings": 0,
+      "min_rigid_mm": 2.6646,
+      "min_wr_mov_mm": 0.4997
+    }
+  ]
+}

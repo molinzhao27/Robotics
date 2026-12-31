@@ -1,0 +1,440 @@
+{
+ "schema": "cuff_release.opening.v2",
+ "status": "Lengths on a flat pattern that is on hold. Not sewn, worn or pulled.",
+ "source_sha256": "7984a11b2aeb4abc19340e9deb3d24764c8b9e5d71c22e1de60bf257648424dd",
+ "pattern": {
+  "kit_id": "3213521a2a",
+  "revision": 7,
+  "skin_sha256": "c6015973f71aaa914fcd5ff22362ff65dd4fc8c8fb40795a7ebfe4b2c4ff77ea",
+  "data_sha256": "73f00a93729dd8c1c4ed974cf865d22746af9c6d56c802e5cfbe195f5288ac86",
+  "openings_end_y": {
+   "E2": 72.9,
+   "E3": 62.4
+  },
+  "tool_says_above_mm": 321.7
+ },
+ "loops_mm": {
+  "relaxed": 300.0,
+  "straight": 350.0
+ },
+ "limits_pct": {
+  "closed": 15.0,
+  "at_60": 25.0
+ },
+ "guard_mm": 2.5,
+ "results": {
+  "Y 40": {
+   "closed_line_mm": 252.0,
+   "without_guard_mm": 256.3,
+   "skirt_strips": 2,
+   "relaxed": {
+    "closed_pct": 19.0,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      30.3,
+      39.9
+     ],
+     "70": [
+      24.7,
+      30.7
+     ],
+     "80": [
+      20.1,
+      22.0
+     ],
+     "90": [
+      19.0,
+      14.0
+     ],
+     "120": [
+      19.0,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 76.5,
+    "within_limits": false
+   },
+   "straight": {
+    "closed_pct": 38.9,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      59.5,
+      73.6
+     ],
+     "70": [
+      52.9,
+      64.4
+     ],
+     "80": [
+      47.4,
+      55.8
+     ],
+     "90": [
+      42.7,
+      47.7
+     ],
+     "120": [
+      38.9,
+      27.9
+     ]
+    },
+    "smallest_angle_for_25_pct": null,
+    "within_limits": false
+   }
+  },
+  "Y 45": {
+   "closed_line_mm": 261.3,
+   "without_guard_mm": 265.5,
+   "skirt_strips": 2,
+   "relaxed": {
+    "closed_pct": 14.8,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      24.3,
+      32.8
+     ],
+     "70": [
+      18.0,
+      22.6
+     ],
+     "80": [
+      14.9,
+      12.9
+     ],
+     "90": [
+      14.8,
+      4.0
+     ],
+     "120": [
+      14.8,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 67.6,
+    "within_limits": false
+   },
+   "straight": {
+    "closed_pct": 33.9,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      53.4,
+      66.6
+     ],
+     "70": [
+      45.9,
+      56.3
+     ],
+     "80": [
+      39.9,
+      46.7
+     ],
+     "90": [
+      34.8,
+      37.7
+     ],
+     "120": [
+      33.9,
+      15.6
+     ]
+    },
+    "smallest_angle_for_25_pct": null,
+    "within_limits": false
+   }
+  },
+  "Y 45, four skirt strips": {
+   "closed_line_mm": 261.3,
+   "without_guard_mm": 265.5,
+   "skirt_strips": 4,
+   "relaxed": {
+    "closed_pct": 14.8,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      24.3,
+      19.2
+     ],
+     "70": [
+      18.0,
+      6.9
+     ],
+     "80": [
+      14.9,
+      0
+     ],
+     "90": [
+      14.8,
+      0
+     ],
+     "120": [
+      14.8,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 59.0,
+    "within_limits": true
+   },
+   "straight": {
+    "closed_pct": 33.9,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      53.4,
+      52.9
+     ],
+     "70": [
+      45.9,
+      40.7
+     ],
+     "80": [
+      39.9,
+      29.1
+     ],
+     "90": [
+      34.8,
+      18.4
+     ],
+     "120": [
+      33.9,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": null,
+    "within_limits": false
+   }
+  },
+  "S2.4": {
+   "closed_line_mm": 316.2,
+   "without_guard_mm": 320.7,
+   "skirt_strips": 2,
+   "relaxed": {
+    "closed_pct": 0,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      3.2,
+      7.3
+     ],
+     "70": [
+      0,
+      0
+     ],
+     "80": [
+      0,
+      0
+     ],
+     "90": [
+      0,
+      0
+     ],
+     "120": [
+      0,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 48.1,
+    "within_limits": true
+   },
+   "straight": {
+    "closed_pct": 10.7,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      31.3,
+      41.0
+     ],
+     "70": [
+      21.7,
+      27.0
+     ],
+     "80": [
+      15.0,
+      13.9
+     ],
+     "90": [
+      12.9,
+      1.6
+     ],
+     "120": [
+      10.7,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 71.5,
+    "within_limits": false
+   }
+  },
+  "S2.4, four skirt strips": {
+   "closed_line_mm": 316.2,
+   "without_guard_mm": 320.7,
+   "skirt_strips": 4,
+   "relaxed": {
+    "closed_pct": 0,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      3.2,
+      0
+     ],
+     "70": [
+      0,
+      0
+     ],
+     "80": [
+      0,
+      0
+     ],
+     "90": [
+      0,
+      0
+     ],
+     "120": [
+      0,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 41.7,
+    "within_limits": true
+   },
+   "straight": {
+    "closed_pct": 10.7,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      31.3,
+      27.4
+     ],
+     "70": [
+      21.7,
+      11.4
+     ],
+     "80": [
+      15.0,
+      0
+     ],
+     "90": [
+      12.9,
+      0
+     ],
+     "120": [
+      10.7,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 66.4,
+    "within_limits": false
+   }
+  },
+  "S2.4 and little finger 10 mm more, four skirt strips": {
+   "closed_line_mm": 319.1,
+   "without_guard_mm": 323.5,
+   "skirt_strips": 4,
+   "relaxed": {
+    "closed_pct": 0,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      0,
+      0
+     ],
+     "70": [
+      0,
+      0
+     ],
+     "80": [
+      0,
+      0
+     ],
+     "90": [
+      0,
+      0
+     ],
+     "120": [
+      0,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 39.2,
+    "within_limits": true
+   },
+   "straight": {
+    "closed_pct": 9.7,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      25.7,
+      20.8
+     ],
+     "70": [
+      15.4,
+      3.8
+     ],
+     "80": [
+      13.0,
+      0
+     ],
+     "90": [
+      11.4,
+      0
+     ],
+     "120": [
+      9.7,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 60.6,
+    "within_limits": false
+   }
+  },
+  "as cut (E2/E3), four skirt strips": {
+   "closed_line_mm": 321.5,
+   "without_guard_mm": 326.3,
+   "skirt_strips": 4,
+   "relaxed": {
+    "closed_pct": 0,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      0,
+      0
+     ],
+     "70": [
+      0,
+      0
+     ],
+     "80": [
+      0,
+      0
+     ],
+     "90": [
+      0,
+      0
+     ],
+     "120": [
+      0,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 37.6,
+    "within_limits": true
+   },
+   "straight": {
+    "closed_pct": 8.9,
+    "glove_and_skirt_pct_at": {
+     "60": [
+      21.8,
+      16.1
+     ],
+     "70": [
+      13.7,
+      0
+     ],
+     "80": [
+      11.9,
+      0
+     ],
+     "90": [
+      10.4,
+      0
+     ],
+     "120": [
+      8.9,
+      0
+     ]
+    },
+    "smallest_angle_for_25_pct": 57.3,
+    "within_limits": true
+   }
+  }
+ }
+}

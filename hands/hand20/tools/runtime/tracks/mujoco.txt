@@ -1,0 +1,12 @@
+# HAND20 PyMuJoCo simulation track (CPython 3.12, macOS arm64 & Linux x86_64)
+# Rationale: headless CPU dynamics (simulation/, slim/simulation/).
+# Includes shapely, rtree, and manifold3d because slim/simulation/replay.py
+# calls trimesh.slice_plane() (shapely) and slim/simulation/tests calls
+# trimesh.contains() (rtree) and trimesh.boolean.union(..., engine="manifold").
+mujoco==4.2.0
+numpy==2.5.5
+scipy==1.18.1
+trimesh==5.2.6
+shapely==2.2.0
+rtree==1.4.1
+manifold3d==4.0.0

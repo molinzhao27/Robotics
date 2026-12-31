@@ -1,0 +1,36 @@
+{
+  "schema": "hand20.cmc_interference.v1",
+  "model": "HAND20_R120_L8",
+  "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+  "wire_stamp": "0ba8aacb2a20a409",
+  "span": "B1-S3",
+  "part": "loom_thumb_mcp",
+  "variant_manifests": {
+    "working": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+    "plate": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f"
+  },
+  "action": "HOLD",
+  "applies_to": [
+    "independent_joint_jog",
+    "unregistered_pose_or_path",
+    "unverified_or_changed_trajectory",
+    "unverified_or_changed_geometry",
+    "unverified_or_changed_timing"
+  ],
+  "condition": "Stop on any listed case or missing evidence. Delegate registered nominal playback to its original variant-specific verifier.",
+  "grants_permission": false,
+  "independent_jog_approved": false,
+  "motor_approval": false,
+  "load_qualified": false,
+  "physical_release": false,
+  "examples_only": true,
+  "order_deg": ["thumb_cmc", "thumb_mcp"],
+  "remaining_joints_deg": 0,
+  "witnesses": [
+    {"angles_deg": [-11, 0], "variant": "both", "part": "thumb_mcp_yoke", "lane": 1, "centreline_inside_lower_bound_mm": 0.125646},
+    {"angles_deg": [-15, 0], "variant": "both", "part": "thumb_mcp_rotor_screw_3", "lane": 1, "centreline_inside_lower_bound_mm": 0.081302},
+    {"angles_deg": [-8.5, 0], "variant": "both", "part": "thumb_mcp_yoke", "lane": 1, "jacket_gap_mm": -0.039742868211},
+    {"angles_deg": [1, 75], "variant": "both", "part": "thumb_mcp_yoke", "lane": 4, "jacket_gap_mm": -0.152984663577},
+    {"angles_deg": [5.171875, 75], "variant": "plate", "part": "plate_thumb_mcp_clamp", "lane": 1, "centreline_crossings": 2}
+  ]
+}

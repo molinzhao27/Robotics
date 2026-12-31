@@ -1,0 +1,9 @@
+part,case,thickness_mm,width_mm,Mx_Nmm,twist_Nmm,Mz_Nmm,bending_MPa
+middle_spread_yoke,tip,1.6,9.2,0.0,0.0,-240.974,61.38944
+middle_spread_yoke,side,1.6,9.2,-240.974,-23.7,-0.0,10.67642
+middle_mcp_arm,tip,1.6,9.2,192.974,23.7,-0.0,8.54977
+middle_mcp_arm,side,1.6,9.2,0.0,0.0,-192.974,49.16118
+middle_pip_yoke,tip,1.6,9.2,93.062,23.7,-0.0,4.12314
+middle_pip_yoke,side,1.6,9.2,0.0,0.0,-93.062,23.70805
+middle_dip_arm,tip,1.6,9.2,38.374,23.7,-0.0,1.70017
+middle_dip_arm,side,1.6,9.2,0.0,0.0,-38.374,9.77599

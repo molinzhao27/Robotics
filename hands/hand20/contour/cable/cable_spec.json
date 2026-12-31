@@ -1,0 +1,558 @@
+{
+ "schema": "contour.cable_spec.v0.2",
+ "practical_selection": {
+  "selected_baseline": "ss045",
+  "justification": "0.45 mm bare 6x19-WSC (7x19) stainless steel (Carl Stahl SE000022: 145 N MBL / Strand CB-0018-719-CS: 146.8 N 316 SS or 164.6 N 304 SS) is the only metallic candidate in the Contour envelope with independently verified stock-SKU MBL and D_root/d >= 18:1 absolute min (23.0 on little MCP R=5.4, 23.6 on R=5.3 lip/eyelet). 0.35 mm stranded tungsten (w035) is retained as a reproducible custom OEM qualification path only (no stock SKU MBL or CBOS curve; never substitute solid tungsten wire).",
+  "anti_claims": [
+   "No cycle-life claim (bench reversing-bend CBOS + R5.5 shoe test T2 required).",
+   "No safety-rating or safe-grip claim (static pull T1 required).",
+   "No firmware qualification claim (DIP torque cap <=0.277 N*m is an unverified system requirement)."
+  ]
+ },
+ "forces_N": {
+  "pretension": 25.0,
+  "motor_limit_delta_T": 29.16,
+  "rated_active_strand": 54.16,
+  "unlimited_stall_peak": 119.74,
+  "motor_limit_Nm": 0.277,
+  "drum_radius_mm": 9.5
+ },
+ "variants": {
+  "ss045": {
+   "label": "0.45 mm bare 6x19-WSC (7x19) stainless steel [practical verified stock-SKU baseline]",
+   "qualification": "stock_sku_verified_mbl_no_cbos_claim",
+   "wire_od_bare_mm": 0.45,
+   "coating_policy": "bare_only (PA12 0.45->0.61 mm exceeds 0.60 mm lane pitch)",
+   "groove_r_mm": 0.24,
+   "groove_width_mm": 0.48,
+   "lane_pitch_mm": 0.6,
+   "wire_to_wire_gap_mm": 0.15,
+   "wheel_groove_rib_mm": 0.12,
+   "wheel_outer_rim_wall_mm": 0.31,
+   "eyelet_hole_dia_mm": 0.6,
+   "wire_entry_slot_dia_mm": 0.55,
+   "palm_window_clearance_mm": 0.3,
+   "dorsal_lip": {
+    "surface_radius_mm": 5.3,
+    "wire_centre_radius_mm": 5.525,
+    "gap_to_seated_wire_mm": 0.03,
+    "palmar_keeper_pins": "dropped (wire crosses Y=-1.0 during flexion)",
+    "index_middle_ring_lip_centre_yz": [
+     -1.15,
+     14.455
+    ],
+    "little_lip_centre_yz": [
+     0.54,
+     11.002
+    ]
+   },
+   "little_finger_shoes": {
+    "z_865_datum": "wire_centre",
+    "wire_centre_z_mm": 8.65,
+    "wire_centre_radius_mm": 5.5,
+    "shoe_surface_radius_mm": 5.275,
+    "shoe_surface_top_z_mm": 8.425,
+    "carrier_shoe_y_mm": -21.0,
+    "proximal_shoe_y_mm": 17.52
+   },
+   "evidence_and_limits": {
+    "id": "ss316_045_7x19",
+    "label": "0.45 mm 316 Stainless Steel 6x19-WSC (7x19) [VERIFIED STOCK SKU]",
+    "verified_sku": true,
+    "sku": "Carl Stahl SE000022 (145 N) / Strand CB-0018-719-CS (146.8 N)",
+    "d_mm": 0.45,
+    "construction": "7x19 (6x19-WSC) bare RRL",
+    "mbl_verified_N": 145.0,
+    "mbl_est_N": 145.0,
+    "mbl_note": "Independently cross-checked within 1.2% across two suppliers (Carl Stahl 145 N, Strand 146.8 N).",
+    "wll_20pct_N": 29.0,
+    "pct_mbl_at_rated_54N": 37.4,
+    "sf_at_rated_54N": 2.68,
+    "pct_mbl_at_stall_120N": 82.6,
+    "worst_moving_D_root_over_d": 23.0,
+    "supplier_Dd_min_abs": 18.0,
+    "supplier_Dd_min_pref": 24.0,
+    "passes_supplier_Dd_abs": true,
+    "passes_supplier_Dd_pref": false,
+    "worst_moving_sigma_b_MPa": 536.1,
+    "EA_kN": 9.19,
+    "middle_L_mm": 246.3,
+    "dip_compliance_deg_per_10N": 2.13,
+    "groove_r_req_mm": 0.24,
+    "lane_gap_at_060_pitch_mm": 0.15,
+    "termination": "Factory-swaged SS ball stop \u00d81.5 (Carl Stahl KU000016) or brass stop \u00d82.5x4.0 (NI000001); bare wire fits 0.60 mm lane pitch with 0.15 mm gap.",
+    "creep": "Negligible after constructional bedding-in.",
+    "key_limits": [
+     "Strength limit: 20% WLL = 29.0 N. At 54.2 N rated Contour load, runs at 37.4% MBL (2.68:1 SF) \u2014 below 5:1 dynamic WLL; requires firmware torque cap <=0.277 N*m (unlimited 0.90 N*m stall = 82.6% MBL, unsafe).",
+     "Bending limit: D_root/d = 23.0 on little MCP (R=5.4) and 23.6 on R=5.3 lip/eyelet \u2014 passes 18:1 CMA absolute min, sits just below 24-25:1 preferred min; lubrication required for cycle life (Summers 2010: >13x gain).",
+     "Envelope impact: requires GROOVE_R = 0.24 mm (vs 0.185 mm for 0.35 wire), leaving 0.12 mm groove-to-groove rib on 0.60 mm lane pitch and 0.15 mm bare wire gap; PA12-coated (0.61 mm OD) does NOT fit 0.60 mm lane pitch."
+    ],
+    "bends": {
+     "little_mcp_wheel_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 10.35,
+      "D_root_over_d": 23.0,
+      "sigma_b_MPa": 536.1
+     },
+     "mcp_dorsal_lip_sliding": {
+      "mode": "sliding_small_bend",
+      "D_root_mm": 10.6,
+      "D_root_over_d": 23.56,
+      "sigma_b_MPa": 524.0
+     },
+     "spread_eyelet_lip_sliding": {
+      "mode": "sliding_spread",
+      "D_root_mm": 10.6,
+      "D_root_over_d": 23.56,
+      "sigma_b_MPa": 524.0
+     },
+     "little_ear_shoe_sliding": {
+      "mode": "sliding_reversing",
+      "D_root_mm": 10.55,
+      "D_root_over_d": 23.44,
+      "sigma_b_MPa": 526.4
+     },
+     "dip_anchor_wheel_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 13.95,
+      "D_root_over_d": 31.0,
+      "sigma_b_MPa": 402.1
+     },
+     "index_mcp_wheel_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 17.35,
+      "D_root_over_d": 38.56,
+      "sigma_b_MPa": 325.3
+     },
+     "palm_drum_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 18.55,
+      "D_root_over_d": 41.22,
+      "sigma_b_MPa": 304.7
+     },
+     "tip_adjuster_guide_static": {
+      "mode": "static_adjust_only",
+      "D_root_mm": 7.55,
+      "D_root_over_d": 16.78,
+      "sigma_b_MPa": 723.8
+     }
+    }
+   }
+  },
+  "w035": {
+   "label": "0.35 mm stranded tungsten 6x19-WSC [custom OEM qualification path only]",
+   "qualification": "custom_oem_unverified_qualification_only",
+   "wire_od_bare_mm": 0.35,
+   "coating_policy": "bare_only (PA12 0.45->0.61 mm exceeds 0.60 mm lane pitch)",
+   "groove_r_mm": 0.185,
+   "groove_width_mm": 0.37,
+   "lane_pitch_mm": 0.6,
+   "wire_to_wire_gap_mm": 0.25,
+   "wheel_groove_rib_mm": 0.23,
+   "wheel_outer_rim_wall_mm": 0.365,
+   "eyelet_hole_dia_mm": 0.5,
+   "wire_entry_slot_dia_mm": 0.45,
+   "palm_window_clearance_mm": 0.35,
+   "dorsal_lip": {
+    "surface_radius_mm": 5.3,
+    "wire_centre_radius_mm": 5.475,
+    "gap_to_seated_wire_mm": 0.03,
+    "palmar_keeper_pins": "dropped (wire crosses Y=-1.0 during flexion)",
+    "index_middle_ring_lip_centre_yz": [
+     -1.15,
+     14.405
+    ],
+    "little_lip_centre_yz": [
+     0.532,
+     10.953
+    ]
+   },
+   "little_finger_shoes": {
+    "z_865_datum": "wire_centre",
+    "wire_centre_z_mm": 8.65,
+    "wire_centre_radius_mm": 5.5,
+    "shoe_surface_radius_mm": 5.325,
+    "shoe_surface_top_z_mm": 8.475,
+    "carrier_shoe_y_mm": -21.0,
+    "proximal_shoe_y_mm": 17.52
+   },
+   "evidence_and_limits": {
+    "id": "w_035_7x19_unverified",
+    "label": "0.35 mm Stranded Tungsten 6x19-WSC (7x19) [UNVERIFIED TARGET]",
+    "verified_sku": false,
+    "sku": "NONE (custom OEM RFQ only: Fort Wayne Metals / Strand / Asahi Intecc / Carl Stahl Sava)",
+    "d_mm": 0.35,
+    "construction": "7x19 (6x19-WSC) stranded",
+    "mbl_verified_N": null,
+    "mbl_est_N": 180.0,
+    "mbl_note": "No public stock-SKU MBL or supplier CBOS fatigue curve; 180 N is unverified catalog range floor.",
+    "wll_20pct_N": null,
+    "pct_mbl_at_rated_54N": 30.1,
+    "sf_at_rated_54N": 3.32,
+    "pct_mbl_at_stall_120N": 66.5,
+    "worst_moving_D_root_over_d": 29.86,
+    "supplier_Dd_min_abs": 18.0,
+    "supplier_Dd_min_pref": 24.0,
+    "passes_supplier_Dd_abs": true,
+    "passes_supplier_Dd_pref": true,
+    "worst_moving_sigma_b_MPa": 875.0,
+    "EA_kN": 16.21,
+    "middle_L_mm": 246.3,
+    "dip_compliance_deg_per_10N": 1.21,
+    "groove_r_req_mm": 0.185,
+    "lane_gap_at_060_pitch_mm": 0.25,
+    "termination": "Custom laser-sealed micro-hypotube / factory swage; cut ends birdcage immediately (cannot torch-fuse).",
+    "creep": "Negligible (W-K doped ASTM F288 Type 1A).",
+    "key_limits": [
+     "UNVERIFIED: zero public stock SKU MBL or CBOS fatigue curve at 0.35 mm.",
+     "DO NOT substitute solid 0.35 mm tungsten wire (sigma_b ~13,370 MPa -> immediate brittle fracture).",
+     "Custom OEM MOQ/lead-time; must pass bench static pull (T1) and reversing CBOS+R5.5 shoe test (T2) before freeze."
+    ],
+    "bends": {
+     "little_mcp_wheel_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 10.45,
+      "D_root_over_d": 29.86,
+      "sigma_b_MPa": 875.0
+     },
+     "mcp_dorsal_lip_sliding": {
+      "mode": "sliding_small_bend",
+      "D_root_mm": 10.6,
+      "D_root_over_d": 30.29,
+      "sigma_b_MPa": 863.0
+     },
+     "spread_eyelet_lip_sliding": {
+      "mode": "sliding_spread",
+      "D_root_mm": 10.6,
+      "D_root_over_d": 30.29,
+      "sigma_b_MPa": 863.0
+     },
+     "little_ear_shoe_sliding": {
+      "mode": "sliding_reversing",
+      "D_root_mm": 10.65,
+      "D_root_over_d": 30.43,
+      "sigma_b_MPa": 859.1
+     },
+     "dip_anchor_wheel_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 14.05,
+      "D_root_over_d": 40.14,
+      "sigma_b_MPa": 656.2
+     },
+     "index_mcp_wheel_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 17.45,
+      "D_root_over_d": 49.86,
+      "sigma_b_MPa": 530.9
+     },
+     "palm_drum_rolling": {
+      "mode": "rolling",
+      "D_root_mm": 18.65,
+      "D_root_over_d": 53.29,
+      "sigma_b_MPa": 497.4
+     },
+     "tip_adjuster_guide_static": {
+      "mode": "static_adjust_only",
+      "D_root_mm": 7.65,
+      "D_root_over_d": 21.86,
+      "sigma_b_MPa": 1181.2
+     }
+    }
+   }
+  }
+ },
+ "tensioner_retainer_plus_x_keepout": {
+  "index": {
+   "digit": "index",
+   "local_access_side": "+X",
+   "world_access_side": "-X (radial/thumb side)",
+   "distal_local_plate_bbox": {
+    "x": [
+     4.5,
+     5.7
+    ],
+    "y": [
+     8.55,
+     16.1
+    ],
+    "z": [
+     -3.41,
+     3.3
+    ]
+   },
+   "distal_local_screw_head_bbox": {
+    "x": [
+     5.7,
+     6.95
+    ],
+    "y": [
+     11.76,
+     14.66
+    ],
+    "z": [
+     -2.15,
+     0.75
+    ]
+   },
+   "distal_local_hex_axis_origin": [
+    6.95,
+    13.21,
+    -0.7
+   ],
+   "distal_local_hex_approach_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hex_driver_clearance_radius_mm": 1.8,
+   "world_neutral_plate_bbox": {
+    "x": [
+     -32.9,
+     -31.7
+    ],
+    "y": [
+     172.4,
+     179.95
+    ],
+    "z": [
+     -2.78,
+     3.93
+    ]
+   },
+   "world_neutral_hex_axis_origin": [
+    -34.15,
+    177.06,
+    -0.07
+   ],
+   "world_neutral_hex_approach_dir": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "middle": {
+   "digit": "middle",
+   "local_access_side": "+X",
+   "world_access_side": "-X (radial/thumb side)",
+   "distal_local_plate_bbox": {
+    "x": [
+     4.5,
+     5.7
+    ],
+    "y": [
+     8.55,
+     16.1
+    ],
+    "z": [
+     -3.41,
+     3.3
+    ]
+   },
+   "distal_local_screw_head_bbox": {
+    "x": [
+     5.7,
+     6.95
+    ],
+    "y": [
+     11.76,
+     14.66
+    ],
+    "z": [
+     -2.15,
+     0.75
+    ]
+   },
+   "distal_local_hex_axis_origin": [
+    6.95,
+    13.21,
+    -0.7
+   ],
+   "distal_local_hex_approach_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hex_driver_clearance_radius_mm": 1.8,
+   "world_neutral_plate_bbox": {
+    "x": [
+     -11.4,
+     -10.2
+    ],
+    "y": [
+     180.61,
+     188.16
+    ],
+    "z": [
+     -1.94,
+     4.77
+    ]
+   },
+   "world_neutral_hex_axis_origin": [
+    -12.65,
+    185.27,
+    0.77
+   ],
+   "world_neutral_hex_approach_dir": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "ring": {
+   "digit": "ring",
+   "local_access_side": "+X",
+   "world_access_side": "-X (radial/thumb side)",
+   "distal_local_plate_bbox": {
+    "x": [
+     4.5,
+     5.7
+    ],
+    "y": [
+     8.55,
+     16.1
+    ],
+    "z": [
+     -3.41,
+     3.3
+    ]
+   },
+   "distal_local_screw_head_bbox": {
+    "x": [
+     5.7,
+     6.95
+    ],
+    "y": [
+     11.76,
+     14.66
+    ],
+    "z": [
+     -2.15,
+     0.75
+    ]
+   },
+   "distal_local_hex_axis_origin": [
+    6.95,
+    13.21,
+    -0.7
+   ],
+   "distal_local_hex_approach_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hex_driver_clearance_radius_mm": 1.8,
+   "world_neutral_plate_bbox": {
+    "x": [
+     10.1,
+     11.3
+    ],
+    "y": [
+     170.06,
+     177.61
+    ],
+    "z": [
+     -3.41,
+     3.3
+    ]
+   },
+   "world_neutral_hex_axis_origin": [
+    8.85,
+    174.72,
+    -0.7
+   ],
+   "world_neutral_hex_approach_dir": [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "little": {
+   "digit": "little",
+   "local_access_side": "+X",
+   "world_access_side": "+X (ulnar/outer side)",
+   "distal_local_plate_bbox": {
+    "x": [
+     4.5,
+     5.7
+    ],
+    "y": [
+     8.55,
+     16.1
+    ],
+    "z": [
+     -3.41,
+     3.3
+    ]
+   },
+   "distal_local_screw_head_bbox": {
+    "x": [
+     5.7,
+     6.95
+    ],
+    "y": [
+     11.76,
+     14.66
+    ],
+    "z": [
+     -2.15,
+     0.75
+    ]
+   },
+   "distal_local_hex_axis_origin": [
+    6.95,
+    13.21,
+    -0.7
+   ],
+   "distal_local_hex_approach_dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "hex_driver_clearance_radius_mm": 1.8,
+   "world_neutral_plate_bbox": {
+    "x": [
+     41.8,
+     43.0
+    ],
+    "y": [
+     141.69,
+     149.24
+    ],
+    "z": [
+     -7.09,
+     -0.38
+    ]
+   },
+   "world_neutral_hex_axis_origin": [
+    44.25,
+    146.35,
+    -4.38
+   ],
+   "world_neutral_hex_approach_dir": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "dorsal_dowel_interface": {
+  "palmar_dowel_deleted": true,
+  "dorsal_dowel_dia_mm": 2.0,
+  "dorsal_dowel_x_mm": -1.6,
+  "mcp_z_mm": [
+   -1.0,
+   5.0
+  ],
+  "pip_z_mm": [
+   -1.0,
+   4.0
+  ]
+ },
+ "main_system_integration_links": {
+  "adapter_interface": "interface/ADAPTER_INTERFACE.md",
+  "adapter_contract": "interface/config/adapter_contract.json",
+  "blockers_and_keepouts": "interface/BLOCKERS_AND_KEEPOUTS.md",
+  "cable_datums": "hands/hand20/contour/cable/contour-cable.md",
+  "cable_manifest": "hands/hand20/contour/cable/manifest.json"
+ }
+}

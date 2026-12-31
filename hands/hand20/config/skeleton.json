@@ -1,0 +1,78 @@
+{
+  "schema": "hand20.skeleton.v1",
+  "handedness": "right",
+  "units": {"length": "mm", "angle": "degree"},
+  "reference": {
+    "source": "../personal/profile.json",
+    "kinematics": "../personal/rig.py",
+    "variant": "slim",
+    "nominal_hand_length": 199,
+    "length_scale": 1.0517,
+    "ring_shortening": 3,
+    "straight_tips": {
+      "index": [-32.01,188.37,0.63],
+      "middle": [-5.64,198.24,1.47],
+      "ring": [21.14,185.26,0],
+      "little": [43.31,154.24,-3.68],
+      "thumb": [-57.09,116.37,-50.73]
+    },
+    "spread_tips": {
+      "index": [-52.65,185.15,0.63],
+      "middle": [-12.67,197.94,1.47],
+      "ring": [24.95,185.01,0],
+      "little": [58.45,151.16,-3.68],
+      "thumb": [-85.93,110.89,-22.01]
+    },
+    "rest_tips": {
+      "index": [-31.94,166.13,-53.15],
+      "middle": [-5.37,167.76,-63.18],
+      "ring": [17.15,155.98,-60.83],
+      "little": [35.70,126.49,-54.22],
+      "thumb": [-45.66,116.30,-52.01]
+    }
+  },
+  "spread_offset": 24,
+  "digits": {
+    "index": {"mcp": [-40.5,92.55,0.63], "lengths": [46.064,25.241,24.610]},
+    "middle": {"mcp": [-13.5,94.76,1.47], "lengths": [49.956,27.344,26.187]},
+    "ring": {"mcp": [13.5,90.24,0], "lengths": [45.778,25.489,23.857]},
+    "little": {"mcp": [40.5,79.40,-3.68], "lengths": [31.165,22.577,21.455]},
+    "thumb": {
+      "opposition": [-34,21,-6],
+      "yaw": 40,
+      "cmc_offset": [0,24,-23],
+      "roll": -70,
+      "lengths": [24.378,30.815,28.396]
+    }
+  },
+  "finger_limits": {"spread": [-18,18], "mcp": [-5,95], "pip": [0,110], "dip": [0,80]},
+  "thumb_limits": {"opposition": [-20,85], "cmc": [-15,65], "mcp": [0,75], "ip": [0,80]},
+  "interface": {
+    "source": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.pdf",
+    "status": "Drawing-based reference only. Verify clocking, stack, wire exit and attachment on sample.",
+    "motor_diameter": 16, "motor_length": 19.1, "stator_ear_x": [0.75,2.25],
+    "stator_pcd": 19.2, "stator_angles": [45,135,225,315],
+    "output_pcd": 10.2, "output_angles": [30,150,210,270,330],
+    "clearance_diameter": 1.9, "bore_diameter": 16.4, "boss_diameter": 13.2,
+    "adapter_x": [9.55,11.05], "arm_x": [11.05,12.65],
+    "rear_keepout_x": [-12.7,-9.55], "head_limit_x": 13.25,
+    "flat_tail": {
+      "shoe_depth": 1.2, "width": 4.0, "thickness": 0.8,
+      "nominal_loop_projection": 2.5, "nominal_head_height": 0.5
+    },
+    "tip_allowance": 2, "wrist_y": [-25,0], "board_box": [[-24,4,9],[24,44,19]]
+  },
+  "screening": {"convergence_warning_deg": 0.4},
+  "poses": {
+    "neutral": {"index":[0,0,0,0], "middle":[0,0,0,0], "ring":[0,0,0,0], "little":[0,0,0,0], "thumb":[0,0,0,0]},
+    "personal": {
+      "index": [3.737150,0,0,0], "middle": [3.621018,0,0,0],
+      "ring": [3.270472,0,0,0], "little": [2.618752,0,0,0],
+      "thumb": [6.919502,8.063400,26.087655,22.377500]
+    },
+    "spread": {"index":[-5.82,0,0,0], "middle":[0.37,0,0,0], "ring":[5.52,0,0,0], "little":[10.43,0,0,0], "thumb":[-5,-12.56,24.26,9.79]},
+    "rest": {"index":[1.4,18,29,12], "middle":[1.4,22,31,14], "ring":[1.4,23,32,13], "little":[1.4,21,35,18], "thumb":[10.98,8.53,29.75,24.55]},
+    "pinch": {"index":[0,28,56,55], "middle":[0,23,29,12], "ring":[1,30,40,16], "little":[3,36,45,23], "thumb":[12,18,41,2]},
+    "fist": {"index":[0,59,94,61], "middle":[0,72,96,62], "ring":[0,76,90,55], "little":[0,72,85,50], "thumb":[6,65,60,20]}
+  }
+}

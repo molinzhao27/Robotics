@@ -1,0 +1,334 @@
+{
+ "schema": "slim.reach.support/1",
+ "key": "55246f209a0b5f165742d7a86aae989973b92efd29ecc894e9ee30917466ec93",
+ "verify_sha256": "9837afb6c2f39d019ecdc6ef32ca0ffa44ee68f8b05c92f334a307c3ebd80ed2",
+ "method_sha256": "6eb24eb12691fe8de416b7b14a764ba756df5ab5efb82a81b0e2a98da4c29794",
+ "poses": {
+  "index": {
+   "pair": [
+    "plate_index_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "gap_mm": 0.16809159630509138,
+   "first_interval_mm": [
+    -83.40365653014221,
+    -64.84169831079836
+   ],
+   "second_interval_mm": [
+    -64.67361677967763,
+    -49.39304228475505
+   ],
+   "support_plane_gap_mm": 0.16808153112073398,
+   "common_volume_mm3": 0,
+   "extrema_count": 1,
+   "finger": {
+    "feature": "Face",
+    "incident_surface_types": [
+     "BSPLINE"
+    ],
+    "outward_face_normals": [
+     [
+      -0.35681253331101515,
+      -0.9341323283643389,
+      -0.009033779762360436
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     0.0
+    ],
+    "largest_normal_change_deg": 0.0,
+    "cone_weights": [
+     1.0
+    ],
+    "normal_cone_residual": 2.930393067804655e-14
+   },
+   "thumb": {
+    "feature": "Edge",
+    "incident_surface_types": [
+     "CYLINDER",
+     "EXTRUSION"
+    ],
+    "outward_face_normals": [
+     [
+      0.8024169970248043,
+      0.5778526489147586,
+      0.14904119909572705
+     ],
+     [
+      -0.01630488706248959,
+      0.99596857372899,
+      -0.08820856422208072
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     34.16235639659259,
+     22.5191168576389
+    ],
+    "largest_normal_change_deg": 56.68147325423146,
+    "cone_weights": [
+     0.45832696506531884,
+     0.6719959814765812
+    ],
+    "normal_cone_residual": 2.0668265391943915e-08
+   }
+  },
+  "middle": {
+   "pair": [
+    "plate_middle_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "gap_mm": 0.15972904231136126,
+   "first_interval_mm": [
+    -103.54747792401692,
+    -84.77876596807755
+   ],
+   "second_interval_mm": [
+    -84.61904699094981,
+    -70.9287082962236
+   ],
+   "support_plane_gap_mm": 0.15971897712773853,
+   "common_volume_mm3": 0,
+   "extrema_count": 1,
+   "finger": {
+    "feature": "Face",
+    "incident_surface_types": [
+     "BSPLINE"
+    ],
+    "outward_face_normals": [
+     [
+      -0.6093568690016132,
+      -0.745440407046901,
+      0.27019031393131304
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     0.0
+    ],
+    "largest_normal_change_deg": 0.0,
+    "cone_weights": [
+     1.0
+    ],
+    "normal_cone_residual": 6.523900607596288e-14
+   },
+   "thumb": {
+    "feature": "Edge",
+    "incident_surface_types": [
+     "CYLINDER",
+     "EXTRUSION"
+    ],
+    "outward_face_normals": [
+     [
+      0.8343371731583483,
+      0.43691287232343745,
+      -0.33613780430683515
+     ],
+     [
+      0.13044794636319984,
+      0.9858053471663769,
+      -0.10569366484233086
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     22.34328687893688,
+     32.551740705196345
+    ],
+    "largest_normal_change_deg": 54.89502758413321,
+    "cone_weights": [
+     0.6576960438444482,
+     0.4646805193854553
+    ],
+    "normal_cone_residual": 2.4342618174440406e-08
+   }
+  },
+  "ring": {
+   "pair": [
+    "plate_ring_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "gap_mm": 0.16508275949400525,
+   "first_interval_mm": [
+    -101.40323863545655,
+    -83.10109447156741
+   ],
+   "second_interval_mm": [
+    -82.93602177725776,
+    -67.23286119960619
+   ],
+   "support_plane_gap_mm": 0.165072694309643,
+   "common_volume_mm3": 0,
+   "extrema_count": 1,
+   "finger": {
+    "feature": "Face",
+    "incident_surface_types": [
+     "BSPLINE"
+    ],
+    "outward_face_normals": [
+     [
+      -0.6341600393016973,
+      -0.7611434456283287,
+      0.13602095327524172
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     0.0
+    ],
+    "largest_normal_change_deg": 0.0,
+    "cone_weights": [
+     0.9999999999999997
+    ],
+    "normal_cone_residual": 2.440116088430172e-14
+   },
+   "thumb": {
+    "feature": "Edge",
+    "incident_surface_types": [
+     "CYLINDER",
+     "EXTRUSION"
+    ],
+    "outward_face_normals": [
+     [
+      0.9351396581864796,
+      0.2181995239749318,
+      -0.2791107081858151
+     ],
+     [
+      0.31639832070245927,
+      0.9484465848386655,
+      -0.01847101417182845
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     37.148385415942855,
+     22.32206508611296
+    ],
+    "largest_normal_change_deg": 59.47045050205576,
+    "cone_weights": [
+     0.44094132875624575,
+     0.7010729651277345
+    ],
+    "normal_cone_residual": 2.310269530811101e-08
+   }
+  },
+  "little": {
+   "pair": [
+    "plate_little_dip_cup",
+    "thumb_ip_pad"
+   ],
+   "gap_mm": 0.16153589779245175,
+   "first_interval_mm": [
+    -77.18934427338168,
+    -60.01802182450326
+   ],
+   "second_interval_mm": [
+    -59.856495991894974,
+    -43.199072561695246
+   ],
+   "support_plane_gap_mm": 0.1615258326082838,
+   "common_volume_mm3": 0,
+   "extrema_count": 1,
+   "finger": {
+    "feature": "Face",
+    "incident_surface_types": [
+     "BSPLINE"
+    ],
+    "outward_face_normals": [
+     [
+      -0.8335763824311007,
+      -0.5501420442922564,
+      -0.04994142323779501
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     0.0
+    ],
+    "largest_normal_change_deg": 0.0,
+    "cone_weights": [
+     1.0
+    ],
+    "normal_cone_residual": 2.7723766417663922e-14
+   },
+   "thumb": {
+    "feature": "Edge",
+    "incident_surface_types": [
+     "CYLINDER",
+     "EXTRUSION"
+    ],
+    "outward_face_normals": [
+     [
+      0.9817382065919118,
+      -0.1860862962752253,
+      0.0395219439838936
+     ],
+     [
+      0.6254538051490534,
+      0.7789074170194803,
+      0.045943153315934945
+     ]
+    ],
+    "angle_to_outward_witness_deg": [
+     44.114210989513445,
+     17.79281773333313
+    ],
+    "largest_normal_change_deg": 61.907028722846604,
+    "cone_weights": [
+     0.3463854788757477,
+     0.7890535145249794
+    ],
+    "normal_cone_residual": 1.086114140693641e-08
+   }
+  }
+ },
+ "limits": "Unloaded positive clearance. A normal can lie between two edge face normals. Pressure and contact area under load are unknown.",
+ "retained_electronics": {
+  "plate_manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+  "exact_mesh_matches": {
+   "wrist_interposer": {
+    "stl_sha256": "2fc44c9a56dfa0d69fdabfc638676098a8535a1e9fcfe4de9b2f67705565c92b",
+    "triangles": 1372
+   },
+   "interposer_j1": {
+    "stl_sha256": "736ded43b07b2b51dfff2edd75f482a9310e5ba304e6dc53fdece4dd304ecd05",
+    "triangles": 12
+   },
+   "interposer_j6": {
+    "stl_sha256": "46fd090b404548ed4d337367bf8f87e01a517d7be9e16a2a9c53683ca7dfbb54",
+    "triangles": 12
+   },
+   "interposer_j2": {
+    "stl_sha256": "927182a914ed689a51b59ce5f9501c774587beb394cdbd014eb3ae78cceef236",
+    "triangles": 12
+   },
+   "interposer_j7": {
+    "stl_sha256": "7a13b381c0ccd4bc3a37d3360def05789893914e2817a3c628d0fb6a2f6415cd",
+    "triangles": 12
+   },
+   "interposer_j3": {
+    "stl_sha256": "0595793fc24fa5d097870bbf555aadf92796276d2d1b86cdf2c8da519f97b624",
+    "triangles": 12
+   },
+   "interposer_j8": {
+    "stl_sha256": "c308d7cd98e7ab966d42d217cdd04f9d7097c8d00632fe5ac589f3d933f1948b",
+    "triangles": 12
+   },
+   "interposer_j4": {
+    "stl_sha256": "04dd7c63eceda393b582d580715fb5f0048de3873a2366a7562273d7ca57f81f",
+    "triangles": 12
+   },
+   "interposer_j9": {
+    "stl_sha256": "fd383c317eab9e14def789ddd5ee914b5d5f94ea4ab944d4ec8d6aeed62a244e",
+    "triangles": 12
+   },
+   "interposer_j5": {
+    "stl_sha256": "5a5e4af483d94e2cdcf89150a197c27553436bc4804d7d17c9ea9589ca40dbb7",
+    "triangles": 12
+   },
+   "interposer_j10": {
+    "stl_sha256": "c5ec355c7e3926b192adab850f8e73af2081b7f63865ce040364d5b5bf70ef0d",
+    "triangles": 12
+   },
+   "wrist_loom_band": {
+    "stl_sha256": "00bc55862d6063c724af38abb085c872b3fe68b5cfb4ca83fa95b746e8afb759",
+    "triangles": 704
+   }
+  }
+ }
+}

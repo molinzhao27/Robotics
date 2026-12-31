@@ -1,0 +1,66 @@
+{
+  "production": {
+    "mechanism": {
+      "files_sha256": {
+        "manifest.json": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+        "assembly.step": "3cd65e14718ad695230af568ea33a27ba798a1bec36ed782e13af9b7aef331bd"
+      },
+      "step_readback": {
+        "max_center_delta_mm": 0.0003198001421989331,
+        "max_volume_delta_mm3": 6.697636854369193e-05,
+        "solids": 627
+      },
+      "parts": 412
+    },
+    "mechanical": {
+      "files_sha256": {
+        "manifest.json": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+        "assembly.step": "5785cd47a8dd40da276a7cfeaf92ddce51aa45968c176ebd1a34ffed2c3461f9",
+        "assembly.glb": "d33e9e51814a63a7a546360d17e4b6ea003cad6a18f2e4341b748805c2977c08"
+      },
+      "step_readback": {
+        "max_center_delta_mm": 0.0003198001421989331,
+        "max_volume_delta_mm3": 0.018447734854362352,
+        "solids": 658
+      },
+      "parts": 443
+    },
+    "working": {
+      "files_sha256": {
+        "manifest.json": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+        "working_hand.json": "0f2dccdf0235c0aad7e6f32da9d79d78d365fe7e12c9536486e8187547361afb",
+        "assembly.step": "3c2bfec94d0f5ef0c38ff77b9272bb9f3b7638311201cb10ef64a5b23147d881",
+        "assembly.glb": "441019c7d311b8a782b2dba4f17dd87bbaf0e0c53a344a59d22b83eb3edfdf91"
+      },
+      "step_readback": {
+        "max_center_delta_mm": 0.0003198001421989331,
+        "max_volume_delta_mm3": 0.010513702408843528,
+        "solids": 631
+      },
+      "parts": 416
+    }
+  },
+  "wire_stamp": "0ba8aacb2a20a409",
+  "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+  "inventory_file_sha256": "71d07a1f01666f4a07bf4c2ec65be07531f3fcea36b0f6877e2bbfc4969b4d00",
+  "parents": {
+    "bare_manifest_sha256": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+    "plate_manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+    "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+    "wire_stamp": "0ba8aacb2a20a409",
+    "sources_table_sha256": "91e875ec94aee1024a30e0ce7b9d16ce7c6377da5a61e9a2f185c7c9fb9d2ab3"
+  },
+  "rejected": {
+    "mechanism_as_working": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong profile, variant, pose or guard"
+    },
+    "mechanical_as_working": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong profile, variant, pose or guard"
+    }
+  },
+  "scope": "File hashes verified here. Solid counts and deltas from the matching export receipts."
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 439" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#222"><rect width="760" height="439" fill="#fff"/>
+<rect x="111.0" y="103.3" width="208.0" height="247.0" fill="#d9dcde" stroke="#333" stroke-width=".8" />
+<rect x="127.9" y="350.3" width="174.2" height="1.3" fill="#9aa1a6" stroke="#333" stroke-width=".8" />
+<rect x="75.3" y="237.2" width="35.7" height="19.5" fill="#d9dcde" stroke="#333" stroke-width=".8" />
+<rect x="46.0" y="103.3" width="62.4" height="133.9" fill="#f3c98b" stroke="#333" stroke-width=".8" />
+<rect x="46.0" y="81.2" width="55.9" height="22.1" fill="#f3c98b" stroke="#333" stroke-width=".8" />
+<rect x="85.0" y="263.2" width="24.7" height="87.1" fill="#a9c7e8" stroke="#333" stroke-width=".8" />
+<rect x="85.0" y="350.3" width="33.8" height="46.2" fill="#a9c7e8" stroke="#333" stroke-width=".8" />
+<rect x="319.0" y="237.2" width="35.7" height="19.5" fill="#d9dcde" stroke="#333" stroke-width=".8" />
+<rect x="321.6" y="103.3" width="62.4" height="133.9" fill="#f3c98b" stroke="#333" stroke-width=".8" />
+<rect x="328.1" y="81.2" width="55.9" height="22.1" fill="#f3c98b" stroke="#333" stroke-width=".8" />
+<rect x="320.3" y="263.2" width="24.7" height="87.1" fill="#a9c7e8" stroke="#333" stroke-width=".8" />
+<rect x="311.2" y="350.3" width="33.8" height="46.2" fill="#a9c7e8" stroke="#333" stroke-width=".8" />
+<rect x="33.0" y="50.7" width="364.0" height="30.5" fill="#eceff1" stroke="#333" stroke-width=".8" />
+<circle cx="197.4" cy="91.7" r="5.2" fill="#c0392b"/>
+<circle cx="209.2" cy="91.7" r="5.2" fill="#c0392b"/>
+<circle cx="220.8" cy="91.7" r="5.2" fill="#c0392b"/>
+<circle cx="232.6" cy="91.7" r="5.2" fill="#c0392b"/>
+<line x1="7" x2="423" y1="396.5" y2="396.5" stroke="#333" stroke-width="2"/>
+<text x="449" y="68">steel rule on its edge, across both rails</text>
+<line x1="397.0" y1="63.7" x2="443.8" y2="63.7" stroke="#777" stroke-width=".7"/>
+<text x="449" y="96">highest wire: at least 0.40 below the rule</text>
+<line x1="238.4" y1="91.7" x2="443.8" y2="91.7" stroke="#777" stroke-width=".7"/>
+<text x="449" y="114">motor back, nominally 1.70 below the rule</text>
+<line x1="312.5" y1="109.8" x2="443.8" y2="109.8" stroke="#777" stroke-width=".7"/>
+<text x="449" y="166">tail_gauge, measure its height (nominal 12.00)</text>
+<line x1="384.0" y1="162.5" x2="443.8" y2="162.5" stroke="#777" stroke-width=".7"/>
+<text x="449" y="251">the four ears carry tail_gauge, like the metal seat</text>
+<line x1="354.1" y1="247.0" x2="443.8" y2="247.0" stroke="#777" stroke-width=".7"/>
+<text x="449" y="310">cup_trial holds the fixed barrel and rim</text>
+<line x1="345.0" y1="305.5" x2="443.8" y2="305.5" stroke="#777" stroke-width=".7"/>
+<text x="449" y="355">output face hangs free, 3.45 above the table</text>
+<line x1="300.8" y1="351.0" x2="443.8" y2="351.0" stroke="#777" stroke-width=".7"/>
+<text x="20" y="431">Section through the rails, motor standing back up. Ears drawn at their true radius.</text></svg>

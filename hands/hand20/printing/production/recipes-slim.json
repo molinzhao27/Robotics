@@ -1,0 +1,41 @@
+{
+  "schema": "hand20.recipes.v1",
+  "profile": "slim",
+  "sets": [
+    {
+      "name": "tips",
+      "match": ["thumb_ip_tip"],
+      "down": "-y",
+      "support": "none",
+      "why": "Open mouth down, nose up. Printed palm-down, an earlier thumb tip lost walls."
+    },
+    {
+      "name": "tips",
+      "match": ["index_dip_tip", "middle_dip_tip", "ring_dip_tip", "little_dip_tip"],
+      "down": "-y",
+      "support": "none",
+      "why": "Open end down, nose up. Screw holes have self-supporting roofs."
+    },
+    {
+      "name": "flats",
+      "match": ["*_mcp_cheek", "*_pip_cheek"],
+      "down": "+x",
+      "support": "none",
+      "why": "Flat metal-facing side down."
+    },
+    {
+      "name": "flats",
+      "match": ["palm_guard"],
+      "down": "+z",
+      "support": "none",
+      "why": "Flush outer face down."
+    },
+    {
+      "name": "palm",
+      "match": ["palm_frame"],
+      "down": "-z",
+      "support": "part",
+      "why": "Palm side down, so layers run along the fingers and carry the bending load. The raised floor and the thumb land need support."
+    }
+  ]
+}

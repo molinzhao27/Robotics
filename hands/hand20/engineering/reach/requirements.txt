@@ -1,0 +1,2 @@
+# Optional dependency for crosscheck.py, in addition to the HAND20 base requirements.
+python-fcl==0.7.0.11

@@ -1,0 +1,5 @@
+# Reuse the tested NumPy and SciPy pins without installing the CAD stack.
+-c ../requirements.txt
+numpy
+scipy
+fast-simplification==0.2.0

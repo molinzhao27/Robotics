@@ -1,0 +1,30 @@
+{
+  "variant": "working",
+  "part_count": 416,
+  "solved_looms": 25,
+  "wire_stamp": "0ba8aacb2a20a409",
+  "bank_sha256": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+  "wire_metadata_sha256": "5d5bf0a7983a2b768193e43ca7cdfaa7afe4363f952027fcf12952a37cc46618",
+  "manifest_sha256": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+  "profile_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+  "waypoints_sha256": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "reach_key": "55246f209a0b5f165742d7a86aae989973b92efd29ecc894e9ee30917466ec93",
+  "motor_approval": false,
+  "parents": {
+    "bare_manifest_sha256": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+    "plate_manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+    "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+    "sources_table_sha256": "91e875ec94aee1024a30e0ce7b9d16ce7c6377da5a61e9a2f185c7c9fb9d2ab3",
+    "wire_stamp": "0ba8aacb2a20a409"
+  },
+  "parent_receipt_sha256": "0f2dccdf0235c0aad7e6f32da9d79d78d365fe7e12c9536486e8187547361afb",
+  "inventory_file_sha256": "71d07a1f01666f4a07bf4c2ec65be07531f3fcea36b0f6877e2bbfc4969b4d00",
+  "inventory_sha256": "82c68eb651d7b20aaf57c763ee90f94483829aa17ca5114e3a346624b5c70b59",
+  "allowlist_file_sha256": "51c9f62bbb9c1e419bc4cd48a70728741cf1418ca8ad4c6d9f268b279426f099",
+  "method": "166c4117d7058d1bfa3507548890986188dce09f4821f2969efbd5b555b07a59",
+  "scene": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+  "hinges": 20,
+  "clear": 44,
+  "readbacks": 88,
+  "phase": "readback"
+}

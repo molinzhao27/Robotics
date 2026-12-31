@@ -1,0 +1,33 @@
+{
+  "allowlist": "51c9f62bbb9c1e419bc4cd48a70728741cf1418ca8ad4c6d9f268b279426f099",
+  "bank": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+  "cleared": 56,
+  "direct": "f1e6cd79e27963dbce3badd35ddb95ae41fe1ce7d780b54dcd67dd27f4b619c4",
+  "display": "b5afc52ef57ad50c0fa31a4da30f085effc33ab500eac41962664580ac455e21",
+  "guard": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+  "inventory": "71d07a1f01666f4a07bf4c2ec65be07531f3fcea36b0f6877e2bbfc4969b4d00",
+  "manifest": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+  "method": "166c4117d7058d1bfa3507548890986188dce09f4821f2969efbd5b555b07a59",
+  "motor_approval": false,
+  "mount": "HAND20_R120_L8",
+  "parent_receipt": "0f2dccdf0235c0aad7e6f32da9d79d78d365fe7e12c9536486e8187547361afb",
+  "physical_release": false,
+  "profile": "065c7ac18f44363fc9144e2e4ec0b74dd28e2f8f62b390d5ad4f671f95edc6c5",
+  "program": "2ac2b141c2a092dd7b45f3d02f0602f240517d315aa078c186094be82e7e30c0",
+  "program_release": "696bce0fa6a28483e06f910e1e8b3313f636890a8177af33b9cecbc9f815acf7",
+  "program_tests": "52b3073fe13dc8d45e28990e6d257b2767b6c30da7b2c495259f5c6cd611febe",
+  "scene": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+  "schema": "hand20.viewer.r120l8.registration.v1",
+  "skeleton": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+  "stamp": "0ba8aacb2a20a409",
+  "sweep_software": {
+    "guard.py": "402365eb17908c803e06316add543c821def0f4483fe175abb2da3c987f92e1e",
+    "operate.py": "f46df4de5a84dda83f09061680b3fca1d2b92882c8a0d5cfd7a3d0878877e1d1",
+    "production.py": "95d5def516bd0146652b9173cbea852ee26068c02ad1450a4dfa1bf904e415c7",
+    "sweep.py": "c6c45e771f0f74d571366d76c9874cad6d93adbf46e18ec291eb73649a1373ba"
+  },
+  "table": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "viewer_hinges": "49a2c61666fc8158b3504413fd5ca4e279305b6cb4b2536741b4e9d3c1eee0f7",
+  "viewer_routes": "84257813daa0d7c4399ff24659337e9807b23c29ea0ce258b4df57fe62f7b950",
+  "wire_summary": "5d5bf0a7983a2b768193e43ca7cdfaa7afe4363f952027fcf12952a37cc46618"
+}

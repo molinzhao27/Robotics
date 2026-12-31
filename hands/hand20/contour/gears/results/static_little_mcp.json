@@ -1,0 +1,8 @@
+{
+ "overlaps_mm3": {
+  "dowel|proximal_body": 7.0541
+ },
+ "pinion_outside_A1_envelope_mm3": 5.332,
+ "joint_gear_outside_A1_envelope_mm3": 2.128,
+ "seconds": 8.8
+}

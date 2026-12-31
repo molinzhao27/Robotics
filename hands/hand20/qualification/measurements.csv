@@ -1,0 +1,41 @@
+sample_id,part_or_interface,quantity,nominal,unit,reading_1,reading_2,reading_3,absolute_bound,notes
+,01,plate_X,50,mm,,,,,spool and compensation
+,01,plate_Y,41,mm,,,,,nozzle and layer profile
+,01,plate_Z,4,mm,,,,,first layer setting
+,01,first free pass by row,,mm,,,,,record actual pin or screw OD and engraved addition
+,01,first free slot by swatch,,mm,,,,,material and seam orientation
+,02,ear width,16,mm,,,,,
+,02,ear height,16,mm,,,,,
+,02,socket,7.4,mm,,,,,
+,03,peg,7,mm,,,,,
+,02+03,overall,19.1,mm,,,,,
+,04,bore,16.4,mm,,,,,inspect webs first
+,04,witness positions,19.2,mm,,,,,pitch circle and alignment only
+,02+03 in 04,protrusion,6.3,mm,,,,,record removal clearance
+,sample,barrel OD,16,mm,,,,,0.001 mm micrometer at several stations (+0/-0.01)
+,sample,stack,19.1,mm,,,,,reference length incl projection (published axial tols: 5 +0/-0.07 & 14.8 +/-0.1)
+,sample,near ear station,7.3,mm,,,,,derived from output end (drawing 7.20 untol from fixed shoulder + 0.10 proj)
+,sample,far ear station,8.8,mm,,,,,derived from output end (7.20 shoulder + 1.50 ear + 0.10 proj)
+,sample,ear spans,16,mm,,,,,both axes
+,sample,lead exit and bend envelope,,mm,,,,,record X Y Z
+,05,line distance,50,mm,,,,,perpendicular to force
+,05,first motion CW,,N,,,,,starting angle
+,05,first motion CCW,,N,,,,,starting angle
+,G1,front OD,16,mm,,,,,two axes at 3 and 6 above the ears
+,G1,front height,8.8,mm,,,,,ear seat to output face
+,G1,ear thickness,1.5,mm,,,,,all four after trimming the first layer
+,G1,output hole floor,2.2,mm,,,,,depth from the output face at all five
+,G1,halves aligned,,mm,,,,,largest step across the joint against two flats
+,G2,barrel bore,16.05,mm,,,,,trial 16.20
+,G2,land bore,13.25,mm,,,,,trial 13.40
+,G2,bore to land runout,,mm,,,,,total indicator reading
+,sample,ear hole PCD,19.2,mm,,,,,optical or pin method
+,sample,output hole PCD,10.2,mm,,,,,optical or pin method
+,sample,output face OD,13.4,mm,,,,,0.001 mm micrometer turning face only (+0/-0.005)
+,sample,output projection,0.1,mm,,,,,four places (+0.005/-0.040)
+,sample,output thread depth,2.2,mm,,,,,2.20 MAX screw engagement limit only (no pub min / STEP 2.40 open-thru); HOLD pin/thread entry pending Q9 & stopped procedure
+,sample,output face runout axial,,mm,,,,,supplier-approved rotation only
+,sample,output face runout radial,,mm,,,,,supplier-approved rotation only
+,sample,insert height at blank station,,mm,,,,,relative to output face
+,screw lot,under-head length,5,mm,,,,,every screw
+,stack,adapter plus arm,3.1,mm,,,,,at all five holes

@@ -1,0 +1,7 @@
+# Drawing generation and PDF/DXF readback on CPython 3.12.
+# Add requirements.txt when projecting the CAD source.
+-c requirements.txt
+numpy
+ezdxf==1.4.5
+reportlab==5.2.0
+PyMuPDF==1.28.0

@@ -1,0 +1,263 @@
+{
+  "table_sha256": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "stamp": "0ba8aacb2a20a409",
+  "guard": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+  "negative_tests": {
+    "mutated slim/architecture/profile.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input slim/architecture/profile.json"
+    },
+    "mutated slim/profile.py": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input slim/profile.py"
+    },
+    "mutated slim/thumb.py": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input slim/thumb.py"
+    },
+    "mutated slim/wiring/routes.py": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input slim/wiring/routes.py"
+    },
+    "mutated slim/wiring/shapes.npz": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input slim/wiring/shapes.npz"
+    },
+    "mutated slim/wiring/summary.json": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input slim/wiring/summary.json"
+    },
+    "mutated slim/architecture/motion_guard.py": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input slim/architecture/motion_guard.py"
+    },
+    "sub_microdegree_change": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered waypoint table"
+    },
+    "drop_approach": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered waypoint table"
+    },
+    "stale_reach_key": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered waypoint table"
+    },
+    "route_removed": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered waypoint table"
+    },
+    "false_contact": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered waypoint table"
+    },
+    "restored_full_middle_fan": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered waypoint table"
+    },
+    "interpolation_changed": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "unregistered waypoint table"
+    },
+    "NaN": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "only finite values allowed"
+    },
+    "overflow": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "only finite values allowed"
+    },
+    "duplicate_key": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "duplicate JSON key"
+    },
+    "contact_substituted_for_display": {
+      "rejected": true,
+      "kind": "ValueError",
+      "reason": "wrong or stale input round_ok.json"
+    }
+  },
+  "exact_dwell_instances": 204,
+  "signed_leg_instances": 640,
+  "max_lag_formula_error_deg": 2.1316282072803006e-14,
+  "source_count": 41,
+  "g1_routes": {
+    "neutral": {
+      "g1_nodes": 5096,
+      "fixed_nodes": 2926
+    },
+    "open": {
+      "g1_nodes": 5060,
+      "fixed_nodes": 2926
+    },
+    "round_ok": {
+      "g1_nodes": 4757,
+      "fixed_nodes": 2926
+    },
+    "rest": {
+      "g1_nodes": 4741,
+      "fixed_nodes": 2926
+    },
+    "personal": {
+      "g1_nodes": 5034,
+      "fixed_nodes": 2926
+    },
+    "hero": {
+      "g1_nodes": 4760,
+      "fixed_nodes": 2926
+    },
+    "spread": {
+      "g1_nodes": 5063,
+      "fixed_nodes": 2926
+    },
+    "fist": {
+      "g1_nodes": 4890,
+      "fixed_nodes": 2926
+    },
+    "open+fan": {
+      "g1_nodes": 5075,
+      "fixed_nodes": 2926
+    },
+    "rest+fan": {
+      "g1_nodes": 4741,
+      "fixed_nodes": 2926
+    },
+    "fist+fan": {
+      "g1_nodes": 4890,
+      "fixed_nodes": 2926
+    },
+    "fold": {
+      "g1_nodes": 4968,
+      "fixed_nodes": 2926
+    },
+    "fold+fan": {
+      "g1_nodes": 4968,
+      "fixed_nodes": 2926
+    },
+    "near_ok": {
+      "g1_nodes": 4833,
+      "fixed_nodes": 2926
+    },
+    "block_pre": {
+      "g1_nodes": 4882,
+      "fixed_nodes": 2926
+    },
+    "block_grip": {
+      "g1_nodes": 4907,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_index": {
+      "g1_nodes": 4754,
+      "fixed_nodes": 2926
+    },
+    "near_index": {
+      "g1_nodes": 4757,
+      "fixed_nodes": 2926
+    },
+    "pinch_index": {
+      "g1_nodes": 4757,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_index+fan": {
+      "g1_nodes": 4757,
+      "fixed_nodes": 2926
+    },
+    "near_index+fan": {
+      "g1_nodes": 4760,
+      "fixed_nodes": 2926
+    },
+    "pinch_index+fan": {
+      "g1_nodes": 4760,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_middle": {
+      "g1_nodes": 4803,
+      "fixed_nodes": 2926
+    },
+    "near_middle": {
+      "g1_nodes": 4795,
+      "fixed_nodes": 2926
+    },
+    "pinch_middle": {
+      "g1_nodes": 4790,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_middle+fan": {
+      "g1_nodes": 4801,
+      "fixed_nodes": 2926
+    },
+    "near_middle+fan": {
+      "g1_nodes": 4793,
+      "fixed_nodes": 2926
+    },
+    "pinch_middle+fan": {
+      "g1_nodes": 4788,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_ring": {
+      "g1_nodes": 4892,
+      "fixed_nodes": 2926
+    },
+    "near_ring": {
+      "g1_nodes": 4883,
+      "fixed_nodes": 2926
+    },
+    "pinch_ring": {
+      "g1_nodes": 4880,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_ring+fan": {
+      "g1_nodes": 4892,
+      "fixed_nodes": 2926
+    },
+    "near_ring+fan": {
+      "g1_nodes": 4883,
+      "fixed_nodes": 2926
+    },
+    "pinch_ring+fan": {
+      "g1_nodes": 4880,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_little": {
+      "g1_nodes": 4869,
+      "fixed_nodes": 2926
+    },
+    "near_little": {
+      "g1_nodes": 4844,
+      "fixed_nodes": 2926
+    },
+    "pinch_little": {
+      "g1_nodes": 4835,
+      "fixed_nodes": 2926
+    },
+    "pregrasp_little+fan": {
+      "g1_nodes": 4864,
+      "fixed_nodes": 2926
+    },
+    "near_little+fan": {
+      "g1_nodes": 4839,
+      "fixed_nodes": 2926
+    },
+    "pinch_little+fan": {
+      "g1_nodes": 4830,
+      "fixed_nodes": 2926
+    }
+  }
+}

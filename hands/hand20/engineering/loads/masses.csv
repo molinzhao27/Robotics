@@ -1,0 +1,377 @@
+name,link,group,rotor,material,volume_mm3,density_g_cm3,mass_g,x_mm,y_mm,z_mm
+drive_index_dip_contacts,index_pip,drive,,plated copper (assumed),0.628319,,0.01,-9.5,25.241,-0.0
+drive_index_dip_rotor,index_dip,drive,index_dip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_index_dip_stator,index_pip,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,25.241,0.0
+drive_index_mcp_contacts,index_spread,drive,,plated copper (assumed),0.628319,,0.01,-9.5,24.0,0.0
+drive_index_mcp_rotor,index_mcp,drive,index_mcp,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_index_mcp_stator,index_spread,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,24.0,-0.0
+drive_index_pip_contacts,index_mcp,drive,,plated copper (assumed),0.628319,,0.01,-9.5,46.064,-0.0
+drive_index_pip_rotor,index_pip,drive,index_pip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_index_pip_stator,index_mcp,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,46.064,-0.0
+drive_index_spread_contacts,palm,drive,,plated copper (assumed),0.628319,,0.01,-40.5,68.55,-8.87
+drive_index_spread_rotor,index_spread,drive,index_spread,SUS304 output,308.561219,,2.4,-0.07274,0.0,8.321905
+drive_index_spread_stator,palm,drive,,SUS304 / motor assembly,3488.578083,,23.59,-40.5,68.55,-0.247286
+drive_little_dip_contacts,little_pip,drive,,plated copper (assumed),0.628319,,0.01,-9.5,22.577,0.0
+drive_little_dip_rotor,little_dip,drive,little_dip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_little_dip_stator,little_pip,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,22.577,0.0
+drive_little_mcp_contacts,little_spread,drive,,plated copper (assumed),0.628319,,0.01,-9.5,24.0,0.0
+drive_little_mcp_rotor,little_mcp,drive,little_mcp,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_little_mcp_stator,little_spread,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,24.0,0.0
+drive_little_pip_contacts,little_mcp,drive,,plated copper (assumed),0.628319,,0.01,-9.5,31.165,0.0
+drive_little_pip_rotor,little_pip,drive,little_pip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_little_pip_stator,little_mcp,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,31.165,0.0
+drive_little_spread_contacts,palm,drive,,plated copper (assumed),0.628319,,0.01,40.5,55.4,-13.18
+drive_little_spread_rotor,little_spread,drive,little_spread,SUS304 output,308.561219,,2.4,-0.07274,0.0,8.321905
+drive_little_spread_stator,palm,drive,,SUS304 / motor assembly,3488.578083,,23.59,40.5,55.4,-4.557286
+drive_middle_dip_contacts,middle_pip,drive,,plated copper (assumed),0.628319,,0.01,-9.5,27.344,-0.0
+drive_middle_dip_rotor,middle_dip,drive,middle_dip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_middle_dip_stator,middle_pip,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,27.344,-0.0
+drive_middle_mcp_contacts,middle_spread,drive,,plated copper (assumed),0.628319,,0.01,-9.5,24.0,0.0
+drive_middle_mcp_rotor,middle_mcp,drive,middle_mcp,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_middle_mcp_stator,middle_spread,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,24.0,-0.0
+drive_middle_pip_contacts,middle_mcp,drive,,plated copper (assumed),0.628319,,0.01,-9.5,49.956,-0.0
+drive_middle_pip_rotor,middle_pip,drive,middle_pip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_middle_pip_stator,middle_mcp,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,49.956,0.0
+drive_middle_spread_contacts,palm,drive,,plated copper (assumed),0.628319,,0.01,-13.5,70.76,-8.03
+drive_middle_spread_rotor,middle_spread,drive,middle_spread,SUS304 output,308.561219,,2.4,-0.07274,0.0,8.321905
+drive_middle_spread_stator,palm,drive,,SUS304 / motor assembly,3488.578083,,23.59,-13.5,70.76,0.592714
+drive_ring_dip_contacts,ring_pip,drive,,plated copper (assumed),0.628319,,0.01,-9.5,25.489,-0.0
+drive_ring_dip_rotor,ring_dip,drive,ring_dip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_ring_dip_stator,ring_pip,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,25.489,-0.0
+drive_ring_mcp_contacts,ring_spread,drive,,plated copper (assumed),0.628319,,0.01,-9.5,24.0,-0.0
+drive_ring_mcp_rotor,ring_mcp,drive,ring_mcp,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_ring_mcp_stator,ring_spread,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,24.0,-0.0
+drive_ring_pip_contacts,ring_mcp,drive,,plated copper (assumed),0.628319,,0.01,-9.5,45.778,-0.0
+drive_ring_pip_rotor,ring_pip,drive,ring_pip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_ring_pip_stator,ring_mcp,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,45.778,-0.0
+drive_ring_spread_contacts,palm,drive,,plated copper (assumed),0.628319,,0.01,13.5,66.24,-9.5
+drive_ring_spread_rotor,ring_spread,drive,ring_spread,SUS304 output,308.561219,,2.4,-0.07274,0.0,8.321905
+drive_ring_spread_stator,palm,drive,,SUS304 / motor assembly,3488.578083,,23.59,13.5,66.24,-0.877286
+drive_thumb_cmc_contacts,thumb_opposition,drive,,plated copper (assumed),0.628319,,0.01,-9.5,24.0,-23.0
+drive_thumb_cmc_rotor,thumb_cmc,drive,thumb_cmc,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_thumb_cmc_stator,thumb_opposition,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,24.0,-23.0
+drive_thumb_ip_contacts,thumb_mcp,drive,,plated copper (assumed),0.628319,,0.01,-9.5,30.815,-0.0
+drive_thumb_ip_rotor,thumb_ip,drive,thumb_ip,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_thumb_ip_stator,thumb_mcp,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.877286,30.815,-0.0
+drive_thumb_mcp_contacts,thumb_cmc,drive,,plated copper (assumed),0.628319,,0.01,-3.249191,24.378,-8.92708
+drive_thumb_mcp_rotor,thumb_mcp,drive,thumb_mcp,SUS304 output,308.561219,,2.4,8.321905,0.0,0.07274
+drive_thumb_mcp_stator,thumb_cmc,drive,,SUS304 / motor assembly,3488.578083,,23.59,-0.30005,24.378,-0.82438
+drive_thumb_opposition_contacts,palm,drive,,plated copper (assumed),0.628319,,0.01,-34.0,21.0,3.5
+drive_thumb_opposition_rotor,thumb_opposition,drive,thumb_opposition,SUS304 output,308.561219,,2.4,0.07274,0.0,-8.321905
+drive_thumb_opposition_stator,palm,drive,,SUS304 / motor assembly,3488.578083,,23.59,-34.0,21.0,-5.122714
+index_dip_arm,index_dip,finger,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+index_dip_ear_screw_1,index_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,32.029225,6.788225
+index_dip_ear_screw_2,index_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,18.452775,6.788225
+index_dip_ear_screw_3,index_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,18.452775,-6.788225
+index_dip_ear_screw_4,index_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,32.029225,-6.788225
+index_dip_rotor_adapter,index_dip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+index_dip_rotor_screw_1,index_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+index_dip_rotor_screw_2,index_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+index_dip_rotor_screw_3,index_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+index_dip_rotor_screw_4,index_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+index_dip_rotor_screw_5,index_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+index_dip_tip,index_dip,finger,,PETG,1207.901891,1.23,1.48571933,-0.406389,17.323245,-0.133563
+index_dip_tip_screw_1,index_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,-2.25
+index_dip_tip_screw_2,index_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,2.25
+index_mcp_arm,index_mcp,finger,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+index_mcp_arm_screw_1,index_mcp,finger,,Black oxide alloy steel,52.244493,7.85,0.41011927,0.557724,15.0,-2.25
+index_mcp_arm_screw_2,index_mcp,finger,,Black oxide alloy steel,52.244493,7.85,0.41011927,0.557724,15.0,2.25
+index_mcp_bridge,index_mcp,finger,,PETG,1562.491128,1.23,1.92186409,0.820684,21.845336,-0.224973
+index_mcp_ear_screw_1,index_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,6.788225
+index_mcp_ear_screw_2,index_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,6.788225
+index_mcp_ear_screw_3,index_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,-6.788225
+index_mcp_ear_screw_4,index_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,-6.788225
+index_mcp_rotor_adapter,index_mcp,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+index_mcp_rotor_screw_1,index_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+index_mcp_rotor_screw_2,index_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+index_mcp_rotor_screw_3,index_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+index_mcp_rotor_screw_4,index_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+index_mcp_rotor_screw_5,index_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+index_pip_ear_screw_1,index_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,52.852225,6.788225
+index_pip_ear_screw_2,index_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,39.275775,6.788225
+index_pip_ear_screw_3,index_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,39.275775,-6.788225
+index_pip_ear_screw_4,index_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,52.852225,-6.788225
+index_pip_rotor_adapter,index_pip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+index_pip_rotor_screw_1,index_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+index_pip_rotor_screw_2,index_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+index_pip_rotor_screw_3,index_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+index_pip_rotor_screw_4,index_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+index_pip_rotor_screw_5,index_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+index_pip_seat,index_mcp,finger,,7075-T6 aluminium,424.097319,2.81,1.19171347,-0.5,41.756751,0.0
+index_pip_seat_screw_1,index_mcp,finger,,Black oxide alloy steel,27.111752,7.85,0.21282725,2.408724,32.864,-2.25
+index_pip_seat_screw_2,index_mcp,finger,,Black oxide alloy steel,27.111752,7.85,0.21282725,2.408724,32.864,2.25
+index_pip_yoke,index_pip,finger,,7075-T6 aluminium,946.035055,2.81,2.65835851,5.137823,13.587931,0.024456
+index_spread_ear_screw_1,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-47.288225,75.338225,0.4284
+index_spread_ear_screw_2,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-47.288225,61.761775,0.4284
+index_spread_ear_screw_3,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-33.711775,61.761775,0.4284
+index_spread_ear_screw_4,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-33.711775,75.338225,0.4284
+index_spread_rotor_adapter,index_spread,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,-0.137008,0.0,10.3
+index_spread_rotor_screw_1,index_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,4.41673,10.610104
+index_spread_rotor_screw_2,index_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,4.41673,10.610104
+index_spread_rotor_screw_3,index_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,5.1,0.0,10.610104
+index_spread_rotor_screw_4,index_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,-4.41673,10.610104
+index_spread_rotor_screw_5,index_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,-4.41673,10.610104
+index_spread_yoke,index_spread,finger,,7075-T6 aluminium,756.952955,2.81,2.1270378,-0.259861,13.41362,6.313213
+little_dip_arm,little_dip,finger,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+little_dip_ear_screw_1,little_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,29.365225,6.788225
+little_dip_ear_screw_2,little_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,15.788775,6.788225
+little_dip_ear_screw_3,little_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,15.788775,-6.788225
+little_dip_ear_screw_4,little_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,29.365225,-6.788225
+little_dip_rotor_adapter,little_dip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+little_dip_rotor_screw_1,little_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+little_dip_rotor_screw_2,little_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+little_dip_rotor_screw_3,little_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+little_dip_rotor_screw_4,little_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+little_dip_rotor_screw_5,little_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+little_dip_tip,little_dip,finger,,PETG,819.359653,1.23,1.00781237,-0.41198,15.762906,-0.102059
+little_dip_tip_screw_1,little_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,-2.25
+little_dip_tip_screw_2,little_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,2.25
+little_mcp_ear_screw_1,little_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,6.788225
+little_mcp_ear_screw_2,little_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,6.788225
+little_mcp_ear_screw_3,little_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,-6.788225
+little_mcp_ear_screw_4,little_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,-6.788225
+little_mcp_rotor_adapter,little_mcp,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+little_mcp_rotor_screw_1,little_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+little_mcp_rotor_screw_2,little_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+little_mcp_rotor_screw_3,little_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+little_mcp_rotor_screw_4,little_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+little_mcp_rotor_screw_5,little_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+little_mcp_yoke,little_mcp,finger,,7075-T6 aluminium,947.985627,2.81,2.66383961,5.127291,16.336172,0.024405
+little_pip_ear_screw_1,little_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,37.953225,6.788225
+little_pip_ear_screw_2,little_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,24.376775,6.788225
+little_pip_ear_screw_3,little_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,24.376775,-6.788225
+little_pip_ear_screw_4,little_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,37.953225,-6.788225
+little_pip_rotor_adapter,little_pip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+little_pip_rotor_screw_1,little_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+little_pip_rotor_screw_2,little_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+little_pip_rotor_screw_3,little_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+little_pip_rotor_screw_4,little_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+little_pip_rotor_screw_5,little_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+little_pip_yoke,little_pip,finger,,7075-T6 aluminium,836.484202,2.81,2.35052061,5.488156,12.389967,0.027659
+little_spread_ear_screw_1,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,33.711775,62.188225,-3.8816
+little_spread_ear_screw_2,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,33.711775,48.611775,-3.8816
+little_spread_ear_screw_3,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,47.288225,48.611775,-3.8816
+little_spread_ear_screw_4,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,47.288225,62.188225,-3.8816
+little_spread_rotor_adapter,little_spread,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,-0.137008,-0.0,10.3
+little_spread_rotor_screw_1,little_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,4.41673,10.610104
+little_spread_rotor_screw_2,little_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,4.41673,10.610104
+little_spread_rotor_screw_3,little_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,5.1,0.0,10.610104
+little_spread_rotor_screw_4,little_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,-4.41673,10.610104
+little_spread_rotor_screw_5,little_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,-4.41673,10.610104
+little_spread_yoke,little_spread,finger,,7075-T6 aluminium,756.952955,2.81,2.1270378,-0.259861,13.41362,6.313213
+middle_dip_arm,middle_dip,finger,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+middle_dip_ear_screw_1,middle_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,34.132225,6.788225
+middle_dip_ear_screw_2,middle_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,20.555775,6.788225
+middle_dip_ear_screw_3,middle_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,20.555775,-6.788225
+middle_dip_ear_screw_4,middle_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,34.132225,-6.788225
+middle_dip_rotor_adapter,middle_dip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+middle_dip_rotor_screw_1,middle_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+middle_dip_rotor_screw_2,middle_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+middle_dip_rotor_screw_3,middle_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+middle_dip_rotor_screw_4,middle_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+middle_dip_rotor_screw_5,middle_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+middle_dip_tip,middle_dip,finger,,PETG,1430.38083,1.23,1.75936842,-0.413172,18.143162,-0.143897
+middle_dip_tip_screw_1,middle_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,-2.25
+middle_dip_tip_screw_2,middle_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,2.25
+middle_mcp_arm,middle_mcp,finger,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+middle_mcp_arm_screw_1,middle_mcp,finger,,Black oxide alloy steel,52.244493,7.85,0.41011927,0.557724,15.0,-2.25
+middle_mcp_arm_screw_2,middle_mcp,finger,,Black oxide alloy steel,52.244493,7.85,0.41011927,0.557724,15.0,2.25
+middle_mcp_bridge,middle_mcp,finger,,PETG,1778.250932,1.23,2.18724865,0.73695,23.643959,-0.221943
+middle_mcp_ear_screw_1,middle_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,6.788225
+middle_mcp_ear_screw_2,middle_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,6.788225
+middle_mcp_ear_screw_3,middle_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,-6.788225
+middle_mcp_ear_screw_4,middle_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,-6.788225
+middle_mcp_rotor_adapter,middle_mcp,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+middle_mcp_rotor_screw_1,middle_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+middle_mcp_rotor_screw_2,middle_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+middle_mcp_rotor_screw_3,middle_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+middle_mcp_rotor_screw_4,middle_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+middle_mcp_rotor_screw_5,middle_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+middle_pip_ear_screw_1,middle_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,56.744225,6.788225
+middle_pip_ear_screw_2,middle_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,43.167775,6.788225
+middle_pip_ear_screw_3,middle_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,43.167775,-6.788225
+middle_pip_ear_screw_4,middle_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,56.744225,-6.788225
+middle_pip_rotor_adapter,middle_pip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+middle_pip_rotor_screw_1,middle_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+middle_pip_rotor_screw_2,middle_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+middle_pip_rotor_screw_3,middle_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+middle_pip_rotor_screw_4,middle_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+middle_pip_rotor_screw_5,middle_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+middle_pip_seat,middle_mcp,finger,,7075-T6 aluminium,424.097319,2.81,1.19171347,-0.5,45.648751,-0.0
+middle_pip_seat_screw_1,middle_mcp,finger,,Black oxide alloy steel,27.111752,7.85,0.21282725,2.408724,36.756,-2.25
+middle_pip_seat_screw_2,middle_mcp,finger,,Black oxide alloy steel,27.111752,7.85,0.21282725,2.408724,36.756,2.25
+middle_pip_yoke,middle_pip,finger,,7075-T6 aluminium,948.423643,2.81,2.66507044,5.126612,14.561467,0.024394
+middle_spread_ear_screw_1,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-20.288225,77.548225,1.2684
+middle_spread_ear_screw_2,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-20.288225,63.971775,1.2684
+middle_spread_ear_screw_3,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-6.711775,63.971775,1.2684
+middle_spread_ear_screw_4,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-6.711775,77.548225,1.2684
+middle_spread_rotor_adapter,middle_spread,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,-0.137008,0.0,10.3
+middle_spread_rotor_screw_1,middle_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,4.41673,10.610104
+middle_spread_rotor_screw_2,middle_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,4.41673,10.610104
+middle_spread_rotor_screw_3,middle_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,5.1,0.0,10.610104
+middle_spread_rotor_screw_4,middle_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,-4.41673,10.610104
+middle_spread_rotor_screw_5,middle_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,-4.41673,10.610104
+middle_spread_yoke,middle_spread,finger,,7075-T6 aluminium,756.952955,2.81,2.1270378,-0.259861,13.41362,6.313213
+palm_arm_1_insert,palm,palm,,Brass,31.337387,8.5,0.26636779,-18.0,-22.15,-8.0
+palm_arm_2_insert,palm,palm,,Brass,31.337387,8.5,0.26636779,-18.0,-22.15,8.0
+palm_arm_3_insert,palm,palm,,Brass,31.337387,8.5,0.26636779,18.0,-22.15,-8.0
+palm_arm_4_insert,palm,palm,,Brass,31.337387,8.5,0.26636779,18.0,-22.15,8.0
+palm_board_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-20.0,19.0,7.5
+palm_board_1_insulator,palm,palm,,PET sheet,7.55553,1.38,0.01042663,-20.0,19.0,9.75
+palm_board_1_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,-20.0,19.0,10.150312
+palm_board_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-20.0,29.0,7.5
+palm_board_2_insulator,palm,palm,,PET sheet,7.55553,1.38,0.01042663,-20.0,29.0,9.75
+palm_board_2_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,-20.0,29.0,10.150312
+palm_board_3_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,20.0,19.0,7.5
+palm_board_3_insulator,palm,palm,,PET sheet,7.55553,1.38,0.01042663,20.0,19.0,9.75
+palm_board_3_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,20.0,19.0,10.150312
+palm_board_4_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,20.0,29.0,7.5
+palm_board_4_insulator,palm,palm,,PET sheet,7.55553,1.38,0.01042663,20.0,29.0,9.75
+palm_board_4_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,20.0,29.0,10.150312
+palm_cuff_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-22.0,2.5,-13.1
+palm_cuff_1_screw,palm,palm,,Stainless steel,25.671162,7.85,0.20151862,-22.0,2.5,-14.962407
+palm_cuff_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,22.0,2.5,-13.1
+palm_cuff_2_screw,palm,palm,,Stainless steel,25.671162,7.85,0.20151862,22.0,2.5,-14.962407
+palm_frame,palm,palm,,PETG,55728.959409,1.23,68.54662007,0.064028,5.260089,-0.228343
+palm_guard,palm,palm,,PETG,1249.650499,1.23,1.53707011,0.0,23.542042,16.6
+palm_index_spread_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-35.0,54.85,-3.12
+palm_index_spread_1_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,-35.0,54.85,-0.100688
+palm_index_spread_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-46.0,54.85,-3.12
+palm_index_spread_2_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,-46.0,54.85,-0.100688
+palm_index_spread_seat,palm,palm,,7075-T6 aluminium,652.037067,2.81,1.83222416,-40.5,61.119295,0.13
+palm_lid_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-26.5,7.0,14.0
+palm_lid_1_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,-26.5,7.0,16.150312
+palm_lid_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-26.5,41.0,14.0
+palm_lid_2_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,-26.5,41.0,16.150312
+palm_lid_3_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,26.5,7.0,14.0
+palm_lid_3_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,26.5,7.0,16.150312
+palm_lid_4_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,26.5,41.0,14.0
+palm_lid_4_screw,palm,palm,,Blackened alloy steel,29.120431,7.85,0.22859538,26.5,41.0,16.150312
+palm_little_spread_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,46.0,41.7,-7.43
+palm_little_spread_1_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,46.0,41.7,-4.410688
+palm_little_spread_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,35.0,41.7,-7.43
+palm_little_spread_2_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,35.0,41.7,-4.410688
+palm_little_spread_seat,palm,palm,,7075-T6 aluminium,652.037067,2.81,1.83222416,40.5,47.969295,-4.18
+palm_middle_spread_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-8.0,57.06,-2.28
+palm_middle_spread_1_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,-8.0,57.06,0.739312
+palm_middle_spread_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-19.0,57.06,-2.28
+palm_middle_spread_2_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,-19.0,57.06,0.739312
+palm_middle_spread_seat,palm,palm,,7075-T6 aluminium,652.037067,2.81,1.83222416,-13.5,63.329295,0.97
+palm_ring_spread_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,19.0,52.54,-3.75
+palm_ring_spread_1_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,19.0,52.54,-0.730688
+palm_ring_spread_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,8.0,52.54,-3.75
+palm_ring_spread_2_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,8.0,52.54,-0.730688
+palm_ring_spread_seat,palm,palm,,7075-T6 aluminium,652.037067,2.81,1.83222416,13.5,58.809295,-0.5
+palm_shield_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-33.5,6.8,10.0
+palm_shield_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,33.5,6.8,10.0
+palm_shield_3_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-34.0,46.0,10.0
+palm_shield_4_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,34.0,33.5,10.0
+palm_thumb_opposition_1_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-19.969859,25.592946,-2.25
+palm_thumb_opposition_1_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,-19.969859,25.592946,-5.269312
+palm_thumb_opposition_2_insert,palm,palm,,Brass,19.603538,8.5,0.16663007,-27.040523,34.019435,-2.25
+palm_thumb_opposition_2_screw,palm,palm,,Blackened alloy steel,32.262023,7.85,0.25325688,-27.040523,34.019435,-5.269312
+palm_thumb_opposition_seat,palm,palm,,7075-T6 aluminium,652.037067,2.81,1.83222416,-28.30775,25.776365,-5.5
+palm_wrist_band,palm,palm,,Bronze pigmented polyurethane,86.854511,1.15,0.09988269,0.0,-5.0,0.0
+ring_dip_arm,ring_dip,finger,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+ring_dip_ear_screw_1,ring_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,32.277225,6.788225
+ring_dip_ear_screw_2,ring_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,18.700775,6.788225
+ring_dip_ear_screw_3,ring_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,18.700775,-6.788225
+ring_dip_ear_screw_4,ring_pip,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,32.277225,-6.788225
+ring_dip_rotor_adapter,ring_dip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+ring_dip_rotor_screw_1,ring_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+ring_dip_rotor_screw_2,ring_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+ring_dip_rotor_screw_3,ring_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+ring_dip_rotor_screw_4,ring_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+ring_dip_rotor_screw_5,ring_dip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+ring_dip_tip,ring_dip,finger,,PETG,1115.047018,1.23,1.37150783,-0.407321,16.95845,-0.128031
+ring_dip_tip_screw_1,ring_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,-2.25
+ring_dip_tip_screw_2,ring_dip,finger,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,2.25
+ring_mcp_arm,ring_mcp,finger,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+ring_mcp_arm_screw_1,ring_mcp,finger,,Black oxide alloy steel,52.244493,7.85,0.41011927,0.557724,15.0,-2.25
+ring_mcp_arm_screw_2,ring_mcp,finger,,Black oxide alloy steel,52.244493,7.85,0.41011927,0.557724,15.0,2.25
+ring_mcp_bridge,ring_mcp,finger,,PETG,1546.635998,1.23,1.90236228,0.827757,21.713448,-0.225229
+ring_mcp_ear_screw_1,ring_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,6.788225
+ring_mcp_ear_screw_2,ring_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,6.788225
+ring_mcp_ear_screw_3,ring_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,-6.788225
+ring_mcp_ear_screw_4,ring_spread,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,-6.788225
+ring_mcp_rotor_adapter,ring_mcp,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+ring_mcp_rotor_screw_1,ring_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+ring_mcp_rotor_screw_2,ring_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+ring_mcp_rotor_screw_3,ring_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+ring_mcp_rotor_screw_4,ring_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+ring_mcp_rotor_screw_5,ring_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+ring_pip_ear_screw_1,ring_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,52.566225,6.788225
+ring_pip_ear_screw_2,ring_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,38.989775,6.788225
+ring_pip_ear_screw_3,ring_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,38.989775,-6.788225
+ring_pip_ear_screw_4,ring_mcp,finger,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,52.566225,-6.788225
+ring_pip_rotor_adapter,ring_pip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+ring_pip_rotor_screw_1,ring_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+ring_pip_rotor_screw_2,ring_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+ring_pip_rotor_screw_3,ring_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+ring_pip_rotor_screw_4,ring_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+ring_pip_rotor_screw_5,ring_pip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+ring_pip_seat,ring_mcp,finger,,7075-T6 aluminium,424.097319,2.81,1.19171347,-0.5,41.470751,-0.0
+ring_pip_seat_screw_1,ring_mcp,finger,,Black oxide alloy steel,27.111752,7.85,0.21282725,2.408724,32.578,-2.25
+ring_pip_seat_screw_2,ring_mcp,finger,,Black oxide alloy steel,27.111752,7.85,0.21282725,2.408724,32.578,2.25
+ring_pip_yoke,ring_pip,finger,,7075-T6 aluminium,948.532544,2.81,2.66537645,5.126443,13.699822,0.024391
+ring_spread_ear_screw_1,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,6.711775,73.028225,-0.2016
+ring_spread_ear_screw_2,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,6.711775,59.451775,-0.2016
+ring_spread_ear_screw_3,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,20.288225,59.451775,-0.2016
+ring_spread_ear_screw_4,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,20.288225,73.028225,-0.2016
+ring_spread_rotor_adapter,ring_spread,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,-0.137008,0.0,10.3
+ring_spread_rotor_screw_1,ring_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,4.41673,10.610104
+ring_spread_rotor_screw_2,ring_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,4.41673,10.610104
+ring_spread_rotor_screw_3,ring_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,5.1,0.0,10.610104
+ring_spread_rotor_screw_4,ring_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,-4.41673,10.610104
+ring_spread_rotor_screw_5,ring_spread,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,-4.41673,10.610104
+ring_spread_yoke,ring_spread,finger,,7075-T6 aluminium,756.952955,2.81,2.1270378,-0.259861,13.41362,6.313213
+thumb_cmc_ear_screw_1,thumb_opposition,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,-16.211775
+thumb_cmc_ear_screw_2,thumb_opposition,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,-16.211775
+thumb_cmc_ear_screw_3,thumb_opposition,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,17.211775,-29.788225
+thumb_cmc_ear_screw_4,thumb_opposition,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,30.788225,-29.788225
+thumb_cmc_rotor_adapter,thumb_cmc,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,-0.0,0.137008
+thumb_cmc_rotor_screw_1,thumb_cmc,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+thumb_cmc_rotor_screw_2,thumb_cmc,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+thumb_cmc_rotor_screw_3,thumb_cmc,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-0.0,-5.1
+thumb_cmc_rotor_screw_4,thumb_cmc,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+thumb_cmc_rotor_screw_5,thumb_cmc,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+thumb_cmc_yoke,thumb_cmc,thumb,,7075-T6 aluminium,728.259844,2.81,2.04641016,5.688541,13.106189,-0.009309
+thumb_ip_arm,thumb_ip,thumb,,7075-T6 aluminium,473.687827,2.81,1.33106279,10.092987,6.622112,0.048842
+thumb_ip_ear_screw_1,thumb_mcp,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,37.603225,6.788225
+thumb_ip_ear_screw_2,thumb_mcp,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,24.026775,6.788225
+thumb_ip_ear_screw_3,thumb_mcp,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,24.026775,-6.788225
+thumb_ip_ear_screw_4,thumb_mcp,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-0.2016,37.603225,-6.788225
+thumb_ip_grip,thumb_ip,thumb,,"Polyurethane elastomer, nominal Shore A 55",469.591659,1.15,0.54003041,3.002629,21.346928,-2.079038
+thumb_ip_rotor_adapter,thumb_ip,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,0.0,0.137008
+thumb_ip_rotor_screw_1,thumb_ip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+thumb_ip_rotor_screw_2,thumb_ip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+thumb_ip_rotor_screw_3,thumb_ip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+thumb_ip_rotor_screw_4,thumb_ip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+thumb_ip_rotor_screw_5,thumb_ip,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+thumb_ip_tip,thumb_ip,thumb,,PETG,1485.193806,1.23,1.82678838,-0.742865,18.859473,-0.149484
+thumb_ip_tip_screw_1,thumb_ip,thumb,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,-2.25
+thumb_ip_tip_screw_2,thumb_ip,thumb,,Black oxide alloy steel,58.527678,7.85,0.45944227,-0.457742,15.0,2.25
+thumb_mcp_ear_screw_1,thumb_cmc,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-6.447796,31.166225,2.132268
+thumb_mcp_ear_screw_2,thumb_cmc,thumb,,SUSXM7 stainless steel,9.955403,,0.06,-6.447796,17.589775,2.132268
+thumb_mcp_ear_screw_3,thumb_cmc,thumb,,SUSXM7 stainless steel,9.955403,,0.06,6.309894,17.589775,-2.511152
+thumb_mcp_ear_screw_4,thumb_cmc,thumb,,SUSXM7 stainless steel,9.955403,,0.06,6.309894,31.166225,-2.511152
+thumb_mcp_rotor_adapter,thumb_mcp,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,10.3,-0.0,0.137008
+thumb_mcp_rotor_screw_1,thumb_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,2.55
+thumb_mcp_rotor_screw_2,thumb_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,4.41673,-2.55
+thumb_mcp_rotor_screw_3,thumb_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,0.0,-5.1
+thumb_mcp_rotor_screw_4,thumb_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,-2.55
+thumb_mcp_rotor_screw_5,thumb_mcp,transmission,,SUSXM7 stainless steel,11.966138,,0.07,10.610104,-4.41673,2.55
+thumb_mcp_yoke,thumb_mcp,thumb,,7075-T6 aluminium,948.032755,2.81,2.66397204,5.127218,16.173618,0.024404
+thumb_opposition_ear_screw_1,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-33.163305,30.563469,-5.7984
+thumb_opposition_ear_screw_2,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-24.436531,20.163305,-5.7984
+thumb_opposition_ear_screw_3,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-34.836695,11.436531,-5.7984
+thumb_opposition_ear_screw_4,palm,palm,,SUSXM7 stainless steel,9.955403,,0.06,-43.563469,21.836695,-5.7984
+thumb_opposition_rotor_adapter,thumb_opposition,transmission,,7075-T6 aluminium,158.672158,2.81,0.44586876,0.137008,-0.0,-10.3
+thumb_opposition_rotor_screw_1,thumb_opposition,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,4.41673,-10.610104
+thumb_opposition_rotor_screw_2,thumb_opposition,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,4.41673,-10.610104
+thumb_opposition_rotor_screw_3,thumb_opposition,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-5.1,-0.0,-10.610104
+thumb_opposition_rotor_screw_4,thumb_opposition,transmission,,SUSXM7 stainless steel,11.966138,,0.07,-2.55,-4.41673,-10.610104
+thumb_opposition_rotor_screw_5,thumb_opposition,transmission,,SUSXM7 stainless steel,11.966138,,0.07,2.55,-4.41673,-10.610104
+thumb_opposition_yoke,thumb_opposition,thumb,,7075-T6 aluminium,759.935925,2.81,2.13541995,-0.938639,13.47674,-17.925069
+wrist_interposer,palm,electronics,,FR-4,1634.285312,1.85,3.02342783,-0.0,24.0,10.6
+wrist_loom_band,palm,electronics,,elastomer,82.373096,1.15,0.09472906,-0.0,2.5,10.4

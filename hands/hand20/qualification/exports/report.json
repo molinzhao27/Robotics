@@ -1,0 +1,158 @@
+{
+  "units": "mm",
+  "cadquery": "2.8.0",
+  "trimesh": "5.2.6",
+  "bed_mm": [
+    260,
+    260,
+    260
+  ],
+  "profile": {
+    "basis": "HAND20 v1 drawing proxy, unmeasured. Ear band measured from output extremity.",
+    "diameter_mm": 16,
+    "length_mm": 19.1,
+    "ear_band_from_output_mm": [
+      7.3,
+      8.8
+    ],
+    "ear_box_mm": [
+      16,
+      16
+    ],
+    "rear_keepout_mm": 3.15,
+    "seat_diametral_clearance_mm": 0.4,
+    "peg_diametral_clearance_mm": 0.4,
+    "pivot_diametral_clearance_mm": 0.3,
+    "stator_witness_pcd_mm": 19.2,
+    "stator_witness_hole_mm": 1.9,
+    "uncertainty_mm": {
+      "diameter": null,
+      "length": null,
+      "ear_box_each_span": null,
+      "each_band_station": null,
+      "seat_print_diameter": null
+    }
+  },
+  "derived_mm": {
+    "bore": 16.4,
+    "front": 8.8,
+    "rear": 10.3,
+    "band": 1.5,
+    "ear_sweep": 22.627417,
+    "peg_bore": 7.4,
+    "pivot": 2.3,
+    "protrusion": 6.3,
+    "rear_stack": 22.25,
+    "rear_stack_interval": null,
+    "band_interval": null,
+    "rear_interval": null,
+    "ear_sweep_max": null,
+    "witness_web": 0.45,
+    "seat_diametral_gap_interval": null
+  },
+  "checks": {
+    "seated_dummy": "touching shoulders, no solid interference",
+    "pin_mm": [
+      2,
+      12
+    ],
+    "unloaded_arm_angles_deg_from_positive_x": [
+      135,
+      180,
+      225
+    ],
+    "pin_and_arm": "no interference with plate, pin or clamp land in checked poses"
+  },
+  "parts": [
+    {
+      "name": "01_ladder",
+      "stl": "01_ladder.stl",
+      "step": "01_ladder.step",
+      "size_mm": [
+        50.0,
+        41.0,
+        4.0
+      ],
+      "volume_mm3": 7669.034,
+      "triangles": 10084,
+      "bed_contact_mm2": 1933.29,
+      "mesh_volume_error_pct": 0.00206,
+      "step_roundtrip": true,
+      "single_valid_solid": true,
+      "watertight_oriented_single_mesh": true,
+      "downward_faces_above_bed": 0
+    },
+    {
+      "name": "02_front",
+      "stl": "02_front.stl",
+      "step": "02_front.step",
+      "size_mm": [
+        16.0,
+        16.0,
+        8.8
+      ],
+      "volume_mm3": 1473.278,
+      "triangles": 862,
+      "bed_contact_mm2": 213.02,
+      "mesh_volume_error_pct": 0.03285,
+      "step_roundtrip": true,
+      "single_valid_solid": true,
+      "watertight_oriented_single_mesh": true,
+      "downward_faces_above_bed": 0
+    },
+    {
+      "name": "03_rear",
+      "stl": "03_rear.stl",
+      "step": "03_rear.step",
+      "size_mm": [
+        15.9964,
+        15.9982,
+        14.3
+      ],
+      "volume_mm3": 2123.795,
+      "triangles": 1260,
+      "bed_contact_mm2": 193.88,
+      "mesh_volume_error_pct": 0.05967,
+      "step_roundtrip": true,
+      "single_valid_solid": true,
+      "watertight_oriented_single_mesh": true,
+      "downward_faces_above_bed": 0
+    },
+    {
+      "name": "04_seat",
+      "stl": "04_seat.stl",
+      "step": "04_seat.step",
+      "size_mm": [
+        84.0,
+        34.0,
+        4.0
+      ],
+      "volume_mm3": 10423.544,
+      "triangles": 3252,
+      "bed_contact_mm2": 2615.64,
+      "mesh_volume_error_pct": 0.0041,
+      "step_roundtrip": true,
+      "single_valid_solid": true,
+      "watertight_oriented_single_mesh": true,
+      "downward_faces_above_bed": 0
+    },
+    {
+      "name": "05_arm",
+      "stl": "05_arm.stl",
+      "step": "05_arm.step",
+      "size_mm": [
+        62.0,
+        12.0,
+        4.0
+      ],
+      "volume_mm3": 2849.386,
+      "triangles": 1636,
+      "bed_contact_mm2": 715.2,
+      "mesh_volume_error_pct": 0.00561,
+      "step_roundtrip": true,
+      "single_valid_solid": true,
+      "watertight_oriented_single_mesh": true,
+      "downward_faces_above_bed": 0
+    }
+  ]
+}

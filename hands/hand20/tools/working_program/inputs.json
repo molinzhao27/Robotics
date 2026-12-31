@@ -1,0 +1,31 @@
+{
+  "study": {
+    "proof/r120l8/poses.json": "86488fda1a437e42ce4f7ee98b33dc74ebe36fb23b53ac78fd85f46f46593d59",
+    "proof/r120l8/HAND20_R120_L8_NEUTRAL_readback.json": "cb149d90f0b69248b28f0eccf671198932305b12ac9a18df5e15adee588c6dea",
+    "proof/r120l8/inventory.json": "2cbe0d94d8821b3ac57a3c40d718701b883dab778a5121441cb95d8381047f57",
+    "proof/r120l8/experimental_manifest.json": "15a65aae53bc405fc9dc1eb7591e2d57ddb5012719136e6898d91720b0275f5e",
+    "proof/r120l8/edited_sources.json": "294a99b01fd5d5a25c3c042e9ac4e249d7407411e1aae9743647c2c2313bda98",
+    "proof/r120l8/model_delta.diff": "86bb29b78801a652709d67d56bc42398cb0e976acedfa8b23583f85e9812725c",
+    "proof/r120l8/wire_bank/summary.json": "33a0e74c0117a7942950d43486f591d9a8cfc4befba32cae61f004b04ba91b45",
+    "proof/r120l8/wire_bank/shapes.npz": "f826ec3bfa20abe4a7dd865ef5ec037e2a3179f5965d7ca8710b1bf6b5cb0410",
+    "proof/r120l8/wire.json": "c68a781bc9b8eeeb8665c8db1fe21b072d1c829fc19c0bf2a93a0d96950afcfd",
+    "proof/r120l8/parent.json": "debf81c529cb19b39dd275e35ab2c5ff3b629f7a1736907eb590881e102f9a97",
+    "proof/r120l8/package.json": "37b3d77ede059e204181d1110397ec6eb679757f4e468f214cef935f383f5653",
+    "proof/r120l8/delta.json": "75c722b6a21bf2ee1b6c4b20bb67beae4e2ede25fccaaab0b1683f3ffe26e6b8",
+    "geometry/HAND20_R120_L8_NEUTRAL.step": "0febdece51c3c6b12e24ea10410f43aae3e6113ed990a2c5782cf61840da1f55",
+    "geometry/lift/neutral_candidate.glb": "aacbc3e4576ab89041c9efd31c98782fab6baf4f22d9ce8571536fb3fd0db3c3",
+    "proof/strong/neutral_candidate_glb.json": "5cd0184ee3a3311f0002d69bb1ab257d4630d339d82009c686748b24bf6227b5",
+    "geometry/lift/open_new.glb": "871cc5ed170c3391e29a69a5b5465244a63c49d59443c16ecbfc98ea31d0f063",
+    "proof/strong/open_new_glb.json": "44fd1a721e4f2e17eb15392bbe4dff1b44d3e81b84ef9d98ce1ee12a84c45273",
+    "geometry/lift/candidate.glb": "504f390c81d9d18efe86b4ef8531b9190116158410e2578a3ba882251e20b390",
+    "proof/strong/candidate_glb.json": "8f63f838513dba4d19aad436fd00f3f80b0718428b5f27bd99467e4a3008232e",
+    "proof/r120l8/paths/reach_index.json": "db235938ed829e046e71ad4e40e4ae24851e5c517a25920d5161bc738fe5ef51",
+    "proof/r120l8/paths/reach_index_from_open_fit.json": "7cdcd417d5f69924d9bd5215d9ed496728969676896ff73f9fd32096a0bb00df",
+    "proof/r120l8/pad_witnesses.json": "1937739ee344f8e72c989a6ff03410dccaae9b67ee3eb6094a8c231afcec0046",
+    "proof/r120l8/grasp/block/transfer_11_nominal.json": "12ca454a0b18ea0c13d8d6b863c2a70cac4d03b20da70e78ef13e07ef4bc7662"
+  },
+  "base": {
+    "tools/white_finish/role_map.py": "bba305c7426910be0e2643aa365ef0bfabd096590c02debf04bdb0b18eada9ee",
+    "tools/white_finish/__init__.py": "69d829cc21844f8f2f0f273f00d64d92aeda5085bb712310de99b319740113fe"
+  }
+}

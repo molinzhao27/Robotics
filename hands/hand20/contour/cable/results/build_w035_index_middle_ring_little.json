@@ -1,0 +1,919 @@
+{
+ "variant": "w035",
+ "wire_mm": 0.35,
+ "groove_r_mm": 0.185,
+ "parts": {
+  "index/drum": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 800.96,
+   "steel_g": 6.25,
+   "box": [
+    3.05,
+    19.7,
+    19.7
+   ]
+  },
+  "index/stop_drum_D": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.21,
+    2.9
+   ]
+  },
+  "index/stop_drum_P": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.72,
+    2.79
+   ]
+  },
+  "index/mcp_wheel": {
+   "link": "mcp_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 408.61,
+   "steel_g": 3.19,
+   "box": [
+    2.2,
+    18.5,
+    18.5
+   ]
+  },
+  "index/pip_wheel": {
+   "link": "pip_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 361.87,
+   "steel_g": 2.82,
+   "box": [
+    2.2,
+    17.3,
+    17.3
+   ]
+  },
+  "index/mcp_lip": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 16.48,
+   "steel_g": 0.13,
+   "box": [
+    2.5,
+    3.68,
+    2.37
+   ]
+  },
+  "index/pip_keeper_pin": {
+   "link": "proximal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2.95,
+   "steel_g": 0.02,
+   "box": [
+    3.75,
+    1.0,
+    1.0
+   ]
+  },
+  "index/eyelet_D_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "index/eyelet_D_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "index/eyelet_P_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "index/eyelet_P_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "index/distal": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2334.07,
+   "steel_g": 18.21,
+   "box": [
+    15.3,
+    30.16,
+    15.1
+   ]
+  },
+  "index/tension_slider": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 21.78,
+   "steel_g": 0.17,
+   "box": [
+    3.2,
+    4.61,
+    4.21
+   ]
+  },
+  "index/tension_screw": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 22.77,
+   "steel_g": 0.18,
+   "box": [
+    9.05,
+    2.9,
+    2.9
+   ]
+  },
+  "index/side_plate": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 20.93,
+   "steel_g": 0.16,
+   "box": [
+    1.2,
+    7.55,
+    6.7
+   ]
+  },
+  "index/stop_tip_P": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.76,
+    2.76
+   ]
+  },
+  "index/stop_tip_D": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    2.6,
+    1.3,
+    1.3
+   ]
+  },
+  "index/strand_D_neutral": {
+   "valid": true,
+   "length_mm": 225.96
+  },
+  "index/strand_P_neutral": {
+   "valid": true,
+   "length_mm": 303.86
+  },
+  "index/strand_D_graceful": {
+   "valid": true,
+   "length_mm": 225.77
+  },
+  "index/strand_P_graceful": {
+   "valid": true,
+   "length_mm": 303.83
+  },
+  "index/strand_D_fist": {
+   "valid": true,
+   "length_mm": 226.23
+  },
+  "index/strand_P_fist": {
+   "valid": true,
+   "length_mm": 302.9
+  },
+  "middle/drum": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 800.96,
+   "steel_g": 6.25,
+   "box": [
+    3.05,
+    19.7,
+    19.7
+   ]
+  },
+  "middle/stop_drum_D": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.22,
+    2.9
+   ]
+  },
+  "middle/stop_drum_P": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.73,
+    2.78
+   ]
+  },
+  "middle/mcp_wheel": {
+   "link": "mcp_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 408.61,
+   "steel_g": 3.19,
+   "box": [
+    2.2,
+    18.5,
+    18.5
+   ]
+  },
+  "middle/pip_wheel": {
+   "link": "pip_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 361.87,
+   "steel_g": 2.82,
+   "box": [
+    2.2,
+    17.3,
+    17.3
+   ]
+  },
+  "middle/mcp_lip": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 16.51,
+   "steel_g": 0.13,
+   "box": [
+    2.5,
+    3.68,
+    2.37
+   ]
+  },
+  "middle/pip_keeper_pin": {
+   "link": "proximal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2.95,
+   "steel_g": 0.02,
+   "box": [
+    3.75,
+    1.0,
+    1.0
+   ]
+  },
+  "middle/eyelet_D_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "middle/eyelet_D_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "middle/eyelet_P_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "middle/eyelet_P_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "middle/distal": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2538.54,
+   "steel_g": 19.8,
+   "box": [
+    15.3,
+    31.74,
+    15.1
+   ]
+  },
+  "middle/tension_slider": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 21.78,
+   "steel_g": 0.17,
+   "box": [
+    3.2,
+    4.61,
+    4.21
+   ]
+  },
+  "middle/tension_screw": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 22.77,
+   "steel_g": 0.18,
+   "box": [
+    9.05,
+    2.9,
+    2.9
+   ]
+  },
+  "middle/side_plate": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 20.93,
+   "steel_g": 0.16,
+   "box": [
+    1.2,
+    7.55,
+    6.7
+   ]
+  },
+  "middle/stop_tip_P": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.76,
+    2.76
+   ]
+  },
+  "middle/stop_tip_D": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    2.6,
+    1.3,
+    1.3
+   ]
+  },
+  "middle/strand_D_neutral": {
+   "valid": true,
+   "length_mm": 254.35
+  },
+  "middle/strand_P_neutral": {
+   "valid": true,
+   "length_mm": 332.09
+  },
+  "middle/strand_D_graceful": {
+   "valid": true,
+   "length_mm": 254.1
+  },
+  "middle/strand_P_graceful": {
+   "valid": true,
+   "length_mm": 331.64
+  },
+  "middle/strand_D_fist": {
+   "valid": true,
+   "length_mm": 254.61
+  },
+  "middle/strand_P_fist": {
+   "valid": true,
+   "length_mm": 331.13
+  },
+  "ring/drum": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 800.96,
+   "steel_g": 6.25,
+   "box": [
+    3.05,
+    19.7,
+    19.7
+   ]
+  },
+  "ring/stop_drum_D": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.19,
+    2.9
+   ]
+  },
+  "ring/stop_drum_P": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.71,
+    2.8
+   ]
+  },
+  "ring/mcp_wheel": {
+   "link": "mcp_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 408.61,
+   "steel_g": 3.19,
+   "box": [
+    2.2,
+    18.5,
+    18.5
+   ]
+  },
+  "ring/pip_wheel": {
+   "link": "pip_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 361.87,
+   "steel_g": 2.82,
+   "box": [
+    2.2,
+    17.3,
+    17.3
+   ]
+  },
+  "ring/mcp_lip": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 16.48,
+   "steel_g": 0.13,
+   "box": [
+    2.5,
+    3.67,
+    2.37
+   ]
+  },
+  "ring/pip_keeper_pin": {
+   "link": "proximal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2.95,
+   "steel_g": 0.02,
+   "box": [
+    3.75,
+    1.0,
+    1.0
+   ]
+  },
+  "ring/eyelet_D_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "ring/eyelet_D_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "ring/eyelet_P_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "ring/eyelet_P_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "ring/distal": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2237.11,
+   "steel_g": 17.45,
+   "box": [
+    15.3,
+    29.41,
+    15.1
+   ]
+  },
+  "ring/tension_slider": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 21.78,
+   "steel_g": 0.17,
+   "box": [
+    3.2,
+    4.61,
+    4.21
+   ]
+  },
+  "ring/tension_screw": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 22.77,
+   "steel_g": 0.18,
+   "box": [
+    9.05,
+    2.9,
+    2.9
+   ]
+  },
+  "ring/side_plate": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 20.93,
+   "steel_g": 0.16,
+   "box": [
+    1.2,
+    7.55,
+    6.7
+   ]
+  },
+  "ring/stop_tip_P": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.76,
+    2.76
+   ]
+  },
+  "ring/stop_tip_D": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    2.6,
+    1.3,
+    1.3
+   ]
+  },
+  "ring/strand_D_neutral": {
+   "valid": true,
+   "length_mm": 243.56
+  },
+  "ring/strand_P_neutral": {
+   "valid": true,
+   "length_mm": 321.76
+  },
+  "ring/strand_D_graceful": {
+   "valid": true,
+   "length_mm": 243.8
+  },
+  "ring/strand_P_graceful": {
+   "valid": true,
+   "length_mm": 320.58
+  },
+  "ring/strand_D_fist": {
+   "valid": true,
+   "length_mm": 243.89
+  },
+  "ring/strand_P_fist": {
+   "valid": true,
+   "length_mm": 321.08
+  },
+  "little/drum": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 800.96,
+   "steel_g": 6.25,
+   "box": [
+    3.05,
+    19.7,
+    19.7
+   ]
+  },
+  "little/stop_drum_D": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.9,
+    2.4
+   ]
+  },
+  "little/stop_drum_P": {
+   "link": "drum",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.67,
+    2.82
+   ]
+  },
+  "little/mcp_wheel": {
+   "link": "mcp_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 146.59,
+   "steel_g": 1.14,
+   "box": [
+    2.2,
+    11.5,
+    11.5
+   ]
+  },
+  "little/pip_wheel": {
+   "link": "pip_wheel",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 317.72,
+   "steel_g": 2.48,
+   "box": [
+    2.2,
+    16.1,
+    16.1
+   ]
+  },
+  "little/mcp_lip": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 26.21,
+   "steel_g": 0.2,
+   "box": [
+    2.5,
+    5.74,
+    2.32
+   ]
+  },
+  "little/pip_keeper_pin": {
+   "link": "proximal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2.95,
+   "steel_g": 0.02,
+   "box": [
+    3.75,
+    1.0,
+    1.0
+   ]
+  },
+  "little/eyelet_D_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "little/eyelet_D_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "little/eyelet_P_inner": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 15.67,
+   "steel_g": 0.12,
+   "box": [
+    2.9,
+    3.8,
+    1.5
+   ]
+  },
+  "little/eyelet_P_outer": {
+   "link": "carrier",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 10.16,
+   "steel_g": 0.08,
+   "box": [
+    2.9,
+    3.8,
+    1.0
+   ]
+  },
+  "little/distal": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 1927.63,
+   "steel_g": 15.04,
+   "box": [
+    15.3,
+    27.0,
+    15.1
+   ]
+  },
+  "little/tension_slider": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 21.78,
+   "steel_g": 0.17,
+   "box": [
+    3.2,
+    4.61,
+    4.21
+   ]
+  },
+  "little/tension_screw": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 22.77,
+   "steel_g": 0.18,
+   "box": [
+    9.05,
+    2.9,
+    2.9
+   ]
+  },
+  "little/side_plate": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 20.93,
+   "steel_g": 0.16,
+   "box": [
+    1.2,
+    7.55,
+    6.7
+   ]
+  },
+  "little/stop_tip_P": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    1.3,
+    2.76,
+    2.76
+   ]
+  },
+  "little/stop_tip_D": {
+   "link": "distal",
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 3.45,
+   "steel_g": 0.03,
+   "box": [
+    2.6,
+    1.3,
+    1.3
+   ]
+  },
+  "little/strand_D_neutral": {
+   "valid": true,
+   "length_mm": 181.51
+  },
+  "little/strand_P_neutral": {
+   "valid": true,
+   "length_mm": 248.13
+  },
+  "little/strand_D_graceful": {
+   "valid": true,
+   "length_mm": 181.36
+  },
+  "little/strand_P_graceful": {
+   "valid": true,
+   "length_mm": 247.13
+  },
+  "little/strand_D_fist": {
+   "valid": true,
+   "length_mm": 181.55
+  },
+  "little/strand_P_fist": {
+   "valid": true,
+   "length_mm": 247.05
+  }
+ }
+}

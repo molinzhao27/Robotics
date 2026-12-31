@@ -1,0 +1,99 @@
+{
+ "schema": "hand20.drawing.v1",
+ "sheet": "H20-GA02",
+ "paper": "A3 landscape",
+ "profile": "baseline",
+ "status": "BASELINE, PRELIMINARY",
+ "missing_modules": [],
+ "source_sha256": "b1696746c8482470aa50bb44af4c4207059cd7889af3964c9738971a6384ab8a",
+ "source_files": {
+  "config/skeleton.json": "44fbfda1008674faaa596f598173eb50c3db5eff298df4924d0a5ea1d22c267e",
+  "handcad/__init__.py": "0c48904105fa6aa6ce18e63b3ff0fe5e990363943697ebb48476dc4c628d1ee3",
+  "handcad/assembly.py": "6913a5b0f7352017559b3d5910039395afdcd1063210d87da7813701e63ac731",
+  "handcad/balanced.py": "6ab30c35775de47a8ec4a1f4d0ed2cd513610564a804c97405cf4b897503b6c5",
+  "handcad/balanced_rig.py": "6cf4ef93bf727a757da7c0467efda7d389a046b97963028dfe800de943943526",
+  "handcad/balanced_shape.py": "45b5c8833edafdc58e73dab71dd845ce66a131db2a43aa839605c161d7c3ac37",
+  "handcad/balanced_surface.py": "af89b62a00f8fad6c0b280ad4a3fd0260fc4ee35c7bfa3a406bf6fceada4edd5",
+  "handcad/core.py": "7e6d4238e11323ef5d2c4ef527ff0e8028db6bcbf27e273bdd2bf73d0cd3c225",
+  "handcad/drives.py": "542ac70f84d1e4503eb406831fdfc1e4e039a79037cc2bc05a137744fd582756",
+  "handcad/electronics.py": "ce83c69aff608590918f597d623b1dd636ea3356396c946f13a5cd649dee1ec1",
+  "handcad/export.py": "ade4eae9251416275f88961dbcde78ae77dcd570514d23035ec2aca74b918113",
+  "handcad/export_mesh.py": "141939727d442bed1067246764a4ca7c48b813fa15e1905b9b0e5b0b8c48b88c",
+  "handcad/export_step.py": "d39f0bb0f310f76e57b13af1490317cc997f2e077cb6b9c0d577ae1a86d3363e",
+  "handcad/fingers.py": "390dc5924cfdea2cbf49aa2a4f61a6b8f666d62ab920f87ae2e7bb70a6ed5a70",
+  "handcad/mechanical.py": "0fbae65372174f783de8ddb3eb7da5ef80ccc3dea7d3de815d4dc8718a87ea0d",
+  "handcad/mechanical_digits.py": "539ed14f6e02f26fbf70fc639f321800d3e34bddbe4ec906cf91145f55882eb2",
+  "handcad/mechanical_palm.py": "c2168ee2ac7dbc761682ae08f6a16b230d3f7d4d1cd7a01e62cd3246fa12d5f1",
+  "handcad/mechanical_shell.py": "22b160d59677255871293ea31c70fc0fea4fa6af88ce4a42475cd846f3f96a02",
+  "handcad/mounts.py": "0870d736756a9f9958d4839b0fc5957c3d301369354400ed3723aa022da0b1bc",
+  "handcad/organic.py": "6eaa635688b55b93e901e2e609c4c7b9a8f23d42b9eee7d51efed8682e472e25",
+  "handcad/organic_fit.py": "0d033b179c92ecfdfb4d8df60a5c965d799af66c416103c6e4819279f25e0f89",
+  "handcad/organic_hand.py": "b6c83823be0139505b03f7ed9a4f473c9918d572912eaccfc0c3e6a4d0e4b1e3",
+  "handcad/organic_nails.py": "07d1fb213a955c03412da34f9865435043349182f1e83f66562f620396d92c0a",
+  "handcad/organic_shape.py": "2120121436cc53f8370673828e14441d905e31bea2df90f7fc1108c0c899c1a0",
+  "handcad/organic_surface.py": "6bdd39689d712fa0883fac2c7a69df40d08a87df8e86df0f7ba205f9b82fe6df",
+  "handcad/organic_tooling.py": "4a971ce74f4282d55e741ee4690073e11f2f189faaee9f661d6cefe0311ac0ef",
+  "handcad/palm.py": "84eb91e09a092ce90a7a91285b90c256ea81cba2bedffb70738cbb632f7e4fef",
+  "handcad/skeleton.py": "bdbfe4004a11bee7151e5402e5d2f6d9ac75b09262222beab9b2707c84c68e20",
+  "handcad/thumb.py": "4a92a334abbf3d40ae6f98934441a3a9bd7459262d000cda55a35c196274d148",
+  "handcad/transmission.py": "d3ddb77cec11f874a285ce71d77cc623961a93d9a90f61733cf1835a1fab5c10"
+ },
+ "dimensions": [
+  {
+   "label": "197.99",
+   "value_mm": 197.9925,
+   "source": "skeleton.tips"
+  },
+  {
+   "label": "25",
+   "value_mm": 25.0,
+   "source": "arm face to crease"
+  },
+  {
+   "label": "(222.99)",
+   "value_mm": 222.9925,
+   "source": "arm face to finished tip"
+  },
+  {
+   "label": "131.9",
+   "value_mm": 131.9036,
+   "source": "part bounds"
+  },
+  {
+   "label": "74.35",
+   "value_mm": 74.353,
+   "source": "part bounds"
+  },
+  {
+   "label": "27",
+   "value_mm": 27.0,
+   "source": "spread axis pitch"
+  },
+  {
+   "label": "27",
+   "value_mm": 27.0,
+   "source": "spread axis pitch"
+  },
+  {
+   "label": "27",
+   "value_mm": 27.0,
+   "source": "spread axis pitch"
+  }
+ ],
+ "bom": [],
+ "scale_probe": {
+  "kind": "I1 to L1 centres",
+  "paper_mm": [
+   [
+    152.31398102671568,
+    127.5500001
+   ],
+   [
+    233.31398102671568,
+    114.4000001
+   ]
+  ],
+  "model_mm": 81.0
+ },
+ "layout_faults": []
+}

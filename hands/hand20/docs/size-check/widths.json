@@ -1,0 +1,159 @@
+{
+ "schema": "hand20.size-check.widths.v1",
+ "status": "final",
+ "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+ "method": {
+  "joint_half_window_mm": 6.0,
+  "pad_span": [
+   0.35,
+   0.65
+  ],
+  "pad_parts": "end segment only",
+  "section_step_mm": 0.25,
+  "ignored_groups": [
+   "electronics"
+  ]
+ },
+ "robot": {
+  "cover": "Plate",
+  "inputs": [
+   {
+    "variant": "mechanical",
+    "module": "all",
+    "parts_used": 298,
+    "manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f"
+   }
+  ],
+  "geometry_sha256": "66bcc4cbc34fb81e1ec63bac70f9cf6da5c47d255fe3a1baa8382fa4dc01558e",
+  "widths": {
+   "index": {
+    "MCP": 20.75,
+    "PIP": 20.75,
+    "DIP": 20.75,
+    "pad": 19.34,
+    "end_bone": 28.11
+   },
+   "middle": {
+    "MCP": 20.75,
+    "PIP": 20.75,
+    "DIP": 20.75,
+    "pad": 19.01,
+    "end_bone": 29.69
+   },
+   "ring": {
+    "MCP": 20.75,
+    "PIP": 20.75,
+    "DIP": 20.75,
+    "pad": 19.59,
+    "end_bone": 27.61
+   },
+   "little": {
+    "MCP": 20.75,
+    "PIP": 20.75,
+    "DIP": 20.75,
+    "pad": 20.15,
+    "end_bone": 25.46
+   },
+   "thumb": {
+    "IP": 20.75,
+    "pad": 18.61,
+    "end_bone": 28.4
+   }
+  },
+  "tip_outline": [
+   [12.3, 7.898, -9.167],
+   [12.8, 8.047, -9.127],
+   [13.3, 8.021, -9.088],
+   [13.8, 7.996, -9.032],
+   [14.3, 7.97, -8.974],
+   [14.8, 7.941, -8.913],
+   [15.3, 7.907, -8.829],
+   [15.8, 7.872, -8.745],
+   [16.3, 7.836, -8.635],
+   [16.8, 7.799, -8.513],
+   [17.3, 7.766, -8.37],
+   [17.8, 7.739, -8.2],
+   [18.3, 7.712, -8.015],
+   [18.8, 7.685, -7.793],
+   [19.3, 7.654, -7.544],
+   [19.8, 7.613, -7.266],
+   [20.3, 7.571, -6.961],
+   [20.8, 7.529, -6.631],
+   [21.3, 7.478, -6.283],
+   [21.8, 7.424, -5.917],
+   [22.3, 7.371, -5.53],
+   [22.8, 7.307, -5.118],
+   [23.3, 7.24, -4.679],
+   [23.8, 7.173, -4.218],
+   [24.3, 7.092, -3.714],
+   [24.8, 7.003, -3.188],
+   [25.3, 6.903, -2.619],
+   [25.8, 6.788, -2.015],
+   [26.3, 6.659, -1.39],
+   [26.8, 6.523, -0.757],
+   [27.3, 6.35, -0.124],
+   [27.8, 6.143, 0.585],
+   [28.3, 5.885, 1.311],
+   [28.8, 5.551, 2.064],
+   [29.3, 4.951, 2.85],
+   [29.634, 4.345, 3.633]
+  ]
+ },
+ "passive": {
+  "manifest_sha256": "c42024c09ded591e94d1a81eb3acb8664d058e5be1ced639438bb23986044305",
+  "assembly_step_sha256": "272267bff6a367757579abe800a9256b6323673aeeb7f20888117a07c76a5eac",
+  "source_sha256": "7066e1a7a63f4386b7c509fa9b82ddff9a3cf9facdcb2c5778dd393ab66145ea",
+  "parts_used": 20,
+  "widths": {
+   "index": {
+    "MCP": 22.4,
+    "PIP": 22.4,
+    "DIP": 22.4,
+    "pad": 18.34,
+    "end_bone": 28.11
+   },
+   "middle": {
+    "MCP": 22.4,
+    "PIP": 22.4,
+    "DIP": 22.4,
+    "pad": 18.51,
+    "end_bone": 29.69
+   },
+   "ring": {
+    "MCP": 22.4,
+    "PIP": 22.4,
+    "DIP": 22.4,
+    "pad": 18.27,
+    "end_bone": 27.61
+   },
+   "little": {
+    "MCP": 22.4,
+    "PIP": 22.4,
+    "DIP": 22.4,
+    "pad": 17.46,
+    "end_bone": 25.46
+   },
+   "thumb": {
+    "IP": 22.4,
+    "pad": 17.02,
+    "end_bone": 28.4
+   }
+  }
+ },
+ "sources": {
+  "slim/mechanical_digits.py": "5c2eb741b17bad977dee1ee3d3519235d82067b2ca7d67bb84da693bebbb8926",
+  "slim/mechanical_shell.py": "4c12fca7c1a7b5321c25abe2d83ce22b73af5ae8227ad3e42a706fc474497716",
+  "slim/mechanical_sweep.py": "55dccb4d4a3aaac635f681ea67fe56426ac08d24a0f36aba5c4a394dc2346426",
+  "slim/tipshape.py": "47c2c1a54b5cd024d45f705bbd728973bf1223882a8c67f2f6efe17011fafa8e",
+  "slim/thumb.py": "c62b3e0c058dc9abf371126fabf0ef564e41d4e6a8c562e538b28abfc81c8817",
+  "slim/links.py": "539488ff04cd6fb7d588ec202f1d3fcd40f87a585988fb1b263b27aea136ec13",
+  "slim/fingers.py": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+  "slim/drives.py": "1c51624b771b71a59c751322eda80b73b784be348becb2dc121a656ac2041166",
+  "slim/mockup/cad.py": "a6d0dd5fa883bef26f1731441c5aba8e7cf8b468e9b1beac9416473ff61b465d",
+  "slim/mockup/fit.json": "b61e4ce4ebd32688e15a1d6f5d96935effca3885b7312e821123e3b5df0d11ae",
+  "slim/mockup/frames.py": "0c2985bfe4d0e4f51476819317acf8752706e396d8262fea02c8b3ebc4371072",
+  "qualification/passive_tips/cad.py": "39ed68fa38c23c4031fe812df2ce61263b5469bb5b82590d7b007ff9e8fc11db",
+  "verification/fingertips/option_c.py": "48975bc3f2233b379b18e88d6d53276d919dd4b85a0bee63c3b475636657367d",
+  "verification/fingertips/data/option_c_reference.json": "a52f9bbc48f555a496c9ab199486f3c04675c7ee81d16acb1466140be5de5868"
+ }
+}

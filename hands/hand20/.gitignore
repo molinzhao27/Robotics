@@ -1,0 +1,6 @@
+# Local CAD exports, intermediate builds and assembled downloads.
+/output/
+/out/
+/build/
+/dist/
+/viewer/hand20.html

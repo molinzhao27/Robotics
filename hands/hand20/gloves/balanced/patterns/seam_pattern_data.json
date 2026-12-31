@@ -1,0 +1,7447 @@
+{
+  "kit_type": "full_right_hand_seam",
+  "release": "p58 (poses62)",
+  "profile": "slim_s0.2",
+  "profile_sha256": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+  "hand": "right",
+  "knit_wall_mm": 0.6,
+  "side_wall_mm": 0.4,
+  "ease_circumferential": 0.94,
+  "ease_axial": 0.97,
+  "seam_allowance_mm": 3.0,
+  "hem_y_mm": -23.0,
+  "wrist_hem": {
+    "outer_circ_mm": 172.68,
+    "knit_circ_mm": 162.32,
+    "width_mm": 63.44,
+    "depth_mm": 32.18
+  },
+  "wrist_cold_fit": {
+    "closed_hem_circ_mm": 162.32,
+    "palm_max_outer_circ_mm": 236.68,
+    "closed_hem_stretch_pct": 45.8,
+    "ulnar_slit_len_mm": 43.783,
+    "placket_tab_mm": 10.0,
+    "open_slit_donning_perim_mm": 249.89,
+    "open_slit_stretch_pct": 0.0
+  },
+  "thumb_aperture_circ_mm": 116.58,
+  "thumb_aperture_knit_mm": 109.58,
+  "cuff_tongue_bbox_mm": {
+    "x": [
+      -30.0,
+      30.0
+    ],
+    "y": [
+      -3.8,
+      5.5
+    ],
+    "z": [
+      -14.5,
+      14.5
+    ]
+  },
+  "glove_bbox_mm": {
+    "x": [
+      -108.33,
+      54.58
+    ],
+    "y": [
+      -23.6,
+      198.21
+    ],
+    "z": [
+      -26.98,
+      16.33
+    ]
+  },
+  "palm_rows": [
+    {
+      "row": 0,
+      "y_nom_mm": 2.6,
+      "y_mean_mm": 1.99,
+      "outer_circ_mm": 170.56,
+      "knit_circ_mm": 160.32,
+      "width_mm": 64.75,
+      "depth_mm": 31.4
+    },
+    {
+      "row": 1,
+      "y_nom_mm": 6.8,
+      "y_mean_mm": 7.62,
+      "outer_circ_mm": 176.95,
+      "knit_circ_mm": 166.33,
+      "width_mm": 70.24,
+      "depth_mm": 30.42
+    },
+    {
+      "row": 2,
+      "y_nom_mm": 13.0,
+      "y_mean_mm": 13.48,
+      "outer_circ_mm": 208.36,
+      "knit_circ_mm": 195.86,
+      "width_mm": 88.39,
+      "depth_mm": 31.34
+    },
+    {
+      "row": 3,
+      "y_nom_mm": 22.0,
+      "y_mean_mm": 21.95,
+      "outer_circ_mm": 219.99,
+      "knit_circ_mm": 206.79,
+      "width_mm": 96.76,
+      "depth_mm": 31.88
+    },
+    {
+      "row": 4,
+      "y_nom_mm": 32.0,
+      "y_mean_mm": 31.85,
+      "outer_circ_mm": 230.08,
+      "knit_circ_mm": 216.27,
+      "width_mm": 101.8,
+      "depth_mm": 31.98
+    },
+    {
+      "row": 5,
+      "y_nom_mm": 42.0,
+      "y_mean_mm": 41.64,
+      "outer_circ_mm": 233.25,
+      "knit_circ_mm": 219.25,
+      "width_mm": 102.98,
+      "depth_mm": 31.05
+    },
+    {
+      "row": 6,
+      "y_nom_mm": 52.0,
+      "y_mean_mm": 51.38,
+      "outer_circ_mm": 231.32,
+      "knit_circ_mm": 217.44,
+      "width_mm": 100.34,
+      "depth_mm": 29.76
+    },
+    {
+      "row": 7,
+      "y_nom_mm": 63.0,
+      "y_mean_mm": 61.44,
+      "outer_circ_mm": 224.13,
+      "knit_circ_mm": 210.68,
+      "width_mm": 95.47,
+      "depth_mm": 29.79
+    },
+    {
+      "row": 8,
+      "y_nom_mm": 74.0,
+      "y_mean_mm": 70.9,
+      "outer_circ_mm": 227.2,
+      "knit_circ_mm": 213.57,
+      "width_mm": 95.61,
+      "depth_mm": 29.02
+    },
+    {
+      "row": 9,
+      "y_nom_mm": 86.0,
+      "y_mean_mm": 81.26,
+      "outer_circ_mm": 232.03,
+      "knit_circ_mm": 218.11,
+      "width_mm": 97.55,
+      "depth_mm": 27.78
+    },
+    {
+      "row": 10,
+      "y_nom_mm": 100.0,
+      "y_mean_mm": 95.5,
+      "outer_circ_mm": 236.68,
+      "knit_circ_mm": 222.48,
+      "width_mm": 98.21,
+      "depth_mm": 26.37
+    }
+  ],
+  "webs": [
+    {
+      "web_id": "WEB_IM",
+      "left_digit": "index",
+      "right_digit": "middle",
+      "notch": "W1",
+      "arc_mean_mm": 23.58,
+      "knit_edge_mm": 22.909,
+      "sep_mm": 2.99
+    },
+    {
+      "web_id": "WEB_MR",
+      "left_digit": "middle",
+      "right_digit": "ring",
+      "notch": "W2",
+      "arc_mean_mm": 22.91,
+      "knit_edge_mm": 22.27,
+      "sep_mm": 3.25
+    },
+    {
+      "web_id": "WEB_RL",
+      "left_digit": "ring",
+      "right_digit": "little",
+      "notch": "W3",
+      "arc_mean_mm": 22.08,
+      "knit_edge_mm": 21.457,
+      "sep_mm": 4.62
+    }
+  ],
+  "digits": {
+    "index": {
+      "digit": "index",
+      "bone_lengths_mm": [
+        46.06,
+        25.24,
+        24.61
+      ],
+      "outer_length_mm": 90.08,
+      "knit_length_mm": 87.38,
+      "root_outer_circ_mm": 86.02,
+      "root_knit_circ_mm": 80.86,
+      "max_outer_circ_mm": 86.02,
+      "max_knit_circ_mm": 80.86,
+      "joint_along_knit_mm": {
+        "PIP": 38.76,
+        "DIP": 63.13
+      },
+      "motor_roll": {
+        "j1506_barrel_perim_mm": 72.77,
+        "min_shaft_knit_circ_mm": 66.48,
+        "delta_over_motor_mm": 6.29,
+        "required_roll_stretch_pct": 9.5
+      },
+      "stations": [
+        {
+          "ring": 0,
+          "bone": 0,
+          "station_mm": 16.0,
+          "along_mm": 0.0,
+          "outer_circ_mm": 86.02,
+          "knit_circ_mm": 80.86,
+          "width_mm": 24.84,
+          "depth_mm": 22.67
+        },
+        {
+          "ring": 1,
+          "bone": 0,
+          "station_mm": 26.78,
+          "along_mm": 20.08,
+          "outer_circ_mm": 71.31,
+          "knit_circ_mm": 67.03,
+          "width_mm": 23.24,
+          "depth_mm": 20.08
+        },
+        {
+          "ring": 2,
+          "bone": 1,
+          "station_mm": -8.5,
+          "along_mm": 31.44,
+          "outer_circ_mm": 72.8,
+          "knit_circ_mm": 68.43,
+          "width_mm": 23.43,
+          "depth_mm": 19.48
+        },
+        {
+          "ring": 3,
+          "bone": 1,
+          "station_mm": 0.0,
+          "along_mm": 39.96,
+          "outer_circ_mm": 76.97,
+          "knit_circ_mm": 72.35,
+          "width_mm": 24.04,
+          "depth_mm": 19.71
+        },
+        {
+          "ring": 4,
+          "bone": 1,
+          "station_mm": 8.5,
+          "along_mm": 48.14,
+          "outer_circ_mm": 73.87,
+          "knit_circ_mm": 69.44,
+          "width_mm": 23.67,
+          "depth_mm": 19.35
+        },
+        {
+          "ring": 5,
+          "bone": 1,
+          "station_mm": 12.62,
+          "along_mm": 52.48,
+          "outer_circ_mm": 72.73,
+          "knit_circ_mm": 68.36,
+          "width_mm": 23.37,
+          "depth_mm": 19.37
+        },
+        {
+          "ring": 6,
+          "bone": 2,
+          "station_mm": -8.5,
+          "along_mm": 56.77,
+          "outer_circ_mm": 73.75,
+          "knit_circ_mm": 69.32,
+          "width_mm": 23.33,
+          "depth_mm": 19.63
+        },
+        {
+          "ring": 7,
+          "bone": 2,
+          "station_mm": 0.0,
+          "along_mm": 65.08,
+          "outer_circ_mm": 77.12,
+          "knit_circ_mm": 72.49,
+          "width_mm": 23.63,
+          "depth_mm": 19.94
+        },
+        {
+          "ring": 8,
+          "bone": 2,
+          "station_mm": 8.5,
+          "along_mm": 73.81,
+          "outer_circ_mm": 70.73,
+          "knit_circ_mm": 66.48,
+          "width_mm": 22.86,
+          "depth_mm": 18.72
+        },
+        {
+          "ring": 9,
+          "bone": 2,
+          "station_mm": 14.62,
+          "along_mm": 79.91,
+          "outer_circ_mm": 53.57,
+          "knit_circ_mm": 50.35,
+          "width_mm": 17.92,
+          "depth_mm": 14.81
+        },
+        {
+          "ring": 10,
+          "bone": 2,
+          "station_mm": 19.13,
+          "along_mm": 84.28,
+          "outer_circ_mm": 40.6,
+          "knit_circ_mm": 38.17,
+          "width_mm": 13.99,
+          "depth_mm": 11.43
+        },
+        {
+          "ring": 11,
+          "bone": 2,
+          "station_mm": 22.03,
+          "along_mm": 87.35,
+          "outer_circ_mm": 28.45,
+          "knit_circ_mm": 26.74,
+          "width_mm": 10.35,
+          "depth_mm": 7.79
+        },
+        {
+          "ring": 12,
+          "bone": 2,
+          "station_mm": 23.8,
+          "along_mm": 89.19,
+          "outer_circ_mm": 16.89,
+          "knit_circ_mm": 15.87,
+          "width_mm": 6.41,
+          "depth_mm": 4.09
+        }
+      ],
+      "nail": {
+        "projected_width_mm": 12.02,
+        "length_mm": 15.21,
+        "aspect_lw": 1.27,
+        "local_dorsal_tip_width_mm": 17.38,
+        "width_pct_of_tip": 69.2,
+        "distal_setback_mm": 0.55
+      }
+    },
+    "middle": {
+      "digit": "middle",
+      "bone_lengths_mm": [
+        49.96,
+        27.34,
+        26.19
+      ],
+      "outer_length_mm": 95.76,
+      "knit_length_mm": 92.89,
+      "root_outer_circ_mm": 84.69,
+      "root_knit_circ_mm": 79.6,
+      "max_outer_circ_mm": 84.69,
+      "max_knit_circ_mm": 79.61,
+      "joint_along_knit_mm": {
+        "PIP": 40.82,
+        "DIP": 67.23
+      },
+      "motor_roll": {
+        "j1506_barrel_perim_mm": 72.77,
+        "min_shaft_knit_circ_mm": 65.72,
+        "delta_over_motor_mm": 7.05,
+        "required_roll_stretch_pct": 10.7
+      },
+      "stations": [
+        {
+          "ring": 0,
+          "bone": 0,
+          "station_mm": 14.5,
+          "along_mm": 0.0,
+          "outer_circ_mm": 84.69,
+          "knit_circ_mm": 79.6,
+          "width_mm": 24.03,
+          "depth_mm": 21.69
+        },
+        {
+          "ring": 1,
+          "bone": 0,
+          "station_mm": 23.49,
+          "along_mm": 15.15,
+          "outer_circ_mm": 71.36,
+          "knit_circ_mm": 67.08,
+          "width_mm": 23.37,
+          "depth_mm": 20.2
+        },
+        {
+          "ring": 2,
+          "bone": 0,
+          "station_mm": 32.47,
+          "along_mm": 24.82,
+          "outer_circ_mm": 69.91,
+          "knit_circ_mm": 65.72,
+          "width_mm": 22.74,
+          "depth_mm": 19.39
+        },
+        {
+          "ring": 3,
+          "bone": 1,
+          "station_mm": -8.5,
+          "along_mm": 33.21,
+          "outer_circ_mm": 72.61,
+          "knit_circ_mm": 68.25,
+          "width_mm": 23.47,
+          "depth_mm": 19.26
+        },
+        {
+          "ring": 4,
+          "bone": 1,
+          "station_mm": 0.0,
+          "along_mm": 42.08,
+          "outer_circ_mm": 76.98,
+          "knit_circ_mm": 72.36,
+          "width_mm": 24.13,
+          "depth_mm": 19.65
+        },
+        {
+          "ring": 5,
+          "bone": 1,
+          "station_mm": 8.5,
+          "along_mm": 50.39,
+          "outer_circ_mm": 73.73,
+          "knit_circ_mm": 69.3,
+          "width_mm": 23.8,
+          "depth_mm": 19.21
+        },
+        {
+          "ring": 6,
+          "bone": 1,
+          "station_mm": 13.67,
+          "along_mm": 55.61,
+          "outer_circ_mm": 72.6,
+          "knit_circ_mm": 68.24,
+          "width_mm": 23.44,
+          "depth_mm": 19.31
+        },
+        {
+          "ring": 7,
+          "bone": 2,
+          "station_mm": -8.5,
+          "along_mm": 60.86,
+          "outer_circ_mm": 73.88,
+          "knit_circ_mm": 69.45,
+          "width_mm": 23.38,
+          "depth_mm": 19.65
+        },
+        {
+          "ring": 8,
+          "bone": 2,
+          "station_mm": 0.0,
+          "along_mm": 69.31,
+          "outer_circ_mm": 77.13,
+          "knit_circ_mm": 72.51,
+          "width_mm": 23.62,
+          "depth_mm": 19.9
+        },
+        {
+          "ring": 9,
+          "bone": 2,
+          "station_mm": 8.5,
+          "along_mm": 78.05,
+          "outer_circ_mm": 70.81,
+          "knit_circ_mm": 66.57,
+          "width_mm": 22.86,
+          "depth_mm": 18.75
+        },
+        {
+          "ring": 10,
+          "bone": 2,
+          "station_mm": 15.22,
+          "along_mm": 84.67,
+          "outer_circ_mm": 54.3,
+          "knit_circ_mm": 51.04,
+          "width_mm": 18.17,
+          "depth_mm": 15.07
+        },
+        {
+          "ring": 11,
+          "bone": 2,
+          "station_mm": 20.17,
+          "along_mm": 89.53,
+          "outer_circ_mm": 41.47,
+          "knit_circ_mm": 38.99,
+          "width_mm": 14.31,
+          "depth_mm": 11.7
+        },
+        {
+          "ring": 12,
+          "bone": 2,
+          "station_mm": 23.36,
+          "along_mm": 92.89,
+          "outer_circ_mm": 29.12,
+          "knit_circ_mm": 27.38,
+          "width_mm": 10.6,
+          "depth_mm": 7.98
+        },
+        {
+          "ring": 13,
+          "bone": 2,
+          "station_mm": 25.3,
+          "along_mm": 94.87,
+          "outer_circ_mm": 17.11,
+          "knit_circ_mm": 16.09,
+          "width_mm": 6.45,
+          "depth_mm": 4.18
+        }
+      ],
+      "nail": {
+        "projected_width_mm": 12.05,
+        "length_mm": 15.58,
+        "aspect_lw": 1.29,
+        "local_dorsal_tip_width_mm": 17.1,
+        "width_pct_of_tip": 70.5,
+        "distal_setback_mm": 0.56
+      }
+    },
+    "ring": {
+      "digit": "ring",
+      "bone_lengths_mm": [
+        45.78,
+        25.49,
+        23.86
+      ],
+      "outer_length_mm": 85.58,
+      "knit_length_mm": 83.02,
+      "root_outer_circ_mm": 84.11,
+      "root_knit_circ_mm": 79.07,
+      "max_outer_circ_mm": 84.11,
+      "max_knit_circ_mm": 79.06,
+      "joint_along_knit_mm": {
+        "PIP": 34.98,
+        "DIP": 59.5
+      },
+      "motor_roll": {
+        "j1506_barrel_perim_mm": 72.77,
+        "min_shaft_knit_circ_mm": 66.41,
+        "delta_over_motor_mm": 6.36,
+        "required_roll_stretch_pct": 9.6
+      },
+      "stations": [
+        {
+          "ring": 0,
+          "bone": 0,
+          "station_mm": 13.0,
+          "along_mm": 0.0,
+          "outer_circ_mm": 84.11,
+          "knit_circ_mm": 79.07,
+          "width_mm": 24.06,
+          "depth_mm": 21.9
+        },
+        {
+          "ring": 1,
+          "bone": 0,
+          "station_mm": 25.14,
+          "along_mm": 15.14,
+          "outer_circ_mm": 70.64,
+          "knit_circ_mm": 66.41,
+          "width_mm": 23.03,
+          "depth_mm": 20.15
+        },
+        {
+          "ring": 2,
+          "bone": 1,
+          "station_mm": -8.5,
+          "along_mm": 27.12,
+          "outer_circ_mm": 72.84,
+          "knit_circ_mm": 68.47,
+          "width_mm": 23.33,
+          "depth_mm": 19.47
+        },
+        {
+          "ring": 3,
+          "bone": 1,
+          "station_mm": 0.0,
+          "along_mm": 36.06,
+          "outer_circ_mm": 76.76,
+          "knit_circ_mm": 72.15,
+          "width_mm": 23.82,
+          "depth_mm": 19.53
+        },
+        {
+          "ring": 4,
+          "bone": 1,
+          "station_mm": 8.5,
+          "along_mm": 44.11,
+          "outer_circ_mm": 73.51,
+          "knit_circ_mm": 69.1,
+          "width_mm": 23.46,
+          "depth_mm": 19.24
+        },
+        {
+          "ring": 5,
+          "bone": 1,
+          "station_mm": 12.74,
+          "along_mm": 48.57,
+          "outer_circ_mm": 72.5,
+          "knit_circ_mm": 68.15,
+          "width_mm": 23.23,
+          "depth_mm": 19.34
+        },
+        {
+          "ring": 6,
+          "bone": 2,
+          "station_mm": -8.5,
+          "along_mm": 53.01,
+          "outer_circ_mm": 73.66,
+          "knit_circ_mm": 69.24,
+          "width_mm": 23.3,
+          "depth_mm": 19.63
+        },
+        {
+          "ring": 7,
+          "bone": 2,
+          "station_mm": 0.0,
+          "along_mm": 61.34,
+          "outer_circ_mm": 77.11,
+          "knit_circ_mm": 72.49,
+          "width_mm": 23.64,
+          "depth_mm": 19.94
+        },
+        {
+          "ring": 8,
+          "bone": 2,
+          "station_mm": 8.5,
+          "along_mm": 70.03,
+          "outer_circ_mm": 70.66,
+          "knit_circ_mm": 66.42,
+          "width_mm": 22.85,
+          "depth_mm": 18.68
+        },
+        {
+          "ring": 9,
+          "bone": 2,
+          "station_mm": 14.34,
+          "along_mm": 75.9,
+          "outer_circ_mm": 53.18,
+          "knit_circ_mm": 49.99,
+          "width_mm": 17.8,
+          "depth_mm": 14.67
+        },
+        {
+          "ring": 10,
+          "bone": 2,
+          "station_mm": 18.64,
+          "along_mm": 80.05,
+          "outer_circ_mm": 40.19,
+          "knit_circ_mm": 37.78,
+          "width_mm": 13.87,
+          "depth_mm": 11.29
+        },
+        {
+          "ring": 11,
+          "bone": 2,
+          "station_mm": 21.4,
+          "along_mm": 82.99,
+          "outer_circ_mm": 28.17,
+          "knit_circ_mm": 26.48,
+          "width_mm": 10.26,
+          "depth_mm": 7.7
+        },
+        {
+          "ring": 12,
+          "bone": 2,
+          "station_mm": 23.09,
+          "along_mm": 84.75,
+          "outer_circ_mm": 16.72,
+          "knit_circ_mm": 15.71,
+          "width_mm": 6.35,
+          "depth_mm": 4.06
+        }
+      ],
+      "nail": {
+        "projected_width_mm": 11.71,
+        "length_mm": 15.1,
+        "aspect_lw": 1.29,
+        "local_dorsal_tip_width_mm": 17.66,
+        "width_pct_of_tip": 66.3,
+        "distal_setback_mm": 0.55
+      }
+    },
+    "little": {
+      "digit": "little",
+      "bone_lengths_mm": [
+        31.16,
+        22.58,
+        21.45
+      ],
+      "outer_length_mm": 64.95,
+      "knit_length_mm": 63.0,
+      "root_outer_circ_mm": 83.44,
+      "root_knit_circ_mm": 78.44,
+      "max_outer_circ_mm": 83.44,
+      "max_knit_circ_mm": 78.43,
+      "joint_along_knit_mm": {
+        "PIP": 20.1,
+        "DIP": 41.65
+      },
+      "motor_roll": {
+        "j1506_barrel_perim_mm": 72.77,
+        "min_shaft_knit_circ_mm": 66.11,
+        "delta_over_motor_mm": 6.66,
+        "required_roll_stretch_pct": 10.1
+      },
+      "stations": [
+        {
+          "ring": 0,
+          "bone": 0,
+          "station_mm": 15.0,
+          "along_mm": 0.0,
+          "outer_circ_mm": 83.44,
+          "knit_circ_mm": 78.44,
+          "width_mm": 24.52,
+          "depth_mm": 21.08
+        },
+        {
+          "ring": 1,
+          "bone": 1,
+          "station_mm": -8.5,
+          "along_mm": 11.53,
+          "outer_circ_mm": 74.42,
+          "knit_circ_mm": 69.95,
+          "width_mm": 23.94,
+          "depth_mm": 20.19
+        },
+        {
+          "ring": 2,
+          "bone": 1,
+          "station_mm": 0.0,
+          "along_mm": 20.72,
+          "outer_circ_mm": 76.81,
+          "knit_circ_mm": 72.2,
+          "width_mm": 24.37,
+          "depth_mm": 20.19
+        },
+        {
+          "ring": 3,
+          "bone": 1,
+          "station_mm": 8.5,
+          "along_mm": 28.45,
+          "outer_circ_mm": 74.6,
+          "knit_circ_mm": 70.12,
+          "width_mm": 23.63,
+          "depth_mm": 19.49
+        },
+        {
+          "ring": 4,
+          "bone": 1,
+          "station_mm": 11.29,
+          "along_mm": 31.64,
+          "outer_circ_mm": 73.29,
+          "knit_circ_mm": 68.89,
+          "width_mm": 23.24,
+          "depth_mm": 19.19
+        },
+        {
+          "ring": 5,
+          "bone": 2,
+          "station_mm": -8.5,
+          "along_mm": 34.85,
+          "outer_circ_mm": 73.77,
+          "knit_circ_mm": 69.34,
+          "width_mm": 23.24,
+          "depth_mm": 19.44
+        },
+        {
+          "ring": 6,
+          "bone": 2,
+          "station_mm": 0.0,
+          "along_mm": 42.94,
+          "outer_circ_mm": 77.16,
+          "knit_circ_mm": 72.53,
+          "width_mm": 23.66,
+          "depth_mm": 20.06
+        },
+        {
+          "ring": 7,
+          "bone": 2,
+          "station_mm": 8.5,
+          "along_mm": 51.59,
+          "outer_circ_mm": 70.33,
+          "knit_circ_mm": 66.11,
+          "width_mm": 22.78,
+          "depth_mm": 18.65
+        },
+        {
+          "ring": 8,
+          "bone": 2,
+          "station_mm": 13.42,
+          "along_mm": 56.69,
+          "outer_circ_mm": 50.98,
+          "knit_circ_mm": 47.92,
+          "width_mm": 17.11,
+          "depth_mm": 13.97
+        },
+        {
+          "ring": 9,
+          "bone": 2,
+          "station_mm": 17.05,
+          "along_mm": 60.1,
+          "outer_circ_mm": 37.9,
+          "knit_circ_mm": 35.63,
+          "width_mm": 13.16,
+          "depth_mm": 10.55
+        },
+        {
+          "ring": 10,
+          "bone": 2,
+          "station_mm": 19.38,
+          "along_mm": 62.62,
+          "outer_circ_mm": 26.69,
+          "knit_circ_mm": 25.09,
+          "width_mm": 9.79,
+          "depth_mm": 7.26
+        },
+        {
+          "ring": 11,
+          "bone": 2,
+          "station_mm": 20.81,
+          "along_mm": 64.15,
+          "outer_circ_mm": 15.97,
+          "knit_circ_mm": 15.01,
+          "width_mm": 6.12,
+          "depth_mm": 3.87
+        }
+      ],
+      "nail": {
+        "projected_width_mm": 11.61,
+        "length_mm": 12.75,
+        "aspect_lw": 1.1,
+        "local_dorsal_tip_width_mm": 17.32,
+        "width_pct_of_tip": 67.0,
+        "distal_setback_mm": 0.5
+      }
+    },
+    "thumb": {
+      "digit": "thumb",
+      "bone_lengths_mm": [
+        24.38,
+        30.82,
+        28.4
+      ],
+      "outer_length_mm": 94.3,
+      "knit_length_mm": 91.47,
+      "root_outer_circ_mm": 116.58,
+      "root_knit_circ_mm": 109.58,
+      "max_outer_circ_mm": 116.58,
+      "max_knit_circ_mm": 109.59,
+      "joint_along_knit_mm": {
+        "MCP": 29.64,
+        "IP": 63.67
+      },
+      "motor_roll": {
+        "j1506_barrel_perim_mm": 72.77,
+        "min_shaft_knit_circ_mm": 67.19,
+        "delta_over_motor_mm": 5.58,
+        "required_roll_stretch_pct": 8.3
+      },
+      "stations": [
+        {
+          "ring": 0,
+          "bone": 0,
+          "station_mm": 0.0,
+          "along_mm": 0.0,
+          "outer_circ_mm": 116.58,
+          "knit_circ_mm": 109.58,
+          "width_mm": 34.74,
+          "depth_mm": 21.35
+        },
+        {
+          "ring": 1,
+          "bone": 0,
+          "station_mm": 1.0,
+          "along_mm": 6.64,
+          "outer_circ_mm": 98.65,
+          "knit_circ_mm": 92.73,
+          "width_mm": 31.99,
+          "depth_mm": 21.89
+        },
+        {
+          "ring": 2,
+          "bone": 0,
+          "station_mm": 2.0,
+          "along_mm": 11.26,
+          "outer_circ_mm": 90.21,
+          "knit_circ_mm": 84.8,
+          "width_mm": 29.81,
+          "depth_mm": 23.39
+        },
+        {
+          "ring": 3,
+          "bone": 0,
+          "station_mm": 3.0,
+          "along_mm": 15.83,
+          "outer_circ_mm": 83.27,
+          "knit_circ_mm": 78.28,
+          "width_mm": 27.56,
+          "depth_mm": 23.17
+        },
+        {
+          "ring": 4,
+          "bone": 0,
+          "station_mm": 4.0,
+          "along_mm": 21.5,
+          "outer_circ_mm": 78.5,
+          "knit_circ_mm": 73.79,
+          "width_mm": 25.94,
+          "depth_mm": 22.94
+        },
+        {
+          "ring": 5,
+          "bone": 1,
+          "station_mm": -4.0,
+          "along_mm": 30.56,
+          "outer_circ_mm": 78.05,
+          "knit_circ_mm": 73.37,
+          "width_mm": 25.52,
+          "depth_mm": 21.81
+        },
+        {
+          "ring": 6,
+          "bone": 1,
+          "station_mm": 4.0,
+          "along_mm": 39.04,
+          "outer_circ_mm": 77.35,
+          "knit_circ_mm": 72.71,
+          "width_mm": 25.98,
+          "depth_mm": 19.65
+        },
+        {
+          "ring": 7,
+          "bone": 1,
+          "station_mm": 13.0,
+          "along_mm": 47.85,
+          "outer_circ_mm": 71.48,
+          "knit_circ_mm": 67.19,
+          "width_mm": 24.45,
+          "depth_mm": 18.46
+        },
+        {
+          "ring": 8,
+          "bone": 2,
+          "station_mm": -8.5,
+          "along_mm": 56.97,
+          "outer_circ_mm": 72.14,
+          "knit_circ_mm": 67.81,
+          "width_mm": 24.34,
+          "depth_mm": 18.78
+        },
+        {
+          "ring": 9,
+          "bone": 2,
+          "station_mm": 0.0,
+          "along_mm": 65.64,
+          "outer_circ_mm": 78.28,
+          "knit_circ_mm": 73.58,
+          "width_mm": 25.9,
+          "depth_mm": 19.85
+        },
+        {
+          "ring": 10,
+          "bone": 2,
+          "station_mm": 8.5,
+          "along_mm": 74.21,
+          "outer_circ_mm": 72.69,
+          "knit_circ_mm": 68.33,
+          "width_mm": 24.79,
+          "depth_mm": 18.65
+        },
+        {
+          "ring": 11,
+          "bone": 2,
+          "station_mm": 16.06,
+          "along_mm": 81.86,
+          "outer_circ_mm": 62.69,
+          "knit_circ_mm": 58.93,
+          "width_mm": 21.52,
+          "depth_mm": 16.62
+        },
+        {
+          "ring": 12,
+          "bone": 2,
+          "station_mm": 21.63,
+          "along_mm": 87.55,
+          "outer_circ_mm": 51.63,
+          "knit_circ_mm": 48.53,
+          "width_mm": 17.95,
+          "depth_mm": 13.46
+        },
+        {
+          "ring": 13,
+          "bone": 2,
+          "station_mm": 25.21,
+          "along_mm": 91.14,
+          "outer_circ_mm": 35.11,
+          "knit_circ_mm": 33.0,
+          "width_mm": 12.79,
+          "depth_mm": 8.87
+        },
+        {
+          "ring": 14,
+          "bone": 2,
+          "station_mm": 27.4,
+          "along_mm": 93.18,
+          "outer_circ_mm": 19.1,
+          "knit_circ_mm": 17.96,
+          "width_mm": 7.19,
+          "depth_mm": 4.48
+        }
+      ],
+      "nail": {
+        "projected_width_mm": 13.25,
+        "length_mm": 15.56,
+        "aspect_lw": 1.17,
+        "local_dorsal_tip_width_mm": 20.23,
+        "width_pct_of_tip": 65.5,
+        "distal_setback_mm": 0.65
+      }
+    }
+  },
+  "seam_matches": [
+    {
+      "pair": "Palm radial side (Palmar <-> Dorsal, P1-P3)",
+      "edge_a": "PALM_PALMAR:rad",
+      "edge_b": "PALM_DORSAL:rad",
+      "allow_ease_gather": false,
+      "len_a_mm": 124.09,
+      "len_b_mm": 124.09,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Palm ulnar side above S0 (Palmar <-> Dorsal)",
+      "edge_a": "PALM_PALMAR:uln_sewn",
+      "edge_b": "PALM_DORSAL:uln_sewn",
+      "allow_ease_gather": false,
+      "len_a_mm": 80.307,
+      "len_b_mm": 80.307,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Thumb aperture <-> Thumb root (T0-T3)",
+      "edge_a": "PALM_PALMAR:thumb_ap",
+      "edge_b": "DIGIT_THUMB:root",
+      "allow_ease_gather": false,
+      "len_a_mm": 109.538,
+      "len_b_mm": 109.58,
+      "delta_mm": 0.042,
+      "gather_pct": 0.04,
+      "pass": true
+    },
+    {
+      "pair": "Index palmar root <-> Palm palmar bay",
+      "edge_a": "DIGIT_INDEX:root_palm",
+      "edge_b": "PALM_PALMAR:bay_index",
+      "allow_ease_gather": false,
+      "len_a_mm": 28.975,
+      "len_b_mm": 28.976,
+      "delta_mm": 0.001,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Index dorsal root <-> Palm dorsal bay",
+      "edge_a": "DIGIT_INDEX:root_dors",
+      "edge_b": "PALM_DORSAL:bay_index",
+      "allow_ease_gather": false,
+      "len_a_mm": 28.976,
+      "len_b_mm": 28.976,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Middle palmar root <-> Palm palmar bay",
+      "edge_a": "DIGIT_MIDDLE:root_palm",
+      "edge_b": "PALM_PALMAR:bay_middle",
+      "allow_ease_gather": false,
+      "len_a_mm": 17.211,
+      "len_b_mm": 17.209999999999994,
+      "delta_mm": 0.001,
+      "gather_pct": 0.01,
+      "pass": true
+    },
+    {
+      "pair": "Middle dorsal root <-> Palm dorsal bay",
+      "edge_a": "DIGIT_MIDDLE:root_dors",
+      "edge_b": "PALM_DORSAL:bay_middle",
+      "allow_ease_gather": false,
+      "len_a_mm": 17.21,
+      "len_b_mm": 17.209999999999994,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Ring palmar root <-> Palm palmar bay",
+      "edge_a": "DIGIT_RING:root_palm",
+      "edge_b": "PALM_PALMAR:bay_ring",
+      "allow_ease_gather": false,
+      "len_a_mm": 17.672,
+      "len_b_mm": 17.670999999999992,
+      "delta_mm": 0.001,
+      "gather_pct": 0.01,
+      "pass": true
+    },
+    {
+      "pair": "Ring dorsal root <-> Palm dorsal bay",
+      "edge_a": "DIGIT_RING:root_dors",
+      "edge_b": "PALM_DORSAL:bay_ring",
+      "allow_ease_gather": false,
+      "len_a_mm": 17.671,
+      "len_b_mm": 17.670999999999992,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Little palmar root <-> Palm palmar bay",
+      "edge_a": "DIGIT_LITTLE:root_palm",
+      "edge_b": "PALM_PALMAR:bay_little",
+      "allow_ease_gather": false,
+      "len_a_mm": 28.492,
+      "len_b_mm": 28.49199999999999,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Little dorsal root <-> Palm dorsal bay",
+      "edge_a": "DIGIT_LITTLE:root_dors",
+      "edge_b": "PALM_DORSAL:bay_little",
+      "allow_ease_gather": false,
+      "len_a_mm": 28.491,
+      "len_b_mm": 28.49199999999999,
+      "delta_mm": 0.001,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Index ulnar root <-> WEB_IM (W1)",
+      "edge_a": "DIGIT_INDEX:root_web_uln",
+      "edge_b": "WEB_IM:edge_index",
+      "allow_ease_gather": false,
+      "len_a_mm": 22.909,
+      "len_b_mm": 22.914,
+      "delta_mm": 0.005,
+      "gather_pct": 0.02,
+      "pass": true
+    },
+    {
+      "pair": "Middle radial root <-> WEB_IM (W1)",
+      "edge_a": "DIGIT_MIDDLE:root_web_rad",
+      "edge_b": "WEB_IM:edge_middle",
+      "allow_ease_gather": false,
+      "len_a_mm": 22.909,
+      "len_b_mm": 22.914,
+      "delta_mm": 0.005,
+      "gather_pct": 0.02,
+      "pass": true
+    },
+    {
+      "pair": "WEB_IM palmar base <-> Palm palmar W1 land",
+      "edge_a": "WEB_IM:base_palm",
+      "edge_b": "PALM_PALMAR:land_WEB_IM",
+      "allow_ease_gather": false,
+      "len_a_mm": 6.297,
+      "len_b_mm": 6.297,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "WEB_IM dorsal base <-> Palm dorsal W1 land",
+      "edge_a": "WEB_IM:base_dors",
+      "edge_b": "PALM_DORSAL:land_WEB_IM",
+      "allow_ease_gather": false,
+      "len_a_mm": 6.297,
+      "len_b_mm": 6.297,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Middle ulnar root <-> WEB_MR (W2)",
+      "edge_a": "DIGIT_MIDDLE:root_web_uln",
+      "edge_b": "WEB_MR:edge_middle",
+      "allow_ease_gather": false,
+      "len_a_mm": 22.27,
+      "len_b_mm": 22.266,
+      "delta_mm": 0.004,
+      "gather_pct": 0.02,
+      "pass": true
+    },
+    {
+      "pair": "Ring radial root <-> WEB_MR (W2)",
+      "edge_a": "DIGIT_RING:root_web_rad",
+      "edge_b": "WEB_MR:edge_ring",
+      "allow_ease_gather": false,
+      "len_a_mm": 22.27,
+      "len_b_mm": 22.266,
+      "delta_mm": 0.004,
+      "gather_pct": 0.02,
+      "pass": true
+    },
+    {
+      "pair": "WEB_MR palmar base <-> Palm palmar W2 land",
+      "edge_a": "WEB_MR:base_palm",
+      "edge_b": "PALM_PALMAR:land_WEB_MR",
+      "allow_ease_gather": false,
+      "len_a_mm": 6.297,
+      "len_b_mm": 6.297,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "WEB_MR dorsal base <-> Palm dorsal W2 land",
+      "edge_a": "WEB_MR:base_dors",
+      "edge_b": "PALM_DORSAL:land_WEB_MR",
+      "allow_ease_gather": false,
+      "len_a_mm": 6.297,
+      "len_b_mm": 6.297,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Ring ulnar root <-> WEB_RL (W3)",
+      "edge_a": "DIGIT_RING:root_web_uln",
+      "edge_b": "WEB_RL:edge_ring",
+      "allow_ease_gather": false,
+      "len_a_mm": 21.457,
+      "len_b_mm": 21.462,
+      "delta_mm": 0.005,
+      "gather_pct": 0.02,
+      "pass": true
+    },
+    {
+      "pair": "Little radial root <-> WEB_RL (W3)",
+      "edge_a": "DIGIT_LITTLE:root_web_rad",
+      "edge_b": "WEB_RL:edge_little",
+      "allow_ease_gather": false,
+      "len_a_mm": 21.457,
+      "len_b_mm": 21.462,
+      "delta_mm": 0.005,
+      "gather_pct": 0.02,
+      "pass": true
+    },
+    {
+      "pair": "WEB_RL palmar base <-> Palm palmar W3 land",
+      "edge_a": "WEB_RL:base_palm",
+      "edge_b": "PALM_PALMAR:land_WEB_RL",
+      "allow_ease_gather": false,
+      "len_a_mm": 6.297,
+      "len_b_mm": 6.297,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "WEB_RL dorsal base <-> Palm dorsal W3 land",
+      "edge_a": "WEB_RL:base_dors",
+      "edge_b": "PALM_DORSAL:land_WEB_RL",
+      "allow_ease_gather": false,
+      "len_a_mm": 6.297,
+      "len_b_mm": 6.297,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Index 9h radial seam (left <-> right)",
+      "edge_a": "DIGIT_INDEX:side_L",
+      "edge_b": "DIGIT_INDEX:side_R",
+      "allow_ease_gather": false,
+      "len_a_mm": 91.327,
+      "len_b_mm": 91.327,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Index closed tip (D-lip <-> P-lip)",
+      "edge_a": "DIGIT_INDEX:tip_D",
+      "edge_b": "DIGIT_INDEX:tip_P",
+      "allow_ease_gather": false,
+      "len_a_mm": 25.137,
+      "len_b_mm": 25.137,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Middle 9h radial seam (left <-> right)",
+      "edge_a": "DIGIT_MIDDLE:side_L",
+      "edge_b": "DIGIT_MIDDLE:side_R",
+      "allow_ease_gather": false,
+      "len_a_mm": 95.931,
+      "len_b_mm": 95.931,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Middle closed tip (D-lip <-> P-lip)",
+      "edge_a": "DIGIT_MIDDLE:tip_D",
+      "edge_b": "DIGIT_MIDDLE:tip_P",
+      "allow_ease_gather": false,
+      "len_a_mm": 25.56,
+      "len_b_mm": 25.56,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Ring 9h radial seam (left <-> right)",
+      "edge_a": "DIGIT_RING:side_L",
+      "edge_b": "DIGIT_RING:side_R",
+      "allow_ease_gather": false,
+      "len_a_mm": 87.681,
+      "len_b_mm": 87.681,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Ring closed tip (D-lip <-> P-lip)",
+      "edge_a": "DIGIT_RING:tip_D",
+      "edge_b": "DIGIT_RING:tip_P",
+      "allow_ease_gather": false,
+      "len_a_mm": 24.967,
+      "len_b_mm": 24.967,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Little 9h radial seam (left <-> right)",
+      "edge_a": "DIGIT_LITTLE:side_L",
+      "edge_b": "DIGIT_LITTLE:side_R",
+      "allow_ease_gather": false,
+      "len_a_mm": 69.117,
+      "len_b_mm": 69.117,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Little closed tip (D-lip <-> P-lip)",
+      "edge_a": "DIGIT_LITTLE:tip_D",
+      "edge_b": "DIGIT_LITTLE:tip_P",
+      "allow_ease_gather": false,
+      "len_a_mm": 24.032,
+      "len_b_mm": 24.032,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Thumb 9h radial seam (left <-> right)",
+      "edge_a": "DIGIT_THUMB:side_L",
+      "edge_b": "DIGIT_THUMB:side_R",
+      "allow_ease_gather": false,
+      "len_a_mm": 96.862,
+      "len_b_mm": 96.862,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    },
+    {
+      "pair": "Thumb closed tip (D-lip <-> P-lip)",
+      "edge_a": "DIGIT_THUMB:tip_D",
+      "edge_b": "DIGIT_THUMB:tip_P",
+      "allow_ease_gather": false,
+      "len_a_mm": 30.47,
+      "len_b_mm": 30.47,
+      "delta_mm": 0.0,
+      "gather_pct": 0.0,
+      "pass": true
+    }
+  ],
+  "adhesives_provenance": [
+    {
+      "name": "Bemis Sewfree 3415 (25-50 um TPU film)",
+      "source": "docs/evidence/research/glove.md S14",
+      "conditions": "120-130 C, 20-30 s, 2.8-4.2 bar on aluminum/wood mandrel ONLY; never press on PETG (HDT 69-78 C).",
+      "status": "Vendor TDS conditions; bench peel coupon required on chosen knit."
+    },
+    {
+      "name": "Smooth-On Sil-Poxy (RT moisture-cure silicone adhesive)",
+      "source": "docs/evidence/research/glove.md S07",
+      "conditions": "Room temperature, 5 min pot, 1 h handling, 24 h full cure; for wrist cuff_tongue bond & cold lap.",
+      "status": "Trial pending ASTM D3330 peel on white nylon/elastane + TPU 95A."
+    },
+    {
+      "name": "3M Double Coated Tape 9731 (0.14 mm PET carrier)",
+      "source": "docs/evidence/research/glove.md S12",
+      "conditions": "350 acrylic side to rigid PETG nail, silicone side to elastomer; inextensible (never span flexing joints).",
+      "status": "Trial pending 24h/72h peel & residue check."
+    }
+  ],
+  "uncertainties": [
+    "Untested prototype: zero physical cuts, bonds, prints, or donning trials have been performed.",
+    "Ease (-6% circ / -3% axial) is nominal; verify wale/course recovery with ASTM D2594 coupon before full cut.",
+    "No textile buckling, wrinkling, shear-locking, or joint-torque simulation.",
+    "Never heat-press Bemis 3415 directly on PETG parts (HDT 69-78 C); press off-hand on metal/wood mandrel or use cold Sil-Poxy.",
+    "2-passive-hand lacks a cuff_tongue() wrist groove; wrist latch testing requires a bolt-on cuff adapter or full Slim palm.",
+    "Full fist pose is unsupported (single-sheet self-intersection; partial curl verified watertight to 0.70x)."
+  ],
+  "edge_audit": {
+    "total_edges": 70,
+    "mated_pairs": 33,
+    "open_edges": [
+      "PALM_PALMAR:uln_slit",
+      "PALM_PALMAR:hem",
+      "PALM_DORSAL:uln_slit",
+      "PALM_DORSAL:hem"
+    ],
+    "unmatched_edges": [],
+    "failures": [],
+    "pass": true
+  },
+  "pieces": [
+    {
+      "piece_id": "PALM_PALMAR",
+      "title": "Palm palmar shell (right hand, cut 1)",
+      "subtitle": "Hem Y=-23 mm  Thumb ap=109.5 mm  Cold-fit slit=44 mm",
+      "cut_qty": 1,
+      "bbox_mm": [
+        0.0,
+        0.0,
+        119.1,
+        122.31
+      ],
+      "width_mm": 119.1,
+      "height_mm": 122.31,
+      "stitch_poly": [
+        [
+          18.04,
+          0.0
+        ],
+        [
+          18.54,
+          24.832
+        ],
+        [
+          17.037,
+          28.906
+        ],
+        [
+          9.655,
+          34.92
+        ],
+        [
+          6.922,
+          43.65
+        ],
+        [
+          4.552,
+          53.35
+        ],
+        [
+          3.807,
+          63.05
+        ],
+        [
+          4.26,
+          72.75
+        ],
+        [
+          5.95,
+          83.42
+        ],
+        [
+          5.227,
+          94.09
+        ],
+        [
+          4.092,
+          105.73
+        ],
+        [
+          3.0,
+          119.31
+        ],
+        [
+          6.622,
+          119.31
+        ],
+        [
+          10.244,
+          119.31
+        ],
+        [
+          13.866,
+          119.31
+        ],
+        [
+          17.488,
+          119.31
+        ],
+        [
+          21.11,
+          119.31
+        ],
+        [
+          24.732,
+          119.31
+        ],
+        [
+          28.354,
+          119.31
+        ],
+        [
+          31.976,
+          119.31
+        ],
+        [
+          38.273,
+          119.31
+        ],
+        [
+          40.424,
+          119.31
+        ],
+        [
+          42.576,
+          119.31
+        ],
+        [
+          44.727,
+          119.31
+        ],
+        [
+          46.878,
+          119.31
+        ],
+        [
+          49.029,
+          119.31
+        ],
+        [
+          51.18,
+          119.31
+        ],
+        [
+          53.332,
+          119.31
+        ],
+        [
+          55.483,
+          119.31
+        ],
+        [
+          61.78,
+          119.31
+        ],
+        [
+          63.989,
+          119.31
+        ],
+        [
+          66.198,
+          119.31
+        ],
+        [
+          68.407,
+          119.31
+        ],
+        [
+          70.616,
+          119.31
+        ],
+        [
+          72.824,
+          119.31
+        ],
+        [
+          75.033,
+          119.31
+        ],
+        [
+          77.242,
+          119.31
+        ],
+        [
+          79.451,
+          119.31
+        ],
+        [
+          85.748,
+          119.31
+        ],
+        [
+          89.31,
+          119.31
+        ],
+        [
+          92.871,
+          119.31
+        ],
+        [
+          96.432,
+          119.31
+        ],
+        [
+          99.994,
+          119.31
+        ],
+        [
+          103.556,
+          119.31
+        ],
+        [
+          107.117,
+          119.31
+        ],
+        [
+          110.678,
+          119.31
+        ],
+        [
+          114.24,
+          119.31
+        ],
+        [
+          113.148,
+          105.73
+        ],
+        [
+          112.012,
+          94.09
+        ],
+        [
+          111.29,
+          83.42
+        ],
+        [
+          112.98,
+          72.75
+        ],
+        [
+          113.433,
+          63.05
+        ],
+        [
+          112.688,
+          53.35
+        ],
+        [
+          110.317,
+          43.65
+        ],
+        [
+          107.585,
+          34.92
+        ],
+        [
+          100.203,
+          28.906
+        ],
+        [
+          98.7,
+          24.832
+        ],
+        [
+          99.2,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          15.04,
+          0.0
+        ],
+        [
+          15.54,
+          24.832
+        ],
+        [
+          14.037,
+          28.906
+        ],
+        [
+          6.655,
+          34.92
+        ],
+        [
+          3.922,
+          43.65
+        ],
+        [
+          1.552,
+          53.35
+        ],
+        [
+          0.807,
+          63.05
+        ],
+        [
+          1.26,
+          72.75
+        ],
+        [
+          2.95,
+          83.42
+        ],
+        [
+          2.227,
+          94.09
+        ],
+        [
+          1.092,
+          105.73
+        ],
+        [
+          0.0,
+          119.31
+        ],
+        [
+          3.0,
+          122.31
+        ],
+        [
+          6.622,
+          122.31
+        ],
+        [
+          10.244,
+          122.31
+        ],
+        [
+          13.866,
+          122.31
+        ],
+        [
+          17.488,
+          122.31
+        ],
+        [
+          21.11,
+          122.31
+        ],
+        [
+          24.732,
+          122.31
+        ],
+        [
+          28.354,
+          122.31
+        ],
+        [
+          31.976,
+          122.31
+        ],
+        [
+          38.273,
+          122.31
+        ],
+        [
+          40.424,
+          122.31
+        ],
+        [
+          42.576,
+          122.31
+        ],
+        [
+          44.727,
+          122.31
+        ],
+        [
+          46.878,
+          122.31
+        ],
+        [
+          49.029,
+          122.31
+        ],
+        [
+          51.18,
+          122.31
+        ],
+        [
+          53.332,
+          122.31
+        ],
+        [
+          55.483,
+          122.31
+        ],
+        [
+          61.78,
+          122.31
+        ],
+        [
+          63.989,
+          122.31
+        ],
+        [
+          66.198,
+          122.31
+        ],
+        [
+          68.407,
+          122.31
+        ],
+        [
+          70.616,
+          122.31
+        ],
+        [
+          72.824,
+          122.31
+        ],
+        [
+          75.033,
+          122.31
+        ],
+        [
+          77.242,
+          122.31
+        ],
+        [
+          79.451,
+          122.31
+        ],
+        [
+          85.748,
+          122.31
+        ],
+        [
+          89.31,
+          122.31
+        ],
+        [
+          92.871,
+          122.31
+        ],
+        [
+          96.432,
+          122.31
+        ],
+        [
+          99.994,
+          122.31
+        ],
+        [
+          103.556,
+          122.31
+        ],
+        [
+          107.117,
+          122.31
+        ],
+        [
+          110.678,
+          122.31
+        ],
+        [
+          114.24,
+          122.31
+        ],
+        [
+          117.24,
+          119.31
+        ],
+        [
+          116.148,
+          105.73
+        ],
+        [
+          115.012,
+          94.09
+        ],
+        [
+          114.29,
+          83.42
+        ],
+        [
+          115.98,
+          72.75
+        ],
+        [
+          116.433,
+          63.05
+        ],
+        [
+          115.688,
+          53.35
+        ],
+        [
+          113.317,
+          43.65
+        ],
+        [
+          112.103,
+          39.77
+        ],
+        [
+          119.103,
+          39.77
+        ],
+        [
+          117.585,
+          34.92
+        ],
+        [
+          110.203,
+          28.906
+        ],
+        [
+          108.7,
+          24.832
+        ],
+        [
+          109.2,
+          0.0
+        ]
+      ],
+      "edges": {
+        "PALM_PALMAR:rad": {
+          "length_mm": 124.09,
+          "role": "palm_side_seam",
+          "desc": "Radial side seam (P1-P3)"
+        },
+        "PALM_PALMAR:uln_sewn": {
+          "length_mm": 80.307,
+          "role": "palm_side_seam",
+          "desc": "Ulnar side seam above S0"
+        },
+        "PALM_PALMAR:uln_slit": {
+          "length_mm": 43.783,
+          "role": "PLACKET_OPENING",
+          "desc": "Cold-fit ulnar wrist opening + 10 mm tab"
+        },
+        "PALM_PALMAR:hem": {
+          "length_mm": 81.16,
+          "role": "OPEN",
+          "desc": "Palmar wrist hem (Y=-23 mm)"
+        },
+        "PALM_PALMAR:thumb_ap": {
+          "length_mm": 109.538,
+          "role": "thumb_aperture",
+          "desc": "Thumb aperture seam (T0-T3)"
+        },
+        "PALM_PALMAR:bay_index": {
+          "length_mm": 28.976,
+          "role": "finger_bay",
+          "desc": "Palmar index root bay"
+        },
+        "PALM_PALMAR:bay_middle": {
+          "length_mm": 17.209999999999994,
+          "role": "finger_bay",
+          "desc": "Palmar middle root bay"
+        },
+        "PALM_PALMAR:bay_ring": {
+          "length_mm": 17.670999999999992,
+          "role": "finger_bay",
+          "desc": "Palmar ring root bay"
+        },
+        "PALM_PALMAR:bay_little": {
+          "length_mm": 28.49199999999999,
+          "role": "finger_bay",
+          "desc": "Palmar little root bay"
+        },
+        "PALM_PALMAR:land_WEB_IM": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Palmar web land for WEB_IM"
+        },
+        "PALM_PALMAR:land_WEB_MR": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Palmar web land for WEB_MR"
+        },
+        "PALM_PALMAR:land_WEB_RL": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Palmar web land for WEB_RL"
+        }
+      },
+      "cutouts": [
+        {
+          "label": "Thumb aperture (109.5 mm)",
+          "points": [
+            [
+              41.053,
+              54.94
+            ],
+            [
+              40.983,
+              56.91
+            ],
+            [
+              40.773,
+              58.861
+            ],
+            [
+              40.426,
+              60.774
+            ],
+            [
+              39.944,
+              62.631
+            ],
+            [
+              39.333,
+              64.414
+            ],
+            [
+              38.599,
+              66.105
+            ],
+            [
+              37.747,
+              67.689
+            ],
+            [
+              36.788,
+              69.151
+            ],
+            [
+              35.729,
+              70.475
+            ],
+            [
+              34.581,
+              71.65
+            ],
+            [
+              33.355,
+              72.664
+            ],
+            [
+              32.063,
+              73.507
+            ],
+            [
+              30.717,
+              74.171
+            ],
+            [
+              29.331,
+              74.651
+            ],
+            [
+              27.917,
+              74.94
+            ],
+            [
+              26.49,
+              75.037
+            ],
+            [
+              25.063,
+              74.94
+            ],
+            [
+              23.649,
+              74.651
+            ],
+            [
+              22.263,
+              74.171
+            ],
+            [
+              20.917,
+              73.507
+            ],
+            [
+              19.625,
+              72.664
+            ],
+            [
+              18.399,
+              71.65
+            ],
+            [
+              17.251,
+              70.475
+            ],
+            [
+              16.192,
+              69.151
+            ],
+            [
+              15.233,
+              67.689
+            ],
+            [
+              14.381,
+              66.105
+            ],
+            [
+              13.647,
+              64.414
+            ],
+            [
+              13.036,
+              62.631
+            ],
+            [
+              12.554,
+              60.774
+            ],
+            [
+              12.207,
+              58.861
+            ],
+            [
+              11.997,
+              56.91
+            ],
+            [
+              11.927,
+              54.94
+            ],
+            [
+              11.997,
+              52.97
+            ],
+            [
+              12.207,
+              51.019
+            ],
+            [
+              12.554,
+              49.106
+            ],
+            [
+              13.036,
+              47.249
+            ],
+            [
+              13.647,
+              45.466
+            ],
+            [
+              14.381,
+              43.775
+            ],
+            [
+              15.233,
+              42.191
+            ],
+            [
+              16.192,
+              40.729
+            ],
+            [
+              17.251,
+              39.405
+            ],
+            [
+              18.399,
+              38.23
+            ],
+            [
+              19.625,
+              37.216
+            ],
+            [
+              20.917,
+              36.373
+            ],
+            [
+              22.263,
+              35.709
+            ],
+            [
+              23.649,
+              35.229
+            ],
+            [
+              25.063,
+              34.94
+            ],
+            [
+              26.49,
+              34.843
+            ],
+            [
+              27.917,
+              34.94
+            ],
+            [
+              29.331,
+              35.229
+            ],
+            [
+              30.717,
+              35.709
+            ],
+            [
+              32.063,
+              36.373
+            ],
+            [
+              33.355,
+              37.216
+            ],
+            [
+              34.581,
+              38.23
+            ],
+            [
+              35.729,
+              39.405
+            ],
+            [
+              36.788,
+              40.729
+            ],
+            [
+              37.747,
+              42.191
+            ],
+            [
+              38.599,
+              43.775
+            ],
+            [
+              39.333,
+              45.466
+            ],
+            [
+              39.944,
+              47.249
+            ],
+            [
+              40.426,
+              49.106
+            ],
+            [
+              40.773,
+              51.019
+            ],
+            [
+              40.983,
+              52.97
+            ]
+          ],
+          "perimeter_mm": 109.538,
+          "center_mm": [
+            26.49,
+            54.94
+          ]
+        }
+      ],
+      "ref_lines": [
+        {
+          "style": "cuff",
+          "label": "cuff_tongue Y=-3.8..+3.2",
+          "closed": true,
+          "points": [
+            [
+              18.49,
+              18.62
+            ],
+            [
+              98.75,
+              18.62
+            ],
+            [
+              98.75,
+              25.41
+            ],
+            [
+              18.49,
+              25.41
+            ]
+          ]
+        },
+        {
+          "style": "bolt",
+          "label": "M2 (-16, 2.5)",
+          "points": [
+            [
+              42.62,
+              24.73
+            ]
+          ]
+        },
+        {
+          "style": "bolt",
+          "label": "M2 (+16, 2.5)",
+          "points": [
+            [
+              74.62,
+              24.73
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "label": "S0 (slit stop)",
+          "x": 109.103,
+          "y": 39.77,
+          "side": "right"
+        },
+        {
+          "label": "P1-rad",
+          "x": 15.903,
+          "y": 29.83,
+          "side": "left"
+        },
+        {
+          "label": "P2-rad",
+          "x": 3.927,
+          "y": 65.62,
+          "side": "left"
+        },
+        {
+          "label": "P2-uln",
+          "x": 113.313,
+          "y": 65.62,
+          "side": "right"
+        },
+        {
+          "label": "P3-rad",
+          "x": 4.513,
+          "y": 101.41,
+          "side": "left"
+        },
+        {
+          "label": "P3-uln",
+          "x": 112.726,
+          "y": 101.41,
+          "side": "right"
+        },
+        {
+          "label": "W1",
+          "x": 35.124,
+          "y": 119.31,
+          "side": "top"
+        },
+        {
+          "label": "W2",
+          "x": 58.632,
+          "y": 119.31,
+          "side": "top"
+        },
+        {
+          "label": "W3",
+          "x": 82.6,
+          "y": 119.31,
+          "side": "top"
+        },
+        {
+          "label": "T0-rad",
+          "x": 11.927,
+          "y": 54.94,
+          "side": "aperture"
+        },
+        {
+          "label": "T1-dors",
+          "x": 26.49,
+          "y": 75.037,
+          "side": "aperture"
+        },
+        {
+          "label": "T2-uln",
+          "x": 41.053,
+          "y": 54.94,
+          "side": "aperture"
+        },
+        {
+          "label": "T3-palm",
+          "x": 26.49,
+          "y": 34.843,
+          "side": "aperture"
+        }
+      ],
+      "grain_arrow": {
+        "x": 70.62,
+        "y": 65.62,
+        "wale_len": 22.0,
+        "course_len": 20.0,
+        "label_course": "Max stretch (course)",
+        "label_wale": "Wale"
+      },
+      "notes": [
+        "Right-hand palmar view: thumb aperture on radial (left) side; cold-fit 10 mm placket tab on ulnar (right) wrist.",
+        "Leave ulnar seam open below S0 (40 mm slit) so wrist slips over palm at 0% stretch; close tab cold over cuff."
+      ],
+      "meta": {
+        "bays": {
+          "index": {
+            "chord_mm": 28.976,
+            "sag_mm": 0.0,
+            "seam_len_mm": 28.976,
+            "target_mm": 28.976
+          },
+          "middle": {
+            "chord_mm": 17.21,
+            "sag_mm": 0.0,
+            "seam_len_mm": 17.209999999999994,
+            "target_mm": 17.21
+          },
+          "ring": {
+            "chord_mm": 17.671,
+            "sag_mm": 0.0,
+            "seam_len_mm": 17.670999999999992,
+            "target_mm": 17.671
+          },
+          "little": {
+            "chord_mm": 28.492,
+            "sag_mm": 0.0,
+            "seam_len_mm": 28.49199999999999,
+            "target_mm": 28.491
+          }
+        },
+        "ulnar_slit_mm": 43.783,
+        "thumb_aperture_mm": 109.538
+      }
+    },
+    {
+      "piece_id": "PALM_DORSAL",
+      "title": "Palm dorsal shell (right hand, cut 1)",
+      "subtitle": "Hem Y=-23 mm  Radial=124.1 mm  Ulnar sewn=80.3 mm",
+      "cut_qty": 1,
+      "bbox_mm": [
+        0.0,
+        0.0,
+        117.24,
+        122.31
+      ],
+      "width_mm": 117.24,
+      "height_mm": 122.31,
+      "stitch_poly": [
+        [
+          18.04,
+          0.0
+        ],
+        [
+          18.54,
+          24.832
+        ],
+        [
+          17.037,
+          28.906
+        ],
+        [
+          9.655,
+          34.92
+        ],
+        [
+          6.922,
+          43.65
+        ],
+        [
+          4.552,
+          53.35
+        ],
+        [
+          3.807,
+          63.05
+        ],
+        [
+          4.26,
+          72.75
+        ],
+        [
+          5.95,
+          83.42
+        ],
+        [
+          5.227,
+          94.09
+        ],
+        [
+          4.092,
+          105.73
+        ],
+        [
+          3.0,
+          119.31
+        ],
+        [
+          6.622,
+          119.31
+        ],
+        [
+          10.244,
+          119.31
+        ],
+        [
+          13.866,
+          119.31
+        ],
+        [
+          17.488,
+          119.31
+        ],
+        [
+          21.11,
+          119.31
+        ],
+        [
+          24.732,
+          119.31
+        ],
+        [
+          28.354,
+          119.31
+        ],
+        [
+          31.976,
+          119.31
+        ],
+        [
+          38.273,
+          119.31
+        ],
+        [
+          40.424,
+          119.31
+        ],
+        [
+          42.576,
+          119.31
+        ],
+        [
+          44.727,
+          119.31
+        ],
+        [
+          46.878,
+          119.31
+        ],
+        [
+          49.029,
+          119.31
+        ],
+        [
+          51.18,
+          119.31
+        ],
+        [
+          53.332,
+          119.31
+        ],
+        [
+          55.483,
+          119.31
+        ],
+        [
+          61.78,
+          119.31
+        ],
+        [
+          63.989,
+          119.31
+        ],
+        [
+          66.198,
+          119.31
+        ],
+        [
+          68.407,
+          119.31
+        ],
+        [
+          70.616,
+          119.31
+        ],
+        [
+          72.824,
+          119.31
+        ],
+        [
+          75.033,
+          119.31
+        ],
+        [
+          77.242,
+          119.31
+        ],
+        [
+          79.451,
+          119.31
+        ],
+        [
+          85.748,
+          119.31
+        ],
+        [
+          89.31,
+          119.31
+        ],
+        [
+          92.871,
+          119.31
+        ],
+        [
+          96.432,
+          119.31
+        ],
+        [
+          99.994,
+          119.31
+        ],
+        [
+          103.556,
+          119.31
+        ],
+        [
+          107.117,
+          119.31
+        ],
+        [
+          110.678,
+          119.31
+        ],
+        [
+          114.24,
+          119.31
+        ],
+        [
+          113.148,
+          105.73
+        ],
+        [
+          112.012,
+          94.09
+        ],
+        [
+          111.29,
+          83.42
+        ],
+        [
+          112.98,
+          72.75
+        ],
+        [
+          113.433,
+          63.05
+        ],
+        [
+          112.688,
+          53.35
+        ],
+        [
+          110.317,
+          43.65
+        ],
+        [
+          107.585,
+          34.92
+        ],
+        [
+          100.203,
+          28.906
+        ],
+        [
+          98.7,
+          24.832
+        ],
+        [
+          99.2,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          15.04,
+          0.0
+        ],
+        [
+          15.54,
+          24.832
+        ],
+        [
+          14.037,
+          28.906
+        ],
+        [
+          6.655,
+          34.92
+        ],
+        [
+          3.922,
+          43.65
+        ],
+        [
+          1.552,
+          53.35
+        ],
+        [
+          0.807,
+          63.05
+        ],
+        [
+          1.26,
+          72.75
+        ],
+        [
+          2.95,
+          83.42
+        ],
+        [
+          2.227,
+          94.09
+        ],
+        [
+          1.092,
+          105.73
+        ],
+        [
+          0.0,
+          119.31
+        ],
+        [
+          3.0,
+          122.31
+        ],
+        [
+          6.622,
+          122.31
+        ],
+        [
+          10.244,
+          122.31
+        ],
+        [
+          13.866,
+          122.31
+        ],
+        [
+          17.488,
+          122.31
+        ],
+        [
+          21.11,
+          122.31
+        ],
+        [
+          24.732,
+          122.31
+        ],
+        [
+          28.354,
+          122.31
+        ],
+        [
+          31.976,
+          122.31
+        ],
+        [
+          38.273,
+          122.31
+        ],
+        [
+          40.424,
+          122.31
+        ],
+        [
+          42.576,
+          122.31
+        ],
+        [
+          44.727,
+          122.31
+        ],
+        [
+          46.878,
+          122.31
+        ],
+        [
+          49.029,
+          122.31
+        ],
+        [
+          51.18,
+          122.31
+        ],
+        [
+          53.332,
+          122.31
+        ],
+        [
+          55.483,
+          122.31
+        ],
+        [
+          61.78,
+          122.31
+        ],
+        [
+          63.989,
+          122.31
+        ],
+        [
+          66.198,
+          122.31
+        ],
+        [
+          68.407,
+          122.31
+        ],
+        [
+          70.616,
+          122.31
+        ],
+        [
+          72.824,
+          122.31
+        ],
+        [
+          75.033,
+          122.31
+        ],
+        [
+          77.242,
+          122.31
+        ],
+        [
+          79.451,
+          122.31
+        ],
+        [
+          85.748,
+          122.31
+        ],
+        [
+          89.31,
+          122.31
+        ],
+        [
+          92.871,
+          122.31
+        ],
+        [
+          96.432,
+          122.31
+        ],
+        [
+          99.994,
+          122.31
+        ],
+        [
+          103.556,
+          122.31
+        ],
+        [
+          107.117,
+          122.31
+        ],
+        [
+          110.678,
+          122.31
+        ],
+        [
+          114.24,
+          122.31
+        ],
+        [
+          117.24,
+          119.31
+        ],
+        [
+          116.148,
+          105.73
+        ],
+        [
+          115.012,
+          94.09
+        ],
+        [
+          114.29,
+          83.42
+        ],
+        [
+          115.98,
+          72.75
+        ],
+        [
+          116.433,
+          63.05
+        ],
+        [
+          115.688,
+          53.35
+        ],
+        [
+          113.317,
+          43.65
+        ],
+        [
+          110.585,
+          34.92
+        ],
+        [
+          103.203,
+          28.906
+        ],
+        [
+          101.7,
+          24.832
+        ],
+        [
+          102.2,
+          0.0
+        ]
+      ],
+      "edges": {
+        "PALM_DORSAL:rad": {
+          "length_mm": 124.09,
+          "role": "palm_side_seam",
+          "desc": "Radial side seam (P1-P3)"
+        },
+        "PALM_DORSAL:uln_sewn": {
+          "length_mm": 80.307,
+          "role": "palm_side_seam",
+          "desc": "Ulnar side seam above S0"
+        },
+        "PALM_DORSAL:uln_slit": {
+          "length_mm": 43.783,
+          "role": "PLACKET_OPENING",
+          "desc": "Cold-fit ulnar wrist opening edge"
+        },
+        "PALM_DORSAL:hem": {
+          "length_mm": 81.16,
+          "role": "OPEN",
+          "desc": "Dorsal wrist hem (Y=-23 mm)"
+        },
+        "PALM_DORSAL:bay_index": {
+          "length_mm": 28.976,
+          "role": "finger_bay",
+          "desc": "Dorsal index root bay"
+        },
+        "PALM_DORSAL:bay_middle": {
+          "length_mm": 17.209999999999994,
+          "role": "finger_bay",
+          "desc": "Dorsal middle root bay"
+        },
+        "PALM_DORSAL:bay_ring": {
+          "length_mm": 17.670999999999992,
+          "role": "finger_bay",
+          "desc": "Dorsal ring root bay"
+        },
+        "PALM_DORSAL:bay_little": {
+          "length_mm": 28.49199999999999,
+          "role": "finger_bay",
+          "desc": "Dorsal little root bay"
+        },
+        "PALM_DORSAL:land_WEB_IM": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Dorsal web land for WEB_IM"
+        },
+        "PALM_DORSAL:land_WEB_MR": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Dorsal web land for WEB_MR"
+        },
+        "PALM_DORSAL:land_WEB_RL": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Dorsal web land for WEB_RL"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [
+        {
+          "style": "cuff",
+          "label": "cuff_tongue Y=-3.8..+3.2",
+          "closed": true,
+          "points": [
+            [
+              18.49,
+              18.62
+            ],
+            [
+              98.75,
+              18.62
+            ],
+            [
+              98.75,
+              25.41
+            ],
+            [
+              18.49,
+              25.41
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "label": "S0 (slit stop)",
+          "x": 109.103,
+          "y": 39.77,
+          "side": "right"
+        },
+        {
+          "label": "P1-rad",
+          "x": 15.903,
+          "y": 29.83,
+          "side": "left"
+        },
+        {
+          "label": "P2-rad",
+          "x": 3.927,
+          "y": 65.62,
+          "side": "left"
+        },
+        {
+          "label": "P2-uln",
+          "x": 113.313,
+          "y": 65.62,
+          "side": "right"
+        },
+        {
+          "label": "P3-rad",
+          "x": 4.513,
+          "y": 101.41,
+          "side": "left"
+        },
+        {
+          "label": "P3-uln",
+          "x": 112.726,
+          "y": 101.41,
+          "side": "right"
+        },
+        {
+          "label": "W1",
+          "x": 35.124,
+          "y": 119.31,
+          "side": "top"
+        },
+        {
+          "label": "W2",
+          "x": 58.632,
+          "y": 119.31,
+          "side": "top"
+        },
+        {
+          "label": "W3",
+          "x": 82.6,
+          "y": 119.31,
+          "side": "top"
+        }
+      ],
+      "grain_arrow": {
+        "x": 58.62,
+        "y": 65.62,
+        "wale_len": 22.0,
+        "course_len": 20.0,
+        "label_course": "Max stretch (course)",
+        "label_wale": "Wale"
+      },
+      "notes": [
+        "Match P1-P3 radial & upper ulnar notches to Palm palmar shell; reinforce stop S0 with a 5 mm cold bond dot.",
+        "Mate scalloped top bays (index..little) directly to finger dorsal roots and W1-W3 to web gussets."
+      ],
+      "meta": {
+        "bays": {
+          "index": {
+            "chord_mm": 28.976,
+            "sag_mm": 0.0,
+            "seam_len_mm": 28.976,
+            "target_mm": 28.976
+          },
+          "middle": {
+            "chord_mm": 17.21,
+            "sag_mm": 0.0,
+            "seam_len_mm": 17.209999999999994,
+            "target_mm": 17.21
+          },
+          "ring": {
+            "chord_mm": 17.671,
+            "sag_mm": 0.0,
+            "seam_len_mm": 17.670999999999992,
+            "target_mm": 17.671
+          },
+          "little": {
+            "chord_mm": 28.492,
+            "sag_mm": 0.0,
+            "seam_len_mm": 28.49199999999999,
+            "target_mm": 28.491
+          }
+        },
+        "ulnar_slit_mm": 43.783
+      }
+    },
+    {
+      "piece_id": "DIGIT_INDEX",
+      "title": "Index tube (right hand, cut 1)",
+      "subtitle": "L=87.4 mm  Cmax=80.9 mm  Root=80.9 mm  Seam=9h radial",
+      "cut_qty": 1,
+      "bbox_mm": [
+        3.0,
+        -3.0,
+        86.86,
+        89.75
+      ],
+      "width_mm": 83.86,
+      "height_mm": 92.75,
+      "stitch_poly": [
+        [
+          3.0,
+          0.0
+        ],
+        [
+          9.915,
+          19.478
+        ],
+        [
+          9.215,
+          30.497
+        ],
+        [
+          7.255,
+          38.761
+        ],
+        [
+          8.71,
+          46.696
+        ],
+        [
+          9.25,
+          50.906
+        ],
+        [
+          8.77,
+          55.067
+        ],
+        [
+          7.185,
+          63.128
+        ],
+        [
+          10.19,
+          71.596
+        ],
+        [
+          18.255,
+          77.513
+        ],
+        [
+          24.345,
+          81.752
+        ],
+        [
+          24.67,
+          83.733
+        ],
+        [
+          25.623,
+          85.151
+        ],
+        [
+          27.14,
+          86.268
+        ],
+        [
+          29.116,
+          87.084
+        ],
+        [
+          31.418,
+          87.584
+        ],
+        [
+          33.888,
+          87.752
+        ],
+        [
+          36.357,
+          87.584
+        ],
+        [
+          38.659,
+          87.084
+        ],
+        [
+          40.635,
+          86.268
+        ],
+        [
+          42.152,
+          85.151
+        ],
+        [
+          43.105,
+          83.733
+        ],
+        [
+          43.43,
+          81.752
+        ],
+        [
+          43.755,
+          83.733
+        ],
+        [
+          44.708,
+          85.151
+        ],
+        [
+          46.225,
+          86.268
+        ],
+        [
+          48.201,
+          87.084
+        ],
+        [
+          50.503,
+          87.584
+        ],
+        [
+          52.972,
+          87.752
+        ],
+        [
+          55.442,
+          87.584
+        ],
+        [
+          57.744,
+          87.084
+        ],
+        [
+          59.72,
+          86.268
+        ],
+        [
+          61.237,
+          85.151
+        ],
+        [
+          62.19,
+          83.733
+        ],
+        [
+          62.515,
+          81.752
+        ],
+        [
+          68.605,
+          77.513
+        ],
+        [
+          76.67,
+          71.596
+        ],
+        [
+          79.675,
+          63.128
+        ],
+        [
+          78.09,
+          55.067
+        ],
+        [
+          77.61,
+          50.906
+        ],
+        [
+          78.15,
+          46.696
+        ],
+        [
+          79.605,
+          38.761
+        ],
+        [
+          77.645,
+          30.497
+        ],
+        [
+          76.945,
+          19.478
+        ],
+        [
+          83.86,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          3.0,
+          -3.0
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          9.915,
+          19.478
+        ],
+        [
+          9.215,
+          30.497
+        ],
+        [
+          7.255,
+          38.761
+        ],
+        [
+          8.71,
+          46.696
+        ],
+        [
+          9.25,
+          50.906
+        ],
+        [
+          8.77,
+          55.067
+        ],
+        [
+          7.185,
+          63.128
+        ],
+        [
+          10.19,
+          71.596
+        ],
+        [
+          18.255,
+          77.513
+        ],
+        [
+          24.345,
+          81.752
+        ],
+        [
+          23.897,
+          84.393
+        ],
+        [
+          24.931,
+          86.284
+        ],
+        [
+          26.574,
+          87.773
+        ],
+        [
+          28.716,
+          88.862
+        ],
+        [
+          31.211,
+          89.528
+        ],
+        [
+          33.888,
+          89.752
+        ],
+        [
+          36.564,
+          89.528
+        ],
+        [
+          39.059,
+          88.862
+        ],
+        [
+          41.201,
+          87.773
+        ],
+        [
+          42.844,
+          86.284
+        ],
+        [
+          43.878,
+          84.393
+        ],
+        [
+          43.43,
+          82.752
+        ],
+        [
+          42.982,
+          84.393
+        ],
+        [
+          44.016,
+          86.284
+        ],
+        [
+          45.659,
+          87.773
+        ],
+        [
+          47.801,
+          88.862
+        ],
+        [
+          50.296,
+          89.528
+        ],
+        [
+          52.972,
+          89.752
+        ],
+        [
+          55.649,
+          89.528
+        ],
+        [
+          58.144,
+          88.862
+        ],
+        [
+          60.286,
+          87.773
+        ],
+        [
+          61.929,
+          86.284
+        ],
+        [
+          62.963,
+          84.393
+        ],
+        [
+          63.315,
+          81.752
+        ],
+        [
+          65.515,
+          81.752
+        ],
+        [
+          71.605,
+          77.513
+        ],
+        [
+          79.67,
+          71.596
+        ],
+        [
+          82.675,
+          63.128
+        ],
+        [
+          81.09,
+          55.067
+        ],
+        [
+          80.61,
+          50.906
+        ],
+        [
+          81.15,
+          46.696
+        ],
+        [
+          82.605,
+          38.761
+        ],
+        [
+          80.645,
+          30.497
+        ],
+        [
+          79.945,
+          19.478
+        ],
+        [
+          86.86,
+          0.0
+        ],
+        [
+          86.86,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "DIGIT_INDEX:side_L": {
+          "length_mm": 91.327,
+          "role": "lateral_seam_under",
+          "desc": "Radial lateral seam (9h)"
+        },
+        "DIGIT_INDEX:side_R": {
+          "length_mm": 91.327,
+          "role": "lateral_seam_lap",
+          "desc": "Radial lateral seam + 3 mm lap"
+        },
+        "DIGIT_INDEX:tip_D": {
+          "length_mm": 25.137,
+          "role": "tip_dorsal_lobe",
+          "desc": "Dorsal tip lip arch (12h)"
+        },
+        "DIGIT_INDEX:tip_P": {
+          "length_mm": 25.137,
+          "role": "tip_palmar_lobe",
+          "desc": "Palmar tip peel-up arch (6h)"
+        },
+        "DIGIT_INDEX:root_dors": {
+          "length_mm": 28.976,
+          "role": "palm_dorsal_bay",
+          "desc": "index dorsal root to palm"
+        },
+        "DIGIT_INDEX:root_palm": {
+          "length_mm": 28.975,
+          "role": "palm_palmar_bay",
+          "desc": "index palmar root to palm"
+        },
+        "DIGIT_INDEX:root_web_uln": {
+          "length_mm": 22.909,
+          "role": "web_join",
+          "desc": "index ulnar web root"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [
+        {
+          "style": "center",
+          "label": "12h Dorsal CL",
+          "points": [
+            [
+              33.888,
+              0.0
+            ],
+            [
+              33.888,
+              87.38
+            ]
+          ]
+        },
+        {
+          "style": "fold",
+          "label": "3h Ulnar fold",
+          "points": [
+            [
+              43.43,
+              0.0
+            ],
+            [
+              43.43,
+              81.752
+            ]
+          ]
+        },
+        {
+          "style": "center",
+          "label": "6h Palmar pulp",
+          "points": [
+            [
+              52.972,
+              0.0
+            ],
+            [
+              52.972,
+              87.38
+            ]
+          ]
+        },
+        {
+          "style": "nail",
+          "label": "Nail bed (12h)",
+          "closed": true,
+          "points": [
+            [
+              39.898,
+              79.225
+            ],
+            [
+              39.747,
+              80.917
+            ],
+            [
+              39.303,
+              82.525
+            ],
+            [
+              38.587,
+              83.967
+            ],
+            [
+              37.635,
+              85.171
+            ],
+            [
+              36.496,
+              86.077
+            ],
+            [
+              35.225,
+              86.639
+            ],
+            [
+              33.888,
+              86.83
+            ],
+            [
+              32.551,
+              86.639
+            ],
+            [
+              31.28,
+              86.077
+            ],
+            [
+              30.141,
+              85.171
+            ],
+            [
+              29.189,
+              83.967
+            ],
+            [
+              28.473,
+              82.525
+            ],
+            [
+              28.029,
+              80.917
+            ],
+            [
+              27.878,
+              79.225
+            ],
+            [
+              28.029,
+              77.533
+            ],
+            [
+              28.473,
+              75.925
+            ],
+            [
+              29.189,
+              74.483
+            ],
+            [
+              30.141,
+              73.279
+            ],
+            [
+              31.28,
+              72.373
+            ],
+            [
+              32.551,
+              71.811
+            ],
+            [
+              33.888,
+              71.62
+            ],
+            [
+              35.225,
+              71.811
+            ],
+            [
+              36.496,
+              72.373
+            ],
+            [
+              37.635,
+              73.279
+            ],
+            [
+              38.587,
+              74.483
+            ],
+            [
+              39.303,
+              75.925
+            ],
+            [
+              39.747,
+              77.533
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "label": "N1 (root)",
+          "x": 3.0,
+          "y": 0.0,
+          "side": "left"
+        },
+        {
+          "label": "N1 (root)",
+          "x": 83.86,
+          "y": 0.0,
+          "side": "right"
+        },
+        {
+          "label": "D-lip",
+          "x": 33.888,
+          "y": 87.752,
+          "side": "top"
+        },
+        {
+          "label": "P-lip",
+          "x": 52.972,
+          "y": 87.752,
+          "side": "top"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 7.255,
+          "y": 38.76,
+          "side": "left"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 79.605,
+          "y": 38.76,
+          "side": "right"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 7.186,
+          "y": 63.13,
+          "side": "left"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 79.674,
+          "y": 63.13,
+          "side": "right"
+        }
+      ],
+      "grain_arrow": {
+        "x": 43.43,
+        "y": 36.79,
+        "wale_len": 22.0,
+        "course_len": 22.0,
+        "label_course": "Max stretch (course)",
+        "label_wale": "Wale"
+      },
+      "notes": [
+        "Clocking: 9h radial seam (left/right edges), 12h dorsal nail (25%), 3h ulnar fold (50%), 6h palmar pulp (75%).",
+        "Close tip by folding on 3h line and joining D-lip to P-lip (25.1 mm = 25.1 mm) just under nail lip."
+      ],
+      "meta": {
+        "digit": "index",
+        "left_seam_mm": 91.327,
+        "right_seam_mm": 91.327,
+        "tip_dors_mm": 25.137,
+        "tip_palm_mm": 25.137,
+        "root_seam_mm": 80.86,
+        "palm_bay_target_mm": 28.976
+      }
+    },
+    {
+      "piece_id": "DIGIT_MIDDLE",
+      "title": "Middle tube (right hand, cut 1)",
+      "subtitle": "L=92.9 mm  Cmax=79.6 mm  Root=79.6 mm  Seam=9h radial",
+      "cut_qty": 1,
+      "bbox_mm": [
+        3.0,
+        -3.0,
+        85.6,
+        94.89
+      ],
+      "width_mm": 82.6,
+      "height_mm": 97.89,
+      "stitch_poly": [
+        [
+          3.0,
+          0.0
+        ],
+        [
+          9.26,
+          14.695
+        ],
+        [
+          9.94,
+          24.075
+        ],
+        [
+          8.675,
+          32.214
+        ],
+        [
+          6.62,
+          40.818
+        ],
+        [
+          8.15,
+          48.878
+        ],
+        [
+          8.68,
+          53.942
+        ],
+        [
+          8.075,
+          59.034
+        ],
+        [
+          6.545,
+          67.231
+        ],
+        [
+          9.515,
+          75.709
+        ],
+        [
+          17.28,
+          82.13
+        ],
+        [
+          23.305,
+          86.844
+        ],
+        [
+          23.637,
+          88.84
+        ],
+        [
+          24.611,
+          90.269
+        ],
+        [
+          26.16,
+          91.394
+        ],
+        [
+          28.179,
+          92.217
+        ],
+        [
+          30.53,
+          92.721
+        ],
+        [
+          33.052,
+          92.89
+        ],
+        [
+          35.575,
+          92.721
+        ],
+        [
+          37.926,
+          92.217
+        ],
+        [
+          39.945,
+          91.394
+        ],
+        [
+          41.494,
+          90.269
+        ],
+        [
+          42.468,
+          88.84
+        ],
+        [
+          42.8,
+          86.844
+        ],
+        [
+          43.132,
+          88.84
+        ],
+        [
+          44.106,
+          90.269
+        ],
+        [
+          45.655,
+          91.394
+        ],
+        [
+          47.674,
+          92.217
+        ],
+        [
+          50.025,
+          92.721
+        ],
+        [
+          52.547,
+          92.89
+        ],
+        [
+          55.07,
+          92.721
+        ],
+        [
+          57.421,
+          92.217
+        ],
+        [
+          59.44,
+          91.394
+        ],
+        [
+          60.989,
+          90.269
+        ],
+        [
+          61.963,
+          88.84
+        ],
+        [
+          62.295,
+          86.844
+        ],
+        [
+          68.32,
+          82.13
+        ],
+        [
+          76.085,
+          75.709
+        ],
+        [
+          79.055,
+          67.231
+        ],
+        [
+          77.525,
+          59.034
+        ],
+        [
+          76.92,
+          53.942
+        ],
+        [
+          77.45,
+          48.878
+        ],
+        [
+          78.98,
+          40.818
+        ],
+        [
+          76.925,
+          32.214
+        ],
+        [
+          75.66,
+          24.075
+        ],
+        [
+          76.34,
+          14.695
+        ],
+        [
+          82.6,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          3.0,
+          -3.0
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          9.26,
+          14.695
+        ],
+        [
+          9.94,
+          24.075
+        ],
+        [
+          8.675,
+          32.214
+        ],
+        [
+          6.62,
+          40.818
+        ],
+        [
+          8.15,
+          48.878
+        ],
+        [
+          8.68,
+          53.942
+        ],
+        [
+          8.075,
+          59.034
+        ],
+        [
+          6.545,
+          67.231
+        ],
+        [
+          9.515,
+          75.709
+        ],
+        [
+          17.28,
+          82.13
+        ],
+        [
+          23.305,
+          86.844
+        ],
+        [
+          22.864,
+          89.5
+        ],
+        [
+          23.918,
+          91.402
+        ],
+        [
+          25.594,
+          92.9
+        ],
+        [
+          27.779,
+          93.995
+        ],
+        [
+          30.323,
+          94.664
+        ],
+        [
+          33.052,
+          94.89
+        ],
+        [
+          35.782,
+          94.664
+        ],
+        [
+          38.326,
+          93.995
+        ],
+        [
+          40.511,
+          92.9
+        ],
+        [
+          42.187,
+          91.402
+        ],
+        [
+          43.241,
+          89.5
+        ],
+        [
+          42.8,
+          87.844
+        ],
+        [
+          42.359,
+          89.5
+        ],
+        [
+          43.413,
+          91.402
+        ],
+        [
+          45.089,
+          92.9
+        ],
+        [
+          47.274,
+          93.995
+        ],
+        [
+          49.818,
+          94.664
+        ],
+        [
+          52.547,
+          94.89
+        ],
+        [
+          55.277,
+          94.664
+        ],
+        [
+          57.821,
+          93.995
+        ],
+        [
+          60.006,
+          92.9
+        ],
+        [
+          61.682,
+          91.402
+        ],
+        [
+          62.736,
+          89.5
+        ],
+        [
+          63.095,
+          86.844
+        ],
+        [
+          65.295,
+          86.844
+        ],
+        [
+          71.32,
+          82.13
+        ],
+        [
+          79.085,
+          75.709
+        ],
+        [
+          82.055,
+          67.231
+        ],
+        [
+          80.525,
+          59.034
+        ],
+        [
+          79.92,
+          53.942
+        ],
+        [
+          80.45,
+          48.878
+        ],
+        [
+          81.98,
+          40.818
+        ],
+        [
+          79.925,
+          32.214
+        ],
+        [
+          78.66,
+          24.075
+        ],
+        [
+          79.34,
+          14.695
+        ],
+        [
+          85.6,
+          0.0
+        ],
+        [
+          85.6,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "DIGIT_MIDDLE:side_L": {
+          "length_mm": 95.931,
+          "role": "lateral_seam_under",
+          "desc": "Radial lateral seam (9h)"
+        },
+        "DIGIT_MIDDLE:side_R": {
+          "length_mm": 95.931,
+          "role": "lateral_seam_lap",
+          "desc": "Radial lateral seam + 3 mm lap"
+        },
+        "DIGIT_MIDDLE:tip_D": {
+          "length_mm": 25.56,
+          "role": "tip_dorsal_lobe",
+          "desc": "Dorsal tip lip arch (12h)"
+        },
+        "DIGIT_MIDDLE:tip_P": {
+          "length_mm": 25.56,
+          "role": "tip_palmar_lobe",
+          "desc": "Palmar tip peel-up arch (6h)"
+        },
+        "DIGIT_MIDDLE:root_dors": {
+          "length_mm": 17.21,
+          "role": "palm_dorsal_bay",
+          "desc": "middle dorsal root to palm"
+        },
+        "DIGIT_MIDDLE:root_palm": {
+          "length_mm": 17.211,
+          "role": "palm_palmar_bay",
+          "desc": "middle palmar root to palm"
+        },
+        "DIGIT_MIDDLE:root_web_rad": {
+          "length_mm": 22.909,
+          "role": "web_join",
+          "desc": "middle radial web root"
+        },
+        "DIGIT_MIDDLE:root_web_uln": {
+          "length_mm": 22.27,
+          "role": "web_join",
+          "desc": "middle ulnar web root"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [
+        {
+          "style": "center",
+          "label": "12h Dorsal CL",
+          "points": [
+            [
+              33.052,
+              0.0
+            ],
+            [
+              33.052,
+              92.89
+            ]
+          ]
+        },
+        {
+          "style": "fold",
+          "label": "3h Ulnar fold",
+          "points": [
+            [
+              42.8,
+              0.0
+            ],
+            [
+              42.8,
+              86.844
+            ]
+          ]
+        },
+        {
+          "style": "center",
+          "label": "6h Palmar pulp",
+          "points": [
+            [
+              52.547,
+              0.0
+            ],
+            [
+              52.547,
+              92.89
+            ]
+          ]
+        },
+        {
+          "style": "nail",
+          "label": "Nail bed (12h)",
+          "closed": true,
+          "points": [
+            [
+              39.077,
+              84.54
+            ],
+            [
+              38.926,
+              86.273
+            ],
+            [
+              38.48,
+              87.92
+            ],
+            [
+              37.763,
+              89.397
+            ],
+            [
+              36.809,
+              90.63
+            ],
+            [
+              35.666,
+              91.559
+            ],
+            [
+              34.393,
+              92.135
+            ],
+            [
+              33.052,
+              92.33
+            ],
+            [
+              31.711,
+              92.135
+            ],
+            [
+              30.438,
+              91.559
+            ],
+            [
+              29.295,
+              90.63
+            ],
+            [
+              28.341,
+              89.397
+            ],
+            [
+              27.624,
+              87.92
+            ],
+            [
+              27.178,
+              86.273
+            ],
+            [
+              27.027,
+              84.54
+            ],
+            [
+              27.178,
+              82.807
+            ],
+            [
+              27.624,
+              81.16
+            ],
+            [
+              28.341,
+              79.683
+            ],
+            [
+              29.295,
+              78.45
+            ],
+            [
+              30.438,
+              77.521
+            ],
+            [
+              31.711,
+              76.945
+            ],
+            [
+              33.052,
+              76.75
+            ],
+            [
+              34.393,
+              76.945
+            ],
+            [
+              35.666,
+              77.521
+            ],
+            [
+              36.809,
+              78.45
+            ],
+            [
+              37.763,
+              79.683
+            ],
+            [
+              38.48,
+              81.16
+            ],
+            [
+              38.926,
+              82.807
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "label": "N1 (root)",
+          "x": 3.0,
+          "y": 0.0,
+          "side": "left"
+        },
+        {
+          "label": "N1 (root)",
+          "x": 82.6,
+          "y": 0.0,
+          "side": "right"
+        },
+        {
+          "label": "D-lip",
+          "x": 33.052,
+          "y": 92.89,
+          "side": "top"
+        },
+        {
+          "label": "P-lip",
+          "x": 52.547,
+          "y": 92.89,
+          "side": "top"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 6.62,
+          "y": 40.82,
+          "side": "left"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 78.98,
+          "y": 40.82,
+          "side": "right"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 6.545,
+          "y": 67.23,
+          "side": "left"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 79.055,
+          "y": 67.23,
+          "side": "right"
+        }
+      ],
+      "grain_arrow": {
+        "x": 42.8,
+        "y": 39.08,
+        "wale_len": 22.0,
+        "course_len": 22.0,
+        "label_course": "Max stretch (course)",
+        "label_wale": "Wale"
+      },
+      "notes": [
+        "Clocking: 9h radial seam (left/right edges), 12h dorsal nail (25%), 3h ulnar fold (50%), 6h palmar pulp (75%).",
+        "Close tip by folding on 3h line and joining D-lip to P-lip (25.6 mm = 25.6 mm) just under nail lip."
+      ],
+      "meta": {
+        "digit": "middle",
+        "left_seam_mm": 95.931,
+        "right_seam_mm": 95.931,
+        "tip_dors_mm": 25.56,
+        "tip_palm_mm": 25.56,
+        "root_seam_mm": 79.6,
+        "palm_bay_target_mm": 17.21
+      }
+    },
+    {
+      "piece_id": "DIGIT_RING",
+      "title": "Ring tube (right hand, cut 1)",
+      "subtitle": "L=83.0 mm  Cmax=79.1 mm  Root=79.1 mm  Seam=9h radial",
+      "cut_qty": 1,
+      "bbox_mm": [
+        3.0,
+        -3.0,
+        85.07,
+        85.65
+      ],
+      "width_mm": 82.07,
+      "height_mm": 88.65,
+      "stitch_poly": [
+        [
+          3.0,
+          0.0
+        ],
+        [
+          9.33,
+          14.686
+        ],
+        [
+          8.3,
+          26.306
+        ],
+        [
+          6.46,
+          34.978
+        ],
+        [
+          7.985,
+          42.787
+        ],
+        [
+          8.46,
+          47.113
+        ],
+        [
+          7.915,
+          51.42
+        ],
+        [
+          6.29,
+          59.5
+        ],
+        [
+          9.325,
+          67.929
+        ],
+        [
+          17.54,
+          73.623
+        ],
+        [
+          23.645,
+          77.648
+        ],
+        [
+          23.967,
+          79.629
+        ],
+        [
+          24.91,
+          81.047
+        ],
+        [
+          26.411,
+          82.164
+        ],
+        [
+          28.367,
+          82.98
+        ],
+        [
+          30.645,
+          83.48
+        ],
+        [
+          33.09,
+          83.648
+        ],
+        [
+          35.535,
+          83.48
+        ],
+        [
+          37.812,
+          82.98
+        ],
+        [
+          39.769,
+          82.164
+        ],
+        [
+          41.27,
+          81.047
+        ],
+        [
+          42.213,
+          79.629
+        ],
+        [
+          42.535,
+          77.648
+        ],
+        [
+          42.857,
+          79.629
+        ],
+        [
+          43.8,
+          81.047
+        ],
+        [
+          45.301,
+          82.164
+        ],
+        [
+          47.257,
+          82.98
+        ],
+        [
+          49.535,
+          83.48
+        ],
+        [
+          51.98,
+          83.648
+        ],
+        [
+          54.425,
+          83.48
+        ],
+        [
+          56.702,
+          82.98
+        ],
+        [
+          58.659,
+          82.164
+        ],
+        [
+          60.16,
+          81.047
+        ],
+        [
+          61.103,
+          79.629
+        ],
+        [
+          61.425,
+          77.648
+        ],
+        [
+          67.53,
+          73.623
+        ],
+        [
+          75.745,
+          67.929
+        ],
+        [
+          78.78,
+          59.5
+        ],
+        [
+          77.155,
+          51.42
+        ],
+        [
+          76.61,
+          47.113
+        ],
+        [
+          77.085,
+          42.787
+        ],
+        [
+          78.61,
+          34.978
+        ],
+        [
+          76.77,
+          26.306
+        ],
+        [
+          75.74,
+          14.686
+        ],
+        [
+          82.07,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          3.0,
+          -3.0
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          9.33,
+          14.686
+        ],
+        [
+          8.3,
+          26.306
+        ],
+        [
+          6.46,
+          34.978
+        ],
+        [
+          7.985,
+          42.787
+        ],
+        [
+          8.46,
+          47.113
+        ],
+        [
+          7.915,
+          51.42
+        ],
+        [
+          6.29,
+          59.5
+        ],
+        [
+          9.325,
+          67.929
+        ],
+        [
+          17.54,
+          73.623
+        ],
+        [
+          23.645,
+          77.648
+        ],
+        [
+          23.194,
+          80.289
+        ],
+        [
+          24.218,
+          82.18
+        ],
+        [
+          25.846,
+          83.669
+        ],
+        [
+          27.967,
+          84.758
+        ],
+        [
+          30.438,
+          85.424
+        ],
+        [
+          33.09,
+          85.648
+        ],
+        [
+          35.742,
+          85.424
+        ],
+        [
+          38.212,
+          84.758
+        ],
+        [
+          40.334,
+          83.669
+        ],
+        [
+          41.962,
+          82.18
+        ],
+        [
+          42.986,
+          80.289
+        ],
+        [
+          42.535,
+          78.648
+        ],
+        [
+          42.084,
+          80.289
+        ],
+        [
+          43.108,
+          82.18
+        ],
+        [
+          44.736,
+          83.669
+        ],
+        [
+          46.857,
+          84.758
+        ],
+        [
+          49.328,
+          85.424
+        ],
+        [
+          51.98,
+          85.648
+        ],
+        [
+          54.632,
+          85.424
+        ],
+        [
+          57.102,
+          84.758
+        ],
+        [
+          59.224,
+          83.669
+        ],
+        [
+          60.852,
+          82.18
+        ],
+        [
+          61.876,
+          80.289
+        ],
+        [
+          62.225,
+          77.648
+        ],
+        [
+          64.425,
+          77.648
+        ],
+        [
+          70.53,
+          73.623
+        ],
+        [
+          78.745,
+          67.929
+        ],
+        [
+          81.78,
+          59.5
+        ],
+        [
+          80.155,
+          51.42
+        ],
+        [
+          79.61,
+          47.113
+        ],
+        [
+          80.085,
+          42.787
+        ],
+        [
+          81.61,
+          34.978
+        ],
+        [
+          79.77,
+          26.306
+        ],
+        [
+          78.74,
+          14.686
+        ],
+        [
+          85.07,
+          0.0
+        ],
+        [
+          85.07,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "DIGIT_RING:side_L": {
+          "length_mm": 87.681,
+          "role": "lateral_seam_under",
+          "desc": "Radial lateral seam (9h)"
+        },
+        "DIGIT_RING:side_R": {
+          "length_mm": 87.681,
+          "role": "lateral_seam_lap",
+          "desc": "Radial lateral seam + 3 mm lap"
+        },
+        "DIGIT_RING:tip_D": {
+          "length_mm": 24.967,
+          "role": "tip_dorsal_lobe",
+          "desc": "Dorsal tip lip arch (12h)"
+        },
+        "DIGIT_RING:tip_P": {
+          "length_mm": 24.967,
+          "role": "tip_palmar_lobe",
+          "desc": "Palmar tip peel-up arch (6h)"
+        },
+        "DIGIT_RING:root_dors": {
+          "length_mm": 17.671,
+          "role": "palm_dorsal_bay",
+          "desc": "ring dorsal root to palm"
+        },
+        "DIGIT_RING:root_palm": {
+          "length_mm": 17.672,
+          "role": "palm_palmar_bay",
+          "desc": "ring palmar root to palm"
+        },
+        "DIGIT_RING:root_web_rad": {
+          "length_mm": 22.27,
+          "role": "web_join",
+          "desc": "ring radial web root"
+        },
+        "DIGIT_RING:root_web_uln": {
+          "length_mm": 21.457,
+          "role": "web_join",
+          "desc": "ring ulnar web root"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [
+        {
+          "style": "center",
+          "label": "12h Dorsal CL",
+          "points": [
+            [
+              33.09,
+              0.0
+            ],
+            [
+              33.09,
+              83.02
+            ]
+          ]
+        },
+        {
+          "style": "fold",
+          "label": "3h Ulnar fold",
+          "points": [
+            [
+              42.535,
+              0.0
+            ],
+            [
+              42.535,
+              77.648
+            ]
+          ]
+        },
+        {
+          "style": "center",
+          "label": "6h Palmar pulp",
+          "points": [
+            [
+              51.98,
+              0.0
+            ],
+            [
+              51.98,
+              83.02
+            ]
+          ]
+        },
+        {
+          "style": "nail",
+          "label": "Nail bed (12h)",
+          "closed": true,
+          "points": [
+            [
+              38.945,
+              74.92
+            ],
+            [
+              38.798,
+              76.6
+            ],
+            [
+              38.365,
+              78.196
+            ],
+            [
+              37.668,
+              79.627
+            ],
+            [
+              36.741,
+              80.823
+            ],
+            [
+              35.63,
+              81.722
+            ],
+            [
+              34.393,
+              82.281
+            ],
+            [
+              33.09,
+              82.47
+            ],
+            [
+              31.787,
+              82.281
+            ],
+            [
+              30.55,
+              81.722
+            ],
+            [
+              29.439,
+              80.823
+            ],
+            [
+              28.512,
+              79.627
+            ],
+            [
+              27.815,
+              78.196
+            ],
+            [
+              27.382,
+              76.6
+            ],
+            [
+              27.235,
+              74.92
+            ],
+            [
+              27.382,
+              73.24
+            ],
+            [
+              27.815,
+              71.644
+            ],
+            [
+              28.512,
+              70.213
+            ],
+            [
+              29.439,
+              69.017
+            ],
+            [
+              30.55,
+              68.118
+            ],
+            [
+              31.787,
+              67.559
+            ],
+            [
+              33.09,
+              67.37
+            ],
+            [
+              34.393,
+              67.559
+            ],
+            [
+              35.63,
+              68.118
+            ],
+            [
+              36.741,
+              69.017
+            ],
+            [
+              37.668,
+              70.213
+            ],
+            [
+              38.365,
+              71.644
+            ],
+            [
+              38.798,
+              73.24
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "label": "N1 (root)",
+          "x": 3.0,
+          "y": 0.0,
+          "side": "left"
+        },
+        {
+          "label": "N1 (root)",
+          "x": 82.07,
+          "y": 0.0,
+          "side": "right"
+        },
+        {
+          "label": "D-lip",
+          "x": 33.09,
+          "y": 83.648,
+          "side": "top"
+        },
+        {
+          "label": "P-lip",
+          "x": 51.98,
+          "y": 83.648,
+          "side": "top"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 6.46,
+          "y": 34.98,
+          "side": "left"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 78.61,
+          "y": 34.98,
+          "side": "right"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 6.29,
+          "y": 59.5,
+          "side": "left"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 78.78,
+          "y": 59.5,
+          "side": "right"
+        }
+      ],
+      "grain_arrow": {
+        "x": 42.53,
+        "y": 34.94,
+        "wale_len": 22.0,
+        "course_len": 22.0,
+        "label_course": "Max stretch (course)",
+        "label_wale": "Wale"
+      },
+      "notes": [
+        "Clocking: 9h radial seam (left/right edges), 12h dorsal nail (25%), 3h ulnar fold (50%), 6h palmar pulp (75%).",
+        "Close tip by folding on 3h line and joining D-lip to P-lip (25.0 mm = 25.0 mm) just under nail lip."
+      ],
+      "meta": {
+        "digit": "ring",
+        "left_seam_mm": 87.681,
+        "right_seam_mm": 87.681,
+        "tip_dors_mm": 24.967,
+        "tip_palm_mm": 24.967,
+        "root_seam_mm": 79.07,
+        "palm_bay_target_mm": 17.671
+      }
+    },
+    {
+      "piece_id": "DIGIT_LITTLE",
+      "title": "Little tube (right hand, cut 1)",
+      "subtitle": "L=63.0 mm  Cmax=78.4 mm  Root=78.4 mm  Seam=9h radial",
+      "cut_qty": 1,
+      "bbox_mm": [
+        3.0,
+        -3.0,
+        84.44,
+        66.3
+      ],
+      "width_mm": 81.44,
+      "height_mm": 69.3,
+      "stitch_poly": [
+        [
+          3.0,
+          0.0
+        ],
+        [
+          7.245,
+          11.184
+        ],
+        [
+          6.12,
+          20.098
+        ],
+        [
+          7.16,
+          27.596
+        ],
+        [
+          7.775,
+          30.691
+        ],
+        [
+          7.55,
+          33.804
+        ],
+        [
+          5.955,
+          41.652
+        ],
+        [
+          9.165,
+          50.042
+        ],
+        [
+          18.26,
+          54.989
+        ],
+        [
+          24.405,
+          58.297
+        ],
+        [
+          24.709,
+          60.278
+        ],
+        [
+          25.598,
+          61.696
+        ],
+        [
+          27.014,
+          62.813
+        ],
+        [
+          28.859,
+          63.629
+        ],
+        [
+          31.007,
+          64.129
+        ],
+        [
+          33.312,
+          64.297
+        ],
+        [
+          35.618,
+          64.129
+        ],
+        [
+          37.766,
+          63.629
+        ],
+        [
+          39.611,
+          62.813
+        ],
+        [
+          41.027,
+          61.696
+        ],
+        [
+          41.916,
+          60.278
+        ],
+        [
+          42.22,
+          58.297
+        ],
+        [
+          42.524,
+          60.278
+        ],
+        [
+          43.413,
+          61.696
+        ],
+        [
+          44.829,
+          62.813
+        ],
+        [
+          46.674,
+          63.629
+        ],
+        [
+          48.822,
+          64.129
+        ],
+        [
+          51.127,
+          64.297
+        ],
+        [
+          53.433,
+          64.129
+        ],
+        [
+          55.581,
+          63.629
+        ],
+        [
+          57.426,
+          62.813
+        ],
+        [
+          58.842,
+          61.696
+        ],
+        [
+          59.731,
+          60.278
+        ],
+        [
+          60.035,
+          58.297
+        ],
+        [
+          66.18,
+          54.989
+        ],
+        [
+          75.275,
+          50.042
+        ],
+        [
+          78.485,
+          41.652
+        ],
+        [
+          76.89,
+          33.804
+        ],
+        [
+          76.665,
+          30.691
+        ],
+        [
+          77.28,
+          27.596
+        ],
+        [
+          78.32,
+          20.098
+        ],
+        [
+          77.195,
+          11.184
+        ],
+        [
+          81.44,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          3.0,
+          -3.0
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          7.245,
+          11.184
+        ],
+        [
+          6.12,
+          20.098
+        ],
+        [
+          7.16,
+          27.596
+        ],
+        [
+          7.775,
+          30.691
+        ],
+        [
+          7.55,
+          33.804
+        ],
+        [
+          5.955,
+          41.652
+        ],
+        [
+          9.165,
+          50.042
+        ],
+        [
+          18.26,
+          54.989
+        ],
+        [
+          24.405,
+          58.297
+        ],
+        [
+          23.936,
+          60.938
+        ],
+        [
+          24.906,
+          62.829
+        ],
+        [
+          26.448,
+          64.318
+        ],
+        [
+          28.459,
+          65.407
+        ],
+        [
+          30.8,
+          66.073
+        ],
+        [
+          33.312,
+          66.297
+        ],
+        [
+          35.825,
+          66.073
+        ],
+        [
+          38.166,
+          65.407
+        ],
+        [
+          40.177,
+          64.318
+        ],
+        [
+          41.719,
+          62.829
+        ],
+        [
+          42.689,
+          60.938
+        ],
+        [
+          42.22,
+          59.297
+        ],
+        [
+          41.751,
+          60.938
+        ],
+        [
+          42.721,
+          62.829
+        ],
+        [
+          44.263,
+          64.318
+        ],
+        [
+          46.274,
+          65.407
+        ],
+        [
+          48.615,
+          66.073
+        ],
+        [
+          51.127,
+          66.297
+        ],
+        [
+          53.64,
+          66.073
+        ],
+        [
+          55.981,
+          65.407
+        ],
+        [
+          57.992,
+          64.318
+        ],
+        [
+          59.534,
+          62.829
+        ],
+        [
+          60.504,
+          60.938
+        ],
+        [
+          60.835,
+          58.297
+        ],
+        [
+          63.035,
+          58.297
+        ],
+        [
+          69.18,
+          54.989
+        ],
+        [
+          78.275,
+          50.042
+        ],
+        [
+          81.485,
+          41.652
+        ],
+        [
+          79.89,
+          33.804
+        ],
+        [
+          79.665,
+          30.691
+        ],
+        [
+          80.28,
+          27.596
+        ],
+        [
+          81.32,
+          20.098
+        ],
+        [
+          80.195,
+          11.184
+        ],
+        [
+          84.44,
+          0.0
+        ],
+        [
+          84.44,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "DIGIT_LITTLE:side_L": {
+          "length_mm": 69.117,
+          "role": "lateral_seam_under",
+          "desc": "Radial lateral seam (9h)"
+        },
+        "DIGIT_LITTLE:side_R": {
+          "length_mm": 69.117,
+          "role": "lateral_seam_lap",
+          "desc": "Radial lateral seam + 3 mm lap"
+        },
+        "DIGIT_LITTLE:tip_D": {
+          "length_mm": 24.032,
+          "role": "tip_dorsal_lobe",
+          "desc": "Dorsal tip lip arch (12h)"
+        },
+        "DIGIT_LITTLE:tip_P": {
+          "length_mm": 24.032,
+          "role": "tip_palmar_lobe",
+          "desc": "Palmar tip peel-up arch (6h)"
+        },
+        "DIGIT_LITTLE:root_dors": {
+          "length_mm": 28.491,
+          "role": "palm_dorsal_bay",
+          "desc": "little dorsal root to palm"
+        },
+        "DIGIT_LITTLE:root_palm": {
+          "length_mm": 28.492,
+          "role": "palm_palmar_bay",
+          "desc": "little palmar root to palm"
+        },
+        "DIGIT_LITTLE:root_web_rad": {
+          "length_mm": 21.457,
+          "role": "web_join",
+          "desc": "little radial web root"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [
+        {
+          "style": "center",
+          "label": "12h Dorsal CL",
+          "points": [
+            [
+              33.312,
+              0.0
+            ],
+            [
+              33.312,
+              63.0
+            ]
+          ]
+        },
+        {
+          "style": "fold",
+          "label": "3h Ulnar fold",
+          "points": [
+            [
+              42.22,
+              0.0
+            ],
+            [
+              42.22,
+              58.297
+            ]
+          ]
+        },
+        {
+          "style": "center",
+          "label": "6h Palmar pulp",
+          "points": [
+            [
+              51.127,
+              0.0
+            ],
+            [
+              51.127,
+              63.0
+            ]
+          ]
+        },
+        {
+          "style": "nail",
+          "label": "Nail bed (12h)",
+          "closed": true,
+          "points": [
+            [
+              39.117,
+              56.125
+            ],
+            [
+              38.971,
+              57.544
+            ],
+            [
+              38.542,
+              58.891
+            ],
+            [
+              37.851,
+              60.1
+            ],
+            [
+              36.931,
+              61.109
+            ],
+            [
+              35.831,
+              61.869
+            ],
+            [
+              34.604,
+              62.34
+            ],
+            [
+              33.312,
+              62.5
+            ],
+            [
+              32.02,
+              62.34
+            ],
+            [
+              30.793,
+              61.869
+            ],
+            [
+              29.693,
+              61.109
+            ],
+            [
+              28.773,
+              60.1
+            ],
+            [
+              28.082,
+              58.891
+            ],
+            [
+              27.653,
+              57.544
+            ],
+            [
+              27.507,
+              56.125
+            ],
+            [
+              27.653,
+              54.706
+            ],
+            [
+              28.082,
+              53.359
+            ],
+            [
+              28.773,
+              52.15
+            ],
+            [
+              29.693,
+              51.141
+            ],
+            [
+              30.793,
+              50.381
+            ],
+            [
+              32.02,
+              49.91
+            ],
+            [
+              33.312,
+              49.75
+            ],
+            [
+              34.604,
+              49.91
+            ],
+            [
+              35.831,
+              50.381
+            ],
+            [
+              36.931,
+              51.141
+            ],
+            [
+              37.851,
+              52.15
+            ],
+            [
+              38.542,
+              53.359
+            ],
+            [
+              38.971,
+              54.706
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "label": "N1 (root)",
+          "x": 3.0,
+          "y": 0.0,
+          "side": "left"
+        },
+        {
+          "label": "N1 (root)",
+          "x": 81.44,
+          "y": 0.0,
+          "side": "right"
+        },
+        {
+          "label": "D-lip",
+          "x": 33.312,
+          "y": 64.297,
+          "side": "top"
+        },
+        {
+          "label": "P-lip",
+          "x": 51.127,
+          "y": 64.297,
+          "side": "top"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 6.12,
+          "y": 20.1,
+          "side": "left"
+        },
+        {
+          "label": "N2 (PIP)",
+          "x": 78.32,
+          "y": 20.1,
+          "side": "right"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 5.955,
+          "y": 41.65,
+          "side": "left"
+        },
+        {
+          "label": "N3 (DIP)",
+          "x": 78.485,
+          "y": 41.65,
+          "side": "right"
+        }
+      ],
+      "grain_arrow": {
+        "x": 42.22,
+        "y": 26.23,
+        "wale_len": 17.5,
+        "course_len": 22.0,
+        "label_course": "Max stretch (course)",
+        "label_wale": "Wale"
+      },
+      "notes": [
+        "Clocking: 9h radial seam (left/right edges), 12h dorsal nail (25%), 3h ulnar fold (50%), 6h palmar pulp (75%).",
+        "Close tip by folding on 3h line and joining D-lip to P-lip (24.0 mm = 24.0 mm) just under nail lip."
+      ],
+      "meta": {
+        "digit": "little",
+        "left_seam_mm": 69.117,
+        "right_seam_mm": 69.117,
+        "tip_dors_mm": 24.032,
+        "tip_palm_mm": 24.032,
+        "root_seam_mm": 78.44,
+        "palm_bay_target_mm": 28.491
+      }
+    },
+    {
+      "piece_id": "DIGIT_THUMB",
+      "title": "Thumb tube (right hand, cut 1)",
+      "subtitle": "L=91.5 mm  Cmax=109.6 mm  Root=109.6 mm  Seam=9h radial",
+      "cut_qty": 1,
+      "bbox_mm": [
+        3.0,
+        -3.0,
+        115.58,
+        93.47
+      ],
+      "width_mm": 112.58,
+      "height_mm": 96.47,
+      "stitch_poly": [
+        [
+          3.0,
+          0.0
+        ],
+        [
+          11.425,
+          6.441
+        ],
+        [
+          15.39,
+          10.922
+        ],
+        [
+          18.65,
+          15.355
+        ],
+        [
+          20.895,
+          20.855
+        ],
+        [
+          21.105,
+          29.643
+        ],
+        [
+          21.435,
+          37.869
+        ],
+        [
+          24.195,
+          46.414
+        ],
+        [
+          23.885,
+          55.261
+        ],
+        [
+          21.0,
+          63.671
+        ],
+        [
+          23.625,
+          71.984
+        ],
+        [
+          28.325,
+          79.404
+        ],
+        [
+          33.525,
+          84.923
+        ],
+        [
+          33.938,
+          87.084
+        ],
+        [
+          35.15,
+          88.631
+        ],
+        [
+          37.079,
+          89.85
+        ],
+        [
+          39.591,
+          90.742
+        ],
+        [
+          42.517,
+          91.287
+        ],
+        [
+          45.657,
+          91.47
+        ],
+        [
+          48.798,
+          91.287
+        ],
+        [
+          51.724,
+          90.742
+        ],
+        [
+          54.236,
+          89.85
+        ],
+        [
+          56.165,
+          88.631
+        ],
+        [
+          57.377,
+          87.084
+        ],
+        [
+          57.79,
+          84.923
+        ],
+        [
+          58.203,
+          87.084
+        ],
+        [
+          59.415,
+          88.631
+        ],
+        [
+          61.344,
+          89.85
+        ],
+        [
+          63.856,
+          90.742
+        ],
+        [
+          66.782,
+          91.287
+        ],
+        [
+          69.922,
+          91.47
+        ],
+        [
+          73.063,
+          91.287
+        ],
+        [
+          75.989,
+          90.742
+        ],
+        [
+          78.501,
+          89.85
+        ],
+        [
+          80.43,
+          88.631
+        ],
+        [
+          81.642,
+          87.084
+        ],
+        [
+          82.055,
+          84.923
+        ],
+        [
+          87.255,
+          79.404
+        ],
+        [
+          91.955,
+          71.984
+        ],
+        [
+          94.58,
+          63.671
+        ],
+        [
+          91.695,
+          55.261
+        ],
+        [
+          91.385,
+          46.414
+        ],
+        [
+          94.145,
+          37.869
+        ],
+        [
+          94.475,
+          29.643
+        ],
+        [
+          94.685,
+          20.855
+        ],
+        [
+          96.93,
+          15.355
+        ],
+        [
+          100.19,
+          10.922
+        ],
+        [
+          104.155,
+          6.441
+        ],
+        [
+          112.58,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          3.0,
+          -3.0
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          11.425,
+          6.441
+        ],
+        [
+          15.39,
+          10.922
+        ],
+        [
+          18.65,
+          15.355
+        ],
+        [
+          20.895,
+          20.855
+        ],
+        [
+          21.105,
+          29.643
+        ],
+        [
+          21.435,
+          37.869
+        ],
+        [
+          24.195,
+          46.414
+        ],
+        [
+          23.885,
+          55.261
+        ],
+        [
+          21.0,
+          63.671
+        ],
+        [
+          23.625,
+          71.984
+        ],
+        [
+          28.325,
+          79.404
+        ],
+        [
+          33.525,
+          84.923
+        ],
+        [
+          33.166,
+          87.744
+        ],
+        [
+          34.458,
+          89.764
+        ],
+        [
+          36.513,
+          91.356
+        ],
+        [
+          39.191,
+          92.519
+        ],
+        [
+          42.31,
+          93.23
+        ],
+        [
+          45.657,
+          93.47
+        ],
+        [
+          49.005,
+          93.23
+        ],
+        [
+          52.124,
+          92.519
+        ],
+        [
+          54.802,
+          91.356
+        ],
+        [
+          56.857,
+          89.764
+        ],
+        [
+          58.149,
+          87.744
+        ],
+        [
+          57.79,
+          85.923
+        ],
+        [
+          57.431,
+          87.744
+        ],
+        [
+          58.723,
+          89.764
+        ],
+        [
+          60.778,
+          91.356
+        ],
+        [
+          63.456,
+          92.519
+        ],
+        [
+          66.575,
+          93.23
+        ],
+        [
+          69.922,
+          93.47
+        ],
+        [
+          73.27,
+          93.23
+        ],
+        [
+          76.389,
+          92.519
+        ],
+        [
+          79.067,
+          91.356
+        ],
+        [
+          81.122,
+          89.764
+        ],
+        [
+          82.414,
+          87.744
+        ],
+        [
+          82.855,
+          84.923
+        ],
+        [
+          85.055,
+          84.923
+        ],
+        [
+          90.255,
+          79.404
+        ],
+        [
+          94.955,
+          71.984
+        ],
+        [
+          97.58,
+          63.671
+        ],
+        [
+          94.695,
+          55.261
+        ],
+        [
+          94.385,
+          46.414
+        ],
+        [
+          97.145,
+          37.869
+        ],
+        [
+          97.475,
+          29.643
+        ],
+        [
+          97.685,
+          20.855
+        ],
+        [
+          99.93,
+          15.355
+        ],
+        [
+          103.19,
+          10.922
+        ],
+        [
+          107.155,
+          6.441
+        ],
+        [
+          115.58,
+          0.0
+        ],
+        [
+          115.58,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "DIGIT_THUMB:side_L": {
+          "length_mm": 96.862,
+          "role": "lateral_seam_under",
+          "desc": "Radial lateral seam (9h)"
+        },
+        "DIGIT_THUMB:side_R": {
+          "length_mm": 96.862,
+          "role": "lateral_seam_lap",
+          "desc": "Radial lateral seam + 3 mm lap"
+        },
+        "DIGIT_THUMB:tip_D": {
+          "length_mm": 30.47,
+          "role": "tip_dorsal_lobe",
+          "desc": "Dorsal tip lip arch (12h)"
+        },
+        "DIGIT_THUMB:tip_P": {
+          "length_mm": 30.47,
+          "role": "tip_palmar_lobe",
+          "desc": "Palmar tip peel-up arch (6h)"
+        },
+        "DIGIT_THUMB:root": {
+          "length_mm": 109.58,
+          "role": "thumb_root",
+          "desc": "Thumb root to palm aperture (T0-T3)"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [
+        {
+          "style": "center",
+          "label": "12h Dorsal CL",
+          "points": [
+            [
+              45.657,
+              0.0
+            ],
+            [
+              45.657,
+              91.47
+            ]
+          ]
+        },
+        {
+          "style": "fold",
+          "label": "3h Ulnar fold",
+          "points": [
+            [
+              57.79,
+              0.0
+            ],
+            [
+              57.79,
+              84.923
+            ]
+          ]
+        },
+        {
+          "style": "center",
+          "label": "6h Palmar pulp",
+          "points": [
+            [
+              69.922,
+              0.0
+            ],
+            [
+              69.922,
+              91.47
+            ]
+          ]
+        },
+        {
+          "style": "nail",
+          "label": "Nail bed (12h)",
+          "closed": true,
+          "points": [
+            [
+              52.282,
+              83.04
+            ],
+            [
+              52.116,
+              84.771
+            ],
+            [
+              51.626,
+              86.416
+            ],
+            [
+              50.837,
+              87.891
+            ],
+            [
+              49.788,
+              89.123
+            ],
+            [
+              48.531,
+              90.05
+            ],
+            [
+              47.131,
+              90.625
+            ],
+            [
+              45.657,
+              90.82
+            ],
+            [
+              44.183,
+              90.625
+            ],
+            [
+              42.783,
+              90.05
+            ],
+            [
+              41.526,
+              89.123
+            ],
+            [
+              40.477,
+              87.891
+            ],
+            [
+              39.688,
+              86.416
+            ],
+            [
+              39.198,
+              84.771
+            ],
+            [
+              39.032,
+              83.04
+            ],
+            [
+              39.198,
+              81.309
+            ],
+            [
+              39.688,
+              79.664
+            ],
+            [
+              40.477,
+              78.189
+            ],
+            [
+              41.526,
+              76.957
+            ],
+            [
+              42.783,
+              76.03
+            ],
+            [
+              44.183,
+              75.455
+            ],
+            [
+              45.657,
+              75.26
+            ],
+            [
+              47.131,
+              75.455
+            ],
+            [
+              48.531,
+              76.03
+            ],
+            [
+              49.788,
+              76.957
+            ],
+            [
+              50.837,
+              78.189
+            ],
+            [
+              51.626,
+              79.664
+            ],
+            [
+              52.116,
+              81.309
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "label": "N1 (root)",
+          "x": 3.0,
+          "y": 0.0,
+          "side": "left"
+        },
+        {
+          "label": "N1 (root)",
+          "x": 112.58,
+          "y": 0.0,
+          "side": "right"
+        },
+        {
+          "label": "D-lip",
+          "x": 45.657,
+          "y": 91.47,
+          "side": "top"
+        },
+        {
+          "label": "P-lip",
+          "x": 69.922,
+          "y": 91.47,
+          "side": "top"
+        },
+        {
+          "label": "N2 (MCP)",
+          "x": 21.105,
+          "y": 29.64,
+          "side": "left"
+        },
+        {
+          "label": "N2 (MCP)",
+          "x": 94.475,
+          "y": 29.64,
+          "side": "right"
+        },
+        {
+          "label": "N3 (IP)",
+          "x": 21.0,
+          "y": 63.67,
+          "side": "left"
+        },
+        {
+          "label": "N3 (IP)",
+          "x": 94.58,
+          "y": 63.67,
+          "side": "right"
+        },
+        {
+          "label": "T0-rad",
+          "x": 3.0,
+          "y": 0.0,
+          "side": "bottom"
+        },
+        {
+          "label": "T1-dors",
+          "x": 30.395,
+          "y": 0.0,
+          "side": "bottom"
+        },
+        {
+          "label": "T2-uln",
+          "x": 57.79,
+          "y": 0.0,
+          "side": "bottom"
+        },
+        {
+          "label": "T3-palm",
+          "x": 85.185,
+          "y": 0.0,
+          "side": "bottom"
+        }
+      ],
+      "grain_arrow": {
+        "x": 57.79,
+        "y": 38.22,
+        "wale_len": 22.0,
+        "course_len": 22.0,
+        "label_course": "Max stretch (course)",
+        "label_wale": "Wale"
+      },
+      "notes": [
+        "Clocking: 9h radial seam (left/right edges), 12h dorsal nail (25%), 3h ulnar fold (50%), 6h palmar pulp (75%).",
+        "Close tip by folding on 3h line and joining D-lip to P-lip (30.5 mm = 30.5 mm) just under nail lip."
+      ],
+      "meta": {
+        "digit": "thumb",
+        "left_seam_mm": 96.862,
+        "right_seam_mm": 96.862,
+        "tip_dors_mm": 30.47,
+        "tip_palm_mm": 30.47,
+        "root_seam_mm": 109.58,
+        "palm_bay_target_mm": 0.0
+      }
+    },
+    {
+      "piece_id": "WEB_IM",
+      "title": "Index-middle web gusset (cut 1)",
+      "subtitle": "Edge=22.9 mm  Crotch=7.5 mm  3D gap=3.0 mm",
+      "cut_qty": 1,
+      "bbox_mm": [
+        0.0,
+        -3.0,
+        13.5,
+        25.87
+      ],
+      "width_mm": 13.5,
+      "height_mm": 28.87,
+      "stitch_poly": [
+        [
+          3.6,
+          0.0
+        ],
+        [
+          3.384,
+          2.287
+        ],
+        [
+          3.216,
+          4.575
+        ],
+        [
+          3.096,
+          6.862
+        ],
+        [
+          3.024,
+          9.149
+        ],
+        [
+          3.0,
+          11.436
+        ],
+        [
+          3.024,
+          13.724
+        ],
+        [
+          3.096,
+          16.011
+        ],
+        [
+          3.216,
+          18.298
+        ],
+        [
+          3.384,
+          20.585
+        ],
+        [
+          3.6,
+          22.873
+        ],
+        [
+          9.897,
+          22.873
+        ],
+        [
+          10.113,
+          20.585
+        ],
+        [
+          10.281,
+          18.298
+        ],
+        [
+          10.401,
+          16.011
+        ],
+        [
+          10.473,
+          13.724
+        ],
+        [
+          10.497,
+          11.436
+        ],
+        [
+          10.473,
+          9.149
+        ],
+        [
+          10.401,
+          6.862
+        ],
+        [
+          10.281,
+          4.575
+        ],
+        [
+          10.113,
+          2.287
+        ],
+        [
+          9.897,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          0.6,
+          -3.0
+        ],
+        [
+          0.6,
+          0.0
+        ],
+        [
+          0.384,
+          2.287
+        ],
+        [
+          0.216,
+          4.575
+        ],
+        [
+          0.096,
+          6.862
+        ],
+        [
+          0.024,
+          9.149
+        ],
+        [
+          0.0,
+          11.436
+        ],
+        [
+          0.024,
+          13.724
+        ],
+        [
+          0.096,
+          16.011
+        ],
+        [
+          0.216,
+          18.298
+        ],
+        [
+          0.384,
+          20.585
+        ],
+        [
+          0.6,
+          22.873
+        ],
+        [
+          0.6,
+          25.873
+        ],
+        [
+          12.897,
+          25.873
+        ],
+        [
+          12.897,
+          22.873
+        ],
+        [
+          13.113,
+          20.585
+        ],
+        [
+          13.281,
+          18.298
+        ],
+        [
+          13.401,
+          16.011
+        ],
+        [
+          13.473,
+          13.724
+        ],
+        [
+          13.497,
+          11.436
+        ],
+        [
+          13.473,
+          9.149
+        ],
+        [
+          13.401,
+          6.862
+        ],
+        [
+          13.281,
+          4.575
+        ],
+        [
+          13.113,
+          2.287
+        ],
+        [
+          12.897,
+          0.0
+        ],
+        [
+          12.897,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "WEB_IM:edge_index": {
+          "length_mm": 22.914,
+          "role": "web_join",
+          "desc": "Mates to index ulnar root"
+        },
+        "WEB_IM:edge_middle": {
+          "length_mm": 22.914,
+          "role": "web_join",
+          "desc": "Mates to middle radial root"
+        },
+        "WEB_IM:base_palm": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Palmar end into palm W1 land"
+        },
+        "WEB_IM:base_dors": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Dorsal end into palm W1 land"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [],
+      "notches": [
+        {
+          "label": "W1-I",
+          "x": 3.0,
+          "y": 11.44,
+          "side": "left"
+        },
+        {
+          "label": "W1-M",
+          "x": 10.497,
+          "y": 11.44,
+          "side": "right"
+        }
+      ],
+      "grain_arrow": {
+        "x": 6.75,
+        "y": 11.44,
+        "wale_len": 8.0,
+        "course_len": 4.0,
+        "label_course": "Stretch",
+        "label_wale": ""
+      },
+      "notes": [
+        "Crotch notch W1 sits between index and middle; tips tack to palm W1."
+      ],
+      "meta": {
+        "edge_len_mm": 22.914,
+        "left_digit": "index",
+        "right_digit": "middle"
+      }
+    },
+    {
+      "piece_id": "WEB_MR",
+      "title": "Middle-ring web gusset (cut 1)",
+      "subtitle": "Edge=22.3 mm  Crotch=7.5 mm  3D gap=3.2 mm",
+      "cut_qty": 1,
+      "bbox_mm": [
+        0.0,
+        -3.0,
+        13.5,
+        25.22
+      ],
+      "width_mm": 13.5,
+      "height_mm": 28.22,
+      "stitch_poly": [
+        [
+          3.6,
+          0.0
+        ],
+        [
+          3.384,
+          2.222
+        ],
+        [
+          3.216,
+          4.445
+        ],
+        [
+          3.096,
+          6.667
+        ],
+        [
+          3.024,
+          8.889
+        ],
+        [
+          3.0,
+          11.111
+        ],
+        [
+          3.024,
+          13.334
+        ],
+        [
+          3.096,
+          15.556
+        ],
+        [
+          3.216,
+          17.778
+        ],
+        [
+          3.384,
+          20.0
+        ],
+        [
+          3.6,
+          22.223
+        ],
+        [
+          9.897,
+          22.223
+        ],
+        [
+          10.113,
+          20.0
+        ],
+        [
+          10.281,
+          17.778
+        ],
+        [
+          10.401,
+          15.556
+        ],
+        [
+          10.473,
+          13.334
+        ],
+        [
+          10.497,
+          11.111
+        ],
+        [
+          10.473,
+          8.889
+        ],
+        [
+          10.401,
+          6.667
+        ],
+        [
+          10.281,
+          4.445
+        ],
+        [
+          10.113,
+          2.222
+        ],
+        [
+          9.897,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          0.6,
+          -3.0
+        ],
+        [
+          0.6,
+          0.0
+        ],
+        [
+          0.384,
+          2.222
+        ],
+        [
+          0.216,
+          4.445
+        ],
+        [
+          0.096,
+          6.667
+        ],
+        [
+          0.024,
+          8.889
+        ],
+        [
+          0.0,
+          11.111
+        ],
+        [
+          0.024,
+          13.334
+        ],
+        [
+          0.096,
+          15.556
+        ],
+        [
+          0.216,
+          17.778
+        ],
+        [
+          0.384,
+          20.0
+        ],
+        [
+          0.6,
+          22.223
+        ],
+        [
+          0.6,
+          25.223
+        ],
+        [
+          12.897,
+          25.223
+        ],
+        [
+          12.897,
+          22.223
+        ],
+        [
+          13.113,
+          20.0
+        ],
+        [
+          13.281,
+          17.778
+        ],
+        [
+          13.401,
+          15.556
+        ],
+        [
+          13.473,
+          13.334
+        ],
+        [
+          13.497,
+          11.111
+        ],
+        [
+          13.473,
+          8.889
+        ],
+        [
+          13.401,
+          6.667
+        ],
+        [
+          13.281,
+          4.445
+        ],
+        [
+          13.113,
+          2.222
+        ],
+        [
+          12.897,
+          0.0
+        ],
+        [
+          12.897,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "WEB_MR:edge_middle": {
+          "length_mm": 22.266,
+          "role": "web_join",
+          "desc": "Mates to middle ulnar root"
+        },
+        "WEB_MR:edge_ring": {
+          "length_mm": 22.266,
+          "role": "web_join",
+          "desc": "Mates to ring radial root"
+        },
+        "WEB_MR:base_palm": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Palmar end into palm W2 land"
+        },
+        "WEB_MR:base_dors": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Dorsal end into palm W2 land"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [],
+      "notches": [
+        {
+          "label": "W2-M",
+          "x": 3.0,
+          "y": 11.11,
+          "side": "left"
+        },
+        {
+          "label": "W2-R",
+          "x": 10.497,
+          "y": 11.11,
+          "side": "right"
+        }
+      ],
+      "grain_arrow": {
+        "x": 6.75,
+        "y": 11.11,
+        "wale_len": 8.0,
+        "course_len": 4.0,
+        "label_course": "Stretch",
+        "label_wale": ""
+      },
+      "notes": [
+        "Crotch notch W2 sits between middle and ring; tips tack to palm W2."
+      ],
+      "meta": {
+        "edge_len_mm": 22.266,
+        "left_digit": "middle",
+        "right_digit": "ring"
+      }
+    },
+    {
+      "piece_id": "WEB_RL",
+      "title": "Ring-little web gusset (cut 1)",
+      "subtitle": "Edge=21.5 mm  Crotch=7.5 mm  3D gap=4.6 mm",
+      "cut_qty": 1,
+      "bbox_mm": [
+        0.0,
+        -3.0,
+        13.5,
+        24.42
+      ],
+      "width_mm": 13.5,
+      "height_mm": 27.42,
+      "stitch_poly": [
+        [
+          3.6,
+          0.0
+        ],
+        [
+          3.384,
+          2.142
+        ],
+        [
+          3.216,
+          4.284
+        ],
+        [
+          3.096,
+          6.425
+        ],
+        [
+          3.024,
+          8.567
+        ],
+        [
+          3.0,
+          10.709
+        ],
+        [
+          3.024,
+          12.851
+        ],
+        [
+          3.096,
+          14.992
+        ],
+        [
+          3.216,
+          17.134
+        ],
+        [
+          3.384,
+          19.276
+        ],
+        [
+          3.6,
+          21.418
+        ],
+        [
+          9.897,
+          21.418
+        ],
+        [
+          10.113,
+          19.276
+        ],
+        [
+          10.281,
+          17.134
+        ],
+        [
+          10.401,
+          14.992
+        ],
+        [
+          10.473,
+          12.851
+        ],
+        [
+          10.497,
+          10.709
+        ],
+        [
+          10.473,
+          8.567
+        ],
+        [
+          10.401,
+          6.425
+        ],
+        [
+          10.281,
+          4.284
+        ],
+        [
+          10.113,
+          2.142
+        ],
+        [
+          9.897,
+          0.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          0.6,
+          -3.0
+        ],
+        [
+          0.6,
+          0.0
+        ],
+        [
+          0.384,
+          2.142
+        ],
+        [
+          0.216,
+          4.284
+        ],
+        [
+          0.096,
+          6.425
+        ],
+        [
+          0.024,
+          8.567
+        ],
+        [
+          0.0,
+          10.709
+        ],
+        [
+          0.024,
+          12.851
+        ],
+        [
+          0.096,
+          14.992
+        ],
+        [
+          0.216,
+          17.134
+        ],
+        [
+          0.384,
+          19.276
+        ],
+        [
+          0.6,
+          21.418
+        ],
+        [
+          0.6,
+          24.418
+        ],
+        [
+          12.897,
+          24.418
+        ],
+        [
+          12.897,
+          21.418
+        ],
+        [
+          13.113,
+          19.276
+        ],
+        [
+          13.281,
+          17.134
+        ],
+        [
+          13.401,
+          14.992
+        ],
+        [
+          13.473,
+          12.851
+        ],
+        [
+          13.497,
+          10.709
+        ],
+        [
+          13.473,
+          8.567
+        ],
+        [
+          13.401,
+          6.425
+        ],
+        [
+          13.281,
+          4.284
+        ],
+        [
+          13.113,
+          2.142
+        ],
+        [
+          12.897,
+          0.0
+        ],
+        [
+          12.897,
+          -3.0
+        ]
+      ],
+      "edges": {
+        "WEB_RL:edge_ring": {
+          "length_mm": 21.462,
+          "role": "web_join",
+          "desc": "Mates to ring ulnar root"
+        },
+        "WEB_RL:edge_little": {
+          "length_mm": 21.462,
+          "role": "web_join",
+          "desc": "Mates to little radial root"
+        },
+        "WEB_RL:base_palm": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Palmar end into palm W3 land"
+        },
+        "WEB_RL:base_dors": {
+          "length_mm": 6.297,
+          "role": "web_land",
+          "desc": "Dorsal end into palm W3 land"
+        }
+      },
+      "cutouts": [],
+      "ref_lines": [],
+      "notches": [
+        {
+          "label": "W3-R",
+          "x": 3.0,
+          "y": 10.71,
+          "side": "left"
+        },
+        {
+          "label": "W3-L",
+          "x": 10.497,
+          "y": 10.71,
+          "side": "right"
+        }
+      ],
+      "grain_arrow": {
+        "x": 6.75,
+        "y": 10.71,
+        "wale_len": 8.0,
+        "course_len": 4.0,
+        "label_course": "Stretch",
+        "label_wale": ""
+      },
+      "notes": [
+        "Crotch notch W3 sits between ring and little; tips tack to palm W3."
+      ],
+      "meta": {
+        "edge_len_mm": 21.462,
+        "left_digit": "ring",
+        "right_digit": "little"
+      }
+    },
+    {
+      "piece_id": "CUFF_BAND_REF",
+      "title": "Cuff tongue bond guide (non-cut reference)",
+      "subtitle": "Circ=162.3 mm  Band Y=-3.8..+3.2 (7 mm)  2x M2 @ +-16 mm",
+      "cut_qty": 0,
+      "bbox_mm": [
+        0.0,
+        0.0,
+        162.32,
+        7.0
+      ],
+      "width_mm": 162.32,
+      "height_mm": 7.0,
+      "stitch_poly": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          162.32,
+          0.0
+        ],
+        [
+          162.32,
+          7.0
+        ],
+        [
+          0.0,
+          7.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          162.32,
+          0.0
+        ],
+        [
+          162.32,
+          7.0
+        ],
+        [
+          0.0,
+          7.0
+        ]
+      ],
+      "edges": {},
+      "cutouts": [],
+      "ref_lines": [],
+      "notches": [
+        {
+          "label": "Key (-X)",
+          "x": 40.58,
+          "y": 7.0,
+          "side": "top"
+        },
+        {
+          "label": "M2-L",
+          "x": 65.16,
+          "y": 6.3,
+          "side": "top"
+        },
+        {
+          "label": "M2-R",
+          "x": 97.16,
+          "y": 6.3,
+          "side": "top"
+        }
+      ],
+      "grain_arrow": null,
+      "notes": [
+        "Reference only: marks RT Sil-Poxy bond zone inside wrist hem (Y=-23 mm)."
+      ],
+      "meta": {
+        "band_circ_mm": 162.32
+      }
+    }
+  ],
+  "master_layout_mm": {
+    "width_mm": 502.55,
+    "height_mm": 274.2,
+    "margin_mm": 10.0,
+    "placements": [
+      {
+        "piece_id": "PALM_PALMAR",
+        "bbox_mm": [
+          10.0,
+          19.0,
+          129.103,
+          141.31
+        ]
+      },
+      {
+        "piece_id": "PALM_DORSAL",
+        "bbox_mm": [
+          141.103,
+          19.0,
+          258.343,
+          141.31
+        ]
+      },
+      {
+        "piece_id": "WEB_IM",
+        "bbox_mm": [
+          270.343,
+          49.0,
+          283.84,
+          77.873
+        ]
+      },
+      {
+        "piece_id": "WEB_MR",
+        "bbox_mm": [
+          293.84,
+          49.0,
+          307.337,
+          77.223
+        ]
+      },
+      {
+        "piece_id": "WEB_RL",
+        "bbox_mm": [
+          317.337,
+          49.0,
+          330.834,
+          76.418
+        ]
+      },
+      {
+        "piece_id": "CUFF_BAND_REF",
+        "bbox_mm": [
+          270.343,
+          21.0,
+          432.663,
+          28.0
+        ]
+      },
+      {
+        "piece_id": "DIGIT_INDEX",
+        "bbox_mm": [
+          10.0,
+          160.31,
+          93.86,
+          253.062
+        ]
+      },
+      {
+        "piece_id": "DIGIT_MIDDLE",
+        "bbox_mm": [
+          103.86,
+          160.31,
+          186.46,
+          258.2
+        ]
+      },
+      {
+        "piece_id": "DIGIT_RING",
+        "bbox_mm": [
+          196.46,
+          160.31,
+          278.53,
+          248.958
+        ]
+      },
+      {
+        "piece_id": "DIGIT_LITTLE",
+        "bbox_mm": [
+          288.53,
+          160.31,
+          369.97,
+          229.607
+        ]
+      },
+      {
+        "piece_id": "DIGIT_THUMB",
+        "bbox_mm": [
+          379.97,
+          160.31,
+          492.55,
+          256.78
+        ]
+      }
+    ]
+  }
+}

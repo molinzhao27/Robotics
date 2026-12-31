@@ -1,0 +1,3527 @@
+{
+ "source_sha256": "54022fe26c1a545407d81baf78c15d876d247a85f599ee34a44235ed5ca2ab3e",
+ "parts": 431,
+ "wire_parts": 46,
+ "rigid_target_mm": 0.4,
+ "samples": {
+  "neutral": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "personal": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.486,
+      0.0,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ],
+     [
+      1.599,
+      0.0,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ]
+    ]
+   }
+  },
+  "spread": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "rest": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "pinch": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "fist": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "pinch_index": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.657,
+      0.0,
+      "index_dip_tip",
+      "thumb_ip_grip"
+     ]
+    ]
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "pinch_middle": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.089,
+      0.0,
+      "middle_dip_tip",
+      "thumb_ip_grip"
+     ]
+    ]
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "pinch_ring": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.365,
+      0.0,
+      "ring_dip_tip",
+      "thumb_ip_grip"
+     ]
+    ]
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "pinch_little": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.352,
+      0.0,
+      "little_dip_tip",
+      "thumb_ip_tip"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.916,
+      0.0,
+      "little_dip_tip",
+      "thumb_ip_grip"
+     ]
+    ]
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "all_fingers_corner": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [
+     [
+      0.0,
+      538.735,
+      "drive_little_spread_stator",
+      "little_dip_tip"
+     ],
+     [
+      0.0,
+      49.813,
+      "drive_little_spread_stator",
+      "little_dip_tip_screw_2"
+     ],
+     [
+      0.0,
+      25.314,
+      "drive_little_spread_stator",
+      "little_dip_arm"
+     ],
+     [
+      0.0,
+      24.82,
+      "drive_little_spread_stator",
+      "little_dip_tip_screw_1"
+     ]
+    ],
+    "under_0p4": 5,
+    "closest": [
+     [
+      0.0,
+      538.735,
+      "drive_little_spread_stator",
+      "little_dip_tip"
+     ],
+     [
+      0.0,
+      49.813,
+      "drive_little_spread_stator",
+      "little_dip_tip_screw_2"
+     ],
+     [
+      0.0,
+      25.314,
+      "drive_little_spread_stator",
+      "little_dip_arm"
+     ]
+    ]
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.529,
+      0.0,
+      "little_dip_tip",
+      "little_spread_yoke"
+     ]
+    ]
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "all_mcp_max": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "all_pip_max": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "all_dip_max": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "all_mcp_min": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "close_index_middle_0.4": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.293,
+      0.0,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ]
+    ]
+   }
+  },
+  "close_middle_ring_0.4": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.327,
+      0.0,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ],
+     [
+      1.357,
+      0.0,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ],
+     [
+      1.478,
+      0.0,
+      "middle_pip_rotor_screw_5",
+      "loom_ring_dip"
+     ]
+    ]
+   }
+  },
+  "close_ring_little_0.4": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "close_index_middle_0.8": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.675,
+      0.0,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ],
+     [
+      1.152,
+      0.0,
+      "index_dip_arm",
+      "loom_middle_dip"
+     ],
+     [
+      1.275,
+      0.0,
+      "index_pip_yoke",
+      "loom_middle_dip"
+     ]
+    ]
+   }
+  },
+  "close_middle_ring_0.8": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.803,
+      0.0,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ],
+     [
+      0.818,
+      0.0,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ],
+     [
+      1.043,
+      0.0,
+      "middle_pip_rotor_screw_5",
+      "loom_ring_dip"
+     ]
+    ]
+   }
+  },
+  "close_ring_little_0.8": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.414,
+      0.0,
+      "ring_mcp_rotor_screw_2",
+      "loom_little_pip"
+     ],
+     [
+      1.42,
+      0.0,
+      "ring_mcp_rotor_screw_3",
+      "loom_little_pip"
+     ],
+     [
+      1.448,
+      0.0,
+      "ring_mcp_rotor_screw_4",
+      "loom_little_pip"
+     ]
+    ]
+   }
+  },
+  "close_index_middle_1.6": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.517,
+      0.0,
+      "drive_middle_dip_stator",
+      "index_dip_rotor_screw_1"
+     ],
+     [
+      1.517,
+      0.0,
+      "drive_middle_dip_stator",
+      "index_dip_rotor_screw_2"
+     ],
+     [
+      1.594,
+      0.0,
+      "drive_middle_dip_contacts",
+      "index_dip_rotor_screw_2"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      1.445,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      0.057,
+      "index_dip_arm",
+      "loom_middle_dip"
+     ]
+    ],
+    "under_0p4": 5,
+    "closest": [
+     [
+      0.0,
+      1.445,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      0.057,
+      "index_dip_arm",
+      "loom_middle_dip"
+     ],
+     [
+      0.173,
+      0.0,
+      "index_pip_yoke",
+      "loom_middle_dip"
+     ]
+    ]
+   }
+  },
+  "close_middle_ring_1.6": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.502,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_rotor_screw_4"
+     ],
+     [
+      1.514,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_rotor_screw_5"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      0.765,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      0.301,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ]
+    ],
+    "under_0p4": 3,
+    "closest": [
+     [
+      0.0,
+      0.765,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      0.301,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ],
+     [
+      0.159,
+      0.0,
+      "middle_pip_yoke",
+      "loom_ring_dip"
+     ]
+    ]
+   }
+  },
+  "close_ring_little_1.6": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.959,
+      0.0,
+      "ring_mcp_rotor_screw_2",
+      "loom_little_pip"
+     ],
+     [
+      0.971,
+      0.0,
+      "ring_pip_rotor_screw_3",
+      "tap_little_dip"
+     ],
+     [
+      0.99,
+      0.0,
+      "ring_mcp_rotor_screw_1",
+      "loom_little_pip"
+     ]
+    ]
+   }
+  },
+  "close_index_middle_2.0": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.822,
+      0.0,
+      "drive_middle_dip_stator",
+      "index_dip_rotor_screw_1"
+     ],
+     [
+      0.822,
+      0.0,
+      "drive_middle_dip_stator",
+      "index_dip_rotor_screw_2"
+     ],
+     [
+      0.951,
+      0.0,
+      "drive_middle_dip_contacts",
+      "index_dip_rotor_screw_2"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      5.945,
+      "index_dip_arm",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      2.381,
+      "index_pip_yoke",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      1.912,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      0.743,
+      "index_dip_rotor_screw_1",
+      "tap_middle_dip"
+     ],
+     [
+      0.0,
+      0.743,
+      "index_dip_rotor_screw_2",
+      "tap_middle_dip"
+     ],
+     [
+      0.0,
+      0.229,
+      "index_dip_arm",
+      "tap_middle_dip"
+     ],
+     [
+      0.0,
+      0.106,
+      "index_dip_rotor_screw_1",
+      "loom_middle_dip"
+     ]
+    ],
+    "under_0p4": 8,
+    "closest": [
+     [
+      0.0,
+      5.945,
+      "index_dip_arm",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      2.381,
+      "index_pip_yoke",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      1.912,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ]
+    ]
+   }
+  },
+  "close_middle_ring_2.0": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.804,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_rotor_screw_4"
+     ],
+     [
+      0.818,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_rotor_screw_5"
+     ],
+     [
+      1.294,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_arm"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      12.374,
+      "middle_pip_yoke",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      2.34,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      1.808,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ]
+    ],
+    "under_0p4": 4,
+    "closest": [
+     [
+      0.0,
+      12.374,
+      "middle_pip_yoke",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      2.34,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      1.808,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ]
+    ]
+   }
+  },
+  "close_ring_little_2.0": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.516,
+      0.0,
+      "drive_little_dip_stator",
+      "ring_pip_rotor_screw_2"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.439,
+      0.0,
+      "ring_pip_rotor_screw_3",
+      "tap_little_dip"
+     ],
+     [
+      0.594,
+      0.0,
+      "ring_pip_rotor_screw_4",
+      "tap_little_dip"
+     ],
+     [
+      0.594,
+      0.0,
+      "ring_pip_rotor_screw_5",
+      "tap_little_dip"
+     ]
+    ]
+   }
+  },
+  "close_index_middle_2.4": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 2,
+    "closest": [
+     [
+      0.128,
+      0.0,
+      "drive_middle_dip_stator",
+      "index_dip_rotor_screw_1"
+     ],
+     [
+      0.128,
+      0.0,
+      "drive_middle_dip_stator",
+      "index_dip_rotor_screw_2"
+     ],
+     [
+      0.431,
+      0.0,
+      "drive_middle_dip_stator",
+      "index_dip_arm"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      33.865,
+      "index_dip_arm",
+      "tap_middle_dip"
+     ],
+     [
+      0.0,
+      20.66,
+      "index_dip_arm",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      10.576,
+      "index_pip_yoke",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      1.804,
+      "index_dip_rotor_screw_1",
+      "tap_middle_dip"
+     ],
+     [
+      0.0,
+      1.804,
+      "index_dip_rotor_screw_2",
+      "tap_middle_dip"
+     ],
+     [
+      0.0,
+      1.511,
+      "index_dip_rotor_screw_5",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      0.705,
+      "index_dip_rotor_screw_1",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      0.003,
+      "index_pip_rotor_screw_1",
+      "tap_middle_pip"
+     ],
+     [
+      0.0,
+      0.003,
+      "index_pip_rotor_screw_2",
+      "tap_middle_pip"
+     ]
+    ],
+    "under_0p4": 13,
+    "closest": [
+     [
+      0.0,
+      33.865,
+      "index_dip_arm",
+      "tap_middle_dip"
+     ],
+     [
+      0.0,
+      20.66,
+      "index_dip_arm",
+      "loom_middle_dip"
+     ],
+     [
+      0.0,
+      10.576,
+      "index_pip_yoke",
+      "loom_middle_dip"
+     ]
+    ]
+   }
+  },
+  "close_middle_ring_2.4": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 2,
+    "closest": [
+     [
+      0.106,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_rotor_screw_4"
+     ],
+     [
+      0.122,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_rotor_screw_5"
+     ],
+     [
+      0.593,
+      0.0,
+      "drive_ring_dip_stator",
+      "middle_dip_arm"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      40.075,
+      "middle_pip_yoke",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      1.903,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      1.614,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      0.056,
+      "middle_dip_arm",
+      "tap_ring_dip"
+     ]
+    ],
+    "under_0p4": 6,
+    "closest": [
+     [
+      0.0,
+      40.075,
+      "middle_pip_yoke",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      1.903,
+      "middle_pip_rotor_screw_4",
+      "loom_ring_dip"
+     ],
+     [
+      0.0,
+      1.614,
+      "middle_pip_rotor_screw_1",
+      "loom_ring_dip"
+     ]
+    ]
+   }
+  },
+  "close_ring_little_2.4": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.959,
+      0.0,
+      "drive_little_dip_stator",
+      "ring_pip_rotor_screw_2"
+     ],
+     [
+      1.108,
+      0.0,
+      "drive_little_dip_stator",
+      "ring_pip_rotor_screw_3"
+     ],
+     [
+      1.257,
+      0.0,
+      "drive_little_dip_stator",
+      "ring_pip_rotor_screw_1"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      0.148,
+      "ring_pip_rotor_screw_3",
+      "tap_little_dip"
+     ]
+    ],
+    "under_0p4": 3,
+    "closest": [
+     [
+      0.0,
+      0.148,
+      "ring_pip_rotor_screw_3",
+      "tap_little_dip"
+     ],
+     [
+      0.093,
+      0.0,
+      "ring_pip_rotor_screw_4",
+      "tap_little_dip"
+     ],
+     [
+      0.094,
+      0.0,
+      "ring_pip_rotor_screw_5",
+      "tap_little_dip"
+     ]
+    ]
+   }
+  },
+  "thumb_-20_-15": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_-20_-15_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_-20_65": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_-20_65_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_0_-15": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_0_-15_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_0_65": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_0_65_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_30_-15": {
+   "between_digits": {
+    "overlaps": [
+     [
+      0.0,
+      181.029,
+      "drive_index_mcp_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      98.718,
+      "drive_index_mcp_stator",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      82.06,
+      "drive_index_mcp_stator",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      32.643,
+      "drive_thumb_ip_rotor",
+      "index_spread_yoke"
+     ],
+     [
+      0.0,
+      24.152,
+      "index_mcp_bridge",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      14.048,
+      "index_spread_yoke",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      9.96,
+      "drive_index_mcp_stator",
+      "drive_thumb_ip_stator"
+     ],
+     [
+      0.0,
+      9.908,
+      "drive_index_mcp_stator",
+      "thumb_ip_rotor_screw_5"
+     ],
+     [
+      0.0,
+      8.351,
+      "index_spread_yoke",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      8.259,
+      "drive_index_mcp_stator",
+      "thumb_ip_rotor_screw_1"
+     ],
+     [
+      0.0,
+      6.61,
+      "drive_index_mcp_stator",
+      "thumb_ip_rotor_screw_4"
+     ],
+     [
+      0.0,
+      5.814,
+      "index_mcp_ear_screw_4",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      5.441,
+      "index_spread_yoke",
+      "thumb_ip_rotor_screw_2"
+     ],
+     [
+      0.0,
+      5.274,
+      "drive_index_mcp_stator",
+      "thumb_ip_rotor_screw_3"
+     ],
+     [
+      0.0,
+      3.561,
+      "index_mcp_bridge",
+      "thumb_ip_tip_screw_1"
+     ],
+     [
+      0.0,
+      2.764,
+      "index_spread_yoke",
+      "thumb_ip_rotor_screw_4"
+     ],
+     [
+      0.0,
+      2.077,
+      "drive_thumb_ip_rotor",
+      "index_mcp_ear_screw_4"
+     ],
+     [
+      0.0,
+      1.586,
+      "drive_index_mcp_stator",
+      "thumb_ip_rotor_screw_2"
+     ],
+     [
+      0.0,
+      1.12,
+      "index_mcp_ear_screw_4",
+      "thumb_ip_rotor_screw_2"
+     ],
+     [
+      0.0,
+      0.617,
+      "index_spread_yoke",
+      "thumb_ip_rotor_screw_3"
+     ],
+     [
+      0.0,
+      0.587,
+      "drive_thumb_ip_stator",
+      "index_spread_yoke"
+     ],
+     [
+      0.0,
+      0.333,
+      "index_mcp_ear_screw_4",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      0.144,
+      "drive_index_mcp_contacts",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      0.069,
+      "drive_index_mcp_contacts",
+      "drive_thumb_ip_stator"
+     ],
+     [
+      0.0,
+      0.003,
+      "index_mcp_arm_screw_1",
+      "thumb_ip_arm"
+     ]
+    ],
+    "under_0p4": 27,
+    "closest": [
+     [
+      0.0,
+      181.029,
+      "drive_index_mcp_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      98.718,
+      "drive_index_mcp_stator",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      82.06,
+      "drive_index_mcp_stator",
+      "drive_thumb_ip_rotor"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [
+     [
+      0.0,
+      15.162,
+      "drive_index_spread_stator",
+      "thumb_mcp_yoke"
+     ],
+     [
+      0.0,
+      0.763,
+      "drive_index_spread_stator",
+      "thumb_mcp_rotor_screw_1"
+     ]
+    ],
+    "under_0p4": 2,
+    "closest": [
+     [
+      0.0,
+      15.162,
+      "drive_index_spread_stator",
+      "thumb_mcp_yoke"
+     ],
+     [
+      0.0,
+      0.763,
+      "drive_index_spread_stator",
+      "thumb_mcp_rotor_screw_1"
+     ],
+     [
+      1.004,
+      0.0,
+      "drive_index_spread_stator",
+      "thumb_mcp_rotor_adapter"
+     ]
+    ]
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [
+     [
+      0.0,
+      33.345,
+      "index_mcp_bridge",
+      "thumb_ip_grip"
+     ]
+    ],
+    "under_0p4": 1,
+    "closest": [
+     [
+      0.0,
+      33.345,
+      "index_mcp_bridge",
+      "thumb_ip_grip"
+     ]
+    ]
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      13.577,
+      "thumb_mcp_yoke",
+      "loom_index_mcp"
+     ],
+     [
+      0.0,
+      7.641,
+      "drive_thumb_ip_stator",
+      "tap_index_mcp"
+     ],
+     [
+      0.0,
+      2.096,
+      "thumb_mcp_rotor_adapter",
+      "loom_index_mcp"
+     ],
+     [
+      0.0,
+      1.795,
+      "thumb_mcp_rotor_screw_1",
+      "loom_index_mcp"
+     ],
+     [
+      0.0,
+      1.646,
+      "drive_thumb_ip_rotor",
+      "tap_index_mcp"
+     ]
+    ],
+    "under_0p4": 8,
+    "closest": [
+     [
+      0.0,
+      13.577,
+      "thumb_mcp_yoke",
+      "loom_index_mcp"
+     ],
+     [
+      0.0,
+      7.641,
+      "drive_thumb_ip_stator",
+      "tap_index_mcp"
+     ],
+     [
+      0.0,
+      2.096,
+      "thumb_mcp_rotor_adapter",
+      "loom_index_mcp"
+     ]
+    ]
+   }
+  },
+  "thumb_30_-15_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [
+     [
+      0.0,
+      1.234,
+      "drive_index_spread_stator",
+      "thumb_mcp_yoke"
+     ],
+     [
+      0.0,
+      0.73,
+      "drive_index_spread_stator",
+      "thumb_mcp_rotor_screw_5"
+     ]
+    ],
+    "under_0p4": 2,
+    "closest": [
+     [
+      0.0,
+      1.234,
+      "drive_index_spread_stator",
+      "thumb_mcp_yoke"
+     ],
+     [
+      0.0,
+      0.73,
+      "drive_index_spread_stator",
+      "thumb_mcp_rotor_screw_5"
+     ],
+     [
+      1.004,
+      0.0,
+      "drive_index_spread_stator",
+      "thumb_mcp_rotor_adapter"
+     ]
+    ]
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      5.73,
+      "thumb_mcp_yoke",
+      "loom_index_mcp"
+     ],
+     [
+      0.0,
+      3.082,
+      "thumb_mcp_rotor_adapter",
+      "loom_index_mcp"
+     ]
+    ],
+    "under_0p4": 4,
+    "closest": [
+     [
+      0.0,
+      5.73,
+      "thumb_mcp_yoke",
+      "loom_index_mcp"
+     ],
+     [
+      0.0,
+      3.082,
+      "thumb_mcp_rotor_adapter",
+      "loom_index_mcp"
+     ],
+     [
+      0.0,
+      0.0,
+      "drive_thumb_mcp_stator",
+      "loom_index_mcp"
+     ]
+    ]
+   }
+  },
+  "thumb_30_65": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_30_65_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_60_-15": {
+   "between_digits": {
+    "overlaps": [
+     [
+      0.0,
+      62.345,
+      "drive_middle_mcp_stator",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      56.735,
+      "drive_middle_mcp_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      47.155,
+      "drive_middle_mcp_stator",
+      "drive_thumb_ip_stator"
+     ],
+     [
+      0.0,
+      37.515,
+      "drive_middle_mcp_stator",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      37.505,
+      "drive_middle_mcp_rotor",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      26.377,
+      "middle_mcp_arm",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      22.638,
+      "middle_mcp_rotor_adapter",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      11.223,
+      "drive_thumb_ip_stator",
+      "middle_spread_yoke"
+     ],
+     [
+      0.0,
+      10.075,
+      "drive_middle_mcp_rotor",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      7.125,
+      "middle_mcp_rotor_screw_2",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      7.06,
+      "drive_middle_mcp_rotor",
+      "thumb_ip_rotor_screw_1"
+     ],
+     [
+      0.0,
+      6.249,
+      "middle_mcp_rotor_screw_3",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      5.927,
+      "drive_middle_mcp_rotor",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      4.959,
+      "middle_mcp_rotor_adapter",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      3.804,
+      "middle_mcp_arm",
+      "thumb_ip_rotor_screw_2"
+     ],
+     [
+      0.0,
+      3.6,
+      "middle_mcp_rotor_screw_3",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      2.77,
+      "drive_middle_mcp_stator",
+      "thumb_ip_rotor_screw_1"
+     ],
+     [
+      0.0,
+      2.685,
+      "drive_middle_mcp_rotor",
+      "drive_thumb_ip_stator"
+     ],
+     [
+      0.0,
+      1.969,
+      "middle_mcp_arm",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      1.52,
+      "middle_mcp_arm",
+      "thumb_ip_tip_screw_2"
+     ],
+     [
+      0.0,
+      1.364,
+      "drive_thumb_ip_rotor",
+      "middle_mcp_rotor_adapter"
+     ],
+     [
+      0.0,
+      1.278,
+      "drive_thumb_ip_stator",
+      "middle_mcp_ear_screw_3"
+     ],
+     [
+      0.0,
+      0.981,
+      "middle_mcp_rotor_screw_3",
+      "thumb_ip_rotor_screw_1"
+     ],
+     [
+      0.0,
+      0.83,
+      "drive_thumb_ip_stator",
+      "middle_mcp_rotor_adapter"
+     ],
+     [
+      0.0,
+      0.285,
+      "drive_thumb_ip_rotor",
+      "middle_mcp_ear_screw_3"
+     ],
+     [
+      0.0,
+      0.253,
+      "drive_thumb_ip_stator",
+      "middle_mcp_arm"
+     ],
+     [
+      0.0,
+      0.147,
+      "drive_thumb_ip_rotor",
+      "middle_mcp_arm"
+     ],
+     [
+      0.0,
+      0.079,
+      "middle_mcp_ear_screw_3",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      0.06,
+      "middle_mcp_rotor_screw_3",
+      "thumb_ip_rotor_screw_2"
+     ],
+     [
+      0.0,
+      0.021,
+      "drive_thumb_ip_rotor",
+      "middle_mcp_rotor_screw_3"
+     ],
+     [
+      0.0,
+      0.021,
+      "middle_mcp_arm",
+      "thumb_ip_tip"
+     ]
+    ],
+    "under_0p4": 33,
+    "closest": [
+     [
+      0.0,
+      62.345,
+      "drive_middle_mcp_stator",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      56.735,
+      "drive_middle_mcp_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      47.155,
+      "drive_middle_mcp_stator",
+      "drive_thumb_ip_stator"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [
+     [
+      0.0,
+      2.445,
+      "drive_middle_spread_stator",
+      "thumb_mcp_yoke"
+     ]
+    ],
+    "under_0p4": 2,
+    "closest": [
+     [
+      0.0,
+      2.445,
+      "drive_middle_spread_stator",
+      "thumb_mcp_yoke"
+     ],
+     [
+      0.206,
+      0.0,
+      "drive_middle_spread_stator",
+      "thumb_mcp_rotor_screw_1"
+     ],
+     [
+      1.159,
+      0.0,
+      "drive_middle_spread_contacts",
+      "thumb_mcp_yoke"
+     ]
+    ]
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      0.6,
+      0.0,
+      "ring_mcp_bridge",
+      "thumb_ip_grip"
+     ],
+     [
+      0.695,
+      0.0,
+      "ring_mcp_arm_screw_1",
+      "thumb_ip_grip"
+     ],
+     [
+      0.851,
+      0.0,
+      "middle_mcp_arm",
+      "thumb_ip_grip"
+     ]
+    ]
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      5.393,
+      "thumb_mcp_yoke",
+      "loom_middle_mcp"
+     ]
+    ],
+    "under_0p4": 2,
+    "closest": [
+     [
+      0.0,
+      5.393,
+      "thumb_mcp_yoke",
+      "loom_middle_mcp"
+     ],
+     [
+      0.0,
+      0.0,
+      "thumb_ip_arm",
+      "loom_ring_pip"
+     ],
+     [
+      0.835,
+      0.0,
+      "thumb_ip_arm",
+      "tap_ring_mcp"
+     ]
+    ]
+   }
+  },
+  "thumb_60_-15_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 1,
+    "closest": [
+     [
+      0.359,
+      0.0,
+      "drive_middle_spread_stator",
+      "thumb_mcp_yoke"
+     ],
+     [
+      0.45,
+      0.0,
+      "drive_middle_spread_stator",
+      "thumb_mcp_rotor_screw_5"
+     ],
+     [
+      1.185,
+      0.0,
+      "drive_middle_spread_contacts",
+      "thumb_mcp_yoke"
+     ]
+    ]
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.514,
+      0.0,
+      "drive_thumb_mcp_stator",
+      "loom_middle_mcp"
+     ]
+    ]
+   }
+  },
+  "thumb_60_65": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_60_65_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_85_-15": {
+   "between_digits": {
+    "overlaps": [
+     [
+      0.0,
+      168.947,
+      "drive_little_mcp_stator",
+      "thumb_ip_tip"
+     ],
+     [
+      0.0,
+      67.895,
+      "drive_little_mcp_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      22.799,
+      "drive_little_mcp_stator",
+      "thumb_ip_tip_screw_1"
+     ],
+     [
+      0.0,
+      17.301,
+      "little_spread_yoke",
+      "thumb_ip_tip"
+     ],
+     [
+      0.0,
+      1.477,
+      "little_mcp_ear_screw_4",
+      "thumb_ip_tip"
+     ]
+    ],
+    "under_0p4": 9,
+    "closest": [
+     [
+      0.0,
+      168.947,
+      "drive_little_mcp_stator",
+      "thumb_ip_tip"
+     ],
+     [
+      0.0,
+      67.895,
+      "drive_little_mcp_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      22.799,
+      "drive_little_mcp_stator",
+      "thumb_ip_tip_screw_1"
+     ]
+    ]
+   },
+   "palm": {
+    "overlaps": [
+     [
+      0.0,
+      73.75,
+      "drive_ring_spread_stator",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      60.544,
+      "drive_ring_spread_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      53.208,
+      "drive_ring_spread_stator",
+      "drive_thumb_ip_stator"
+     ],
+     [
+      0.0,
+      49.405,
+      "drive_ring_spread_stator",
+      "thumb_ip_rotor_adapter"
+     ],
+     [
+      0.0,
+      11.461,
+      "drive_ring_spread_stator",
+      "thumb_ip_rotor_screw_4"
+     ],
+     [
+      0.0,
+      4.435,
+      "palm_ring_spread_seat",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      1.035,
+      "ring_spread_ear_screw_4",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      0.143,
+      "drive_ring_spread_contacts",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      0.12,
+      "drive_ring_spread_stator",
+      "thumb_mcp_yoke"
+     ],
+     [
+      0.0,
+      0.071,
+      "drive_ring_spread_contacts",
+      "drive_thumb_ip_stator"
+     ],
+     [
+      0.0,
+      0.003,
+      "drive_ring_spread_contacts",
+      "thumb_mcp_yoke"
+     ]
+    ],
+    "under_0p4": 14,
+    "closest": [
+     [
+      0.0,
+      73.75,
+      "drive_ring_spread_stator",
+      "drive_thumb_ip_rotor"
+     ],
+     [
+      0.0,
+      60.544,
+      "drive_ring_spread_stator",
+      "thumb_ip_arm"
+     ],
+     [
+      0.0,
+      53.208,
+      "drive_ring_spread_stator",
+      "drive_thumb_ip_stator"
+     ]
+    ]
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [
+     [
+      0.0,
+      162.055,
+      "drive_little_mcp_stator",
+      "thumb_ip_grip"
+     ],
+     [
+      0.0,
+      17.226,
+      "little_spread_yoke",
+      "thumb_ip_grip"
+     ],
+     [
+      0.0,
+      3.498,
+      "little_mcp_ear_screw_4",
+      "thumb_ip_grip"
+     ]
+    ],
+    "under_0p4": 3,
+    "closest": [
+     [
+      0.0,
+      162.055,
+      "drive_little_mcp_stator",
+      "thumb_ip_grip"
+     ],
+     [
+      0.0,
+      17.226,
+      "little_spread_yoke",
+      "thumb_ip_grip"
+     ],
+     [
+      0.0,
+      3.498,
+      "little_mcp_ear_screw_4",
+      "thumb_ip_grip"
+     ]
+    ]
+   },
+   "wires": {
+    "overlaps": [
+     [
+      0.0,
+      30.319,
+      "thumb_ip_arm",
+      "tap_little_mcp"
+     ],
+     [
+      0.0,
+      12.462,
+      "thumb_ip_arm",
+      "loom_little_pip"
+     ],
+     [
+      0.0,
+      9.667,
+      "thumb_ip_tip",
+      "tap_little_mcp"
+     ],
+     [
+      0.0,
+      3.729,
+      "thumb_ip_arm",
+      "loom_little_mcp"
+     ],
+     [
+      0.0,
+      3.436,
+      "thumb_ip_tip",
+      "loom_little_pip"
+     ],
+     [
+      0.0,
+      2.478,
+      "thumb_ip_tip_screw_2",
+      "loom_little_pip"
+     ],
+     [
+      0.0,
+      2.162,
+      "drive_thumb_ip_stator",
+      "loom_ring_mcp"
+     ],
+     [
+      0.0,
+      0.376,
+      "thumb_ip_tip_screw_2",
+      "tap_little_mcp"
+     ]
+    ],
+    "under_0p4": 10,
+    "closest": [
+     [
+      0.0,
+      30.319,
+      "thumb_ip_arm",
+      "tap_little_mcp"
+     ],
+     [
+      0.0,
+      12.462,
+      "thumb_ip_arm",
+      "loom_little_pip"
+     ],
+     [
+      0.0,
+      9.667,
+      "thumb_ip_tip",
+      "tap_little_mcp"
+     ]
+    ]
+   }
+  },
+  "thumb_85_-15_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": [
+     [
+      1.214,
+      0.0,
+      "palm_frame",
+      "thumb_mcp_yoke"
+     ]
+    ]
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_85_65": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  },
+  "thumb_85_65_bent": {
+   "between_digits": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "palm": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "own_digit": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "soft_grip": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   },
+   "wires": {
+    "overlaps": [],
+    "under_0p4": 0,
+    "closest": []
+   }
+  }
+ },
+ "hinges": {
+  "index_spread": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [],
+   "own_rim_min": 0.05
+  },
+  "index_mcp": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_index_mcp_stator",
+     "index_mcp_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_index_mcp_stator",
+     "index_mcp_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_index_mcp_stator",
+     "index_mcp_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "index_pip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_index_pip_stator",
+     "index_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_index_pip_stator",
+     "index_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_index_pip_stator",
+     "index_pip_yoke"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "index_dip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_index_dip_stator",
+     "index_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_index_dip_stator",
+     "index_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_index_dip_stator",
+     "index_dip_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "middle_spread": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [],
+   "own_rim_min": 0.05
+  },
+  "middle_mcp": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_middle_mcp_stator",
+     "middle_mcp_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_middle_mcp_stator",
+     "middle_mcp_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_middle_mcp_stator",
+     "middle_mcp_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "middle_pip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_middle_pip_stator",
+     "middle_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_middle_pip_stator",
+     "middle_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_middle_pip_stator",
+     "middle_pip_yoke"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "middle_dip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_middle_dip_stator",
+     "middle_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_middle_dip_stator",
+     "middle_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_middle_dip_stator",
+     "middle_dip_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "ring_spread": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [],
+   "own_rim_min": 0.05
+  },
+  "ring_mcp": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_ring_mcp_stator",
+     "ring_mcp_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_ring_mcp_stator",
+     "ring_mcp_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_ring_mcp_stator",
+     "ring_mcp_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "ring_pip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_ring_pip_stator",
+     "ring_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_ring_pip_stator",
+     "ring_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_ring_pip_stator",
+     "ring_pip_yoke"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "ring_dip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_ring_dip_stator",
+     "ring_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_ring_dip_stator",
+     "ring_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_ring_dip_stator",
+     "ring_dip_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "little_spread": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [],
+   "own_rim_min": 0.05
+  },
+  "little_mcp": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_little_mcp_stator",
+     "little_mcp_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_little_mcp_stator",
+     "little_mcp_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_little_mcp_stator",
+     "little_mcp_yoke"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "little_pip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_little_pip_stator",
+     "little_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_little_pip_stator",
+     "little_pip_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_little_pip_stator",
+     "little_pip_yoke"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "little_dip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_little_dip_stator",
+     "little_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_little_dip_stator",
+     "little_dip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_little_dip_stator",
+     "little_dip_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "thumb_opposition": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [],
+   "own_rim_min": 0.05
+  },
+  "thumb_cmc": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_thumb_cmc_stator",
+     "thumb_cmc_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_thumb_cmc_stator",
+     "thumb_cmc_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_thumb_cmc_stator",
+     "thumb_cmc_yoke"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "thumb_mcp": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_thumb_mcp_stator",
+     "thumb_mcp_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_thumb_mcp_stator",
+     "thumb_mcp_yoke"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_thumb_mcp_stator",
+     "thumb_mcp_yoke"
+    ]
+   ],
+   "own_rim_min": 0.05
+  },
+  "thumb_ip": {
+   "overlaps": [],
+   "under_0p4": 0,
+   "closest": [
+    [
+     0.6,
+     0.0,
+     "drive_thumb_ip_stator",
+     "thumb_ip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_thumb_ip_stator",
+     "thumb_ip_arm"
+    ],
+    [
+     0.6,
+     0.0,
+     "drive_thumb_ip_stator",
+     "thumb_ip_arm"
+    ]
+   ],
+   "own_rim_min": 0.05
+  }
+ },
+ "coupled_thumb": {
+  "opposition_0": {
+   "min_cmc": -15.0,
+   "blocker_mcp_ip_parts": null
+  },
+  "opposition_15": {
+   "min_cmc": -15.0,
+   "blocker_mcp_ip_parts": null
+  },
+  "opposition_30": {
+   "min_cmc": -7.5,
+   "blocker_mcp_ip_parts": [
+    0,
+    0,
+    "thumb_ip_arm",
+    "drive_index_mcp_stator"
+   ]
+  },
+  "opposition_45": {
+   "min_cmc": -7.5,
+   "blocker_mcp_ip_parts": [
+    0,
+    0,
+    "thumb_ip_arm",
+    "index_mcp_arm"
+   ]
+  },
+  "opposition_60": {
+   "min_cmc": -7.5,
+   "blocker_mcp_ip_parts": [
+    0,
+    0,
+    "thumb_ip_arm",
+    "drive_middle_mcp_stator"
+   ]
+  },
+  "opposition_75": {
+   "min_cmc": -5.0,
+   "blocker_mcp_ip_parts": [
+    0,
+    0,
+    "thumb_ip_arm",
+    "drive_ring_mcp_stator"
+   ]
+  },
+  "opposition_85": {
+   "min_cmc": -2.5,
+   "blocker_mcp_ip_parts": [
+    0,
+    0,
+    "thumb_ip_arm",
+    "drive_little_mcp_stator"
+   ]
+  }
+ },
+ "coupled_fingers": {
+  "index": {
+   "mcp_60": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_65": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_70": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_75": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_80": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_85": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_90": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_95": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   }
+  },
+  "middle": {
+   "mcp_60": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_65": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_70": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_75": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_80": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_85": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_90": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_95": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   }
+  },
+  "ring": {
+   "mcp_60": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_65": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_70": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_75": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_80": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_85": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_90": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_95": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   }
+  },
+  "little": {
+   "mcp_60": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_65": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_70": {
+    "max_pip": 110.0,
+    "blocker_dip_spread_parts": null
+   },
+   "mcp_75": {
+    "max_pip": 105.0,
+    "blocker_dip_spread_parts": [
+     80,
+     0,
+     "little_dip_tip",
+     "drive_little_spread_stator"
+    ]
+   },
+   "mcp_80": {
+    "max_pip": 100.0,
+    "blocker_dip_spread_parts": [
+     70,
+     0,
+     "little_dip_tip",
+     "drive_little_spread_stator"
+    ]
+   },
+   "mcp_85": {
+    "max_pip": 97.5,
+    "blocker_dip_spread_parts": [
+     80,
+     0,
+     "little_dip_tip",
+     "drive_little_spread_stator"
+    ]
+   },
+   "mcp_90": {
+    "max_pip": 92.5,
+    "blocker_dip_spread_parts": [
+     80,
+     0,
+     "little_dip_tip",
+     "drive_little_spread_stator"
+    ]
+   },
+   "mcp_95": {
+    "max_pip": 87.5,
+    "blocker_dip_spread_parts": [
+     80,
+     0,
+     "little_dip_tip",
+     "drive_little_spread_stator"
+    ]
+   }
+  }
+ }
+}

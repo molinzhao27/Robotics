@@ -1,0 +1,9 @@
+{
+  "note": "Trials allowed to show as final. Add a row only for a frozen trial its physics owner has signed off. All four hashes are full SHA-256.",
+  "final": [],
+  "example_row": {"replay": "", "manifest_json": "", "grasps_json": "", "assumptions_json": ""},
+  "never_final": {
+    "32d6719024bc4568383d4f698ba526706601780a07b491adddebfb5e5568eedb": "master58 Plate, kept for calibration only",
+    "32195dc5f0c3f23c891c5fec2621811bc0d7b3b857a28484e7e2ee3cef042e64": "preplate179 Plate, the fingertip from before the longer-tip redesign"
+  }
+}

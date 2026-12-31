@@ -1,0 +1,257 @@
+{
+  "guard_sha256": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+  "wire_stamp": "0ba8aacb2a20a409",
+  "profile": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+  "geometry_key": "55246f209a0b5f165742d7a86aae989973b92efd29ecc894e9ee30917466ec93",
+  "table_sha256": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "wire_sha256": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+  "paths": 44,
+  "directions": 2,
+  "edge_users": {
+    "open>pregrasp_index": [
+      "open>contact_index",
+      "personal>contact_index",
+      "rest>contact_index",
+      "contact_index>contact_middle",
+      "contact_index>fist"
+    ],
+    "pregrasp_index>near_index": [
+      "open>contact_index",
+      "personal>contact_index",
+      "rest>contact_index",
+      "contact_index>contact_middle",
+      "contact_index>fist"
+    ],
+    "near_index>pinch_index": [
+      "open>contact_index",
+      "personal>contact_index",
+      "rest>contact_index",
+      "contact_index>contact_middle",
+      "contact_index>fist"
+    ],
+    "open+fan>pregrasp_index+fan": [
+      "open+fan>contact_index+fan",
+      "personal+fan>contact_index+fan",
+      "rest+fan>contact_index+fan",
+      "contact_index+fan>contact_middle+fan",
+      "contact_index+fan>fist+fan"
+    ],
+    "pregrasp_index+fan>near_index+fan": [
+      "open+fan>contact_index+fan",
+      "personal+fan>contact_index+fan",
+      "rest+fan>contact_index+fan",
+      "contact_index+fan>contact_middle+fan",
+      "contact_index+fan>fist+fan"
+    ],
+    "near_index+fan>pinch_index+fan": [
+      "open+fan>contact_index+fan",
+      "personal+fan>contact_index+fan",
+      "rest+fan>contact_index+fan",
+      "contact_index+fan>contact_middle+fan",
+      "contact_index+fan>fist+fan"
+    ],
+    "open>pregrasp_middle": [
+      "open>contact_middle",
+      "personal>contact_middle",
+      "rest>contact_middle",
+      "contact_index>contact_middle",
+      "contact_middle>contact_ring",
+      "contact_middle>fist"
+    ],
+    "pregrasp_middle>near_middle": [
+      "open>contact_middle",
+      "personal>contact_middle",
+      "rest>contact_middle",
+      "contact_index>contact_middle",
+      "contact_middle>contact_ring",
+      "contact_middle>fist"
+    ],
+    "near_middle>pinch_middle": [
+      "open>contact_middle",
+      "personal>contact_middle",
+      "rest>contact_middle",
+      "contact_index>contact_middle",
+      "contact_middle>contact_ring",
+      "contact_middle>fist"
+    ],
+    "open+fan>pregrasp_middle+fan": [
+      "open+fan>contact_middle+fan",
+      "personal+fan>contact_middle+fan",
+      "rest+fan>contact_middle+fan",
+      "contact_index+fan>contact_middle+fan",
+      "contact_middle+fan>contact_ring+fan",
+      "contact_middle+fan>fist+fan"
+    ],
+    "pregrasp_middle+fan>near_middle+fan": [
+      "open+fan>contact_middle+fan",
+      "personal+fan>contact_middle+fan",
+      "rest+fan>contact_middle+fan",
+      "contact_index+fan>contact_middle+fan",
+      "contact_middle+fan>contact_ring+fan",
+      "contact_middle+fan>fist+fan"
+    ],
+    "near_middle+fan>pinch_middle+fan": [
+      "open+fan>contact_middle+fan",
+      "personal+fan>contact_middle+fan",
+      "rest+fan>contact_middle+fan",
+      "contact_index+fan>contact_middle+fan",
+      "contact_middle+fan>contact_ring+fan",
+      "contact_middle+fan>fist+fan"
+    ],
+    "open>pregrasp_ring": [
+      "open>contact_ring",
+      "personal>contact_ring",
+      "rest>contact_ring",
+      "contact_middle>contact_ring",
+      "contact_ring>contact_little"
+    ],
+    "pregrasp_ring>near_ring": [
+      "open>contact_ring",
+      "personal>contact_ring",
+      "rest>contact_ring",
+      "contact_middle>contact_ring",
+      "contact_ring>contact_little"
+    ],
+    "near_ring>pinch_ring": [
+      "open>contact_ring",
+      "personal>contact_ring",
+      "rest>contact_ring",
+      "contact_middle>contact_ring",
+      "contact_ring>contact_little"
+    ],
+    "open+fan>pregrasp_ring+fan": [
+      "open+fan>contact_ring+fan",
+      "personal+fan>contact_ring+fan",
+      "rest+fan>contact_ring+fan",
+      "contact_middle+fan>contact_ring+fan",
+      "contact_ring+fan>contact_little+fan"
+    ],
+    "pregrasp_ring+fan>near_ring+fan": [
+      "open+fan>contact_ring+fan",
+      "personal+fan>contact_ring+fan",
+      "rest+fan>contact_ring+fan",
+      "contact_middle+fan>contact_ring+fan",
+      "contact_ring+fan>contact_little+fan"
+    ],
+    "near_ring+fan>pinch_ring+fan": [
+      "open+fan>contact_ring+fan",
+      "personal+fan>contact_ring+fan",
+      "rest+fan>contact_ring+fan",
+      "contact_middle+fan>contact_ring+fan",
+      "contact_ring+fan>contact_little+fan"
+    ],
+    "open>pregrasp_little": [
+      "open>contact_little",
+      "personal>contact_little",
+      "rest>contact_little",
+      "contact_ring>contact_little"
+    ],
+    "pregrasp_little>near_little": [
+      "open>contact_little",
+      "personal>contact_little",
+      "rest>contact_little",
+      "contact_ring>contact_little"
+    ],
+    "near_little>pinch_little": [
+      "open>contact_little",
+      "personal>contact_little",
+      "rest>contact_little",
+      "contact_ring>contact_little"
+    ],
+    "open+fan>pregrasp_little+fan": [
+      "open+fan>contact_little+fan",
+      "personal+fan>contact_little+fan",
+      "rest+fan>contact_little+fan",
+      "contact_ring+fan>contact_little+fan"
+    ],
+    "pregrasp_little+fan>near_little+fan": [
+      "open+fan>contact_little+fan",
+      "personal+fan>contact_little+fan",
+      "rest+fan>contact_little+fan",
+      "contact_ring+fan>contact_little+fan"
+    ],
+    "near_little+fan>pinch_little+fan": [
+      "open+fan>contact_little+fan",
+      "personal+fan>contact_little+fan",
+      "rest+fan>contact_little+fan",
+      "contact_ring+fan>contact_little+fan"
+    ],
+    "open>fold": [
+      "open>fist",
+      "contact_index>fist",
+      "contact_middle>fist"
+    ],
+    "fold>fist": [
+      "open>fist",
+      "personal>fist",
+      "rest>fist",
+      "contact_index>fist",
+      "contact_middle>fist"
+    ],
+    "open+fan>fold+fan": [
+      "open+fan>fist+fan",
+      "contact_index+fan>fist+fan",
+      "contact_middle+fan>fist+fan"
+    ],
+    "fold+fan>fist+fan": [
+      "open+fan>fist+fan",
+      "personal+fan>fist+fan",
+      "rest+fan>fist+fan",
+      "contact_index+fan>fist+fan",
+      "contact_middle+fan>fist+fan"
+    ],
+    "open>personal": [
+      "personal>contact_index",
+      "personal>contact_middle",
+      "personal>contact_ring",
+      "personal>contact_little"
+    ],
+    "personal>open+fan": [
+      "personal+fan>contact_index+fan",
+      "personal+fan>contact_middle+fan",
+      "personal+fan>contact_ring+fan",
+      "personal+fan>contact_little+fan"
+    ],
+    "personal>fold": [
+      "personal>fist"
+    ],
+    "personal>fold+fan": [
+      "personal+fan>fist+fan"
+    ],
+    "open>rest": [
+      "rest>contact_index",
+      "rest>contact_middle",
+      "rest>contact_ring",
+      "rest>contact_little",
+      "open>rest"
+    ],
+    "rest+fan>open+fan": [
+      "rest+fan>contact_index+fan",
+      "rest+fan>contact_middle+fan",
+      "rest+fan>contact_ring+fan",
+      "rest+fan>contact_little+fan",
+      "open+fan>rest+fan"
+    ],
+    "rest>fold": [
+      "rest>fist"
+    ],
+    "rest+fan>fold+fan": [
+      "rest+fan>fist+fan"
+    ],
+    "open>hero": [
+      "open>hero"
+    ],
+    "rest>hero": [
+      "rest>hero"
+    ]
+  },
+  "method": "Native path reader, reach geometry key, endpoint and interior controls",
+  "viewer": {
+    "source_sha256": "bf3ab0a8432a403a8210a5bebf22bca078fc0bacc36f214ac76e9bd43e9747f3",
+    "path_count": 44,
+    "fk_samples": 48,
+    "max_display_rounding_deg": 4.97145087052786e-06,
+    "near_knots": 40
+  },
+  "screen_holds": {}
+}

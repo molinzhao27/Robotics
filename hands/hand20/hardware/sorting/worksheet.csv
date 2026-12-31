@@ -1,0 +1,9 @@
+record_id,lot,gate,instrument,zero_mm,reading_mm,bound_mm,screw_length_mm,seat_mm,ear_mm,root_floor_mm,notes
+# Fill one row per screw or joint check; remove '#' comment lines or leave '#' prefix for ignored notes.
+# Required on every active row: authentic measured zero_mm, reading_mm, bound_mm > 0, and instrument name.
+# Examples (commented out — replace with real physical measurements; do NOT copy as measured data):
+# S1R-001,S1r,length,micrometer_datumA,0.000,2.950,0.015,,,,,Lot 1 rotor screw standalone
+# S1R-ROT-01,S1r,rotor_protrusion,depth_mic,0.000,1.850,0.015,2.950,,,1.100,Index spread hole 1
+# S2E-001,S2e,length,micrometer_datumA,0.000,3.920,0.015,,,,,Lot 2 ear screw standalone (3.80..4.05)
+# S2E-EAR-01,S2e,ear_protrusion,dial_indicator_ear_front,0.000,0.020,0.010,3.920,2.500,1.500,,Index MCP ear 1 (<=0.05 proud)
+# S5TH-001,S5th,length,micrometer_datumA,0.000,4.950,0.015,,,,,Lot 3 thumb tip CBSST2-5 (4.80..5.10)

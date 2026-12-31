@@ -1,0 +1,1 @@
+{"state": "clear", "cause": null, "below_target": [], "tight": {"hinge": {"gap_mm": 0.4, "pair": ["drive_little_pip_stator", "little_pip_link"], "t": 1.0}, "loom_hinge": {"gap_mm": 0.4889, "pair": ["drive_little_dip_stator", "loom_little_dip"], "t": 0.99805}}, "samples": 1025, "method_sha256": "380b0c7f40708381fb2e24d090f6abd2419626435a3d613bd8bddb76a1e90b6e"}

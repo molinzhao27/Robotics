@@ -1,0 +1,333 @@
+{
+  "schema": "hand20.export.v1",
+  "module": "qualification",
+  "variant": "gauges",
+  "units": "mm",
+  "pose": "neutral",
+  "diagnostic": false,
+  "errors": [],
+  "reference": "Mosrac J1506, outline J01506-00000 V1.0, 2026-11-28",
+  "form_mm": {
+    "barrel": 16.0,
+    "ear_shift": 0.0,
+    "ear_pcd": 19.2,
+    "ear_angles": [
+      45,
+      135,
+      225,
+      315
+    ],
+    "ear_square": false,
+    "output_od": 13.4,
+    "output_pcd": 10.2,
+    "output_angles": [
+      30,
+      150,
+      210,
+      270,
+      330
+    ],
+    "depth": 2.2,
+    "projection": true
+  },
+  "holes_mm": {
+    "master": {
+      "ear": 1.25,
+      "output": 1.6
+    },
+    "print": {
+      "ear": 1.4,
+      "output": 1.8
+    }
+  },
+  "cup_mm": {
+    "master": {
+      "barrel_bore": 16.05,
+      "land_bore": 13.25,
+      "slot": 11.6
+    },
+    "trial": {
+      "barrel_bore": 16.2,
+      "land_bore": 13.4,
+      "slot": 11.6
+    }
+  },
+  "height_on_layers_mm": {
+    "0.10": {
+      "ear_front_1.50": 1.5,
+      "output_floor_6.60": 6.6,
+      "housing_shoulder_8.70": 8.7,
+      "output_face_8.80": 8.8,
+      "rear_joint_10.30": 10.3,
+      "reserve_3.15": 3.1
+    },
+    "0.16": {
+      "ear_front_1.50": 1.48,
+      "output_floor_6.60": 6.6,
+      "housing_shoulder_8.70": 8.68,
+      "output_face_8.80": 8.84,
+      "rear_joint_10.30": 10.28,
+      "reserve_3.15": 3.08
+    }
+  },
+  "physical_test": false,
+  "hardware_fit": "unverified",
+  "parts": [
+    {
+      "name": "g1_master",
+      "stl": "g1_master.stl",
+      "step": "g1_master.step",
+      "stl_sha256": "5789e05c12267777323d214011093974f689e3a685144e89913e38dae429b1f5",
+      "volume_mm3": 3834.3928,
+      "size_mm": [
+        19.1,
+        16.0,
+        16.0
+      ],
+      "printable": false,
+      "process": "machine",
+      "material": "machinist's choice",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "g2_master",
+      "stl": "g2_master.stl",
+      "step": "g2_master.step",
+      "stl_sha256": "eb9d1053e7eee7b8f3b9c15178a8eb93ebfda46f80e9e91f4d57acca5662ab74",
+      "volume_mm3": 979.8463,
+      "size_mm": [
+        9.8,
+        18.144,
+        19.998
+      ],
+      "printable": false,
+      "process": "machine",
+      "material": "machinist's choice",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "g1_front",
+      "stl": "g1_front.stl",
+      "step": "g1_front.step",
+      "stl_sha256": "f25fd8ff4366d4127906e888645584437522c9168709700abbcf23566a0098f8",
+      "volume_mm3": 1567.5894,
+      "size_mm": [
+        16.0,
+        16.0,
+        8.8
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.75
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 181.06
+    },
+    {
+      "name": "g1_rear",
+      "stl": "g1_rear.stl",
+      "step": "g1_rear.step",
+      "stl_sha256": "ff1000f949a38d0df5dd68fbd50b397774aea1ccd3491a6258162c247efbb9a5",
+      "volume_mm3": 2177.3164,
+      "size_mm": [
+        16.0,
+        15.995,
+        13.3
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          -9.55
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 176.64
+    },
+    {
+      "name": "g1_reserve",
+      "stl": "g1_reserve.stl",
+      "step": "g1_reserve.step",
+      "stl_sha256": "4480e171ecc9b17acccb8afb6e06919a6eec7010f0f521897042ddad82f9cf83",
+      "volume_mm3": 411.699,
+      "size_mm": [
+        12.9,
+        12.896,
+        3.15
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          -12.7
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 130.64
+    },
+    {
+      "name": "g2_trial",
+      "stl": "g2_trial.stl",
+      "step": "g2_trial.step",
+      "stl_sha256": "7db63c7ee1b241e43d67cd5f9c1f490ebc359215391a9337580be2c7a1aa3610",
+      "volume_mm3": 956.3493,
+      "size_mm": [
+        19.998,
+        18.144,
+        9.8
+      ],
+      "printable": true,
+      "process": "print",
+      "material": "PETG",
+      "color": "#808080",
+      "stl_to_drive": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          12.55
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_contact_mm2": 130.4
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "hand20.mockup.fit.v1",
+  "units": "mm",
+  "note": "Change only after the test plate, then rebuild every part. half_width and radius describe the Slim hard envelope and are not fit knobs.",
+  "half_width": 11.2,
+  "inradius": 8.9,
+  "circumradius": 9.63,
+  "pocket_radius": 10.05,
+  "tongue": 6.4,
+  "side_gap": 0.20,
+  "hole": 3.4,
+  "nut_af": 5.7,
+  "head_bore": 6.2,
+  "stop_inner": 6.9,
+  "stop_gap": 0.35,
+  "stop_past_limit_deg": 1.0,
+  "stop_sector_deg": [135, 205],
+  "disc": 11.1,
+  "tab": 10.2,
+  "peg": [5.2, 8.8, 2.8],
+  "peg_half_deg": 25,
+  "min_wall": 1.2
+}

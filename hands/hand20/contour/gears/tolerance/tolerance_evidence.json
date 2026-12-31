@@ -1,0 +1,386 @@
+{
+  "schema": "contour.gears.tolerance.v1",
+  "claim_boundary": "3D nominal CAD geometry + deterministic worst-case sensitivity only. No geometry modified. No blind probability/RSS assumptions. No safe-load, fatigue, or manufacture claims.",
+  "prior_evidence_referenced_not_repeated": [
+    "../results/mesh_summary.json (full-range backlash 0.0302-0.0304 mm & TE <0.10 arcmin)",
+    "../results/errors.json (single-pitch assembly error sweep)",
+    "../results/brep.json (nominal exact B-rep distances)",
+    "../results/loads.json (why_shims 0.053 mm stack & DIN 988 0.0193 mm shift)"
+  ],
+  "toe_heel_gap_geometry": {
+    "outer_cone_dist_R_heel_mm": 7.0711,
+    "toe_cone_dist_R_toe_mm": 4.6386,
+    "toe_to_heel_scale": 0.656,
+    "normal_backlash_heel_mm": 0.03,
+    "normal_backlash_toe_mm": 0.0197,
+    "centred_flank_gap_heel_mm": 0.015,
+    "centred_flank_gap_toe_mm": 0.00984,
+    "why_brep_reads_0p010mm": "Nominal heel normal backlash is 0.030 mm (+/-0.015 mm centred per flank), which tapers linearly with cone distance to 0.0197 mm (+/-0.00984 mm centred) at the toe (R_toe/R_heel = 0.6560). Exact B-Rep minimum distance therefore reads ~0.00984-0.01003 mm at the toe."
+  },
+  "eight_joint_active_limit_sweep": {
+    "index_mcp": {
+      "mirror": true,
+      "active_limits_deg": [
+        -5,
+        95
+      ],
+      "sampled_q_deg": [
+        -5.0,
+        0.0,
+        47.5,
+        95.0
+      ],
+      "centred_min_gap_mm": [
+        0.0103,
+        0.0107,
+        0.0104,
+        0.0105
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    },
+    "index_pip": {
+      "mirror": true,
+      "active_limits_deg": [
+        0,
+        110
+      ],
+      "sampled_q_deg": [
+        0.0,
+        0.0,
+        55.0,
+        110.0
+      ],
+      "centred_min_gap_mm": [
+        0.0107,
+        0.0107,
+        0.0102,
+        0.0105
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    },
+    "middle_mcp": {
+      "mirror": true,
+      "active_limits_deg": [
+        -5,
+        95
+      ],
+      "sampled_q_deg": [
+        -5.0,
+        0.0,
+        47.5,
+        95.0
+      ],
+      "centred_min_gap_mm": [
+        0.0103,
+        0.0107,
+        0.0104,
+        0.0105
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    },
+    "middle_pip": {
+      "mirror": true,
+      "active_limits_deg": [
+        0,
+        110
+      ],
+      "sampled_q_deg": [
+        0.0,
+        0.0,
+        55.0,
+        110.0
+      ],
+      "centred_min_gap_mm": [
+        0.0107,
+        0.0107,
+        0.0102,
+        0.0105
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    },
+    "ring_mcp": {
+      "mirror": true,
+      "active_limits_deg": [
+        -5,
+        95
+      ],
+      "sampled_q_deg": [
+        -5.0,
+        0.0,
+        47.5,
+        95.0
+      ],
+      "centred_min_gap_mm": [
+        0.0103,
+        0.0107,
+        0.0104,
+        0.0105
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    },
+    "ring_pip": {
+      "mirror": true,
+      "active_limits_deg": [
+        0,
+        110
+      ],
+      "sampled_q_deg": [
+        0.0,
+        0.0,
+        55.0,
+        110.0
+      ],
+      "centred_min_gap_mm": [
+        0.0107,
+        0.0107,
+        0.0102,
+        0.0105
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    },
+    "little_mcp": {
+      "mirror": false,
+      "active_limits_deg": [
+        -5,
+        87
+      ],
+      "sampled_q_deg": [
+        -5.0,
+        0.0,
+        43.5,
+        87.0
+      ],
+      "centred_min_gap_mm": [
+        0.0103,
+        0.0107,
+        0.0101,
+        0.0104
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    },
+    "little_pip": {
+      "mirror": false,
+      "active_limits_deg": [
+        0,
+        110
+      ],
+      "sampled_q_deg": [
+        0.0,
+        0.0,
+        55.0,
+        110.0
+      ],
+      "centred_min_gap_mm": [
+        0.0107,
+        0.0107,
+        0.0102,
+        0.0105
+      ],
+      "max_overlap_mm3": 0.0,
+      "clear_all_limits": true
+    }
+  },
+  "representative_jam_onset_and_brep": {
+    "index_mcp": {
+      "mirror": true,
+      "q_deg": 45.0,
+      "jam_onset_mm_or_deg": {
+        "pinion_toward_apex_ds_p_mm": 0.0319,
+        "gear_toward_apex_ds_g_mm": 0.0385,
+        "both_toward_apex_each_mm": 0.0222,
+        "axis_offset_dz_mm": 0.0115,
+        "shaft_angle_closing_deg": 0.3662
+      },
+      "brep_spot_checks": {
+        "nominal": {
+          "brep_min_dist_mm": 0.01003,
+          "brep_overlap_mm3": 0.0
+        },
+        "both_toward_apex_0.0167mm_near_onset": {
+          "brep_min_dist_mm": 0.00201,
+          "brep_overlap_mm3": 0.0
+        },
+        "both_toward_apex_0.0289mm_past_onset_neg_ctrl": {
+          "brep_min_dist_mm": 0.0,
+          "brep_overlap_mm3": 0.00033
+        }
+      }
+    },
+    "little_mcp": {
+      "mirror": false,
+      "q_deg": 45.0,
+      "jam_onset_mm_or_deg": {
+        "pinion_toward_apex_ds_p_mm": 0.0319,
+        "gear_toward_apex_ds_g_mm": 0.0385,
+        "both_toward_apex_each_mm": 0.0222,
+        "axis_offset_dz_mm": 0.0115,
+        "shaft_angle_closing_deg": 0.3662
+      },
+      "brep_spot_checks": {
+        "nominal": {
+          "brep_min_dist_mm": 0.01003,
+          "brep_overlap_mm3": 0.0
+        },
+        "both_toward_apex_0.0167mm_near_onset": {
+          "brep_min_dist_mm": 0.00201,
+          "brep_overlap_mm3": 0.0
+        },
+        "both_toward_apex_0.0289mm_past_onset_neg_ctrl": {
+          "brep_min_dist_mm": 0.0,
+          "brep_overlap_mm3": 0.00287
+        }
+      }
+    },
+    "little_pip": {
+      "mirror": false,
+      "q_deg": 45.0,
+      "jam_onset_mm_or_deg": {
+        "pinion_toward_apex_ds_p_mm": 0.0319,
+        "gear_toward_apex_ds_g_mm": 0.0385,
+        "both_toward_apex_each_mm": 0.0222,
+        "axis_offset_dz_mm": 0.0115,
+        "shaft_angle_closing_deg": 0.3662
+      },
+      "brep_spot_checks": {
+        "nominal": {
+          "brep_min_dist_mm": 0.01003,
+          "brep_overlap_mm3": 0.0
+        },
+        "both_toward_apex_0.0167mm_near_onset": {
+          "brep_min_dist_mm": 0.00201,
+          "brep_overlap_mm3": 0.0
+        },
+        "both_toward_apex_0.0289mm_past_onset_neg_ctrl": {
+          "brep_min_dist_mm": 0.0,
+          "brep_overlap_mm3": 0.00287
+        }
+      }
+    }
+  },
+  "deterministic_budget_and_metrology": {
+    "dimensional_definitions": {
+      "frame": "Joint-local frame (mm, deg): origin = common gear apex, +X = joint axis toward gear-side cheek (native side=+1; X-mirrored for side=-1), motor on -Y.",
+      "ds_p_mm": "Pinion axial displacement along its axis: >0 pushes pinion TOWARD apex (closes mesh); <0 pulls pinion AWAY from apex (opens mesh; direction of bevel thrust F_a).",
+      "ds_g_mm": "Joint-gear axial displacement along X: >0 pushes gear TOWARD apex (closes mesh); <0 pulls gear AWAY from apex (opens mesh; direction of bevel thrust F_a).",
+      "dz_mm": "Hypoid shaft-axis offset perpendicular to both axes (Z): shifts contact toward heel/toe and creates one-flank phase shift before double-flank binding.",
+      "tilt_deg": "Shaft-angle error \u0394\u03a3 about Z: >0 closes shaft angle below 90 deg (reduces backlash); <0 opens shaft angle above 90 deg.",
+      "neutral_first_contact_vs_full_jam": "Neutral-centred first-flank contact is measured with the gear held at nominal angle q (zero rock). Complete loss of backlash (double-flank bind/jam) requires free play to reach 0.0 mm across BOTH flanks (e.g. symmetric axial closing >= ~0.022-0.030 mm per gear toward apex, per errors.json)."
+    },
+    "backlash_slope_mm_per_mm_one_gear": 0.48369,
+    "contributors": {
+      "unshimmed_housing_motor_stack_0p11mm": {
+        "source": "gears/results/loads.json (why_shims: apex-to-motor 0.05 + hub/pinion 0.02 + axis height 0.02 + gear mount 0.02)",
+        "status": "estimated_tolerance_bound (to be measured per build)",
+        "input_error": "up to 0.110 mm combined axial if all tolerances stack in the closing direction",
+        "heel_backlash_consumed_if_all_closing_mm": 0.0532,
+        "toe_backlash_consumed_if_all_closing_mm": 0.0349,
+        "can_exhaust_0p030_heel_if_closing": true,
+        "note": "Directional worst-case bound only: opening or cancelling tolerances will not bind, but closing stackup can exhaust 0.030 mm without shimming."
+      },
+      "mr106_mc3_unpreloaded_axial_endplay": {
+        "source": "docs/evidence/research/gearing.md (NSK E126h Table 7.6: MC3 5-10 um radial -> ~0.05-0.10 mm estimated axial play)",
+        "status": "handbook_estimate (actual bearing axial play unmeasured)",
+        "input_error": "0.050 to 0.100 mm bidirectional pinion axial float",
+        "heel_backlash_shift_if_closing_mm": [
+          0.0242,
+          0.0484
+        ],
+        "toe_backlash_shift_if_closing_mm": [
+          0.0159,
+          0.0317
+        ],
+        "single_gear_closing_shift_to_consume_0p030_heel_mm": 0.062,
+        "exceeds_0p030_heel_at_lower_bound_0p05mm": false,
+        "exceeds_0p030_heel_at_upper_bound_0p10mm": true,
+        "direction_note": "Under bevel thrust F_a the pinion is pushed AWAY from the apex (opening backlash). Backlash loss occurs only if endplay shifts the pinion TOWARD the apex (+ds_p); lower bound (0.05 mm -> 0.0242 mm) is below 0.030 mm heel, while upper bound (>0.062 mm) can exhaust 0.030 mm.",
+        "mitigation": "Axially locate/retain MR106 outer ring (e.g. rear lip or retaining compound) and measure actual axial endplay on bench; no guarantee without hardware test."
+      },
+      "external_motor_rotor_endplay_0p02_to_0p05mm": {
+        "source": "Mosrac J1506 unpublished axial play (assumed sensitivity range 0.02-0.05 mm; UNMEASURED)",
+        "status": "unmeasured_assumption",
+        "input_error": "0.020 to 0.050 mm rotor axial float (if MR106 outer ring slides)",
+        "heel_backlash_shift_if_closing_mm": [
+          0.0097,
+          0.0242
+        ],
+        "mitigation": "Measure actual J1506 axial play on bench before shimming; do not rely on a floating MR106 outer ring."
+      },
+      "din988_standard_shim_tolerance": {
+        "source": "HANDOFF.md / loads.json (DIN 988 3x6x0.20 thickness -0.04/0 mm)",
+        "status": "catalog_tolerance",
+        "input_error": "0.040 mm single shim (up to 0.080 mm both)",
+        "heel_backlash_shift_if_closing_mm": 0.0193,
+        "note": "One shim thickness swing alone consumes ~64% of 0.030 mm heel budget; use selective precision shims (+/-0.005 mm) sorted by micrometer."
+      },
+      "selective_precision_shims_pm0p005mm_both": {
+        "source": "CT-GR01.pdf Note 3 (precision-ground shims +/-0.005 mm on both gears)",
+        "status": "specified_target (unquoted)",
+        "input_error": "0.005 mm per gear (0.010 mm both)",
+        "heel_backlash_shift_if_closing_mm": 0.0048
+      },
+      "shaft_axis_offset_0p02mm": {
+        "source": "DATUMS.md (seat axis concentric/level with joint axis within 0.02 mm) & errors.json",
+        "status": "specified_target (to be CMM/gauge-pin verified)",
+        "input_error": "0.020 mm hypoid offset (dz)",
+        "heel_backlash_consumed_mm": 0.0088
+      },
+      "shaft_angle_error_0p10deg": {
+        "source": "DATUMS.md (0.02 mm over ~11 mm bearing/cheek span ~ 0.10 deg) & errors.json (0.2 deg -> 0.0167 mm)",
+        "status": "derived_from_datum_spec",
+        "input_error": "0.10 deg closing shaft angle",
+        "heel_backlash_consumed_mm": 0.0083
+      },
+      "ct_gr01_gear_runout_and_pitch_pair": {
+        "source": "CT-GR01.pdf (single pitch 0.006, total pitch 0.018, radial runout 0.012 to \u00d86/\u00d85.6 datum)",
+        "status": "requested_drawing_spec (unquoted)",
+        "input_error": "2x radial runout*tan(20)*sin(45) + 2x single pitch -> ~0.018 mm worst-case pair",
+        "heel_backlash_consumed_mm": 0.0182,
+        "note": "Matched-pair roll check in CT-GR01 requests <= 0.010 mm rolled free-play variation over the used arc."
+      }
+    },
+    "summary_deterministic_no_rss": {
+      "nominal_heel_backlash_mm": 0.03,
+      "nominal_toe_backlash_mm": 0.0197,
+      "with_matched_pair_shimming_and_located_mr106_consumed_mm": 0.0188,
+      "remaining_margin_vs_0p030_heel_mm": 0.0112,
+      "remaining_margin_vs_0p020_min_band_mm": 0.0012,
+      "without_matched_pair_shimming_worst_case_consumed_mm": 0.0401,
+      "bounded_conditions": "WITHOUT modifying CAD geometry, maintaining positive backlash (avoiding double-flank bind at the toe) requires keeping total closing normal-backlash loss below 0.030 mm heel (~0.020 mm toe). That is conditional on: (a) bench-verified axial location of MR106 (limiting +ds_p closing float well below the 0.062 mm single-gear heel-exhaustion bound; no guarantee on adhesive/seat without test), (b) selective equal-step shimming (+/-0.005 mm) while rolling through the full arc, and (c) vendor-verified CT-GR01 <=0.010 mm rolled play variation. If tolerances stack in the closing direction without (a)+(b), closing consumption can reach 0.040-0.053+ mm and exhaust the 0.030 mm backlash.",
+      "if_looser_backlash_needed_without_cad_change": "Assembled normal heel backlash can be opened from 0.030 to 0.040 mm (+0.010 mm) purely by adding +0.010 mm thicker shims on BOTH gears (zero CAD edit; shifts bench-arm play from 0.37 deg to 0.49 deg, index fingertip play from 0.61 to 0.82 mm)."
+    },
+    "metrology_bench_cassette_45mm_arm": {
+      "tangential_play_per_0p010mm_heel_backlash_mm": 0.0958,
+      "nominal_0p030mm_play_at_45mm_arm_mm": 0.2873,
+      "accept_band_0p020_to_0p040mm_at_45mm_arm_mm": [
+        0.1916,
+        0.3831
+      ],
+      "dti_resolution_required_mm": 0.001,
+      "optical_metrology_note": "0.001 mm mechanical lever DTI on 45 mm arm resolves 0.0001 mm normal backlash (100x finer than 0.010 mm margin); optical/video CMM only needed for housing \u00d810 H6 vs \u00d84.5 H7 axis intersection (<=0.02 mm)."
+    }
+  },
+  "fea_mcp_cap_deflection_assessment": {
+    "source_record": "snapshots/contour-strength62/hand20/contour/strength/results.json (middle_mcp_cap, 17-4PH H900, h=0.13mm, bonded_legs)",
+    "reported_scalar_max_disp_mm": {
+      "gear_035Nm_17_4PH": 0.0187,
+      "tip_press_5N_with_gear_0517Nm_17_4PH": 0.0277,
+      "gear_090Nm_stall_17_4PH": 0.0482,
+      "gear_035Nm_7075_T651_comparison": 0.0502,
+      "tip_press_5N_with_gear_7075_T651_comparison": 0.0743
+    },
+    "record_limitation_explicit_ambiguity": "results.json stores only global scalar peak displacement magnitude (max_disp_mm) on mcp_cap, NOT the 3-component nodal displacement vectors (u_x, u_y, u_z) at the MR106 bearing bore vs the \u00d84.5 cheek bores. Therefore, the exact split between common-mode cap motion, opening separation, and mesh-closing relative error is UNMEASURED in the current FEA record.",
+    "directional_physics_decomposition": {
+      "harmless_or_opening_directions": "1. Common-mode cap translation relative to bonded_legs (moves pinion nose and cheek bores together -> zero relative mesh error). 2. Bevel separating forces F_r and F_a push pinion (-Y/-X) and gear (+X/+Y) AWAY from the apex -> OPENS backlash (does not bind, though shifts contact toward heel).",
+      "mesh_tightening_or_edge_loading_directions": "1. Tangential force F_t (84.5 N @ 0.35 Nm; 132.9 N @ 0.55 Nm) drives opposite +/-Z deflections at the nose vs cheek bores -> relative hypoid offset \u0394z. From 3D audit, \u0394z = 0.0115 mm touches the centred flank and \u0394z = 0.020 mm consumes 0.0088 mm heel play while concentrating contact at the heel (R = 6.41-7.08 mm). 2. Induced closing shaft-angle tilt \u0394\u03a3 between nose and cheek axes consumes ~0.084 mm/deg (0.366 deg centred onset)."
+    },
+    "conclusion_no_blind_subtraction": "Do NOT blindly subtract scalar 0.019-0.028 mm from 0.030 mm heel backlash or claim confirmed binding: much of the peak scalar displacement is common-mode or separating/opening. However, if even 40-70% of 0.019-0.028 mm appears as differential \u0394z or closing tilt under load, it will consume a major fraction of the 0.010 mm centred toe gap and drive heel edge-loading. Action: extract relative nodal (u_x, u_y, u_z) & axis-tilt between MR106 bore and \u00d84.5 cheek bores in the FEA postprocessor AND verify loaded backlash on the 45 mm bench cassette (keep 17-4PH H900; 7075-T651 at 2.68x deflection is rejected)."
+  },
+  "seconds": 124.4
+}

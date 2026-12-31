@@ -1,0 +1,90 @@
+{
+ "frame": "hand mm, +x little finger, +y fingertips (up), +z back of hand",
+ "arm_face_y": -25.0,
+ "arm_face": [
+  60.0,
+  31.0,
+  7.0
+ ],
+ "arm_xz": [
+  [
+   -18.0,
+   -8.0
+  ],
+  [
+   -18.0,
+   8.0
+  ],
+  [
+   18.0,
+   -8.0
+  ],
+  [
+   18.0,
+   8.0
+  ]
+ ],
+ "bench_y": -95.0,
+ "height": 70.0,
+ "deck_thickness": 8.5,
+ "under_deck_clear": 61.5,
+ "depth_z": [
+  -30.0,
+  15.5
+ ],
+ "overall_xyz": [
+  168.0,
+  70.0,
+  45.5
+ ],
+ "m3_hole": 3.6,
+ "cable_slot": {
+  "width": 20.0,
+  "z": [
+   -9.0,
+   15.5
+  ],
+  "open": "+z"
+ },
+ "strap_bar": {
+  "y": [
+   -91.0,
+   -83.0
+  ],
+  "z": [
+   -30.0,
+   -16.0
+  ],
+  "slots_x": [
+   -15.0,
+   -5.0,
+   5.0,
+   15.0
+  ],
+  "slot": [
+   3.0,
+   7.0
+  ]
+ },
+ "foot": {
+  "thickness": 10.0,
+  "x": [
+   41.0,
+   84.0
+  ]
+ },
+ "bench_bolt": {
+  "x": [
+   -63.0,
+   63.0
+  ],
+  "z": -7.0,
+  "hole": 9.0
+ },
+ "wrist_screw": {
+  "size": "ISO 4762 M3x16",
+  "washer": "ISO 7089 M3",
+  "nominal_reach": 7.0
+ },
+ "gauge_thickness": 2.0
+}

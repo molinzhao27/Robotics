@@ -1,0 +1,92 @@
+{
+ "bearing|carrier": {
+  "gap": 0.0,
+  "q": -5.0,
+  "overlap": 0.1459
+ },
+ "gear_shim|carrier": {
+  "gap": 0.0,
+  "q": -5.0,
+  "overlap": 0.0
+ },
+ "joint_gear|mcp_idler": {
+  "gap": 0.026,
+  "q": 7.0,
+  "overlap": 0.0
+ },
+ "pin_gear|carrier": {
+  "gap": 0.048,
+  "q": 3.0,
+  "overlap": 0.0
+ },
+ "pin_wire|carrier": {
+  "gap": 0.048,
+  "q": 3.0,
+  "overlap": 0.0
+ },
+ "joint_gear|carrier": {
+  "gap": 0.11,
+  "q": -5.0,
+  "overlap": 0.0
+ },
+ "hub|carrier": {
+  "gap": 0.2,
+  "q": -5.0,
+  "overlap": 0.0
+ },
+ "pinion_shim|carrier": {
+  "gap": 0.2,
+  "q": -5.0,
+  "overlap": 0.0
+ },
+ "rotor_screws|mcp_idler": {
+  "gap": 0.253,
+  "q": 43.0,
+  "overlap": 0.0
+ },
+ "rotor_screws|carrier": {
+  "gap": 0.301,
+  "q": 91.0,
+  "overlap": 0.0
+ },
+ "pinion|mcp_idler": {
+  "gap": 0.347,
+  "q": 91.0,
+  "overlap": 0.0
+ },
+ "pinion|proximal_body": {
+  "gap": 0.421,
+  "q": 91.0,
+  "overlap": 0.0
+ },
+ "pinion|carrier": {
+  "gap": 0.597,
+  "q": 95.0,
+  "overlap": 0.0
+ },
+ "bearing|mcp_idler": {
+  "gap": 0.7,
+  "q": 3.0,
+  "overlap": 0.0
+ },
+ "hub|mcp_idler": {
+  "gap": 0.753,
+  "q": 95.0,
+  "overlap": 0.0
+ },
+ "centre_screw|proximal_body": {
+  "gap": 1.241,
+  "q": 91.0,
+  "overlap": 0.0
+ },
+ "pin_wire|mcp_idler": {
+  "gap": 1.326,
+  "q": 3.0,
+  "overlap": 0.0
+ },
+ "hub|wire_proximal": {
+  "gap": 1.394,
+  "q": 95.0,
+  "overlap": 0.0
+ }
+}

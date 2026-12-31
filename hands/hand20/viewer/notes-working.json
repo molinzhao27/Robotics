@@ -1,0 +1,125 @@
+{
+  "disclaimer": "Nominal CAD study of a single 416-part hand. Cable fit is under review. No powered certification or load qualification. Never send these angles to motors.",
+  "looks": {
+    "bare": {
+      "name": "Working hand",
+      "line": "Thumb −120° · 8° lift"
+    }
+  },
+  "start_poses": [
+    "round_ok",
+    "open",
+    "neutral"
+  ],
+  "risks": [
+    {
+      "id": "round",
+      "title": "Round OK is a visual pose",
+      "body": "The thumb reaches its final angle first. The fingers then close the remaining distance. The thumb pitch exceeds the strict pad limit. Index pinch uses different angles. Neither view establishes grip force.",
+      "joints": [
+        "index_dip",
+        "thumb_ip"
+      ],
+      "view": "wires"
+    },
+    {
+      "id": "wire",
+      "title": "Cable fit is under review",
+      "body": "The 25 wire bundles follow the solved centerlines. The display does not establish clearance between adjacent jackets or in the rear pockets. Cable motion between samples is an estimate.",
+      "groups": [
+        "electronics"
+      ],
+      "view": "wires"
+    },
+    {
+      "id": "path",
+      "title": "Only the listed paths have a sweep",
+      "body": "Play follows synchronized joint angles in the recorded order or its reverse. The speed is for viewing. Individual joint edits have only a broad geometric screen and can collide. A preset selects a single pose instantly.",
+      "groups": [
+        "drive"
+      ],
+      "view": "three"
+    },
+    {
+      "id": "tips",
+      "title": "The pads are undeformed",
+      "body": "The four fingertip cups and thumb pad are drawn at their nominal dimensions. The model does not predict soft deformation, friction, contact pressure, retention or wear.",
+      "groups": [
+        "finger",
+        "thumb"
+      ],
+      "view": "nails"
+    },
+    {
+      "id": "heat",
+      "title": "Thermal limits remain open",
+      "body": "No drive duty cycle or cooling performance has been established.",
+      "groups": [
+        "drive"
+      ],
+      "view": "screws"
+    },
+    {
+      "id": "bearing",
+      "title": "Drive loads remain untested",
+      "body": "The display does not model bearing loads or structural deflection.",
+      "groups": [
+        "drive"
+      ],
+      "view": "three"
+    },
+    {
+      "id": "sample",
+      "title": "Physical fit needs a sample",
+      "body": "Dimensions are nominal. Manufacturing tolerances, assembly access and lead routing still need hardware checks.",
+      "groups": [
+        "finger",
+        "thumb",
+        "palm"
+      ],
+      "view": "palm"
+    }
+  ],
+  "poses": {
+    "round_ok": [
+      "Round OK",
+      "Visual pose only. The thumb exceeds its strict pad pitch limit."
+    ],
+    "open": [
+      "Open"
+    ],
+    "neutral": [
+      "Neutral"
+    ],
+    "rest": [
+      "Rest"
+    ],
+    "hero": [
+      "Hero"
+    ],
+    "spread": [
+      "Spread"
+    ],
+    "personal": [
+      "Personal"
+    ],
+    "pinch_index": [
+      "Index pinch"
+    ],
+    "pinch_middle": [
+      "Middle pinch"
+    ],
+    "pinch_ring": [
+      "Ring pinch"
+    ],
+    "pinch_little": [
+      "Little pinch"
+    ],
+    "pinch": [
+      "Index pinch"
+    ],
+    "fist": [
+      "Fist"
+    ]
+  }
+}

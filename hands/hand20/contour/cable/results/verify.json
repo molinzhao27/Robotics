@@ -1,0 +1,1399 @@
+{
+ "default_variant": "ss045",
+ "variants": {
+  "ss045": {
+   "dimensions_and_keepouts": {
+    "variant": "ss045",
+    "wire_od_mm": 0.45,
+    "groove_r_mm": 0.24,
+    "wire_to_wire_gap_mm": 0.15,
+    "wheel_groove_rib_mm": 0.12,
+    "wheel_outer_rim_wall_mm": 0.31,
+    "eyelet_diametral_clearance_mm": 0.15,
+    "wire_entry_slot_diametral_clearance_mm": 0.1,
+    "palm_window_radial_clearance_mm": 0.3,
+    "shoe_surface_r_mm": 5.275,
+    "shoe_surface_top_z_mm": 8.425,
+    "dorsal_lip_wire_centre_r_mm": 5.525,
+    "side_adjuster_plus_x_keepout": {
+     "index": {
+      "digit": "index",
+      "local_access_side": "+X",
+      "world_access_side": "-X (radial/thumb side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        -32.9,
+        -31.7
+       ],
+       "y": [
+        172.4,
+        179.95
+       ],
+       "z": [
+        -2.78,
+        3.93
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       -34.15,
+       177.06,
+       -0.07
+      ],
+      "world_neutral_hex_approach_dir": [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "middle": {
+      "digit": "middle",
+      "local_access_side": "+X",
+      "world_access_side": "-X (radial/thumb side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        -11.4,
+        -10.2
+       ],
+       "y": [
+        180.61,
+        188.16
+       ],
+       "z": [
+        -1.94,
+        4.77
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       -12.65,
+       185.27,
+       0.77
+      ],
+      "world_neutral_hex_approach_dir": [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "ring": {
+      "digit": "ring",
+      "local_access_side": "+X",
+      "world_access_side": "-X (radial/thumb side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        10.1,
+        11.3
+       ],
+       "y": [
+        170.06,
+        177.61
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       8.85,
+       174.72,
+       -0.7
+      ],
+      "world_neutral_hex_approach_dir": [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "little": {
+      "digit": "little",
+      "local_access_side": "+X",
+      "world_access_side": "+X (ulnar/outer side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        41.8,
+        43.0
+       ],
+       "y": [
+        141.69,
+        149.24
+       ],
+       "z": [
+        -7.09,
+        -0.38
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       44.25,
+       146.35,
+       -4.38
+      ],
+      "world_neutral_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "dimensions_pass": true
+   },
+   "kinematics_and_guides": {
+    "index": {
+     "clock_deg": [
+      311.52,
+      270.57
+     ],
+     "min_crossover_margin_deg": 38.15,
+     "worst_margin_pose_local": [
+      -6.0,
+      -5.0,
+      0.0,
+      0.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 271.2,
+      "P": 29.9
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 0.55,
+     "mcp_lip_lift_deg": [
+      -5,
+      -0.75
+     ],
+     "mcp_lip_max_len_err_mm": 0.0043,
+     "little_shoe": null,
+     "fist_pose_world": [
+      -8.0,
+      72.91,
+      96.2,
+      63.86
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      86.17,
+      179.53,
+      107.1,
+      134.7
+     ],
+     "graceful_pose_world": [
+      -7.5,
+      4.0,
+      6.0,
+      3.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      288.43,
+      46.17,
+      250.1,
+      81.91
+     ]
+    },
+    "middle": {
+     "clock_deg": [
+      311.5,
+      270.51
+     ],
+     "min_crossover_margin_deg": 38.12,
+     "worst_margin_pose_local": [
+      -9.0,
+      -5.0,
+      0.0,
+      0.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 271.0,
+      "P": 30.0
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 1.72,
+     "mcp_lip_lift_deg": [
+      -5,
+      -0.69
+     ],
+     "mcp_lip_max_len_err_mm": 0.0044,
+     "little_shoe": null,
+     "fist_pose_world": [
+      -9.0,
+      74.04,
+      96.13,
+      63.83
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      85.1,
+      179.41,
+      107.13,
+      134.61
+     ],
+     "graceful_pose_world": [
+      -2.0,
+      5.0,
+      8.0,
+      4.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      284.73,
+      48.82,
+      247.16,
+      82.71
+     ]
+    },
+    "ring": {
+     "clock_deg": [
+      311.53,
+      270.56
+     ],
+     "min_crossover_margin_deg": 38.15,
+     "worst_margin_pose_local": [
+      -12.0,
+      95.0,
+      110.0,
+      80.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 270.9,
+      "P": 30.1
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 1.47,
+     "mcp_lip_lift_deg": [
+      -5,
+      -0.75
+     ],
+     "mcp_lip_max_len_err_mm": 0.0043,
+     "little_shoe": null,
+     "fist_pose_world": [
+      -2.0,
+      73.44,
+      96.15,
+      63.09
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      86.31,
+      178.86,
+      107.81,
+      134.02
+     ],
+     "graceful_pose_world": [
+      1.0,
+      62.0,
+      86.0,
+      52.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      116.18,
+      160.42,
+      127.58,
+      124.4
+     ]
+    },
+    "little": {
+     "clock_deg": [
+      317.34,
+      271.74
+     ],
+     "min_crossover_margin_deg": 5.09,
+     "worst_margin_pose_local": [
+      -3.0,
+      -5.0,
+      0.0,
+      0.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 192.4,
+      "P": 27.9
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 0.7,
+     "mcp_lip_lift_deg": [
+      -5,
+      19.32
+     ],
+     "mcp_lip_max_len_err_mm": 0.0313,
+     "little_shoe": {
+      "shoe_centerline_R_mm": 5.5,
+      "shoe_surface_R_mm": 5.275,
+      "carrier_shoe_wrap_deg": 4.35,
+      "proximal_shoe_wrap_deg": 13.45
+     },
+     "fist_pose_world": [
+      -3.0,
+      71.92,
+      92.79,
+      61.1
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      13.39,
+      218.87,
+      109.02,
+      131.27
+     ],
+     "graceful_pose_world": [
+      4.0,
+      66.0,
+      88.0,
+      54.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      35.61,
+      202.57,
+      120.45,
+      124.63
+     ]
+    },
+    "little_coupling_rule": {
+     "formula": "5.4*MCP + 7.7*PIP + 7.2*DIP <= 1587.6 deg (MCP wheel turn <= 294.0 deg)",
+     "fist_check": {
+      "allowed": true,
+      "wheel_turn_deg": 285.698,
+      "limit_wheel_deg": 294.0,
+      "margin_wheel_deg": 8.302,
+      "linear_lhs": 1542.77,
+      "linear_limit": 1587.6
+     },
+     "graceful_check": {
+      "allowed": true,
+      "wheel_turn_deg": 263.481,
+      "limit_wheel_deg": 294.0,
+      "margin_wheel_deg": 30.519,
+      "linear_lhs": 1422.8,
+      "linear_limit": 1587.6
+     },
+     "box_corner_87_110_80": {
+      "allowed": false,
+      "wheel_turn_deg": 350.519,
+      "limit_wheel_deg": 294.0,
+      "margin_wheel_deg": -56.519,
+      "linear_lhs": 1892.8,
+      "linear_limit": 1587.6
+     }
+    }
+   },
+   "side_adjuster_and_nail": {
+    "index": {
+     "L3_mm": 24.61,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 17.61,
+     "dorsal_nail_roof_min_mm": 3.48,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    },
+    "middle": {
+     "L3_mm": 26.19,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 19.19,
+     "dorsal_nail_roof_min_mm": 3.5,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    },
+    "ring": {
+     "L3_mm": 23.86,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 16.86,
+     "dorsal_nail_roof_min_mm": 3.47,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    },
+    "little": {
+     "L3_mm": 21.45,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 14.45,
+     "dorsal_nail_roof_min_mm": 3.43,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    }
+   },
+   "clearances_and_dowels": {
+    "index": {
+     "palmar_dowel_deleted": true,
+     "mcp_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       5.0
+      ]
+     },
+     "pip_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       4.0
+      ]
+     },
+     "min_dorsal_dowel_to_cable_gap_mm": 3.15,
+     "min_wheel_to_housing_gap_mm": 0.25,
+     "clearance_pass": true
+    },
+    "little": {
+     "palmar_dowel_deleted": true,
+     "mcp_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       5.0
+      ]
+     },
+     "pip_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       4.0
+      ]
+     },
+     "min_dorsal_dowel_to_cable_gap_mm": 3.15,
+     "min_wheel_to_housing_gap_mm": 0.25,
+     "clearance_pass": true
+    }
+   },
+   "api": {
+    "variant": "ss045",
+    "digits": [
+     "index",
+     "middle",
+     "ring",
+     "little"
+    ],
+    "world_neutral": {
+     "index": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     },
+     "middle": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     },
+     "ring": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     },
+     "little": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     }
+    },
+    "api_pass": true
+   }
+  },
+  "w035": {
+   "dimensions_and_keepouts": {
+    "variant": "w035",
+    "wire_od_mm": 0.35,
+    "groove_r_mm": 0.185,
+    "wire_to_wire_gap_mm": 0.25,
+    "wheel_groove_rib_mm": 0.23,
+    "wheel_outer_rim_wall_mm": 0.365,
+    "eyelet_diametral_clearance_mm": 0.15,
+    "wire_entry_slot_diametral_clearance_mm": 0.1,
+    "palm_window_radial_clearance_mm": 0.35,
+    "shoe_surface_r_mm": 5.325,
+    "shoe_surface_top_z_mm": 8.475,
+    "dorsal_lip_wire_centre_r_mm": 5.475,
+    "side_adjuster_plus_x_keepout": {
+     "index": {
+      "digit": "index",
+      "local_access_side": "+X",
+      "world_access_side": "-X (radial/thumb side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        -32.9,
+        -31.7
+       ],
+       "y": [
+        172.4,
+        179.95
+       ],
+       "z": [
+        -2.78,
+        3.93
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       -34.15,
+       177.06,
+       -0.07
+      ],
+      "world_neutral_hex_approach_dir": [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "middle": {
+      "digit": "middle",
+      "local_access_side": "+X",
+      "world_access_side": "-X (radial/thumb side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        -11.4,
+        -10.2
+       ],
+       "y": [
+        180.61,
+        188.16
+       ],
+       "z": [
+        -1.94,
+        4.77
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       -12.65,
+       185.27,
+       0.77
+      ],
+      "world_neutral_hex_approach_dir": [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "ring": {
+      "digit": "ring",
+      "local_access_side": "+X",
+      "world_access_side": "-X (radial/thumb side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        10.1,
+        11.3
+       ],
+       "y": [
+        170.06,
+        177.61
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       8.85,
+       174.72,
+       -0.7
+      ],
+      "world_neutral_hex_approach_dir": [
+       -1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "little": {
+      "digit": "little",
+      "local_access_side": "+X",
+      "world_access_side": "+X (ulnar/outer side)",
+      "distal_local_plate_bbox": {
+       "x": [
+        4.5,
+        5.7
+       ],
+       "y": [
+        8.55,
+        16.1
+       ],
+       "z": [
+        -3.41,
+        3.3
+       ]
+      },
+      "distal_local_screw_head_bbox": {
+       "x": [
+        5.7,
+        6.95
+       ],
+       "y": [
+        11.76,
+        14.66
+       ],
+       "z": [
+        -2.15,
+        0.75
+       ]
+      },
+      "distal_local_hex_axis_origin": [
+       6.95,
+       13.21,
+       -0.7
+      ],
+      "distal_local_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "hex_driver_clearance_radius_mm": 1.8,
+      "world_neutral_plate_bbox": {
+       "x": [
+        41.8,
+        43.0
+       ],
+       "y": [
+        141.69,
+        149.24
+       ],
+       "z": [
+        -7.09,
+        -0.38
+       ]
+      },
+      "world_neutral_hex_axis_origin": [
+       44.25,
+       146.35,
+       -4.38
+      ],
+      "world_neutral_hex_approach_dir": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "dimensions_pass": true
+   },
+   "kinematics_and_guides": {
+    "index": {
+     "clock_deg": [
+      311.52,
+      270.57
+     ],
+     "min_crossover_margin_deg": 38.15,
+     "worst_margin_pose_local": [
+      -6.0,
+      -5.0,
+      0.0,
+      0.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 271.2,
+      "P": 29.9
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 0.55,
+     "mcp_lip_lift_deg": [
+      -5,
+      -0.75
+     ],
+     "mcp_lip_max_len_err_mm": 0.0043,
+     "little_shoe": null,
+     "fist_pose_world": [
+      -8.0,
+      72.91,
+      96.2,
+      63.86
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      86.17,
+      179.53,
+      107.1,
+      134.7
+     ],
+     "graceful_pose_world": [
+      -7.5,
+      4.0,
+      6.0,
+      3.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      288.43,
+      46.17,
+      250.1,
+      81.91
+     ]
+    },
+    "middle": {
+     "clock_deg": [
+      311.5,
+      270.51
+     ],
+     "min_crossover_margin_deg": 38.12,
+     "worst_margin_pose_local": [
+      -9.0,
+      -5.0,
+      0.0,
+      0.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 271.0,
+      "P": 30.0
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 1.72,
+     "mcp_lip_lift_deg": [
+      -5,
+      -0.69
+     ],
+     "mcp_lip_max_len_err_mm": 0.0044,
+     "little_shoe": null,
+     "fist_pose_world": [
+      -9.0,
+      74.04,
+      96.13,
+      63.83
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      85.1,
+      179.41,
+      107.13,
+      134.61
+     ],
+     "graceful_pose_world": [
+      -2.0,
+      5.0,
+      8.0,
+      4.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      284.73,
+      48.82,
+      247.16,
+      82.71
+     ]
+    },
+    "ring": {
+     "clock_deg": [
+      311.53,
+      270.56
+     ],
+     "min_crossover_margin_deg": 38.15,
+     "worst_margin_pose_local": [
+      -12.0,
+      95.0,
+      110.0,
+      80.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 270.9,
+      "P": 30.1
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 1.47,
+     "mcp_lip_lift_deg": [
+      -5,
+      -0.75
+     ],
+     "mcp_lip_max_len_err_mm": 0.0043,
+     "little_shoe": null,
+     "fist_pose_world": [
+      -2.0,
+      73.44,
+      96.15,
+      63.09
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      86.31,
+      178.86,
+      107.81,
+      134.02
+     ],
+     "graceful_pose_world": [
+      1.0,
+      62.0,
+      86.0,
+      52.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      116.18,
+      160.42,
+      127.58,
+      124.4
+     ]
+    },
+    "little": {
+     "clock_deg": [
+      317.34,
+      271.74
+     ],
+     "min_crossover_margin_deg": 5.09,
+     "worst_margin_pose_local": [
+      -3.0,
+      -5.0,
+      0.0,
+      0.0
+     ],
+     "crossover_pass": true,
+     "drum_wrap_neutral_deg": {
+      "D": 192.4,
+      "P": 27.9
+     },
+     "min_drum_wrap_deg": {
+      "D": 25.0,
+      "P": 25.0
+     },
+     "drum_wrap_pass": true,
+     "max_palm_fleet_deg": 0.7,
+     "mcp_lip_lift_deg": [
+      -5,
+      19.32
+     ],
+     "mcp_lip_max_len_err_mm": 0.0305,
+     "little_shoe": {
+      "shoe_centerline_R_mm": 5.5,
+      "shoe_surface_R_mm": 5.325,
+      "carrier_shoe_wrap_deg": 4.35,
+      "proximal_shoe_wrap_deg": 13.45
+     },
+     "fist_pose_world": [
+      -3.0,
+      71.92,
+      92.79,
+      61.1
+     ],
+     "fist_allowed": true,
+     "fist_margins_deg": [
+      13.39,
+      218.87,
+      109.02,
+      131.27
+     ],
+     "graceful_pose_world": [
+      4.0,
+      66.0,
+      88.0,
+      54.0
+     ],
+     "graceful_allowed": true,
+     "graceful_margins_deg": [
+      35.61,
+      202.57,
+      120.45,
+      124.63
+     ]
+    },
+    "little_coupling_rule": {
+     "formula": "5.4*MCP + 7.7*PIP + 7.2*DIP <= 1587.6 deg (MCP wheel turn <= 294.0 deg)",
+     "fist_check": {
+      "allowed": true,
+      "wheel_turn_deg": 285.698,
+      "limit_wheel_deg": 294.0,
+      "margin_wheel_deg": 8.302,
+      "linear_lhs": 1542.77,
+      "linear_limit": 1587.6
+     },
+     "graceful_check": {
+      "allowed": true,
+      "wheel_turn_deg": 263.481,
+      "limit_wheel_deg": 294.0,
+      "margin_wheel_deg": 30.519,
+      "linear_lhs": 1422.8,
+      "linear_limit": 1587.6
+     },
+     "box_corner_87_110_80": {
+      "allowed": false,
+      "wheel_turn_deg": 350.519,
+      "limit_wheel_deg": 294.0,
+      "margin_wheel_deg": -56.519,
+      "linear_lhs": 1892.8,
+      "linear_limit": 1587.6
+     }
+    }
+   },
+   "side_adjuster_and_nail": {
+    "index": {
+     "L3_mm": 24.61,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 17.61,
+     "dorsal_nail_roof_min_mm": 3.48,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    },
+    "middle": {
+     "L3_mm": 26.19,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 19.19,
+     "dorsal_nail_roof_min_mm": 3.5,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    },
+    "ring": {
+     "L3_mm": 23.86,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 16.86,
+     "dorsal_nail_roof_min_mm": 3.47,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    },
+    "little": {
+     "L3_mm": 21.45,
+     "y_wire_mm": 11.51,
+     "y_screw_mm": 13.21,
+     "y_loft_taper_start_mm": 14.45,
+     "dorsal_nail_roof_min_mm": 3.43,
+     "side_plate_z_max_mm": 3.3,
+     "tension_screw_z_max_mm": 0.75,
+     "tension_screw_x_max_mm": 6.95,
+     "distal_valid": true,
+     "slider_gap_at_0_mm": 0.08,
+     "slider_gap_at_max_stroke_mm": 0.08,
+     "slider_to_plate_gap_at_max_stroke_mm": 0.1,
+     "serviceable_side_access_pass": true
+    }
+   },
+   "clearances_and_dowels": {
+    "index": {
+     "palmar_dowel_deleted": true,
+     "mcp_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       5.0
+      ]
+     },
+     "pip_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       4.0
+      ]
+     },
+     "min_dorsal_dowel_to_cable_gap_mm": 3.15,
+     "min_wheel_to_housing_gap_mm": 0.25,
+     "clearance_pass": true
+    },
+    "little": {
+     "palmar_dowel_deleted": true,
+     "mcp_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       5.0
+      ]
+     },
+     "pip_dorsal_dowel_bbox": {
+      "x": [
+       -2.6,
+       -0.6
+      ],
+      "z": [
+       -1.0,
+       4.0
+      ]
+     },
+     "min_dorsal_dowel_to_cable_gap_mm": 3.15,
+     "min_wheel_to_housing_gap_mm": 0.25,
+     "clearance_pass": true
+    }
+   },
+   "api": {
+    "variant": "w035",
+    "digits": [
+     "index",
+     "middle",
+     "ring",
+     "little"
+    ],
+    "world_neutral": {
+     "index": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     },
+     "middle": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     },
+     "ring": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     },
+     "little": {
+      "parts": 19,
+      "all_valid": true,
+      "drum_neutral_deg": 0.0
+     }
+    },
+    "api_pass": true
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "contour.fairing_datums.v0.4",
+  "purpose": "Explicit outer hard-structure map, keepouts, and service apertures for future cosmetic fairing / Opus final sculpt.",
+  "world_frame": "mm, deg, wrist crease Y=0, +X little, +Y distal, +Z dorsal, right hand",
+  "wrist_interface": {
+    "arm_face_y_mm": -29.0,
+    "outline_xz_mm": [60.0, 31.0],
+    "corner_radius_mm": 7.0,
+    "bolt_xz_mm": [[-18.0, -8.0], [-18.0, 8.0], [18.0, -8.0], [18.0, 8.0]],
+    "loom_exit_window_mm": {"x": [-6.0, 12.0], "y": [-29.0, -26.0], "z": [9.2, 13.7]}
+  },
+  "palm_outer_envelope_mm": {
+    "dorsal_roof_profile_yz": [[-29.0, 15.5], [5.5, 15.5], [18.0, 17.0], [60.0, 17.0]],
+    "palmar_floor_z_mm": {"wrist": -15.5, "palm_main": -14.2, "index_wire_guard_y20_53": -11.5},
+    "lid_parting_z_mm": 9.4,
+    "spread_rod_exit_keepout_mm": {"z_range": [13.2, 15.75], "y_range": [21.5, 60.0], "note": "Keep dorsal fairing clear of moving retained spread rods & shoulder pins."}
+  },
+  "digit_fairing_keepouts": {
+    "hard_outer_width_max_mm": 18.3,
+    "skin_min_thickness_mm": 0.6,
+    "inter_digit_air_min_mm": 0.5,
+    "c03_side_tensioner_access_local_mm": {
+      "plate_bbox": {"x": [4.5, 5.7], "y": [8.55, 16.10], "z": [-3.41, 3.30]},
+      "hex_driver_axis_origin": [6.95, 13.21, -0.70],
+      "hex_driver_approach_dir": [1.0, 0.0, 0.0],
+      "hex_driver_radius_mm": 1.8,
+      "world_access_side": {"index": "-X radial", "middle": "-X radial", "ring": "-X radial", "little": "+X ulnar"}
+    },
+    "v3_tip_split_plane_y_mm": 16.20,
+    "v3_tip_retention_screw_local_mm": {"y": 17.75, "z": 1.20, "side": "+X"},
+    "approved_tip_curves_reference": "precision25/approved/{approved_curves.json,middle.csv,hard.csv} (middle Slim L3=26.187, Z_apex=+4.00; preserve intact for Opus final sculpt)"
+  },
+  "thumb_keepout_contour_distinct": {
+    "source": "core34/hand20/slim/thumb.py (exact s0.2 registration, 0.0 mm frame error)",
+    "contour_rule": "CMC >= -5 deg when opposition >= 40 deg; opposition <= 83.5 deg (distinct from Slim CMC >= +5 deg in opp 20..70 deg)",
+    "tightest_palm_clearance": "lane_guard vs thumb_opposition_yoke (0.59 mm at pinch_little)"
+  },
+  "rigid_palm_v04_print_feathers": {
+    "status": "Audited via VTK raycast (walls.py); exact thin-spot cells recorded in v42_audit.json",
+    "palm_frame_median_mm": 1.50,
+    "palm_lid_median_mm": 1.50,
+    "guidance": "Local <0.8 mm feathers are non-structural corner fillets at wrist-to-thumb transition (-30,-6,-12) and lid wrist-boss cutouts; blend locally or thicken fairing skin externally without moving internal datums."
+  }
+}

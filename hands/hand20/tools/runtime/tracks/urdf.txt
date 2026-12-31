@@ -1,0 +1,13 @@
+# HAND20 URDF export and physics cross-check track (CPython 3.12, macOS arm64 & Linux x86_64)
+# Rationale: tools/urdf export (vhacdx convex hulls) and verify (Pinocchio, MuJoCo, check_urdf).
+# Note: pin==4.1.0 brings cmeel-urdfdom (check_urdf binary inside the venv bin/).
+pin==4.1.0
+vhacdx==0.1.1
+yourdfpy==0.0.60
+mujoco==4.2.0
+trimesh==5.2.6
+shapely==2.2.0
+rtree==1.4.1
+manifold3d==4.0.0
+numpy==2.5.5
+scipy==1.18.1

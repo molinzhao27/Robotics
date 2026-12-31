@@ -1,0 +1,107 @@
+{
+ "bearing|proximal_body": {
+  "gap": 0.0,
+  "q": 0.0,
+  "overlap": 0.1341
+ },
+ "gear_shim|proximal_body": {
+  "gap": 0.0,
+  "q": 0.0,
+  "overlap": 0.0
+ },
+ "joint_gear|pip_idler": {
+  "gap": 0.026,
+  "q": 52.8,
+  "overlap": 0.0
+ },
+ "pin_gear|proximal_body": {
+  "gap": 0.048,
+  "q": 8.8,
+  "overlap": 0.0
+ },
+ "pin_wire|proximal_body": {
+  "gap": 0.048,
+  "q": 8.8,
+  "overlap": 0.0
+ },
+ "joint_gear|proximal_body": {
+  "gap": 0.11,
+  "q": 0.0,
+  "overlap": 0.0
+ },
+ "hub|proximal_body": {
+  "gap": 0.2,
+  "q": 0.0,
+  "overlap": 0.0
+ },
+ "pinion_shim|proximal_body": {
+  "gap": 0.2,
+  "q": 0.0,
+  "overlap": 0.0
+ },
+ "rotor_screws|proximal_body": {
+  "gap": 0.301,
+  "q": 30.8,
+  "overlap": 0.0
+ },
+ "pinion|pip_idler": {
+  "gap": 0.346,
+  "q": 17.6,
+  "overlap": 0.0
+ },
+ "pinion|middle_body": {
+  "gap": 0.418,
+  "q": 105.6,
+  "overlap": 0.0
+ },
+ "rotor_screws|pip_idler": {
+  "gap": 0.453,
+  "q": 39.6,
+  "overlap": 0.0
+ },
+ "pinion|proximal_body": {
+  "gap": 0.597,
+  "q": 110.0,
+  "overlap": 0.0
+ },
+ "bearing|pip_idler": {
+  "gap": 0.7,
+  "q": 8.8,
+  "overlap": 0.0
+ },
+ "hub|pip_idler": {
+  "gap": 0.953,
+  "q": 110.0,
+  "overlap": 0.0
+ },
+ "bearing|middle_body": {
+  "gap": 1.16,
+  "q": 110.0,
+  "overlap": 0.0
+ },
+ "hub|wire_middle": {
+  "gap": 1.206,
+  "q": 110.0,
+  "overlap": 0.0
+ },
+ "rotor_screws|middle_body": {
+  "gap": 1.207,
+  "q": 110.0,
+  "overlap": 0.0
+ },
+ "centre_screw|middle_body": {
+  "gap": 1.238,
+  "q": 105.6,
+  "overlap": 0.0
+ },
+ "pin_wire|pip_idler": {
+  "gap": 1.326,
+  "q": 8.8,
+  "overlap": 0.0
+ },
+ "hub|middle_body": {
+  "gap": 1.464,
+  "q": 110.0,
+  "overlap": 0.0
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "flanks": 40,
+ "max_form_error_um_at_heel": 0.001,
+ "by_pinion": {
+  "index_mcp": {
+   "flanks": 40,
+   "max_form_error_um_at_heel": 0.001
+  },
+  "little_pip": {
+   "flanks": 40,
+   "max_form_error_um_at_heel": 0.001
+  }
+ }
+}

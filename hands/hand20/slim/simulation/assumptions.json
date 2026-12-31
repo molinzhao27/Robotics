@@ -1,0 +1,64 @@
+{
+  "note": "Simulation inputs only. Nothing here is a measurement or a rating.",
+  "thumb_owner_rule": {"rig": "slim", "opposition_deg": [20, 70], "cmc_min_deg": 5, "source": "slim-thumb.md, b06"},
+  "output_servo": {
+    "torque_cap_Nm": 0.21,
+    "kp_Nm_rad": 4.0,
+    "kv_Nm_s_rad": 0.085,
+    "reflected_inertia_kg_m2": 0.00025,
+    "passive_damping_Nm_s_rad": 0.006,
+    "breakaway_Nm": 0.004
+  },
+  "contact": {
+    "sliding_friction": 0.25,
+    "slick_friction": 0.08,
+    "elastomer_friction": 0.55,
+    "time_constant_s": 0.006
+  },
+  "geometry": {
+    "slim": {
+      "basis": "Slim contract s0.2, links v0.1, palm v0.1 and silhouette pad targets, bare mechanism. Drive stack from slim.profile",
+      "housing_radius_mm": 8.9,
+      "bone_radius_mm": 8.2,
+      "tip_radius_mm": 7.75,
+      "thumb_bone_radius_mm": 7.0,
+      "thumb_tip_radius_mm": 7.5,
+      "palm_center_mm": [11, 26, -0.15],
+      "palm_half_extents_mm": [31, 24, 10.35],
+      "wrist_center_mm": [0, -12.5, 0],
+      "wrist_half_extents_mm": [30, 12.5, 14.5]
+    },
+    "baseline": {
+      "basis": "Same proxies as the baseline simulation package",
+      "housing_radius_mm": 9.0,
+      "bone_radius_mm": 8.5,
+      "tip_radius_mm": 8.5,
+      "thumb_bone_radius_mm": 9.5,
+      "thumb_tip_radius_mm": 9.5,
+      "palm_center_mm": [0, 25, 3],
+      "palm_half_extents_mm": [39, 23, 14],
+      "wrist_center_mm": [0, -12.5, 0],
+      "wrist_half_extents_mm": [28, 12, 12]
+    }
+  },
+  "fallback_structure": {
+    "palm_g": 110.0,
+    "palm_center_mm": [0, 30, 3],
+    "palm_dimensions_mm": [86, 92, 28],
+    "moving_g_by_stage": [6.0, 8.0, 5.0, 5.0],
+    "moving_section_mm": [18, 14]
+  },
+  "extra_densities_g_cm3": {
+    "pet sheet": 1.38,
+    "17-4": 7.8,
+    "stainless": 7.9,
+    "sus": 7.9,
+    "titanium": 4.43,
+    "silicone": 1.15,
+    "tpu": 1.15,
+    "urethane": 1.15,
+    "nylon": 1.01,
+    "pa12": 1.01,
+    "pla": 1.24
+  }
+}

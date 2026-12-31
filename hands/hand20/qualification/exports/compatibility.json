@@ -1,0 +1,86 @@
+{
+  "reference": "Mosrac J1506, outline J01506-00000 V1.0, 2026-11-28",
+  "profile_vs_drawing": "nominal match",
+  "mismatched": [],
+  "features": [
+    {
+      "feature": "barrel_diameter",
+      "value": 16,
+      "limits": [
+        15.99,
+        16.0
+      ],
+      "basis": "published",
+      "result": "ok"
+    },
+    {
+      "feature": "length",
+      "value": 19.1,
+      "limits": [
+        19.0,
+        19.2
+      ],
+      "basis": "our screen",
+      "result": "ok"
+    },
+    {
+      "feature": "ear_near",
+      "value": 7.3,
+      "limits": [
+        7.2,
+        7.4
+      ],
+      "basis": "our screen",
+      "result": "ok"
+    },
+    {
+      "feature": "ear_far",
+      "value": 8.8,
+      "limits": [
+        8.7,
+        8.9
+      ],
+      "basis": "our screen",
+      "result": "ok"
+    },
+    {
+      "feature": "ear_span",
+      "value": 16,
+      "limits": [
+        15.9,
+        16.1
+      ],
+      "basis": "our screen",
+      "result": "ok"
+    },
+    {
+      "feature": "ear_span",
+      "value": 16,
+      "limits": [
+        15.9,
+        16.1
+      ],
+      "basis": "our screen",
+      "result": "ok"
+    },
+    {
+      "feature": "ear_pcd",
+      "value": 19.2,
+      "limits": [
+        19.19,
+        19.21
+      ],
+      "basis": "published",
+      "result": "ok"
+    }
+  ],
+  "dummy_does_not_represent": [
+    "rounded ear outline (02 uses a solid 16 x 16 square)",
+    "four ear holes and their clocking",
+    "five output holes, blank station and depth",
+    "output projection and centre recess",
+    "leads and the 3.15 rear reserve"
+  ],
+  "hardware_fit": "unverified",
+  "non_oem_reason": null
+}

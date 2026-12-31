@@ -1,0 +1,616 @@
+{
+ "schema": "hand20.mockup.manifest.v1",
+ "source_sha256": "d73aa7af074587fc905ab4f84c4e8764977949ff74d59a5bb066e8f832b95b66",
+ "slim": {
+  "file": "slim/architecture/profile.json",
+  "schema": "hand20.slim.v0.2",
+  "sha256": "22861ea37e767755726f9e3cadd43663d46e9cf8345959cc9e5ab995e9e9f281"
+ },
+ "assembled_step": {
+  "solids": 75,
+  "read_back": 75
+ },
+ "parts": [
+  {
+   "name": "palm",
+   "mark": "",
+   "slim_link": "palm",
+   "optional": false,
+   "volume_cc": 94.78,
+   "estimate_g": 48.2,
+   "print_size_mm": [
+    93.2,
+    78.7,
+    20.7
+   ],
+   "triangles": 10486,
+   "stl_sha256": "a540b5ede6c5be9b75e0370085db61cd8095cc7d95e0b29d4ed3ad09c6bbcb02",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "wrist",
+   "mark": "",
+   "slim_link": "palm",
+   "optional": false,
+   "volume_cc": 43.77,
+   "estimate_g": 23.4,
+   "print_size_mm": [
+    60.0,
+    29.0,
+    28.2
+   ],
+   "triangles": 3444,
+   "stl_sha256": "96f29fe63ea35857bf4577bc33f920d1b850a7f09015fe03ce6d45f0eada38fd",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "stand",
+   "mark": "",
+   "slim_link": "palm",
+   "optional": true,
+   "volume_cc": 57.52,
+   "estimate_g": 45.1,
+   "print_size_mm": [
+    110.0,
+    90.0,
+    6.0
+   ],
+   "triangles": 2596,
+   "stl_sha256": "8e87675303082a98bc31d91946a45b6db94e8a8820591b9cb2726d5f3bf53251",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "gauge",
+   "mark": "",
+   "slim_link": "palm",
+   "optional": true,
+   "volume_cc": 13.61,
+   "estimate_g": 11.3,
+   "print_size_mm": [
+    66.0,
+    12.0,
+    21.0
+   ],
+   "triangles": 1072,
+   "stl_sha256": "8307149ac058e59f77c43328260c580164ac7a2bf086ce92319dc538bbd7c811",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "index_1_knuckle",
+   "mark": "I1",
+   "slim_link": "index_spread",
+   "optional": false,
+   "volume_cc": 9.47,
+   "estimate_g": 8.3,
+   "print_size_mm": [
+    22.4,
+    43.8,
+    17.8
+   ],
+   "triangles": 1966,
+   "stl_sha256": "41b757c6c373e8dd584a9f9f210a2adb316cec18a2337ab31ebb383a045b5614",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "index_2_proximal",
+   "mark": "I2",
+   "slim_link": "index_mcp",
+   "optional": false,
+   "volume_cc": 14.72,
+   "estimate_g": 10.7,
+   "print_size_mm": [
+    22.4,
+    62.6,
+    17.8
+   ],
+   "triangles": 2940,
+   "stl_sha256": "f75d248ba27ce5bb1646f418b653dea9e50bdc0582d4836d101ce95378dcf7ca",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "index_3_middle",
+   "mark": "I3",
+   "slim_link": "index_pip",
+   "optional": false,
+   "volume_cc": 7.85,
+   "estimate_g": 7.2,
+   "print_size_mm": [
+    22.4,
+    41.8,
+    17.8
+   ],
+   "triangles": 2728,
+   "stl_sha256": "84d8bc43c0120b7180c4f6087f349a7697285ab03df071d92946c4c056172afd",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "index_4_tip",
+   "mark": "I4",
+   "slim_link": "index_dip",
+   "optional": false,
+   "volume_cc": 4.56,
+   "estimate_g": 4.0,
+   "print_size_mm": [
+    20.9,
+    31.5,
+    17.1
+   ],
+   "triangles": 1498,
+   "stl_sha256": "7bfe30d7b03a3dae7c0cd1a1988026484992eb0da3f1dd095c21e1437109a539",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "middle_1_knuckle",
+   "mark": "M1",
+   "slim_link": "middle_spread",
+   "optional": false,
+   "volume_cc": 9.22,
+   "estimate_g": 8.3,
+   "print_size_mm": [
+    22.4,
+    43.8,
+    17.8
+   ],
+   "triangles": 2010,
+   "stl_sha256": "b0d06f3108fb57fe8d42aa3aac1a209caa981feff5f68c6fa6bf2e46e00069d3",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "middle_2_proximal",
+   "mark": "M2",
+   "slim_link": "middle_mcp",
+   "optional": false,
+   "volume_cc": 16.0,
+   "estimate_g": 11.3,
+   "print_size_mm": [
+    22.4,
+    66.5,
+    17.8
+   ],
+   "triangles": 2940,
+   "stl_sha256": "351fd41662712f1b36adfef963c3b088ed87a58fd7e088182aa25471fa892e98",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "middle_3_middle",
+   "mark": "M3",
+   "slim_link": "middle_pip",
+   "optional": false,
+   "volume_cc": 8.61,
+   "estimate_g": 7.6,
+   "print_size_mm": [
+    22.4,
+    43.9,
+    17.8
+   ],
+   "triangles": 2796,
+   "stl_sha256": "688d1b616785c249640b87235efe669fdbd0266deee1c6a93be121842882ecc1",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "middle_4_tip",
+   "mark": "M4",
+   "slim_link": "middle_dip",
+   "optional": false,
+   "volume_cc": 4.94,
+   "estimate_g": 4.2,
+   "print_size_mm": [
+    20.9,
+    33.1,
+    17.1
+   ],
+   "triangles": 1498,
+   "stl_sha256": "6f70d055b1cc3f5596b0438ae5059ce0da89b66c7a1996ffae73cc3097271a12",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "ring_1_knuckle",
+   "mark": "R1",
+   "slim_link": "ring_spread",
+   "optional": false,
+   "volume_cc": 9.48,
+   "estimate_g": 8.3,
+   "print_size_mm": [
+    22.4,
+    43.8,
+    17.8
+   ],
+   "triangles": 2398,
+   "stl_sha256": "5c41c08095861f77092c6a8a71e1e1c7649b24d09b54e10726cc04920465ed8d",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "ring_2_proximal",
+   "mark": "R2",
+   "slim_link": "ring_mcp",
+   "optional": false,
+   "volume_cc": 14.62,
+   "estimate_g": 10.6,
+   "print_size_mm": [
+    22.4,
+    62.3,
+    17.8
+   ],
+   "triangles": 2940,
+   "stl_sha256": "2852116e2584f8021e00c3c6d92fd5d304734269f2b8052f725f43f5c77a7997",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "ring_3_middle",
+   "mark": "R3",
+   "slim_link": "ring_pip",
+   "optional": false,
+   "volume_cc": 7.94,
+   "estimate_g": 7.3,
+   "print_size_mm": [
+    22.4,
+    42.0,
+    17.8
+   ],
+   "triangles": 3170,
+   "stl_sha256": "f41f7bdccd7241e4e45f8fd513314cbdecc2aa9bf2860c0810c1d1a38bb916c3",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "ring_4_tip",
+   "mark": "R4",
+   "slim_link": "ring_dip",
+   "optional": false,
+   "volume_cc": 4.37,
+   "estimate_g": 3.8,
+   "print_size_mm": [
+    20.8,
+    30.7,
+    17.1
+   ],
+   "triangles": 1498,
+   "stl_sha256": "a7e62a17a1593d0cc9768f94714ef481895d11a41eb0a65aed885616fd1c29d8",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "little_1_knuckle",
+   "mark": "L1",
+   "slim_link": "little_spread",
+   "optional": false,
+   "volume_cc": 9.47,
+   "estimate_g": 8.3,
+   "print_size_mm": [
+    22.4,
+    43.8,
+    17.8
+   ],
+   "triangles": 1986,
+   "stl_sha256": "7959ca001316baafc0ab556d7674c6d134e84eb91abe127fd3790dbdceff8869",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "little_2_proximal",
+   "mark": "L2",
+   "slim_link": "little_mcp",
+   "optional": false,
+   "volume_cc": 9.92,
+   "estimate_g": 8.3,
+   "print_size_mm": [
+    22.4,
+    47.7,
+    17.8
+   ],
+   "triangles": 3292,
+   "stl_sha256": "bb8e287684efda9b2e3a5abed2c780b24ef9520f55e0dcc772ac931bebe6604e",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "little_3_middle",
+   "mark": "L3",
+   "slim_link": "little_pip",
+   "optional": false,
+   "volume_cc": 6.89,
+   "estimate_g": 6.8,
+   "print_size_mm": [
+    22.4,
+    39.1,
+    17.8
+   ],
+   "triangles": 2752,
+   "stl_sha256": "363ff549faf77d301a4d400f657051314431fe6824b888a5673053f30a69a2bf",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "little_4_tip",
+   "mark": "L4",
+   "slim_link": "little_dip",
+   "optional": false,
+   "volume_cc": 3.79,
+   "estimate_g": 3.5,
+   "print_size_mm": [
+    20.7,
+    28.3,
+    17.1
+   ],
+   "triangles": 1500,
+   "stl_sha256": "4e00bbefebeefccfb5fa074da609a08b6ec373432e02cdd0bbe51cde8318045f",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "thumb_1_base",
+   "mark": "T1",
+   "slim_link": "thumb_opposition",
+   "optional": false,
+   "volume_cc": 9.52,
+   "estimate_g": 7.6,
+   "print_size_mm": [
+    22.4,
+    41.1,
+    20.9
+   ],
+   "triangles": 1292,
+   "stl_sha256": "4a10320934c3bac3b12f236581603b6586d51e4cf5bebc61c8f4d97492821a17",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "thumb_2_cross",
+   "mark": "T2",
+   "slim_link": "thumb_cmc",
+   "optional": false,
+   "volume_cc": 10.38,
+   "estimate_g": 9.2,
+   "print_size_mm": [
+    22.4,
+    23.3,
+    42.4
+   ],
+   "triangles": 3238,
+   "stl_sha256": "d4d57efc2bd9dcf404b89c4cf639487d4728b1fdd686eb928ed2460fa880d2a2",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "thumb_3_proximal",
+   "mark": "T3",
+   "slim_link": "thumb_mcp",
+   "optional": false,
+   "volume_cc": 10.15,
+   "estimate_g": 8.4,
+   "print_size_mm": [
+    22.4,
+    47.3,
+    17.8
+   ],
+   "triangles": 3778,
+   "stl_sha256": "cf306864066ea35479bac52d18d925af15d9804c3faa9c0295b213e103378838",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "thumb_4_tip",
+   "mark": "T4",
+   "slim_link": "thumb_ip",
+   "optional": false,
+   "volume_cc": 5.53,
+   "estimate_g": 4.5,
+   "print_size_mm": [
+    21.0,
+    35.3,
+    17.1
+   ],
+   "triangles": 1592,
+   "stl_sha256": "45bfcdfce8d0193e551c518622729ab521d62c05475ae0b5cde35a9985096a48",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "index_4_short",
+   "mark": "I4",
+   "slim_link": "index_dip",
+   "optional": true,
+   "volume_cc": 4.04,
+   "estimate_g": 3.7,
+   "print_size_mm": [
+    20.8,
+    29.5,
+    17.1
+   ],
+   "triangles": 1488,
+   "stl_sha256": "7b977f30263ba673df9f4134c04a0252ed4b78df5cd376348c11f64f9d076ac8",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "middle_4_short",
+   "mark": "M4",
+   "slim_link": "middle_dip",
+   "optional": true,
+   "volume_cc": 4.41,
+   "estimate_g": 3.9,
+   "print_size_mm": [
+    20.8,
+    31.1,
+    17.1
+   ],
+   "triangles": 1484,
+   "stl_sha256": "6d3e26f6605bac359a305cd37c616751b9946b34adeefa41887a5b5e353fdbea",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "ring_4_short",
+   "mark": "R4",
+   "slim_link": "ring_dip",
+   "optional": true,
+   "volume_cc": 3.86,
+   "estimate_g": 3.6,
+   "print_size_mm": [
+    20.7,
+    28.7,
+    17.1
+   ],
+   "triangles": 1494,
+   "stl_sha256": "ba71ff3cff2641ff934d89084df28e09986ece39a2f2da6f6420e85bbbde5ba9",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "little_4_short",
+   "mark": "L4",
+   "slim_link": "little_dip",
+   "optional": true,
+   "volume_cc": 3.3,
+   "estimate_g": 3.3,
+   "print_size_mm": [
+    20.6,
+    26.3,
+    17.1
+   ],
+   "triangles": 1510,
+   "stl_sha256": "26cfb52c5ba5eeface6005d698fa80186070869476f0ff8e7db8e0185261aa81",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  },
+  {
+   "name": "thumb_4_short",
+   "mark": "T4",
+   "slim_link": "thumb_ip",
+   "optional": true,
+   "volume_cc": 4.97,
+   "estimate_g": 4.2,
+   "print_size_mm": [
+    20.9,
+    33.3,
+    17.1
+   ],
+   "triangles": 1498,
+   "stl_sha256": "10a7a2df7b11714ea004c35edde6b675a29e2a46ffc6c85ddffe4ad85101f658",
+   "stl_ok": true,
+   "solid_ok": true,
+   "step_ok": true
+  }
+ ],
+ "plates": {
+  "plate_0_test": {
+   "parts": [
+    "gauge",
+    "index_3_middle",
+    "index_4_tip"
+   ],
+   "readback_ok": true,
+   "on_bed": true,
+   "inside_bed": true,
+   "estimate_g": 22.0
+  },
+  "plate_1_palm": {
+   "parts": [
+    "palm",
+    "wrist"
+   ],
+   "readback_ok": true,
+   "on_bed": true,
+   "inside_bed": true,
+   "estimate_g": 72.0
+  },
+  "plate_2_index_middle": {
+   "parts": [
+    "index_1_knuckle",
+    "index_2_proximal",
+    "middle_1_knuckle",
+    "middle_2_proximal",
+    "middle_3_middle",
+    "middle_4_tip"
+   ],
+   "readback_ok": true,
+   "on_bed": true,
+   "inside_bed": true,
+   "estimate_g": 50.0
+  },
+  "plate_3_ring_little": {
+   "parts": [
+    "ring_1_knuckle",
+    "ring_2_proximal",
+    "ring_3_middle",
+    "ring_4_tip",
+    "little_1_knuckle",
+    "little_2_proximal",
+    "little_3_middle",
+    "little_4_tip"
+   ],
+   "readback_ok": true,
+   "on_bed": true,
+   "inside_bed": true,
+   "estimate_g": 57.0
+  },
+  "plate_4_thumb": {
+   "parts": [
+    "thumb_1_base",
+    "thumb_2_cross",
+    "thumb_3_proximal",
+    "thumb_4_tip"
+   ],
+   "readback_ok": true,
+   "on_bed": true,
+   "inside_bed": true,
+   "estimate_g": 30.0
+  },
+  "plate_5_optional": {
+   "parts": [
+    "stand",
+    "index_4_short",
+    "middle_4_short",
+    "ring_4_short",
+    "little_4_short",
+    "thumb_4_short"
+   ],
+   "readback_ok": true,
+   "on_bed": true,
+   "inside_bed": true,
+   "estimate_g": 64.0
+  }
+ }
+}

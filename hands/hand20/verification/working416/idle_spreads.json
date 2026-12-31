@@ -1,0 +1,42 @@
+{
+  "index": {
+    "scale": 1.0,
+    "idle": {
+      "middle_spread": -1.5,
+      "ring_spread": -0.2,
+      "little_spread": 2.5
+    },
+    "min_sampled_strip_mm": 2.05367625519502,
+    "samples_per_leg": 41
+  },
+  "middle": {
+    "scale": 0.35,
+    "idle": {
+      "index_spread": -0.91,
+      "ring_spread": -0.07,
+      "little_spread": 0.88
+    },
+    "min_sampled_strip_mm": 0.5635198794882317,
+    "samples_per_leg": 41
+  },
+  "ring": {
+    "scale": 1.0,
+    "idle": {
+      "index_spread": -2.6,
+      "middle_spread": -1.5,
+      "little_spread": 2.5
+    },
+    "min_sampled_strip_mm": 1.5931375995975827,
+    "samples_per_leg": 41
+  },
+  "little": {
+    "scale": 1.0,
+    "idle": {
+      "index_spread": -2.6,
+      "middle_spread": -1.5,
+      "ring_spread": -0.2
+    },
+    "min_sampled_strip_mm": 1.5931375995975827,
+    "samples_per_leg": 41
+  }
+}

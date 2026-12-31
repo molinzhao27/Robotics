@@ -1,0 +1,566 @@
+{
+  "app_version": "2.0.0.3",
+  "profiles": {
+    "Anycubic Kobra X 0.4 nozzle": {
+      "version": "1.3.2609.02",
+      "sha256": "baf80d3287e1e863fba29cdfd240b9b5ebc28bd87e1b4d03fc79e53f0009570a"
+    },
+    "0.16mm Standard @Anycubic Kobra X 0.4 nozzle": {
+      "version": "1.3.2512.05",
+      "sha256": "6febc983633cb0f88803a5e5cf39f6f9cd3bcf86004ce620b96d74ca28829c48"
+    },
+    "Anycubic PETG @Anycubic Kobra X 0.4 nozzle": {
+      "version": "1.3.2601.17",
+      "sha256": "5354941954303ba86d38d359f9d3913125b273b92b66576e688a0a2f104039d2"
+    }
+  },
+  "settings": {
+    "layer_height": "0.16",
+    "wall_loops": "4",
+    "sparse_infill_density": "40%",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "enable_prime_tower": "0",
+    "support_on_build_plate_only": "1",
+    "enable_support": "1",
+    "initial_layer_line_width": "0.42",
+    "printer_settings_id": "Anycubic Kobra X 0.4 nozzle",
+    "print_settings_id": "0.16mm Standard @Anycubic Kobra X 0.4 nozzle",
+    "filament_settings_id": "Anycubic PETG @Anycubic Kobra X 0.4 nozzle",
+    "nozzle_diameter": "0.4",
+    "initial_layer_print_height": "0.2",
+    "print_sequence": "by layer",
+    "wall_generator": "classic",
+    "curr_bed_type": "Textured PEI Plate",
+    "support_type": "tree(auto)",
+    "filament_type": "PETG",
+    "nozzle_temperature": "230",
+    "nozzle_temperature_initial_layer": "230",
+    "textured_plate_temp": "75",
+    "elefant_foot_compensation": "0.1"
+  },
+  "errors": [],
+  "coupon_probes": {},
+  "grams": 7.98,
+  "time": "47m 37s",
+  "edge_mm": 49.947,
+  "gap_mm": 4.596,
+  "model_layer_counts": {
+    "index_pip_yoke": 90,
+    "index_spread_yoke": 138,
+    "index_mcp_arm": 39,
+    "index_dip_arm": 39,
+    "index_mcp_bridge": 65,
+    "index_dip_tip": 72
+  },
+  "support_filament_mm": 569.19,
+  "brim_filament_mm": 55.19,
+  "cli_messages": [
+    "calc_exclude_triangles:Unable to create exclude triangles"
+  ],
+  "warnings": [
+    {
+      "msg": "bed_temperature_too_high_than_filament",
+      "level": "1",
+      "error_code": "1000C001"
+    },
+    {
+      "msg": "not_support_traditional_timelapse",
+      "level": "1",
+      "error_code": "1000C003"
+    }
+  ],
+  "reslice": {
+    "grams": 7.97,
+    "time": "47m 40s",
+    "cli_messages": [
+      "calc_exclude_triangles:Unable to create exclude triangles"
+    ]
+  },
+  "project": "links_support.3mf",
+  "project_sha256": "b0c62a833a0a07f5abe55cc31201430465f05ab503423093b504339b6f42d29a",
+  "physical_test": false,
+  "planned_gap_mm": 13.999999999999986,
+  "objects": [
+    {
+      "down_in_stl": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "contact_mm2": 143.449,
+      "poor_contact": false,
+      "mass_over_contact_hull": true,
+      "steep_underside_xy_mm2": 186.29,
+      "island_starts": [],
+      "thin_xy_under_mm": {
+        "0.84": {
+          "area_mm2": 3.8283,
+          "z_mm": 0.1,
+          "xy_box_mm": [
+            1.1726040335228964,
+            23.61157352822234,
+            17.62468122350503,
+            40.07043117242602
+          ]
+        }
+      },
+      "first_slice_mm2": 143.449,
+      "name": "index_pip_yoke",
+      "stl": "index_pip_yoke.stl",
+      "step": "index_pip_yoke.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "cf80bd567db27270ab38201cbc0d66fec366a849a2e149df9c3af9f0dedbf5c3",
+      "volume_mm3": 946.0351,
+      "down_in_source": "-x",
+      "size_mm": [
+        18.8,
+        41.241,
+        14.4
+      ],
+      "watertight": true,
+      "shells": 1,
+      "volume_stl_mm3": 946.1387,
+      "support_review": true,
+      "bed_from_stl": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          53.20788517815454
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          109.37949943542482
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -9.999999406318238e-08
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_bounds_mm": [
+        [
+          53.2079,
+          109.3795,
+          0.0
+        ],
+        [
+          72.0079,
+          150.6205,
+          14.4
+        ]
+      ]
+    },
+    {
+      "down_in_stl": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "contact_mm2": 208.667,
+      "poor_contact": false,
+      "mass_over_contact_hull": true,
+      "steep_underside_xy_mm2": 92.029,
+      "island_starts": [
+        {
+          "z_mm": 3.32,
+          "xy_box_mm": [
+            4.847371578216552,
+            3.2085983711357007,
+            7.347371578216554,
+            15.591551292740213
+          ]
+        }
+      ],
+      "thin_xy_under_mm": {
+        "0.84": {
+          "area_mm2": 1.912,
+          "z_mm": 0.1,
+          "xy_box_mm": [
+            2.7287660657984616,
+            32.721970411658376,
+            13.194743156433105,
+            39.42425030282857
+          ]
+        }
+      },
+      "first_slice_mm2": 208.667,
+      "name": "index_spread_yoke",
+      "stl": "index_spread_yoke.stl",
+      "step": "index_spread_yoke.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "34f66b273c5fa4e01da7d3ec90428d151a155e19ca74911e0f27f7b78d41084a",
+      "volume_mm3": 756.953,
+      "down_in_source": "+z",
+      "size_mm": [
+        13.1947,
+        40.0,
+        22.05
+      ],
+      "watertight": true,
+      "shells": 1,
+      "volume_stl_mm3": 757.0945,
+      "support_review": true,
+      "bed_from_stl": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          86.0052562135963
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          109.37949943542478
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -9.999999406318238e-08
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_bounds_mm": [
+        [
+          86.0079,
+          109.3795,
+          0.0
+        ],
+        [
+          99.2026,
+          149.3795,
+          22.05
+        ]
+      ]
+    },
+    {
+      "down_in_stl": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "contact_mm2": 161.747,
+      "poor_contact": false,
+      "mass_over_contact_hull": true,
+      "steep_underside_xy_mm2": 56.741,
+      "island_starts": [],
+      "thin_xy_under_mm": {
+        "0.84": {
+          "area_mm2": 1.912,
+          "z_mm": 0.1,
+          "xy_box_mm": [
+            0.0,
+            0.5757515895559557,
+            10.465975805825941,
+            7.278027351208127
+          ]
+        }
+      },
+      "first_slice_mm2": 161.747,
+      "name": "index_mcp_arm",
+      "stl": "index_mcp_arm.stl",
+      "step": "index_mcp_arm.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "080d668f8ac3c14d5379ce9d06260840aa4ab86e8c78f9b7ed73a3ca64a622a9",
+      "volume_mm3": 473.6878,
+      "down_in_source": "+x",
+      "size_mm": [
+        13.1947,
+        23.95,
+        6.3
+      ],
+      "watertight": true,
+      "shells": 1,
+      "volume_stl_mm3": 473.6139,
+      "support_review": true,
+      "bed_from_stl": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          113.19999949482663
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          109.37949943542479
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -8.881784197001252e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_bounds_mm": [
+        [
+          113.2026,
+          109.3795,
+          0.0
+        ],
+        [
+          126.3974,
+          133.3295,
+          6.3
+        ]
+      ]
+    },
+    {
+      "down_in_stl": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "contact_mm2": 161.747,
+      "poor_contact": false,
+      "mass_over_contact_hull": true,
+      "steep_underside_xy_mm2": 56.741,
+      "island_starts": [],
+      "thin_xy_under_mm": {
+        "0.84": {
+          "area_mm2": 1.912,
+          "z_mm": 0.1,
+          "xy_box_mm": [
+            0.0,
+            0.5757515895559557,
+            10.465975805825941,
+            7.278027351208127
+          ]
+        }
+      },
+      "first_slice_mm2": 161.747,
+      "name": "index_dip_arm",
+      "stl": "index_dip_arm.stl",
+      "step": "index_dip_arm.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "f8d378f94a2193c4ce2a02b75216c61d2f7a5f24dce81438670d69a75a8d8e48",
+      "volume_mm3": 473.6878,
+      "down_in_source": "+x",
+      "size_mm": [
+        13.1947,
+        23.95,
+        6.3
+      ],
+      "watertight": true,
+      "shells": 1,
+      "volume_stl_mm3": 473.6139,
+      "support_review": true,
+      "bed_from_stl": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          140.39474277605694
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          109.37949943542476
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -8.881784197001252e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_bounds_mm": [
+        [
+          140.3974,
+          109.3795,
+          0.0
+        ],
+        [
+          153.5921,
+          133.3295,
+          6.3
+        ]
+      ]
+    },
+    {
+      "down_in_stl": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "contact_mm2": 111.301,
+      "poor_contact": false,
+      "mass_over_contact_hull": true,
+      "steep_underside_xy_mm2": 49.07,
+      "island_starts": [],
+      "thin_xy_under_mm": {},
+      "first_slice_mm2": 138.238,
+      "name": "index_mcp_bridge",
+      "stl": "index_mcp_bridge.stl",
+      "step": "index_mcp_bridge.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "29ac84bf35a10e6715893eabcd555bcd1f9b7e185232a5728bae54354e0b1d3b",
+      "volume_mm3": 1571.8457,
+      "down_in_source": "-z",
+      "size_mm": [
+        11.6,
+        23.864,
+        10.4
+      ],
+      "watertight": true,
+      "shells": 1,
+      "volume_stl_mm3": 1572.0056,
+      "support_review": true,
+      "bed_from_stl": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          167.59211415890607
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          109.37949943542479
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0000000116860974e-07
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_bounds_mm": [
+        [
+          167.5921,
+          109.3795,
+          0.0
+        ],
+        [
+          179.1921,
+          133.2435,
+          10.4
+        ]
+      ]
+    },
+    {
+      "down_in_stl": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "contact_mm2": 101.105,
+      "poor_contact": false,
+      "mass_over_contact_hull": true,
+      "steep_underside_xy_mm2": 44.257,
+      "island_starts": [],
+      "thin_xy_under_mm": {},
+      "first_slice_mm2": 113.986,
+      "name": "index_dip_tip",
+      "stl": "index_dip_tip.stl",
+      "step": "index_dip_tip.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "91c456d11e29d58b8b67691513b8ea49a117a0e7e2ec8c5f811d57e00e519d1b",
+      "volume_mm3": 1216.3849,
+      "down_in_source": "-z",
+      "size_mm": [
+        13.6,
+        10.26,
+        11.6
+      ],
+      "watertight": true,
+      "shells": 1,
+      "volume_stl_mm3": 1215.5906,
+      "support_review": true,
+      "bed_from_stl": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          193.19211444037575
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          109.37949943542479
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.0000000116860974e-07
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bed_bounds_mm": [
+        [
+          193.1921,
+          109.3795,
+          0.0
+        ],
+        [
+          206.7921,
+          119.6395,
+          11.6
+        ]
+      ]
+    }
+  ]
+}

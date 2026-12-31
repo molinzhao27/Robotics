@@ -1,0 +1,11 @@
+board,refs,qty,part,fitted,status
+interposer,PCB,1,46 x 30 x 1.2 mm two-layer FR-4,yes,Provisional artwork. No fabrication release. EDC-343906-21-04 0.1 mm stencil (no 1.0 mm PCB limit); <=0.02 mm warpage and 250 C/2-cycle reflow required
+interposer,J1-J10,10,DF57H-4P-1.2V(21),yes,Hirose SMT header (tin). Verified against EDC-343906-21-04 Rev 0; UL 29 V AC/DC and +75 C max incl self-heating; 30 cycles; no live mating
+interposer,H1-H4,4,M2 screw and Ø5 x 0.5 insulating washer,palm,Palm owns this hardware. Keep everything within Ø5
+harness,plug option A,10,DF57H-4S-1.2C,mates J1-J10,Suits Slim. 28 to 34 AWG; max loose body 6.05 x 4.80 x 1.35 mm + wire exit. Never reuse after extraction
+harness,contact option A,40,DF57-2830SCF,in plug A,28 to 30 AWG; jacket 0.50 to 0.63 mm. No Hirose pre-crimped leads; contract AP105 crimp (HT305 hand tool UL1571-only ~$2305)
+harness,plug option B,10,DF57AH-4S-1.2C,mates J1-J10,Baseline alternative. 26 to 28 AWG; max loose body 6.05 x 4.80 x 1.55 mm. Do not combine with option A
+harness,contact option B,40,DF57-2628SCF(41),in plug B,Jacket up to 0.88 mm (exceeds 0.80 mm Slim limit). Press applicator AP105-DF57-2628S only
+tap,PCB,20,11.6 x 7.6 x 0.4 mm two-layer FR-4,optional,Bench test interconnect. Not fitted to a motor
+tap,W1-W6,6,Wire lap pads on the board,no part,W1 trunk in. W2 trunk out. W3 to W6 tails
+tap,JP1-JP4,4,Open solder bridges on the board,no part,Leave open until each motor contact is verified on a single sample

@@ -1,0 +1,24 @@
+{
+ "schema": "contour.profile.v0.1", "handedness": "right", "units": {"length": "mm", "angle": "degree"},
+ "status": "Packaging candidate. No actuator, gear, bearing, wire or lead sample measured.",
+ "digits": {
+  "index":  {"mcp": [-27.2, 92.55, 0.63],  "side": -1,  "lengths": [46.06, 25.24, 24.61], "r_wire": [8.9, 8.3, 7.2], "d_mcp": 11.4, "d_pip": 11.0},
+  "middle": {"mcp": [-5.7, 94.76, 1.47],   "side": -1,  "lengths": [49.96, 27.34, 26.19], "r_wire": [8.9, 8.3, 7.2], "d_mcp": 11.4, "d_pip": 11.0},
+  "ring":   {"mcp": [15.8, 90.24, 0.0],    "side": -1, "lengths": [45.78, 25.49, 23.86], "r_wire": [8.9, 8.3, 7.2], "d_mcp": 11.4, "d_pip": 11.0},
+  "little": {"mcp": [37.3, 79.40, -3.68],  "side": 1,  "lengths": [35.97, 17.77, 21.45], "r_wire": [5.4, 7.7, 7.2], "d_mcp": 14.0, "d_pip": 10.4},
+  "thumb":  {"opposition": [-34, 21, -4], "yaw": 40, "tilt": 20, "cmc_offset": [0, 24, -10], "roll": -70, "lengths": [24.378, 30.815, 28.396]}
+ },
+ "spread_pivot_local": {"x": -6.5, "y": -24.0},
+ "limits": {
+  "spread": {"index": [-16, 6], "middle": [-9, 9], "ring": [-6, 12], "little": [-3, 18]},
+  "mcp": {"index": [-5, 95], "middle": [-5, 95], "ring": [-5, 95], "little": [-5, 87]},
+  "pip": [0, 110], "dip": [0, 80], "spread_closing_max": 1.0,
+  "thumb": {"opposition": [-20, 83.5], "cmc": [-15, 65], "mcp": [0, 75], "ip": [0, 80]}
+ },
+ "drum_radius": 9.5, "wire_diameter": 0.45,
+ "gear": {"type": "straight bevel, shaft angle 90", "module_outer": 0.5, "teeth": [20, 20], "face": 2.3, "pressure_angle": 20,
+          "pitch_radius_outer": 5.0, "cone_distance": 7.0711, "normal_backlash": [0.02, 0.04], "torque_cap_Nm": 0.55},
+ "pcb": {"size": [46, 30, 1.2], "connector": [7.4, 6.0, 3.0], "connector_x": [-16, -8, 0, 8, 16], "connector_y": [-11.5, 11.5],
+         "holes_xy": [[-20, -5], [-20, 5], [20, -5], [20, 5]], "hole_diameter": 2.4},
+ "wrist": {"outline_xz": [60, 31], "corner_radius": 7, "bolts": "4 x M3", "bolt_xz": [[-18, -8], [-18, 8], [18, -8], [18, 8]]}
+}

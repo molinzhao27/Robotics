@@ -1,0 +1,5 @@
+(version 1)
+# Provisional geometry floors. They are not current ratings.
+(rule feed_width
+  (condition "A.NetClass == 'FEED' && A.Type == 'Track'")
+  (constraint track_width (min 0.6mm)))

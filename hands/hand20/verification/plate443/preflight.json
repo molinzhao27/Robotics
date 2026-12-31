@@ -1,0 +1,14 @@
+{
+  "variant": "mechanical",
+  "part_count": 443,
+  "solved_looms": 25,
+  "wire_stamp": "0ba8aacb2a20a409",
+  "bank_sha256": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+  "wire_metadata_sha256": "5d5bf0a7983a2b768193e43ca7cdfaa7afe4363f952027fcf12952a37cc46618",
+  "manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+  "profile_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+  "waypoints_sha256": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "reach_key": "55246f209a0b5f165742d7a86aae989973b92efd29ecc894e9ee30917466ec93",
+  "motor_approval": false,
+  "phase": "preflight"
+}

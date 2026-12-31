@@ -1,0 +1,83 @@
+{
+  "schema": "hand20.compact_actuators.v1",
+  "checked": "2026-12-30",
+  "units": {"length": "mm", "torque": "N.m", "mass": "g", "speed": "rpm"},
+  "note": "Transcribed from manufacturer drawings and tables. No sample measured. width = extent along the joint axis of the actuator alone. behind = joint axis to far end of the body. head = radius or reach of the body past the joint axis on the other side.",
+  "actuators": {
+    "J1506": {
+      "maker": "Mosrac", "layout": "coaxial", "width": 19.10, "depth": 16.0, "behind": 8.0, "head": 8.0,
+      "rated_torque": 0.35, "torque_basis": "table 'rated'", "peak_torque": 0.90, "rated_rpm": 150, "max_rpm": 200, "mass": 26, "bus": "RS485",
+      "source": "https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.pdf"
+    },
+    "K1406": {
+      "maker": "Mosrac", "layout": "parallel offset, output at one end", "width": 17.30, "width_body": 15.10, "width_motor_end": 15.70,
+      "depth": 14.2, "behind": 21.34, "head": 7.1, "axis_offset": 14.24,
+      "horn": {"diameter": 3.8, "across_flat": 3.1, "flat_height": 1.10, "projection": 1.5},
+      "rear_pins": {"diameter": 1.5, "projection": 0.7, "coaxial_with": ["output", "motor"]},
+      "motor_step_from_output_axis": 6.8,
+      "mounting": "3 x M1.4x0.3 depth 1.5 on R5.5 (motor end, horn side); 4 x M1.4x0.3 depth 2.0 on the two depth faces, 7.12 from the output axis",
+      "rated_torque": 0.25, "torque_basis": "table 'rated'", "peak_torque": 0.60, "rated_rpm": 100, "max_rpm": 200, "ratio": 83, "mass": 43, "bus": "RS485", "voltage": "24",
+      "source": "https://www.mosrac.com/uploads/pdf/mosrac-k1406-motor-catalog.pdf",
+      "step": "https://www.mosrac.com/uploads/pdf/mosrac-k1406-motor-catalog.zip",
+      "page": "https://www.mosrac.com/products/dexterous-hand-modules/k14-series-micro-servo.html",
+      "drawing_id": "K14282000000 V1.0, 2026-12-04",
+      "sha256": {"drawing": "dd81f1fdfdc7b27ea23643e7bbdf65bceb627478ee8d47c2df148f327204ee27", "step_zip": "978386284bd5af1dcc458b2bf191a596e435a8316df0d75e6d01e77f69e5b0b1"},
+      "conflicts": [
+        "Table says 14*19*28 and overall height 19.1. Drawing and STEP both give 17.30 including horn and pins.",
+        "Mass 43 g in the table, 40 g in the drawing title block. 43 used.",
+        "Height 19.1, 0.7 arcmin accuracy, 3 arcmin backlash and IP51 equal the J1506 table, so they may be copied. Do not rely on them."
+      ],
+      "unpublished": ["wire exit and connector", "encoder type and side", "output bearing load", "what retains a part on the horn (STEP shows no thread)", "backdrive torque"]
+    },
+    "JRM-C1524.6": {
+      "maker": "Joy-Motion (Zhuoyu)", "layout": "lengthwise, bevel to a cross shaft held at both ends", "width": 15.0, "depth": 15.0, "behind": 28.15, "head": 2.75, "series_pitch": 35.05,
+      "output": "Ø2 h6 cross shaft, 1.70 across flat, fork 10.40 wide, mating ears close at Ø15",
+      "rated_torque": 0.10, "torque_basis": "long-term continuous, 25 C (0.11 for 20 min)", "peak_torque": 0.30, "peak_basis": "< 2 s", "rated_rpm": 40, "max_rpm": 40, "ratio": 30, "mass": 25,
+      "bus": "RS485 or CAN, driver inside, 14-bit single-turn absolute", "voltage": "12/24", "leads": "loose leads, slot in the rear face",
+      "source": "https://joy-motion.com.cn/product/details/70", "drawing": "https://joy-motion.com.cn/uploads/20261014/bdd1bbca81a573615c26b31c2d30c6c0.png",
+      "sha256": {"drawing": "e9099cdb5873c4f6cefa41a0066e0f21d6517938625cea7981837d5de6f7504b"},
+      "unpublished": ["bearing load", "bevel backlash", "backdrive torque", "3D model"]
+    },
+    "JRM-C1726.3": {
+      "maker": "Joy-Motion (Zhuoyu)", "layout": "lengthwise, bevel to a cross shaft held at both ends", "width": 17.0, "depth": 17.0, "behind": 30.30, "head": 3.5, "series_pitch": 38.0,
+      "output": "Ø2.5 h6 cross shaft, 2.05 across flat, fork 13.0 wide",
+      "rated_torque": 0.11, "torque_basis": "long-term continuous, 25 C (0.15 for 20 min)", "peak_torque": 0.35, "peak_basis": "< 2 s", "rated_rpm": 48, "max_rpm": 48, "ratio": 30.25, "mass": 27,
+      "bus": "RS485 or CAN, driver inside, 14-bit single-turn absolute", "voltage": "12/24", "leads": "loose leads, 0.3 m",
+      "source": "https://joy-motion.com.cn/product/details/70", "drawing": "https://joy-motion.com.cn/uploads/20261014/91b0a04d060bf6608b2672e08576d434.png",
+      "sha256": {"drawing": "85ab38723bd5b81e2668452088fe6357ef7e7a3d2adc8bc4344783385f0cff50"},
+      "conflicts": ["Table prints 72 V in the current rows and 12/24 V in the voltage row."],
+      "unpublished": ["bearing load", "bevel backlash", "backdrive torque", "3D model"]
+    },
+    "JRM-C2032": {
+      "maker": "Joy-Motion (Zhuoyu)", "layout": "lengthwise, bevel to a cross shaft held at both ends", "width": 20.0, "depth": 20.0, "behind": 36.40, "head": 3.6, "series_pitch": 42.9,
+      "rated_torque": 0.20, "torque_basis": "long-term continuous, 25 C (0.25 for 20 min)", "peak_torque": 0.60, "peak_basis": "< 2 s", "rated_rpm": 48, "max_rpm": 48, "ratio": 30.25, "mass": 40,
+      "bus": "RS485 or CAN, driver inside", "voltage": "12/24",
+      "source": "https://joy-motion.com.cn/product/details/70", "drawing": "https://joy-motion.com.cn/uploads/20261014/22da7292c76bcd33e9f8527ade7b7cdc.png",
+      "sha256": {"drawing": "b823c16e324aaaf4c63a12b7603ec6acf1158af8d2d67194dd406280c27dfb79"}
+    },
+    "XJ10": {
+      "maker": "ABASS Motion", "layout": "lengthwise Ø10 gearmotor, right-angle output head", "width": 16.0, "width_body": 12.0, "depth": 15.0, "behind": 34.70, "head": 5.3,
+      "output": "Ø4 cross shaft, ends 16.0 apart, 1.5 x 1.0 slot",
+      "rated_torque": 0.12, "torque_basis": "table 'rated'", "peak_torque": 0.77, "peak_basis": "stall", "rated_rpm": 36, "max_rpm": 38.6, "ratio": 500, "mass": 20,
+      "bus": "table gives CAN for the QJS family; the 40 mm drawing shows leads only", "voltage": "12",
+      "source": "https://abassmotion.com/wp-content/uploads/2026/12/abass-motion-dexterous-hand-joint-modules-catalogue-1211.pdf",
+      "sha256": {"catalogue": "a69995d0bf2bcb9b00d3926679cfc02822181c465beb328ad41193f9bc41544b"},
+      "conflicts": ["Sold as naturally backdrivable, yet the ratio is 500:1 and peak efficiency 15.2 %. Treat backdriving as unproven."],
+      "unpublished": ["whether an encoder and driver fit inside the 40 mm", "bearing load", "total mass basis (table row is gearbox weight)"]
+    },
+    "X16S-IDC": {
+      "maker": "VAXOR", "layout": "coaxial", "width": 22.45, "depth": 16.1, "behind": 13.9, "head": 8.05,
+      "rated_torque": 0.20, "torque_basis": "continuous stall, 50:1, 130 C case", "peak_torque": 0.37, "rated_rpm": 40, "max_rpm": 70, "ratio": 50, "mass": 23.9, "bus": "CAN FD, driver inside", "voltage": "12-16",
+      "rpm_basis": "motor nominal <= 2000 and no-load <= 3500 divided by 50",
+      "source": "https://www.vaxor-motor.com/MicroJointActuator/micro-joint-actuator-x16-integrated-drive-control.html",
+      "sha256": {"catalogue": "fadbe4608a2612e803d94819b340c500f3c57ef24cf19db1f2b9966ea848af17"}
+    },
+    "X16S": {
+      "maker": "VAXOR", "layout": "coaxial", "width": 20.85, "depth": 16.0, "behind": 12.5, "head": 8.0,
+      "rated_torque": 0.20, "torque_basis": "continuous stall, 50:1, 130 C case", "peak_torque": 0.40, "rated_rpm": 40, "max_rpm": 70, "ratio": 50, "mass": 24.3, "bus": "none, needs an external driver, SPI encoder", "voltage": "12/24",
+      "rpm_basis": "motor nominal <= 2000 and no-load <= 3500 divided by 50",
+      "source": "https://www.vaxor-motor.com/MicroJointActuator/micro-joint-actuator-x16.html",
+      "sha256": {"catalogue": "6e6f20da8ab0a3f3942e9543befa7a3ee18529b83ec45cc04f6f3dae14c903fa"}
+    }
+  }
+}

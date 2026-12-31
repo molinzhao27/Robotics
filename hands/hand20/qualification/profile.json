@@ -1,0 +1,20 @@
+{
+  "basis": "HAND20 v1 drawing proxy, unmeasured. Ear band measured from output extremity.",
+  "diameter_mm": 16,
+  "length_mm": 19.1,
+  "ear_band_from_output_mm": [7.3, 8.8],
+  "ear_box_mm": [16, 16],
+  "rear_keepout_mm": 3.15,
+  "seat_diametral_clearance_mm": 0.4,
+  "peg_diametral_clearance_mm": 0.4,
+  "pivot_diametral_clearance_mm": 0.3,
+  "stator_witness_pcd_mm": 19.2,
+  "stator_witness_hole_mm": 1.9,
+  "uncertainty_mm": {
+    "diameter": null,
+    "length": null,
+    "ear_box_each_span": null,
+    "each_band_station": null,
+    "seat_print_diameter": null
+  }
+}

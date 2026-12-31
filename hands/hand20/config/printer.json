@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0",
+  "verified_date": "2026-12-30",
+  "target_project": "HAND20",
+  "printer": {
+    "model": "Anycubic Kobra X",
+    "machine_tech": "FFF",
+    "architecture": "open_frame_bedslinger_direct_drive",
+    "extrusion_type": "Direct Drive (short distance extrusion)",
+    "firmware": "Kobra OS",
+    "gcode_flavor": "klipper",
+    "enclosure": false,
+    "active_chamber_heating": false,
+    "active_drying_builtin": false,
+    "active_drying_note": "Not supported natively; requires optional ACE 2 Pro unit.",
+    "multi_color": {
+      "native_colors": 4,
+      "technology": "ACE GEN 2 (integrated top-mounted 4-spool holder with 4 PTFE tubes to printhead)",
+      "max_colors": 19,
+      "max_colors_hardware": "4x ACE 2 Pro + three 8-color filament hubs + one 2-color filament hub",
+      "single_extruder_multi_material": true,
+      "purge_in_prime_tower_default": false
+    },
+    "build_plate": "PEI Spring Steel Build Plate",
+    "support_multi_bed_types": true,
+    "leveling": "LeviQ 3.0 Auto-leveling, automatic Z-Offset, Area Leveling",
+    "pressure_advance_supported": true,
+    "flow_calibration_supported": true,
+    "camera": "720P HD Camera (AI spaghetti detection, foreign object detection)",
+    "machine_dimensions_mm": {
+      "product_page": [455.4, 445.3, 461.3],
+      "user_manual": [441.5, 448.8, 451.3],
+      "user_manual_max_envelope_with_spool_and_bed_travel": [450.0, 540.0, 680.0]
+    },
+    "machine_weight_kg": 9.5,
+    "rated_power_w": 1450,
+    "power_input_manual": "110V~, 60Hz"
+  },
+  "volume_mm": {
+    "nominal": [260.0, 260.0, 260.0],
+    "slicer_printable_area": [
+      [0.0, 0.0],
+      [260.0, 0.0],
+      [260.0, 260.0],
+      [0.0, 260.0]
+    ],
+    "slicer_printable_height_mm": 260.0,
+    "slicer_bed_exclude_area": [],
+    "proven_cli_bed_mm": 260.0,
+    "proven_cli_part_gap_mm": 8.0,
+    "extruder_clearance_mm": {
+      "nozzle_0p4_radius": 65.0,
+      "other_nozzles_radius": 60.0,
+      "height_to_rod": 30.0,
+      "height_to_lid": 250.0
+    }
+  },
+  "nozzle": {
+    "assumed_default_diameter_mm": 0.4,
+    "assumed_default_material": "hardened_steel",
+    "max_temperature_c": 300,
+    "single_nozzle": true,
+    "nozzle_volume_mm3_slicer": 79,
+    "supported_diameters": {
+      "0.25": {
+        "material": "brass",
+        "min_layer_height_mm": 0.05,
+        "max_layer_height_mm": 0.18,
+        "machine_profile": "Anycubic Kobra X 0.25 nozzle.json",
+        "profile_version": "1.3.2601.17"
+      },
+      "0.4": {
+        "material": "hardened_steel",
+        "preinstalled": true,
+        "min_layer_height_mm": 0.08,
+        "max_layer_height_mm": 0.28,
+        "machine_profile": "Anycubic Kobra X 0.4 nozzle.json",
+        "profile_version": "1.3.2609.02"
+      },
+      "0.6": {
+        "material": "hardened_steel",
+        "min_layer_height_mm": 0.12,
+        "max_layer_height_mm": 0.42,
+        "machine_profile": "Anycubic Kobra X 0.6 nozzle.json",
+        "profile_version": "1.3.2601.17"
+      },
+      "0.8": {
+        "material": "hardened_steel",
+        "min_layer_height_mm": 0.16,
+        "max_layer_height_mm": 0.56,
+        "machine_profile": "Anycubic Kobra X 0.8 nozzle.json",
+        "profile_version": "1.3.2601.17"
+      }
+    }
+  },
+  "limits": {
+    "nozzle_max_temperature_c": 300,
+    "bed_max_temperature_c": 100,
+    "manufacturer_print_speed_mm_s": {
+      "recommended": 300,
+      "max": 600
+    },
+    "manufacturer_acceleration_mm_s2": {
+      "recommended": 10000,
+      "max": 20000
+    },
+    "slicer_0p4_machine_limits": {
+      "max_speed_x_mm_s": 450,
+      "max_speed_y_mm_s": 450,
+      "max_speed_z_mm_s": 12,
+      "max_speed_e_mm_s": 250,
+      "max_acceleration_x_mm_s2": 10000,
+      "max_acceleration_y_mm_s2": 10000,
+      "max_acceleration_z_mm_s2": 1000,
+      "max_acceleration_e_mm_s2": 6500,
+      "max_acceleration_extruding_mm_s2": 6500,
+      "max_acceleration_retracting_mm_s2": 6500,
+      "max_acceleration_travel_mm_s2": 10000,
+      "max_jerk_x_mm_s": 20,
+      "max_jerk_y_mm_s": 20,
+      "max_jerk_z_mm_s": 20,
+      "max_jerk_e_mm_s": 1,
+      "default_retraction_length_mm": 0.8,
+      "default_retraction_speed_mm_s": 30,
+      "default_deretraction_speed_mm_s": 30,
+      "default_z_hop_mm": 0.4,
+      "default_z_hop_type": "Slope Lift",
+      "auxiliary_fan": false
+    }
+  },
+  "materials": {
+    "manufacturer_spec_table": [
+      "PLA",
+      "PETG",
+      "TPU",
+      "PVA",
+      "PLA-CF",
+      "PETG-CF",
+      "ASA"
+    ],
+    "manufacturer_faq_q2_single_material": [
+      "PLA",
+      "PETG",
+      "TPU (95A)",
+      "TPU (64D)",
+      "TPU (68D)",
+      "PVA",
+      "ABS"
+    ],
+    "manufacturer_faq_q2_multi_material": [
+      "PLA + TPU (68D)",
+      "PLA + PVA",
+      "TPU (68D) + TPU (68D)"
+    ],
+    "flexible_filament_path": {
+      "tpu_68d_for_ace": {
+        "shore_hardness": "68D",
+        "manufacturer_naming": "TPU 68D (spool label 'TPU for ACE' is identical per Anycubic FAQ)",
+        "ace_2_pro_compatible": true,
+        "multi_material_supported": [
+          "PLA + TPU (68D)",
+          "TPU (68D) + TPU (68D)"
+        ],
+        "recommended_nozzle_size_mm": ">=0.4",
+        "drying_before_use": "Required",
+        "hotbed_glue_required": false,
+        "white_color_available": true,
+        "white_color_name": "White",
+        "white_color_hex": "#F1F0ED",
+        "manufacturer_nozzle_temp_c": [210, 250],
+        "manufacturer_bed_temp_c": [35, 60],
+        "manufacturer_speed_mm_s": [40, 250],
+        "slicer_0p4_profile": "Anycubic TPU for ACE @Anycubic Kobra X 0.4 nozzle.json",
+        "slicer_0p4_version": "1.3.2512.05",
+        "slicer_0p4_settings": {
+          "nozzle_temp_c": 205,
+          "nozzle_temp_initial_layer_c": 215,
+          "textured_plate_temp_c": 60,
+          "max_volumetric_speed_mm3_s": 8.0,
+          "retraction_length_mm": 1.2,
+          "flow_ratio": 0.98,
+          "enable_pressure_advance": true,
+          "pressure_advance": 0.04,
+          "fan_min_percent": 80,
+          "fan_max_percent": 100
+        }
+      },
+      "tpu_95a": {
+        "shore_hardness": "95A",
+        "manufacturer_naming": "TPU 95A (formerly labeled 'TPU')",
+        "ace_2_pro_compatible": false,
+        "single_material_supported": true,
+        "feed_path_guidance": "Single-material direct-drive path only; do not route through ACE 2 Pro multi-material box. Anycubic TPU 95A FAQ warns that friction between TPU 95A and PTFE tubing can stretch/thin filament and cause bubbles, recommending direct feed into the extruder if that occurs.",
+        "recommended_nozzle_size_mm": ">=0.4",
+        "drying_before_use": "Required",
+        "hotbed_glue_required": false,
+        "white_color_available": true,
+        "white_color_name": "Milky White",
+        "white_color_hex": "#E9E9E7",
+        "manufacturer_nozzle_temp_c": [200, 230],
+        "manufacturer_bed_temp_c": [30, 65],
+        "manufacturer_speed_mm_s": [40, 210],
+        "manufacturer_max_volumetric_speed_mm3_s": 12.0,
+        "slicer_0p4_profile": "Anycubic TPU 95A @Anycubic Kobra X 0.4 nozzle.json",
+        "slicer_0p4_version": "1.3.2511.07",
+        "slicer_0p4_settings": {
+          "nozzle_temp_c": 205,
+          "nozzle_temp_initial_layer_c": 215,
+          "textured_plate_temp_c": 60,
+          "max_volumetric_speed_mm3_s": 3.2,
+          "retraction_length_mm": null,
+          "flow_ratio": 1.0,
+          "enable_pressure_advance": false,
+          "pressure_advance": 0.03,
+          "fan_min_percent": 80,
+          "fan_max_percent": 100
+        }
+      },
+      "tpu_64d": {
+        "shore_hardness": "64D",
+        "single_material_supported": true,
+        "ace_2_pro_compatible": null,
+        "slicer_0p4_profile": null,
+        "note": "Named in Kobra X FAQ Q2 for single-material printing; no dedicated preset in AnycubicSlicerNext 2.0.0.3."
+      },
+      "tpu_softer_than_95a": {
+        "supported": null,
+        "note": "Not listed in official Kobra X specifications or bundled AnycubicSlicerNext profiles."
+      }
+    },
+    "slicer_0p4_key_presets": {
+      "Anycubic PLA @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2609.02",
+        "filament_type": "PLA",
+        "nozzle_temp_c": 205,
+        "nozzle_temp_initial_c": 215,
+        "textured_plate_temp_c": 60,
+        "max_volumetric_speed_mm3_s": 13.0,
+        "retraction_length_mm": 1.3,
+        "flow_ratio": 0.96,
+        "pressure_advance": 0.036
+      },
+      "Anycubic PLA+ @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2512.05",
+        "filament_type": "PLA",
+        "nozzle_temp_c": 205,
+        "nozzle_temp_initial_c": 215,
+        "textured_plate_temp_c": 60,
+        "max_volumetric_speed_mm3_s": 18.0,
+        "retraction_length_mm": 0.8,
+        "flow_ratio": 0.98,
+        "pressure_advance": 0.05
+      },
+      "Anycubic PETG @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2601.17",
+        "filament_type": "PETG",
+        "nozzle_temp_c": 230,
+        "nozzle_temp_initial_c": 230,
+        "textured_plate_temp_c": 75,
+        "temperature_vitrification_c": 60,
+        "max_volumetric_speed_mm3_s": 8.0,
+        "retraction_length_mm": null,
+        "flow_ratio": 0.96,
+        "pressure_advance": 0.04,
+        "quirk": "Triggers slicer warning 'bed_temperature_too_high_than_filament' because textured_plate_temp (75 C) > temperature_vitrification (60 C)."
+      },
+      "Generic PETG @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2601.30",
+        "filament_type": "PETG",
+        "nozzle_temp_c": 230,
+        "nozzle_temp_initial_c": 230,
+        "textured_plate_temp_c": 75,
+        "temperature_vitrification_c": 60,
+        "max_volumetric_speed_mm3_s": 8.0,
+        "retraction_length_mm": null,
+        "flow_ratio": 0.96,
+        "pressure_advance": 0.04
+      },
+      "Anycubic PVA @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2512.05",
+        "filament_type": "PVA",
+        "soluble": true,
+        "is_support": true,
+        "nozzle_temp_c": 205,
+        "nozzle_temp_initial_c": 215,
+        "textured_plate_temp_c": 60,
+        "max_volumetric_speed_mm3_s": 5.0,
+        "retraction_length_mm": 0.8,
+        "flow_ratio": 0.98,
+        "pressure_advance": 0.045
+      },
+      "Anycubic PLA-CF @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2605.29",
+        "filament_type": "PLA-CF",
+        "nozzle_temp_c": 205,
+        "nozzle_temp_initial_c": 215,
+        "textured_plate_temp_c": 65,
+        "max_volumetric_speed_mm3_s": 8.0,
+        "retraction_length_mm": 0.8,
+        "flow_ratio": 1.0,
+        "pressure_advance": 0.056
+      },
+      "Anycubic PETG-CF @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2605.29",
+        "filament_type": "PETG-CF",
+        "nozzle_temp_c": 230,
+        "nozzle_temp_initial_c": 230,
+        "textured_plate_temp_c": 75,
+        "max_volumetric_speed_mm3_s": 8.0,
+        "retraction_length_mm": null,
+        "flow_ratio": 0.94,
+        "pressure_advance": 0.1,
+        "quirk": "nozzle_temperature (230 C) is below nozzle_temperature_range_low (240 C) in stock preset."
+      },
+      "Anycubic ABS @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2601.17",
+        "filament_type": "ABS",
+        "nozzle_temp_c": 205,
+        "nozzle_temp_initial_c": 215,
+        "nozzle_temp_range_c": [230, 280],
+        "textured_plate_temp_c": 100,
+        "max_volumetric_speed_mm3_s": 10.0,
+        "quirk": "Stock preset sets nozzle_temperature=205 C / initial=215 C (below its own 230-280 C range) and fan 80-100% on an open-frame printer; do not use unmodified."
+      },
+      "Anycubic ASA @Anycubic Kobra X 0.4 nozzle.json": {
+        "version": "1.3.2601.17",
+        "filament_type": "ASA",
+        "nozzle_temp_c": 205,
+        "nozzle_temp_initial_c": 215,
+        "nozzle_temp_range_c": [230, 280],
+        "textured_plate_temp_c": 100,
+        "max_volumetric_speed_mm3_s": 8.0,
+        "quirk": "Stock preset sets nozzle_temperature=205 C / initial=215 C (below its own 230-280 C range) and fan 80-100% on an open-frame printer; do not use unmodified."
+      }
+    }
+  },
+  "slicer_cli": {
+    "app_path": "/Applications/AnycubicSlicerNext.app",
+    "binary_path": "/Applications/AnycubicSlicerNext.app/Contents/MacOS/AnycubicSlicerNext",
+    "app_version": "2.0.0.3",
+    "profiles_root": "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic",
+    "system_profiles_mirror": "~/Library/Application Support/AnycubicSlicerNext/system/Anycubic",
+    "profiles_inventory_counts": {
+      "machine": 5,
+      "process": 24,
+      "filament": 47
+    },
+    "proven_reference_script": "hands/personal/printing/check_slicing.py",
+    "proven_sandbox_prefix": [
+      "sandbox-exec",
+      "-p",
+      "(version 1)(allow default)(deny network*)"
+    ],
+    "proven_base_flags": [
+      "--debug",
+      "1",
+      "--datadir",
+      "<tmp_dir>/data",
+      "--slice",
+      "0",
+      "--outputdir",
+      "<tmp_dir>"
+    ],
+    "proven_load_flags": [
+      "--load-settings",
+      "<machine_json>;<process_json>",
+      "--load-filaments",
+      "<filament_json>",
+      "--load-filament-ids",
+      "<comma_separated_1s>",
+      "--arrange",
+      "0",
+      "--export-3mf",
+      "<plate_name>.3mf"
+    ],
+    "proven_timeout_s": 240,
+    "proven_default_presets": {
+      "machine": "machine/Anycubic Kobra X 0.4 nozzle.json",
+      "process": "process/0.16mm Standard @Anycubic Kobra X 0.4 nozzle.json",
+      "filament_structural": "filament/Anycubic PETG @Anycubic Kobra X 0.4 nozzle.json"
+    },
+    "proven_structural_process_overrides": {
+      "layer_height": "0.16",
+      "wall_loops": "4",
+      "sparse_infill_density": "40%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "enable_prime_tower": "0",
+      "support_on_build_plate_only": "1"
+    },
+    "known_slicer_warnings": [
+      "bed_temperature_too_high_than_filament",
+      "not_support_traditional_timelapse"
+    ]
+  },
+  "material_safety_notice": "No biocompatibility, skin-contact, or toxicity safety claims are made here. Verify authoritative manufacturer MSDS, REACH, and RoHS sheets for any chosen filament before human-contact or safety-critical use.",
+  "unknowns": [
+    "Physical unit hardware state: unverified whether the user's Kobra X currently has the factory 0.4 mm hardened steel nozzle installed or an optional 0.25/0.6/0.8 mm nozzle.",
+    "ACE 2 Pro availability: unverified whether an optional ACE 2 Pro active dryer/multi-material unit is owned or connected to this Kobra X.",
+    "Physical bed edge usable margin: slicer defines 0..260 mm with empty bed_exclude_area, but exact physical keep-out for firmware G9111 prime/probe line on hardware is not documented in the manual.",
+    "TPU 95A feeding via top-mounted Kobra X PTFE tubes vs direct bypass: Anycubic TPU 95A FAQ notes PTFE tube friction can cause stretching/bubbles and suggests direct extruder feed; physical reliability of 95A through the Kobra X top-mounted 4-tube path is untested on hardware.",
+    "TPU 64D availability and profile: named in Kobra X FAQ Q2, but no bundled profile exists in AnycubicSlicerNext 2.0.0.3.",
+    "Softer TPU (<95A, e.g., 85A): not listed in manufacturer Kobra X specs or bundled slicer presets; unverified.",
+    "HAND20 white removable skin material fit: whether Shore 68D (stiffer, ACE-compatible, White #F1F0ED) or Shore 95A (softer, Milky White #E9E9E7, single-material path) provides the required compliance and tear resistance for removable skins must be validated via physical test coupons.",
+    "ABS/ASA printability without enclosure: Kobra X is open-frame and stock 0.4 mm ABS/ASA presets contain anomalous 205 C nozzle temperature / 80-100% fan defaults.",
+    "Authoritative material safety (MSDS/REACH/RoHS/skin contact): not evaluated in this configuration research."
+  ],
+  "sources": {
+    "manufacturer_urls": [
+      "https://store.anycubic.com/products/kobra-x",
+      "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/kobra-x-handbook_EN.pdf?v=1768270601",
+      "https://store.anycubic.com/products/tpu-68d",
+      "https://store.anycubic.com/products/tpu-filament"
+    ],
+    "local_files": [
+      "/Applications/AnycubicSlicerNext.app/Contents/Info.plist",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/machine/Anycubic Kobra X.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/machine/Anycubic Kobra X 0.4 nozzle.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/machine/Anycubic Kobra X 0.25 nozzle.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/machine/Anycubic Kobra X 0.6 nozzle.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/machine/Anycubic Kobra X 0.8 nozzle.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/process/0.16mm Standard @Anycubic Kobra X 0.4 nozzle.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/filament/Anycubic PETG @Anycubic Kobra X 0.4 nozzle.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/filament/Anycubic TPU 95A @Anycubic Kobra X 0.4 nozzle.json",
+      "/Applications/AnycubicSlicerNext.app/Contents/Resources/profiles/Anycubic/filament/Anycubic TPU for ACE @Anycubic Kobra X 0.4 nozzle.json",
+      "hands/personal/printing/check_slicing.py",
+      "hands/personal/printing/README.md",
+      "hands/personal/printing/report.json"
+    ]
+  }
+}

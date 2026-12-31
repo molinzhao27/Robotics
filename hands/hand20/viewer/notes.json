@@ -1,0 +1,180 @@
+{
+ "looks": {
+  "balanced": {
+   "name": "Seam",
+   "line": "White knit with quiet grip"
+  },
+  "organic": {
+   "name": "Pearl",
+   "line": "A soft white skin"
+  },
+  "mechanical": {
+   "name": "Plate",
+   "line": "Slim white shells, dark pivots"
+  },
+  "bare": {
+   "name": "Mechanism",
+   "line": "Twenty drives, uncovered"
+  }
+ },
+ "facts": [
+  [
+   "Reach",
+   "198 mm",
+   "wrist crease to middle fingertip"
+  ],
+  [
+   "Joints",
+   "20",
+   "each with its own 1:1 drive"
+  ],
+  [
+   "Drive",
+   "Mosrac J1506",
+   "Ø16 × 19.1 mm, 26 g, catalogue values"
+  ],
+  [
+   "Knuckle pitch",
+   "27 mm",
+   "set by the drive width"
+  ],
+  [
+   "Drives alone",
+   "520 g",
+   "20 × 26 g from the catalogue"
+  ],
+  [
+   "Bare mechanism",
+   "about 0.70 kg",
+   "CAD estimate, no covers or wires"
+  ]
+ ],
+ "risks": [
+  {
+   "id": "converge",
+   "title": "Neighbouring fingers barely clear",
+   "body": "Drive stacks sit 1.15 mm apart, counting the space reserved for wires. In the packaging study, drawn wires touched once two straight fingers had closed 1.6° toward each other. The ±18° ranges cannot be used together.",
+   "joints": [
+    "index_mcp",
+    "middle_mcp",
+    "ring_mcp",
+    "little_mcp"
+   ],
+   "view": "back"
+  },
+  {
+   "id": "bearing",
+   "title": "The output bearing is unrated",
+   "body": "The drawing gives no radial, axial or tilting load, and every arm hangs from one output face. A 5 N push on a straight middle fingertip puts 0.64 N·m of tilt on the spread drive.",
+   "joints": [
+    "index_spread",
+    "middle_spread",
+    "ring_spread",
+    "little_spread",
+    "thumb_opposition"
+   ],
+   "view": "three"
+  },
+  {
+   "id": "heat",
+   "title": "Heat and current are unsolved",
+   "body": "36 W in per drive holds only if the listed 1.5 A is 24 V supply current, which is unconfirmed. Loaded, idle and stall heat are unmeasured, so rated torque is unproven as continuous. Connectors stop at 75 °C including self-heating, and no drive derating curve was found. Powered use stays on hold until this is resolved.",
+   "groups": [
+    "drive"
+   ],
+   "view": "three"
+  },
+  {
+   "id": "web",
+   "title": "The little finger has a thin web",
+   "body": "Only about 2 mm of material fits between its last two joints. The study estimates 120 MPa there at peak torque, so it is drawn in metal and still needs a strength check.",
+   "joints": [
+    "little_pip",
+    "little_dip"
+   ],
+   "view": "screws"
+  },
+  {
+   "id": "wire",
+   "title": "Rear wiring is tight",
+   "body": "3.15 mm is reserved behind each drive, enough for a flat loom but not a round bundle. Exit point, connector height and bend life are unmeasured. The tightest crossings are ring to little and index to middle.",
+   "groups": [
+    "electronics"
+   ],
+   "view": "palm"
+  },
+  {
+   "id": "sample",
+   "title": "No drive has been measured",
+   "body": "Hole patterns, stack height and zero position come from the supplier drawing. Controller, encoder and backdrive behaviour are unconfirmed.",
+   "groups": [
+    "drive",
+    "transmission"
+   ],
+   "view": "three"
+  },
+  {
+   "id": "soft",
+   "title": "Soft covers are shapes, not simulations",
+   "body": "Each pose is drawn, not computed. Stretch, wrinkling and the drag a cover adds to every joint are unknown.",
+   "groups": [
+    "balanced",
+    "organic"
+   ],
+   "view": "back"
+  },
+  {
+   "id": "bulk",
+   "title": "The drives set the width",
+   "body": "One drive stack is 25.85 mm wide, against roughly 20 mm for a finger on the personal hand. Covers can taper between joints but cannot get narrower than the drives.",
+   "groups": [
+    "drive"
+   ],
+   "view": "back"
+  }
+ ],
+ "disclaimer": "Concept study. Not built, not load tested, not cleared for use. Study values are not operating limits.",
+ "stack": {
+  "near_mm": 0.4,
+  "cylinders": [
+   [
+    -12.7,
+    9.55,
+    8
+   ],
+   [
+    -2.95,
+    2.25,
+    11.2
+   ],
+   [
+    9.55,
+    13.15,
+    6.6
+   ]
+  ],
+  "converge_deg": 0.4,
+  "flat_gap_mm": 1.15
+ },
+ "poses": {
+  "neutral": [
+   "Flat"
+  ],
+  "personal": [
+   "Personal",
+   "Straight fingertips land within 1.8 mm of the personal hand, checked at drive level only."
+  ],
+  "spread": [
+   "Spread"
+  ],
+  "rest": [
+   "Rest"
+  ],
+  "pinch": [
+   "Pinch"
+  ],
+  "fist": [
+   "Fist"
+  ]
+ }
+}

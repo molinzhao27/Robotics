@@ -1,0 +1,306 @@
+{
+ "schema": "hand20.passive_dressing.verify.v1",
+ "cuff_source_sha256": "c1b667436aabd3331b2e350f60043be1c70086384b810e3d4724b3446887fdd1",
+ "profile_sha256": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+ "skeleton_sha256": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18",
+ "summary": {
+  "cuff_solid_ok": true,
+  "cuff_print_ok": true,
+  "cuff_dryfit_ok": true,
+  "cuff_screws_ok": true,
+  "wrist_key_access_ok": true,
+  "hand_screws_ok": true,
+  "motion_ok": true
+ },
+ "cuff_printability": {
+  "size_mm": [
+   60.0,
+   29.0,
+   13.0
+  ],
+  "bed_area_mm2": 1481.2,
+  "islands": [],
+  "longest_reach_mm": 1.4,
+  "reach": [
+   [
+    1.4,
+    6.9,
+    3.39
+   ],
+   [
+    1.4,
+    6.9,
+    3.39
+   ],
+   [
+    1.4,
+    6.9,
+    3.39
+   ],
+   [
+    1.4,
+    6.9,
+    3.39
+   ]
+  ],
+  "thin_layers": 0
+ },
+ "hardware": {
+  "cuff_vs_wrist_mm3": 0.0,
+  "cuff_vs_palm_mm3": 0.0,
+  "cuff_tongue_dryfit": {
+   "shift_y_mm": -30.7,
+   "powered_station_y_mm": [
+    -3.8,
+    3.2
+   ],
+   "passive_station_y_mm": [
+    -34.5,
+    -27.5
+   ],
+   "clash_vs_shoe_mm3": 0.0,
+   "clash_vs_wrist_mm3": 0.0,
+   "min_gap_mm": 0.15
+  },
+  "cuff_screws": {
+   "standalone_M3x16": [
+    {
+     "name": "cuff_screw_1",
+     "x": -18.0,
+     "z": -8.0,
+     "head_y": -31.4,
+     "nut_seat_y": -20.6,
+     "length_mm": 16.0,
+     "grip_mm": 10.8,
+     "thread_past_nut_mm": 1.2,
+     "bore_end_margin_mm": 4.4,
+     "clash_mm3": 0.0
+    },
+    {
+     "name": "cuff_screw_2",
+     "x": -18.0,
+     "z": 8.0,
+     "head_y": -31.4,
+     "nut_seat_y": -20.6,
+     "length_mm": 16.0,
+     "grip_mm": 10.8,
+     "thread_past_nut_mm": 1.2,
+     "bore_end_margin_mm": 4.4,
+     "clash_mm3": 0.0
+    },
+    {
+     "name": "cuff_screw_3",
+     "x": 18.0,
+     "z": -8.0,
+     "head_y": -31.4,
+     "nut_seat_y": -20.6,
+     "length_mm": 16.0,
+     "grip_mm": 10.8,
+     "thread_past_nut_mm": 1.2,
+     "bore_end_margin_mm": 4.4,
+     "clash_mm3": 0.0
+    },
+    {
+     "name": "cuff_screw_4",
+     "x": 18.0,
+     "z": 8.0,
+     "head_y": -31.4,
+     "nut_seat_y": -20.6,
+     "length_mm": 16.0,
+     "grip_mm": 10.8,
+     "thread_past_nut_mm": 1.2,
+     "bore_end_margin_mm": 4.4,
+     "clash_mm3": 0.0
+    }
+   ],
+   "with_stand_M3x25": [
+    {
+     "name": "cuff_screw_1",
+     "x": -18.0,
+     "z": -8.0,
+     "head_y": -40.6,
+     "nut_seat_y": -20.6,
+     "length_mm": 25.0,
+     "grip_mm": 20.0,
+     "thread_past_nut_mm": 1.0,
+     "bore_end_margin_mm": 4.6,
+     "clash_mm3": 0.0
+    },
+    {
+     "name": "cuff_screw_2",
+     "x": -18.0,
+     "z": 8.0,
+     "head_y": -40.6,
+     "nut_seat_y": -20.6,
+     "length_mm": 25.0,
+     "grip_mm": 20.0,
+     "thread_past_nut_mm": 1.0,
+     "bore_end_margin_mm": 4.6,
+     "clash_mm3": 0.0
+    },
+    {
+     "name": "cuff_screw_3",
+     "x": 18.0,
+     "z": -8.0,
+     "head_y": -40.6,
+     "nut_seat_y": -20.6,
+     "length_mm": 25.0,
+     "grip_mm": 20.0,
+     "thread_past_nut_mm": 1.0,
+     "bore_end_margin_mm": 4.6,
+     "clash_mm3": 0.0
+    },
+    {
+     "name": "cuff_screw_4",
+     "x": 18.0,
+     "z": 8.0,
+     "head_y": -40.6,
+     "nut_seat_y": -20.6,
+     "length_mm": 25.0,
+     "grip_mm": 20.0,
+     "thread_past_nut_mm": 1.0,
+     "bore_end_margin_mm": 4.6,
+     "clash_mm3": 0.0
+    }
+   ]
+  },
+  "wrist_key_passthrough_clash_mm3": {
+   "wrist_screw_a": 0.0,
+   "wrist_screw_b": 0.0
+  },
+  "hand_screws": {
+   "index_spread_screw": {
+    "length_mm": 12.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "index_mcp_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "index_pip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "index_dip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "middle_spread_screw": {
+    "length_mm": 12.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "middle_mcp_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "middle_pip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "middle_dip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "ring_spread_screw": {
+    "length_mm": 12.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "ring_mcp_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "ring_pip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "ring_dip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "little_spread_screw": {
+    "length_mm": 12.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "little_mcp_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "little_pip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "little_dip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "thumb_opposition_screw": {
+    "length_mm": 12.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "thumb_cmc_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "thumb_mcp_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "thumb_ip_screw": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.2,
+    "clashes": {}
+   },
+   "wrist_screw_a": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.4,
+    "clashes": {}
+   },
+   "wrist_screw_b": {
+    "length_mm": 16.0,
+    "thread_past_nut_mm": 0.4,
+    "clashes": {}
+   }
+  }
+ },
+ "motion": {
+  "neutral": {
+   "hits": {},
+   "min_cuff_to_moving_digits_mm": 34.98
+  },
+  "hero": {
+   "hits": {},
+   "min_cuff_to_moving_digits_mm": 34.99
+  },
+  "near_fist_step1": {
+   "hits": {},
+   "min_cuff_to_moving_digits_mm": 34.98
+  },
+  "near_fist_step2": {
+   "hits": {},
+   "min_cuff_to_moving_digits_mm": 34.98
+  },
+  "near_fist_step3": {
+   "hits": {},
+   "min_cuff_to_moving_digits_mm": 34.98
+  }
+ }
+}

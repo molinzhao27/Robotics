@@ -1,0 +1,870 @@
+{
+  "schema": "hand20.plates.v1",
+  "source": "report.json",
+  "source_sha256": "0e1879d4bc12f7fd6984f18ad66584eaa0d2276c37f12f9821becdf738d08da6",
+  "selection": {},
+  "units": "mm",
+  "bed_mm": [
+    260.0,
+    260.0,
+    260.0
+  ],
+  "margin_mm": 12.0,
+  "part_gap_mm": 14.0,
+  "excluded": [],
+  "plates": [
+    {
+      "label": "01_ladder_PETG_sample",
+      "filament": "PETG",
+      "source_material": "PETG",
+      "color": "sample",
+      "support_enabled": false,
+      "gap_mm": null,
+      "parts": [
+        {
+          "down_in_stl": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "contact_mm2": 1933.294,
+          "poor_contact": false,
+          "mass_over_contact_hull": true,
+          "steep_underside_xy_mm2": 0.0,
+          "island_starts": [],
+          "thin_xy_under_mm": {
+            "0.84": {
+              "area_mm2": 12.1313,
+              "z_mm": 3.96,
+              "xy_box_mm": [
+                3.5199999809265137,
+                1.1799999475479126,
+                46.630001068115234,
+                30.979999542236328
+              ]
+            }
+          },
+          "first_slice_mm2": 1933.294,
+          "name": "01_ladder",
+          "source": "01_ladder.stl",
+          "stl_sha256": "c4d0fb92af24aa219c200904915a9b71e66e2e605aa91be6ab3c8d0ce85f0796",
+          "material": "PETG",
+          "trial_substitution": false,
+          "volume_mm3": 7669.034,
+          "watertight": true,
+          "shells": 1,
+          "volume_stl_mm3": 7669.1914,
+          "size_mm": [
+            50.0,
+            41.0,
+            4.0
+          ],
+          "support_review": false,
+          "bed_from_stl": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              105.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              109.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "bed_bounds_mm": [
+            [
+              105.0,
+              109.5,
+              0.0
+            ],
+            [
+              155.0,
+              150.5,
+              4.0
+            ]
+          ]
+        }
+      ],
+      "slice": {
+        "app_version": "2.0.0.3",
+        "profiles": {
+          "Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2609.02",
+            "sha256": "baf80d3287e1e863fba29cdfd240b9b5ebc28bd87e1b4d03fc79e53f0009570a"
+          },
+          "0.16mm Standard @Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2512.05",
+            "sha256": "6febc983633cb0f88803a5e5cf39f6f9cd3bcf86004ce620b96d74ca28829c48"
+          },
+          "Anycubic PETG @Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2601.17",
+            "sha256": "5354941954303ba86d38d359f9d3913125b273b92b66576e688a0a2f104039d2"
+          }
+        },
+        "settings": {
+          "layer_height": "0.16",
+          "wall_loops": "4",
+          "sparse_infill_density": "40%",
+          "brim_type": "outer_only",
+          "brim_width": "3",
+          "enable_prime_tower": "0",
+          "support_on_build_plate_only": "1",
+          "enable_support": "0",
+          "initial_layer_line_width": "0.42",
+          "printer_settings_id": "Anycubic Kobra X 0.4 nozzle",
+          "print_settings_id": "0.16mm Standard @Anycubic Kobra X 0.4 nozzle",
+          "filament_settings_id": "Anycubic PETG @Anycubic Kobra X 0.4 nozzle",
+          "nozzle_diameter": "0.4",
+          "initial_layer_print_height": "0.2",
+          "print_sequence": "by layer",
+          "wall_generator": "classic",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_type": "PETG",
+          "nozzle_temperature": "230",
+          "nozzle_temperature_initial_layer": "230",
+          "textured_plate_temp": "75",
+          "elefant_foot_compensation": "0.1"
+        },
+        "errors": [],
+        "coupon_probes": {
+          "01_ladder": {
+            "hole_openings_mm": [
+              [
+                2.9779,
+                3.077,
+                3.1762,
+                3.2758,
+                3.3749
+              ],
+              [
+                1.9779,
+                2.0763,
+                2.1748,
+                2.2826,
+                2.3792
+              ],
+              [
+                1.5736,
+                1.6738,
+                1.7793,
+                1.876,
+                1.9758
+              ],
+              [
+                0.9771,
+                1.0751,
+                1.1737,
+                1.2712,
+                1.3745
+              ]
+            ],
+            "slot_mid_openings_mm": [
+              0.6,
+              0.8,
+              1.0,
+              1.5,
+              2.0
+            ]
+          }
+        },
+        "grams": 7.58,
+        "time": "31m 25s",
+        "edge_mm": 102.616,
+        "gap_mm": null,
+        "model_layer_counts": {
+          "01_ladder": 25
+        },
+        "support_filament_mm": 0.0,
+        "brim_filament_mm": 35.79,
+        "cli_messages": [
+          "calc_exclude_triangles:Unable to create exclude triangles"
+        ],
+        "warnings": [
+          {
+            "msg": "bed_temperature_too_high_than_filament",
+            "level": "1",
+            "error_code": "1000C001"
+          }
+        ],
+        "reslice": {
+          "grams": 7.58,
+          "time": "31m 25s",
+          "cli_messages": [
+            "calc_exclude_triangles:Unable to create exclude triangles"
+          ]
+        },
+        "project": "01_ladder_PETG_sample.3mf",
+        "project_sha256": "3dc41fd41158933f89d4a7d5dd949ff83a0fef2fd01b61bb8d446f6ebbb2f24b"
+      }
+    },
+    {
+      "label": "02_fixture_PETG_sample",
+      "filament": "PETG",
+      "source_material": "PETG",
+      "color": "sample",
+      "support_enabled": false,
+      "gap_mm": 14.0,
+      "parts": [
+        {
+          "down_in_stl": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "contact_mm2": 2615.636,
+          "poor_contact": false,
+          "mass_over_contact_hull": true,
+          "steep_underside_xy_mm2": 0.0,
+          "island_starts": [],
+          "thin_xy_under_mm": {
+            "0.84": {
+              "area_mm2": 6.2183,
+              "z_mm": 3.64,
+              "xy_box_mm": [
+                14.119999885559082,
+                1.3799999952316284,
+                73.68892669677734,
+                23.703067779541016
+              ]
+            }
+          },
+          "first_slice_mm2": 2615.636,
+          "name": "04_seat",
+          "source": "04_seat.stl",
+          "stl_sha256": "1bd60f391123dcae59153ed06fdc4bb78fbf4bffc5b7e1dc471f142cf2008439",
+          "material": "PETG",
+          "trial_substitution": false,
+          "volume_mm3": 10423.544,
+          "watertight": true,
+          "shells": 1,
+          "volume_stl_mm3": 10423.9712,
+          "size_mm": [
+            84.0,
+            34.0,
+            4.0
+          ],
+          "support_review": false,
+          "bed_from_stl": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              20.001790285110474
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              113.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "bed_bounds_mm": [
+            [
+              20.0018,
+              113.0,
+              0.0
+            ],
+            [
+              104.0018,
+              147.0,
+              4.0
+            ]
+          ]
+        },
+        {
+          "down_in_stl": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "contact_mm2": 213.017,
+          "poor_contact": false,
+          "mass_over_contact_hull": true,
+          "steep_underside_xy_mm2": 0.0,
+          "island_starts": [],
+          "thin_xy_under_mm": {},
+          "first_slice_mm2": 213.017,
+          "name": "02_front",
+          "source": "02_front.stl",
+          "stl_sha256": "6f087326883225a994d470c0efc1e1891851c854167acac6baed663e00852125",
+          "material": "PETG",
+          "trial_substitution": false,
+          "volume_mm3": 1473.278,
+          "watertight": true,
+          "shells": 1,
+          "volume_stl_mm3": 1472.7942,
+          "size_mm": [
+            16.0,
+            16.0,
+            8.8
+          ],
+          "support_review": false,
+          "bed_from_stl": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              126.00179028511047
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              121.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "bed_bounds_mm": [
+            [
+              118.0018,
+              113.0,
+              0.0
+            ],
+            [
+              134.0018,
+              129.0,
+              8.8
+            ]
+          ]
+        },
+        {
+          "down_in_stl": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "contact_mm2": 193.878,
+          "poor_contact": false,
+          "mass_over_contact_hull": true,
+          "steep_underside_xy_mm2": 0.0,
+          "island_starts": [],
+          "thin_xy_under_mm": {},
+          "first_slice_mm2": 193.878,
+          "name": "03_rear",
+          "source": "03_rear.stl",
+          "stl_sha256": "08b6877b72d860dd38bc314b3aad7ffce70307956e64f5db013187bbc73db81e",
+          "material": "PETG",
+          "trial_substitution": false,
+          "volume_mm3": 2123.795,
+          "watertight": true,
+          "shells": 1,
+          "volume_stl_mm3": 2122.528,
+          "size_mm": [
+            15.9964,
+            15.9982,
+            14.3
+          ],
+          "support_review": false,
+          "bed_from_stl": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              155.99820971488953
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              120.99910497665405
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "bed_bounds_mm": [
+            [
+              148.0018,
+              113.0,
+              0.0
+            ],
+            [
+              163.9982,
+              128.9982,
+              14.3
+            ]
+          ]
+        },
+        {
+          "down_in_stl": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "contact_mm2": 715.204,
+          "poor_contact": false,
+          "mass_over_contact_hull": true,
+          "steep_underside_xy_mm2": 0.0,
+          "island_starts": [],
+          "thin_xy_under_mm": {
+            "0.84": {
+              "area_mm2": 3.0472,
+              "z_mm": 3.64,
+              "xy_box_mm": [
+                12.119999885559082,
+                4.179999828338623,
+                30.8799991607666,
+                7.820000171661377
+              ]
+            }
+          },
+          "first_slice_mm2": 715.204,
+          "name": "05_arm",
+          "source": "05_arm.stl",
+          "stl_sha256": "e752608115941c6b21bdaf1854a4afd2ff9481717cbda6c8171e455c06195514",
+          "material": "PETG",
+          "trial_substitution": false,
+          "volume_mm3": 2849.386,
+          "watertight": true,
+          "shells": 1,
+          "volume_stl_mm3": 2849.2265,
+          "size_mm": [
+            62.0,
+            12.0,
+            4.0
+          ],
+          "support_review": false,
+          "bed_from_stl": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              177.99820971488953
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              113.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "bed_bounds_mm": [
+            [
+              177.9982,
+              113.0,
+              0.0
+            ],
+            [
+              239.9982,
+              125.0,
+              4.0
+            ]
+          ]
+        }
+      ],
+      "slice": {
+        "app_version": "2.0.0.3",
+        "profiles": {
+          "Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2609.02",
+            "sha256": "baf80d3287e1e863fba29cdfd240b9b5ebc28bd87e1b4d03fc79e53f0009570a"
+          },
+          "0.16mm Standard @Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2512.05",
+            "sha256": "6febc983633cb0f88803a5e5cf39f6f9cd3bcf86004ce620b96d74ca28829c48"
+          },
+          "Anycubic PETG @Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2601.17",
+            "sha256": "5354941954303ba86d38d359f9d3913125b273b92b66576e688a0a2f104039d2"
+          }
+        },
+        "settings": {
+          "layer_height": "0.16",
+          "wall_loops": "4",
+          "sparse_infill_density": "40%",
+          "brim_type": "outer_only",
+          "brim_width": "3",
+          "enable_prime_tower": "0",
+          "support_on_build_plate_only": "1",
+          "enable_support": "0",
+          "initial_layer_line_width": "0.42",
+          "printer_settings_id": "Anycubic Kobra X 0.4 nozzle",
+          "print_settings_id": "0.16mm Standard @Anycubic Kobra X 0.4 nozzle",
+          "filament_settings_id": "Anycubic PETG @Anycubic Kobra X 0.4 nozzle",
+          "nozzle_diameter": "0.4",
+          "initial_layer_print_height": "0.2",
+          "print_sequence": "by layer",
+          "wall_generator": "classic",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_type": "PETG",
+          "nozzle_temperature": "230",
+          "nozzle_temperature_initial_layer": "230",
+          "textured_plate_temp": "75",
+          "elefant_foot_compensation": "0.1"
+        },
+        "errors": [],
+        "coupon_probes": {
+          "04_seat": {
+            "bore_opening_mm": 16.3692,
+            "pivot_opening_mm": 2.2819,
+            "nominal_web_mm": 0.45,
+            "witnesses": [
+              {
+                "direction": [
+                  -1,
+                  -1
+                ],
+                "hole_opening_mm": 1.8784,
+                "missed_midpoint_z_mm": [],
+                "worst_midpoint_to_bead_edge_mm": -0.191
+              },
+              {
+                "direction": [
+                  -1,
+                  1
+                ],
+                "hole_opening_mm": 1.8788,
+                "missed_midpoint_z_mm": [],
+                "worst_midpoint_to_bead_edge_mm": -0.1911
+              },
+              {
+                "direction": [
+                  1,
+                  -1
+                ],
+                "hole_opening_mm": 1.8744,
+                "missed_midpoint_z_mm": [],
+                "worst_midpoint_to_bead_edge_mm": -0.1934
+              },
+              {
+                "direction": [
+                  1,
+                  1
+                ],
+                "hole_opening_mm": 1.8758,
+                "missed_midpoint_z_mm": [],
+                "worst_midpoint_to_bead_edge_mm": -0.1935
+              }
+            ]
+          }
+        },
+        "grams": 15.68,
+        "time": "51m 4s",
+        "edge_mm": 17.618,
+        "gap_mm": 9.232,
+        "model_layer_counts": {
+          "04_seat": 25,
+          "02_front": 55,
+          "03_rear": 89,
+          "05_arm": 25
+        },
+        "support_filament_mm": 0.0,
+        "brim_filament_mm": 92.73,
+        "cli_messages": [
+          "calc_exclude_triangles:Unable to create exclude triangles"
+        ],
+        "warnings": [
+          {
+            "msg": "bed_temperature_too_high_than_filament",
+            "level": "1",
+            "error_code": "1000C001"
+          }
+        ],
+        "reslice": {
+          "grams": 15.68,
+          "time": "51m 2s",
+          "cli_messages": [
+            "calc_exclude_triangles:Unable to create exclude triangles"
+          ]
+        },
+        "project": "02_fixture_PETG_sample.3mf",
+        "project_sha256": "20659b0aecc9e4f742e60d7d6e1c0d130753ef2f2b413698ddaa49d1135d05c2"
+      }
+    },
+    {
+      "label": "03_strip_TPU_95A_sample",
+      "filament": "TPU 95A",
+      "source_material": "TPU 95A",
+      "color": "sample",
+      "support_enabled": false,
+      "gap_mm": null,
+      "parts": [
+        {
+          "down_in_stl": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "contact_mm2": 450.0,
+          "poor_contact": false,
+          "mass_over_contact_hull": true,
+          "steep_underside_xy_mm2": 0.0,
+          "island_starts": [],
+          "thin_xy_under_mm": {},
+          "first_slice_mm2": 450.0,
+          "name": "flex_strip",
+          "source": "coupons.py: flex_strip",
+          "stl_sha256": "2a8f48ec297193ecef935ed11b97671282aa5227249396f9c7cc2c2581054c2c",
+          "material": "TPU 95A",
+          "trial_substitution": false,
+          "volume_mm3": 540.0,
+          "watertight": true,
+          "shells": 1,
+          "volume_stl_mm3": 540.0,
+          "size_mm": [
+            45.0,
+            10.0,
+            1.6
+          ],
+          "support_review": false,
+          "bed_from_stl": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              107.5
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              135.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "bed_bounds_mm": [
+            [
+              107.5,
+              125.0,
+              0.0
+            ],
+            [
+              152.5,
+              135.0,
+              1.6
+            ]
+          ]
+        }
+      ],
+      "slice": {
+        "app_version": "2.0.0.3",
+        "profiles": {
+          "Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2609.02",
+            "sha256": "baf80d3287e1e863fba29cdfd240b9b5ebc28bd87e1b4d03fc79e53f0009570a"
+          },
+          "0.16mm Standard @Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2512.05",
+            "sha256": "6febc983633cb0f88803a5e5cf39f6f9cd3bcf86004ce620b96d74ca28829c48"
+          },
+          "Anycubic TPU 95A @Anycubic Kobra X 0.4 nozzle": {
+            "version": "1.3.2511.07",
+            "sha256": "2a16347254fb83595184d4f327ee93ca92b16d88e64fc4d97b4e1abe7748ad40"
+          }
+        },
+        "settings": {
+          "layer_height": "0.16",
+          "wall_loops": "4",
+          "sparse_infill_density": "40%",
+          "brim_type": "outer_only",
+          "brim_width": "3",
+          "enable_prime_tower": "0",
+          "support_on_build_plate_only": "1",
+          "enable_support": "0",
+          "initial_layer_line_width": "0.42",
+          "printer_settings_id": "Anycubic Kobra X 0.4 nozzle",
+          "print_settings_id": "0.16mm Standard @Anycubic Kobra X 0.4 nozzle",
+          "filament_settings_id": "Anycubic TPU 95A @Anycubic Kobra X 0.4 nozzle",
+          "nozzle_diameter": "0.4",
+          "initial_layer_print_height": "0.2",
+          "print_sequence": "by layer",
+          "wall_generator": "classic",
+          "curr_bed_type": "Textured PEI Plate",
+          "support_type": "tree(auto)",
+          "filament_type": "TPU",
+          "nozzle_temperature": "210",
+          "nozzle_temperature_initial_layer": "215",
+          "textured_plate_temp": "60",
+          "elefant_foot_compensation": "0.1"
+        },
+        "errors": [],
+        "coupon_probes": {},
+        "grams": 0.75,
+        "time": "3m 35s",
+        "edge_mm": 105.116,
+        "gap_mm": null,
+        "model_layer_counts": {
+          "flex_strip": 10
+        },
+        "support_filament_mm": 0.0,
+        "brim_filament_mm": 22.13,
+        "cli_messages": [
+          "calc_exclude_triangles:Unable to create exclude triangles"
+        ],
+        "warnings": [
+          {
+            "msg": "bed_temperature_too_high_than_filament",
+            "level": "1",
+            "error_code": "1000C001"
+          }
+        ],
+        "reslice": {
+          "grams": 0.75,
+          "time": "3m 35s",
+          "cli_messages": [
+            "calc_exclude_triangles:Unable to create exclude triangles"
+          ]
+        },
+        "project": "03_strip_TPU_95A_sample.3mf",
+        "project_sha256": "47e2570a808632f0932b56be4ad3f10cc5ff20e649401b22a588569ca229c880"
+      }
+    }
+  ],
+  "physical_print_tested": false,
+  "status": "sliced_for_review",
+  "baseline_fixture_comparison": {
+    "settings": {
+      "layer_height": "0.16",
+      "wall_loops": "4",
+      "sparse_infill_density": "40%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "enable_prime_tower": "0",
+      "support_on_build_plate_only": "1",
+      "enable_support": "0",
+      "printer_settings_id": "Anycubic Kobra X 0.4 nozzle",
+      "print_settings_id": "0.16mm Standard @Anycubic Kobra X 0.4 nozzle",
+      "filament_settings_id": "Anycubic PETG @Anycubic Kobra X 0.4 nozzle",
+      "nozzle_diameter": "0.4",
+      "initial_layer_print_height": "0.2",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_temperature": "230",
+      "textured_plate_temp": "75",
+      "support_type": "tree(auto)",
+      "filament_type": "PETG",
+      "initial_layer_line_width": "0.5",
+      "wall_generator": "classic",
+      "elefant_foot_compensation": "0.1"
+    },
+    "coupon_probes": {
+      "04_seat": {
+        "bore_opening_mm": 16.3692,
+        "pivot_opening_mm": 2.2819,
+        "nominal_web_mm": 0.45,
+        "witnesses": [
+          {
+            "direction": [
+              -1,
+              -1
+            ],
+            "hole_opening_mm": 1.8784,
+            "missed_midpoint_z_mm": [
+              0.2
+            ],
+            "worst_midpoint_to_bead_edge_mm": 0.0519
+          },
+          {
+            "direction": [
+              -1,
+              1
+            ],
+            "hole_opening_mm": 1.8788,
+            "missed_midpoint_z_mm": [
+              0.2
+            ],
+            "worst_midpoint_to_bead_edge_mm": 0.0519
+          },
+          {
+            "direction": [
+              1,
+              -1
+            ],
+            "hole_opening_mm": 1.8744,
+            "missed_midpoint_z_mm": [
+              0.2
+            ],
+            "worst_midpoint_to_bead_edge_mm": 0.0195
+          },
+          {
+            "direction": [
+              1,
+              1
+            ],
+            "hole_opening_mm": 1.876,
+            "missed_midpoint_z_mm": [
+              0.2
+            ],
+            "worst_midpoint_to_bead_edge_mm": 0.0308
+          }
+        ]
+      }
+    },
+    "errors": [
+      "seat witness midpoint missed"
+    ],
+    "time": "50m 29s",
+    "grams": 15.74
+  }
+}

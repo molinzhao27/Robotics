@@ -1,0 +1,1844 @@
+{
+ "release": "p58 (poses62), experimental, HOLD: scrap and string tests only",
+ "skin": {
+  "file": "organic_skin.step",
+  "sha256": "c3f46d61ddb121f45dbb90cd2b6ee904c40434a5704e74621f6343a7ae5685fb",
+  "bytes": 2687360
+ },
+ "parts": {
+  "thumb_block": {
+   "closed": true,
+   "volume_cm3": 15.2,
+   "world_to_print": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     47.660508
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -3.977442
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     9.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bed_mm2": 317.1,
+   "beyond_45_mm2": 411.5,
+   "beyond_60_mm2": 49.1,
+   "size_mm": [
+    60.48,
+    31.85,
+    57.0
+   ],
+   "sha256": "27822ae91b3e16e0fabb34e04284b6525ac69ecd029fa7183362fbeccb7390c7",
+   "in_skin_mm3": 0.006,
+   "shadow_mm": 110.3
+  },
+  "thumb_guide": {
+   "closed": true,
+   "volume_cm3": 5.9,
+   "world_to_print": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     50.020251
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -3.977442
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     6.45
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bed_mm2": 68.1,
+   "beyond_45_mm2": 404.4,
+   "beyond_60_mm2": 17.0,
+   "size_mm": [
+    65.2,
+    31.85,
+    54.45
+   ],
+   "sha256": "e678add6c24d5339d25de5851a57a0971a652b33fbe4371ba51617374c09b284",
+   "in_skin_mm3": -0.111
+  },
+  "little_block": {
+   "closed": true,
+   "volume_cm3": 14.2,
+   "world_to_print": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -33.602863
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -0.489845
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     9.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bed_mm2": 244.6,
+   "beyond_45_mm2": 38.1,
+   "beyond_60_mm2": 38.1,
+   "size_mm": [
+    32.27,
+    24.17,
+    57.0
+   ],
+   "sha256": "cdb55737916672c9a6ccfa82c9f5613906c48e437deade3b928fde3170567a9e",
+   "in_skin_mm3": 0,
+   "shadow_mm": 72.9
+  },
+  "little_guide": {
+   "closed": true,
+   "volume_cm3": 4.2,
+   "world_to_print": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -40.164313
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0,
+     -0.489845
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     6.45
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bed_mm2": 75.5,
+   "beyond_45_mm2": 27.7,
+   "beyond_60_mm2": 15.2,
+   "size_mm": [
+    27.03,
+    24.17,
+    54.45
+   ],
+   "sha256": "3d7f0d97cebfa26ec1c785b98151cb46d860222dc9fae4a93b6b82e817f335f9",
+   "in_skin_mm3": 0.228
+  },
+  "flat_guide": {
+   "closed": true,
+   "volume_cm3": 24.9,
+   "world_to_print": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.5
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bed_mm2": 8313.2,
+   "beyond_45_mm2": 0.0,
+   "beyond_60_mm2": 0.0,
+   "size_mm": [
+    140.0,
+    60.0,
+    3.0
+   ],
+   "sha256": "cfa42aa08f8313c727f1fe69653801849be4eab71c09e802df859577a8b0b70f"
+  },
+  "loop_bar": {
+   "closed": true,
+   "volume_cm3": 10.9,
+   "world_to_print": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -82.002213
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "bed_mm2": 2520.1,
+   "beyond_45_mm2": 0.0,
+   "beyond_60_mm2": 0.0,
+   "size_mm": [
+    180.0,
+    14.0,
+    14.0
+   ],
+   "sha256": "2ea80c987107810edcce163113fe2e4885e431a93fae12db859b853dfc03d9c9"
+  }
+ },
+ "room": {
+  "mechanism_parts": 412,
+  "flap": {
+   "thumb Y 40": [
+    {
+     "y": 9.5,
+     "room_mm": 1.74,
+     "part": "palm_thumb_opposition_seat (rest)",
+     "at": [
+      -39.6,
+      10.5,
+      -1.2
+     ]
+    },
+    {
+     "y": 11.5,
+     "room_mm": 1.01,
+     "part": "drive_thumb_opposition_stator (hero)",
+     "at": [
+      -42.4,
+      12.6,
+      -8.4
+     ]
+    },
+    {
+     "y": 13.5,
+     "room_mm": 0.69,
+     "part": "drive_thumb_opposition_stator (rest)",
+     "at": [
+      -41.9,
+      12.4,
+      -9.4
+     ]
+    },
+    {
+     "y": 15.5,
+     "room_mm": 0.76,
+     "part": "palm_thumb_opposition_seat (rest)",
+     "at": [
+      -43.9,
+      16.4,
+      -0.5
+     ]
+    },
+    {
+     "y": 17.5,
+     "room_mm": 0.54,
+     "part": "palm_thumb_opposition_seat (rest)",
+     "at": [
+      -45.5,
+      17.7,
+      -1.2
+     ]
+    },
+    {
+     "y": 19.5,
+     "room_mm": 0.97,
+     "part": "palm_thumb_opposition_seat (personal)",
+     "at": [
+      -47.0,
+      19.0,
+      -1.8
+     ]
+    },
+    {
+     "y": 21.5,
+     "room_mm": 1.67,
+     "part": "tap_thumb_cmc (spread)",
+     "at": [
+      -54.8,
+      22.8,
+      -11.3
+     ]
+    },
+    {
+     "y": 23.5,
+     "room_mm": 0.89,
+     "part": "loom_thumb_mcp (spread)",
+     "at": [
+      -56.4,
+      23.9,
+      -11.7
+     ]
+    },
+    {
+     "y": 25.5,
+     "room_mm": 0.91,
+     "part": "tap_thumb_cmc (spread)",
+     "at": [
+      -57.0,
+      24.3,
+      -11.4
+     ]
+    },
+    {
+     "y": 27.5,
+     "room_mm": 1.18,
+     "part": "loom_thumb_cmc (spread)",
+     "at": [
+      -56.2,
+      26.6,
+      -2.7
+     ]
+    },
+    {
+     "y": 29.5,
+     "room_mm": 1.46,
+     "part": "loom_thumb_cmc (spread)",
+     "at": [
+      -58.1,
+      28.3,
+      -2.5
+     ]
+    },
+    {
+     "y": 31.5,
+     "room_mm": 2.32,
+     "part": "tap_thumb_cmc (spread)",
+     "at": [
+      -60.0,
+      30.2,
+      -2.5
+     ]
+    },
+    {
+     "y": 33.5,
+     "room_mm": 2.45,
+     "part": "loom_thumb_mcp (personal)",
+     "at": [
+      -68.1,
+      34.6,
+      -12.7
+     ]
+    },
+    {
+     "y": 35.5,
+     "room_mm": 2.48,
+     "part": "loom_thumb_mcp (personal)",
+     "at": [
+      -68.9,
+      35.7,
+      -12.2
+     ]
+    },
+    {
+     "y": 37.5,
+     "room_mm": 2.62,
+     "part": "loom_thumb_mcp (personal)",
+     "at": [
+      -69.3,
+      36.3,
+      -11.9
+     ]
+    },
+    {
+     "y": 39.5,
+     "room_mm": 4.21,
+     "part": "loom_thumb_mcp (neutral)",
+     "at": [
+      -70.4,
+      38.2,
+      -10.8
+     ]
+    },
+    {
+     "y": 41.5,
+     "room_mm": 3.54,
+     "part": "thumb_cmc_yoke (personal)",
+     "at": [
+      -72.0,
+      42.7,
+      -8.0
+     ]
+    },
+    {
+     "y": 43.5,
+     "room_mm": 2.88,
+     "part": "drive_thumb_mcp_stator (rest)",
+     "at": [
+      -74.8,
+      44.3,
+      -11.6
+     ]
+    }
+   ],
+   "little Y 40": [
+    {
+     "y": 9.5,
+     "room_mm": 1.6,
+     "part": "palm_frame (hero)",
+     "at": [
+      35.0,
+      10.3,
+      -6.1
+     ]
+    },
+    {
+     "y": 11.5,
+     "room_mm": 1.59,
+     "part": "palm_frame (hero)",
+     "at": [
+      35.7,
+      11.8,
+      -6.1
+     ]
+    },
+    {
+     "y": 13.5,
+     "room_mm": 1.46,
+     "part": "palm_frame (hero)",
+     "at": [
+      36.6,
+      14.2,
+      -6.5
+     ]
+    },
+    {
+     "y": 15.5,
+     "room_mm": 1.45,
+     "part": "palm_frame (hero)",
+     "at": [
+      37.0,
+      15.0,
+      -6.4
+     ]
+    },
+    {
+     "y": 17.5,
+     "room_mm": 1.5,
+     "part": "palm_frame (hero)",
+     "at": [
+      37.7,
+      16.6,
+      -6.4
+     ]
+    },
+    {
+     "y": 19.5,
+     "room_mm": 1.58,
+     "part": "palm_frame (hero)",
+     "at": [
+      38.5,
+      18.3,
+      -6.4
+     ]
+    },
+    {
+     "y": 21.5,
+     "room_mm": 1.81,
+     "part": "palm_frame (rest)",
+     "at": [
+      39.7,
+      20.9,
+      -6.4
+     ]
+    },
+    {
+     "y": 23.5,
+     "room_mm": 1.98,
+     "part": "palm_frame (rest)",
+     "at": [
+      40.5,
+      22.7,
+      -6.5
+     ]
+    },
+    {
+     "y": 25.5,
+     "room_mm": 2.26,
+     "part": "palm_frame (open)",
+     "at": [
+      41.5,
+      24.5,
+      -6.2
+     ]
+    },
+    {
+     "y": 27.5,
+     "room_mm": 2.42,
+     "part": "palm_frame (open)",
+     "at": [
+      42.3,
+      26.2,
+      -6.3
+     ]
+    },
+    {
+     "y": 29.5,
+     "room_mm": 2.72,
+     "part": "palm_frame (open)",
+     "at": [
+      43.5,
+      28.9,
+      -6.5
+     ]
+    },
+    {
+     "y": 31.5,
+     "room_mm": 2.97,
+     "part": "palm_frame (spread)",
+     "at": [
+      44.4,
+      30.7,
+      -6.2
+     ]
+    },
+    {
+     "y": 33.5,
+     "room_mm": 2.41,
+     "part": "palm_frame (spread)",
+     "at": [
+      45.9,
+      34.3,
+      -6.5
+     ]
+    },
+    {
+     "y": 35.5,
+     "room_mm": 1.58,
+     "part": "palm_frame (spread)",
+     "at": [
+      46.6,
+      36.1,
+      -6.2
+     ]
+    },
+    {
+     "y": 37.5,
+     "room_mm": 1.4,
+     "part": "palm_frame (spread)",
+     "at": [
+      46.9,
+      36.9,
+      -6.3
+     ]
+    },
+    {
+     "y": 39.5,
+     "room_mm": 1.58,
+     "part": "palm_frame (spread)",
+     "at": [
+      47.5,
+      38.7,
+      -6.4
+     ]
+    },
+    {
+     "y": 41.5,
+     "room_mm": 2.01,
+     "part": "palm_frame (spread)",
+     "at": [
+      48.2,
+      40.4,
+      -4.4
+     ]
+    },
+    {
+     "y": 43.5,
+     "room_mm": 2.61,
+     "part": "palm_frame (spread)",
+     "at": [
+      48.8,
+      42.9,
+      -4.4
+     ]
+    }
+   ],
+   "thumb Y 45": [
+    {
+     "y": 9.5,
+     "room_mm": 1.74,
+     "part": "palm_thumb_opposition_seat (rest)",
+     "at": [
+      -39.6,
+      10.5,
+      -1.2
+     ]
+    },
+    {
+     "y": 11.5,
+     "room_mm": 1.01,
+     "part": "drive_thumb_opposition_stator (hero)",
+     "at": [
+      -42.4,
+      12.6,
+      -8.4
+     ]
+    },
+    {
+     "y": 13.5,
+     "room_mm": 0.69,
+     "part": "drive_thumb_opposition_stator (rest)",
+     "at": [
+      -41.9,
+      12.4,
+      -9.4
+     ]
+    },
+    {
+     "y": 15.5,
+     "room_mm": 0.76,
+     "part": "palm_thumb_opposition_seat (rest)",
+     "at": [
+      -43.9,
+      16.4,
+      -0.5
+     ]
+    },
+    {
+     "y": 17.5,
+     "room_mm": 0.54,
+     "part": "palm_thumb_opposition_seat (rest)",
+     "at": [
+      -45.5,
+      17.7,
+      -1.2
+     ]
+    },
+    {
+     "y": 19.5,
+     "room_mm": 0.97,
+     "part": "palm_thumb_opposition_seat (personal)",
+     "at": [
+      -47.0,
+      19.0,
+      -1.8
+     ]
+    },
+    {
+     "y": 21.5,
+     "room_mm": 1.67,
+     "part": "tap_thumb_cmc (spread)",
+     "at": [
+      -54.8,
+      22.8,
+      -11.3
+     ]
+    },
+    {
+     "y": 23.5,
+     "room_mm": 0.89,
+     "part": "loom_thumb_mcp (spread)",
+     "at": [
+      -56.4,
+      23.9,
+      -11.7
+     ]
+    },
+    {
+     "y": 25.5,
+     "room_mm": 0.91,
+     "part": "tap_thumb_cmc (spread)",
+     "at": [
+      -57.0,
+      24.3,
+      -11.4
+     ]
+    },
+    {
+     "y": 27.5,
+     "room_mm": 1.18,
+     "part": "loom_thumb_cmc (spread)",
+     "at": [
+      -56.2,
+      26.6,
+      -2.7
+     ]
+    },
+    {
+     "y": 29.5,
+     "room_mm": 1.46,
+     "part": "loom_thumb_cmc (spread)",
+     "at": [
+      -58.1,
+      28.3,
+      -2.5
+     ]
+    },
+    {
+     "y": 31.5,
+     "room_mm": 2.32,
+     "part": "tap_thumb_cmc (spread)",
+     "at": [
+      -60.0,
+      30.2,
+      -2.5
+     ]
+    },
+    {
+     "y": 33.5,
+     "room_mm": 2.45,
+     "part": "loom_thumb_mcp (personal)",
+     "at": [
+      -68.1,
+      34.6,
+      -12.7
+     ]
+    },
+    {
+     "y": 35.5,
+     "room_mm": 2.48,
+     "part": "loom_thumb_mcp (personal)",
+     "at": [
+      -68.9,
+      35.7,
+      -12.2
+     ]
+    },
+    {
+     "y": 37.5,
+     "room_mm": 2.62,
+     "part": "loom_thumb_mcp (personal)",
+     "at": [
+      -69.3,
+      36.3,
+      -11.9
+     ]
+    },
+    {
+     "y": 39.5,
+     "room_mm": 4.21,
+     "part": "loom_thumb_mcp (neutral)",
+     "at": [
+      -70.4,
+      38.2,
+      -10.8
+     ]
+    },
+    {
+     "y": 41.5,
+     "room_mm": 3.54,
+     "part": "thumb_cmc_yoke (personal)",
+     "at": [
+      -72.0,
+      42.7,
+      -8.0
+     ]
+    },
+    {
+     "y": 43.5,
+     "room_mm": 2.88,
+     "part": "drive_thumb_mcp_stator (rest)",
+     "at": [
+      -74.8,
+      44.3,
+      -11.6
+     ]
+    },
+    {
+     "y": 45.5,
+     "room_mm": 0.43,
+     "part": "palm_frame (hero)",
+     "at": [
+      -44.5,
+      46.7,
+      -1.6
+     ]
+    },
+    {
+     "y": 47.5,
+     "room_mm": 0.13,
+     "part": "palm_frame (hero)",
+     "at": [
+      -43.9,
+      48.3,
+      -2.0
+     ]
+    }
+   ],
+   "little Y 45": [
+    {
+     "y": 9.5,
+     "room_mm": 1.6,
+     "part": "palm_frame (hero)",
+     "at": [
+      35.0,
+      10.3,
+      -6.1
+     ]
+    },
+    {
+     "y": 11.5,
+     "room_mm": 1.59,
+     "part": "palm_frame (hero)",
+     "at": [
+      35.7,
+      11.8,
+      -6.1
+     ]
+    },
+    {
+     "y": 13.5,
+     "room_mm": 1.46,
+     "part": "palm_frame (hero)",
+     "at": [
+      36.6,
+      14.2,
+      -6.5
+     ]
+    },
+    {
+     "y": 15.5,
+     "room_mm": 1.45,
+     "part": "palm_frame (hero)",
+     "at": [
+      37.0,
+      15.0,
+      -6.4
+     ]
+    },
+    {
+     "y": 17.5,
+     "room_mm": 1.5,
+     "part": "palm_frame (hero)",
+     "at": [
+      37.7,
+      16.6,
+      -6.4
+     ]
+    },
+    {
+     "y": 19.5,
+     "room_mm": 1.58,
+     "part": "palm_frame (hero)",
+     "at": [
+      38.5,
+      18.3,
+      -6.4
+     ]
+    },
+    {
+     "y": 21.5,
+     "room_mm": 1.81,
+     "part": "palm_frame (rest)",
+     "at": [
+      39.7,
+      20.9,
+      -6.4
+     ]
+    },
+    {
+     "y": 23.5,
+     "room_mm": 1.98,
+     "part": "palm_frame (rest)",
+     "at": [
+      40.5,
+      22.7,
+      -6.5
+     ]
+    },
+    {
+     "y": 25.5,
+     "room_mm": 2.26,
+     "part": "palm_frame (open)",
+     "at": [
+      41.5,
+      24.5,
+      -6.2
+     ]
+    },
+    {
+     "y": 27.5,
+     "room_mm": 2.42,
+     "part": "palm_frame (open)",
+     "at": [
+      42.3,
+      26.2,
+      -6.3
+     ]
+    },
+    {
+     "y": 29.5,
+     "room_mm": 2.72,
+     "part": "palm_frame (open)",
+     "at": [
+      43.5,
+      28.9,
+      -6.5
+     ]
+    },
+    {
+     "y": 31.5,
+     "room_mm": 2.97,
+     "part": "palm_frame (spread)",
+     "at": [
+      44.4,
+      30.7,
+      -6.2
+     ]
+    },
+    {
+     "y": 33.5,
+     "room_mm": 2.41,
+     "part": "palm_frame (spread)",
+     "at": [
+      45.9,
+      34.3,
+      -6.5
+     ]
+    },
+    {
+     "y": 35.5,
+     "room_mm": 1.58,
+     "part": "palm_frame (spread)",
+     "at": [
+      46.6,
+      36.1,
+      -6.2
+     ]
+    },
+    {
+     "y": 37.5,
+     "room_mm": 1.4,
+     "part": "palm_frame (spread)",
+     "at": [
+      46.9,
+      36.9,
+      -6.3
+     ]
+    },
+    {
+     "y": 39.5,
+     "room_mm": 1.58,
+     "part": "palm_frame (spread)",
+     "at": [
+      47.5,
+      38.7,
+      -6.4
+     ]
+    },
+    {
+     "y": 41.5,
+     "room_mm": 2.01,
+     "part": "palm_frame (spread)",
+     "at": [
+      48.2,
+      40.4,
+      -4.4
+     ]
+    },
+    {
+     "y": 43.5,
+     "room_mm": 2.61,
+     "part": "palm_frame (spread)",
+     "at": [
+      48.8,
+      42.9,
+      -4.4
+     ]
+    },
+    {
+     "y": 45.5,
+     "room_mm": 3.22,
+     "part": "palm_little_spread_seat (spread)",
+     "at": [
+      49.6,
+      46.8,
+      -4.4
+     ]
+    },
+    {
+     "y": 47.5,
+     "room_mm": 3.11,
+     "part": "palm_little_spread_seat (spread)",
+     "at": [
+      49.7,
+      47.6,
+      -3.3
+     ]
+    }
+   ]
+  },
+  "moves_pct": [
+   {
+    "y": 0.0,
+    "girth": {
+     "rest": 0.1,
+     "hero": 0.1,
+     "open": 0.0,
+     "spread": 0.0,
+     "personal": 0.1
+    },
+    "thumb": {
+     "rest": 1.6,
+     "hero": 0.8,
+     "open": 0.2,
+     "spread": 0.0,
+     "personal": 1.4
+    },
+    "little": {
+     "rest": 0.1,
+     "hero": 0.1,
+     "open": 0.2,
+     "spread": 0.1,
+     "personal": 0.2
+    }
+   },
+   {
+    "y": 10.0,
+    "girth": {
+     "rest": 0.3,
+     "hero": -0.0,
+     "open": 0.1,
+     "spread": 0.0,
+     "personal": 0.1
+    },
+    "thumb": {
+     "rest": 5.8,
+     "hero": 1.1,
+     "open": -0.6,
+     "spread": -0.8,
+     "personal": 3.3
+    },
+    "little": {
+     "rest": 0.2,
+     "hero": -0.9,
+     "open": -1.4,
+     "spread": -2.1,
+     "personal": 0.1
+    }
+   },
+   {
+    "y": 20.0,
+    "girth": {
+     "rest": -0.0,
+     "hero": -0.7,
+     "open": 0.2,
+     "spread": 0.3,
+     "personal": -0.4
+    },
+    "thumb": {
+     "rest": 4.4,
+     "hero": -2.9,
+     "open": 2.3,
+     "spread": 1.1,
+     "personal": 1.3
+    },
+    "little": {
+     "rest": 0.1,
+     "hero": -3.5,
+     "open": -6.2,
+     "spread": -8.7,
+     "personal": 0.0
+    }
+   },
+   {
+    "y": 30.0,
+    "girth": {
+     "rest": -1.9,
+     "hero": -2.4,
+     "open": 0.4,
+     "spread": 0.7,
+     "personal": -2.6
+    },
+    "thumb": {
+     "rest": -14.2,
+     "hero": -14.9,
+     "open": 9.2,
+     "spread": 6.8,
+     "personal": -12.3
+    },
+    "little": {
+     "rest": -0.1,
+     "hero": -7.9,
+     "open": -13.6,
+     "spread": -18.6,
+     "personal": -0.2
+    }
+   },
+   {
+    "y": 40.0,
+    "girth": {
+     "rest": -0.5,
+     "hero": -1.2,
+     "open": 0.3,
+     "spread": 0.6,
+     "personal": -1.9
+    },
+    "thumb": {
+     "rest": -13.3,
+     "hero": -12.1,
+     "open": 4.8,
+     "spread": 3.5,
+     "personal": -17.8
+    },
+    "little": {
+     "rest": -0.0,
+     "hero": -13.8,
+     "open": -17.8,
+     "spread": -21.6,
+     "personal": -0.2
+    }
+   }
+  ]
+ },
+ "measure": {
+  "target_mm": 300.0,
+  "closed_lip": {
+   "lip_mm": 161.7,
+   "stretch_pct": 85.6
+  },
+  "one_cut_flat_pct": 18.5,
+  "two_cuts": [
+   {
+    "top_y": [
+     28.0,
+     28.0
+    ],
+    "cut_mm": {
+     "thumb": 43.2,
+     "little": 32.4
+    },
+    "uncut_above_mm": 243.1,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 17.0,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 32.3,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 27.3,
+        "where": "beside the cuts, Y 10"
+       },
+       "90": {
+        "pct": 23.2,
+        "where": "beside the cuts, Y 18"
+       },
+       "120": {
+        "pct": 20.5,
+        "where": "beside the cuts, Y 21"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 20.5,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 37.5,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 31.9,
+        "where": "beside the cuts, Y 9"
+       },
+       "90": {
+        "pct": 27.3,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 24.4,
+        "where": "beside the cuts, Y 21"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 23.4,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 41.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 35.8,
+        "where": "beside the cuts, Y 8"
+       },
+       "90": {
+        "pct": 30.8,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 27.7,
+        "where": "beside the cuts, Y 20"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 38.8,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 65.0,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 58.6,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 49.8,
+        "where": "beside the cuts, Y 12"
+       },
+       "120": {
+        "pct": 45.5,
+        "where": "beside the cuts, Y 18"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 43.0,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 71.3,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 64.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 55.2,
+        "where": "beside the cuts, Y 11"
+       },
+       "120": {
+        "pct": 50.4,
+        "where": "beside the cuts, Y 18"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 44.0,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 72.8,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 66.3,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 56.5,
+        "where": "beside the cuts, Y 10"
+       },
+       "120": {
+        "pct": 51.6,
+        "where": "beside the cuts, Y 18"
+       }
+      }
+     }
+    }
+   },
+   {
+    "top_y": [
+     40.0,
+     40.0
+    ],
+    "cut_mm": {
+     "thumb": 58.0,
+     "little": 45.1
+    },
+    "uncut_above_mm": 277.0,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 2.7,
+      "v_for_2_pct_more": 89.1,
+      "by_v": {
+       "60": {
+        "pct": 15.8,
+        "where": "beside the cuts, Y 8"
+       },
+       "70": {
+        "pct": 10.8,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 4.5,
+        "where": "beside the cuts, Y 20"
+       },
+       "120": {
+        "pct": 3.5,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 5.8,
+      "v_for_2_pct_more": 92.8,
+      "by_v": {
+       "60": {
+        "pct": 20.5,
+        "where": "beside the cuts, Y 7"
+       },
+       "70": {
+        "pct": 15.1,
+        "where": "beside the cuts, Y 14"
+       },
+       "90": {
+        "pct": 8.5,
+        "where": "beside the cuts, Y 20"
+       },
+       "120": {
+        "pct": 6.7,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 8.3,
+      "v_for_2_pct_more": 95.9,
+      "by_v": {
+       "60": {
+        "pct": 24.8,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 18.7,
+        "where": "beside the cuts, Y 13"
+       },
+       "90": {
+        "pct": 11.8,
+        "where": "beside the cuts, Y 19"
+       },
+       "120": {
+        "pct": 9.3,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 21.8,
+      "v_for_2_pct_more": 114.5,
+      "by_v": {
+       "60": {
+        "pct": 47.9,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 39.0,
+        "where": "beside the cuts, Y 7"
+       },
+       "90": {
+        "pct": 30.0,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 23.5,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 25.5,
+      "v_for_2_pct_more": 120.4,
+      "by_v": {
+       "60": {
+        "pct": 54.2,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 45.3,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 35.0,
+        "where": "beside the cuts, Y 16"
+       },
+       "120": {
+        "pct": 27.5,
+        "where": "beside the cuts, Y 20"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 26.3,
+      "v_for_2_pct_more": 121.9,
+      "by_v": {
+       "60": {
+        "pct": 55.7,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 46.7,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 36.2,
+        "where": "beside the cuts, Y 16"
+       },
+       "120": {
+        "pct": 28.7,
+        "where": "beside the cuts, Y 20"
+       }
+      }
+     }
+    }
+   },
+   {
+    "top_y": [
+     40.0,
+     45.0
+    ],
+    "cut_mm": {
+     "thumb": 58.0,
+     "little": 50.3
+    },
+    "uncut_above_mm": 280.7,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 1.4,
+      "v_for_2_pct_more": 82.2,
+      "by_v": {
+       "60": {
+        "pct": 13.0,
+        "where": "beside the cuts, Y 9"
+       },
+       "70": {
+        "pct": 7.8,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 1.4,
+        "where": "beside the cuts, Y 35"
+       },
+       "120": {
+        "pct": 1.4,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 4.4,
+      "v_for_2_pct_more": 85.5,
+      "by_v": {
+       "60": {
+        "pct": 17.7,
+        "where": "beside the cuts, Y 8"
+       },
+       "70": {
+        "pct": 12.1,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 5.0,
+        "where": "beside the cuts, Y 20"
+       },
+       "120": {
+        "pct": 4.4,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 6.9,
+      "v_for_2_pct_more": 88.2,
+      "by_v": {
+       "60": {
+        "pct": 21.6,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 15.6,
+        "where": "beside the cuts, Y 14"
+       },
+       "90": {
+        "pct": 8.3,
+        "where": "beside the cuts, Y 20"
+       },
+       "120": {
+        "pct": 6.9,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 20.2,
+      "v_for_2_pct_more": 103.9,
+      "by_v": {
+       "60": {
+        "pct": 44.8,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 35.7,
+        "where": "beside the cuts, Y 8"
+       },
+       "90": {
+        "pct": 26.4,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 20.2,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 23.8,
+      "v_for_2_pct_more": 108.7,
+      "by_v": {
+       "60": {
+        "pct": 51.0,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 41.6,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 31.4,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 23.9,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 24.7,
+      "v_for_2_pct_more": 109.8,
+      "by_v": {
+       "60": {
+        "pct": 52.5,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 43.1,
+        "where": "beside the cuts, Y -1"
+       },
+       "90": {
+        "pct": 32.6,
+        "where": "beside the cuts, Y 16"
+       },
+       "120": {
+        "pct": 24.8,
+        "where": "beside the cuts, Y 35"
+       }
+      }
+     }
+    }
+   },
+   {
+    "top_y": [
+     45.0,
+     45.0
+    ],
+    "cut_mm": {
+     "thumb": 63.7,
+     "little": 50.3
+    },
+    "uncut_above_mm": 303.5,
+    "loops": {
+     "relaxed hand, as measured in CAD": {
+      "loop_mm": 284.49,
+      "stretch_above_pct": 0.0,
+      "v_for_2_pct_more": 76.3,
+      "by_v": {
+       "60": {
+        "pct": 9.9,
+        "where": "beside the cuts, Y 11"
+       },
+       "70": {
+        "pct": 4.6,
+        "where": "beside the cuts, Y 17"
+       },
+       "90": {
+        "pct": 0.0,
+        "where": "above the cuts"
+       },
+       "120": {
+        "pct": 0.0,
+        "where": "above the cuts"
+       }
+      }
+     },
+     "relaxed hand + 3 %": {
+      "loop_mm": 293.02,
+      "stretch_above_pct": 0.0,
+      "v_for_2_pct_more": 130.2,
+      "by_v": {
+       "60": {
+        "pct": 14.5,
+        "where": "beside the cuts, Y 9"
+       },
+       "70": {
+        "pct": 8.9,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 2.8,
+        "where": "beside the cuts, Y 40"
+       },
+       "120": {
+        "pct": 2.2,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "TARGET, string test": {
+      "loop_mm": 300.0,
+      "stretch_above_pct": 0.0,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 18.4,
+        "where": "beside the cuts, Y 8"
+       },
+       "70": {
+        "pct": 12.4,
+        "where": "beside the cuts, Y 16"
+       },
+       "90": {
+        "pct": 5.3,
+        "where": "beside the cuts, Y 40"
+       },
+       "120": {
+        "pct": 4.7,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "thumb straight out": {
+      "loop_mm": 337.49,
+      "stretch_above_pct": 11.2,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 41.3,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 32.1,
+        "where": "beside the cuts, Y 9"
+       },
+       "90": {
+        "pct": 22.5,
+        "where": "beside the cuts, Y 18"
+       },
+       "120": {
+        "pct": 18.2,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "thumb straight out + 3 %": {
+      "loop_mm": 347.61,
+      "stretch_above_pct": 14.5,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 47.5,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 37.8,
+        "where": "beside the cuts, Y 7"
+       },
+       "90": {
+        "pct": 27.5,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 21.9,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     },
+     "secondary check": {
+      "loop_mm": 350.0,
+      "stretch_above_pct": 15.3,
+      "v_for_2_pct_more": null,
+      "by_v": {
+       "60": {
+        "pct": 49.0,
+        "where": "beside the cuts, Y -1"
+       },
+       "70": {
+        "pct": 39.1,
+        "where": "beside the cuts, Y 7"
+       },
+       "90": {
+        "pct": 28.6,
+        "where": "beside the cuts, Y 17"
+       },
+       "120": {
+        "pct": 22.7,
+        "where": "beside the cuts, Y 40"
+       }
+      }
+     }
+    }
+   }
+  ],
+  "closed_palm": {
+   "narrowest_skin_mm": 222.6,
+   "at_y": 60.0,
+   "rest": {
+    "square_mm": 238.0,
+    "least_mm": 233.4,
+    "by_tilt": {
+     "-40": 233.4,
+     "-25": 235.0,
+     "-12": 233.6,
+     "0": 238.0,
+     "12": 251.0
+    },
+    "stretch_pct": 4.9,
+    "square_stretch_pct": 6.9
+   },
+   "neutral": {
+    "square_mm": 221.0,
+    "least_mm": 220.3,
+    "by_tilt": {
+     "-40": 226.4,
+     "-25": 223.5,
+     "-12": 221.8,
+     "0": 221.0,
+     "12": 220.3
+    },
+    "stretch_pct": 0,
+    "square_stretch_pct": 0
+   },
+   "whole_hand_rest_mm": 280.1
+  },
+  "strips": {
+   "thumb": {
+    "cut_z": -1.13,
+    "back_strip_ends_z": 3.65,
+    "palm_strip_ends_z": -4.2,
+    "free_corner_mm": [
+     4.78,
+     3.07
+    ],
+    "lip_depth_mm": 1.78
+   },
+   "little": {
+    "cut_z": -0.41,
+    "back_strip_ends_z": 2.0,
+    "palm_strip_ends_z": -2.0,
+    "free_corner_mm": [
+     2.41,
+     1.59
+    ],
+    "lip_depth_mm": 1.51
+   }
+  },
+  "thinnest_lip": {
+   "mm": 0.16,
+   "at_xz": [
+    -21.9,
+    14.6
+   ]
+  },
+  "cut_from_hem_mm": {
+   "thumb": 58.1,
+   "little": 45.2
+  },
+  "hole_centre_y": {
+   "thumb": 37.8,
+   "little": 37.61
+  }
+ },
+ "loop_pegs_mm": [
+  139.0,
+  164.0
+ ],
+ "cut_skin": {
+  "solids": 1,
+  "removed_mm3": 33.5
+ },
+ "flap_flat_error_pct": {
+  "thumb": 0.74,
+  "little": 0.58
+ },
+ "problems": [],
+ "flap_under_palm_side_mm": {
+  "thumb": 5.5,
+  "little": 6.0
+ }
+}

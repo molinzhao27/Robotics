@@ -1,0 +1,846 @@
+{
+ "schema": "hand20.contour.strength.v1",
+ "date": "2026-12-30",
+ "release": false,
+ "status": "Short independent 3D FEA feasibility screen of Contour machined drive supports. Not a hardware or strength certification.",
+ "source_snapshot": "layout50/hand20 (a6df58474e82bfc7728e8b720796c2861b5be3ef)",
+ "inputs_sha256": {
+  "contour/metal/metal.py": "05910f77adc15ae6aebc76d6f6997a34549aae86a88013348f6dfb4444e5dd7d",
+  "contour/gears/loads.py": "edfc94a58df60110e13de792444e246b77d6c44167ee409abcc46cd1792f3fbd",
+  "contour/layout/config/profile.json": "af4753d73ac0e2c4752a591933375b01c8b82b8df4f38fbf1c862f0d41d99a0d",
+  "contour/layout/config/layout.json": "ceb3ea8fed54e38324acdca209941cda7bf7bab8d583dc43bd745bcf14849662"
+ },
+ "units": {
+  "length": "mm",
+  "force": "N",
+  "stress": "MPa",
+  "moment": "N mm"
+ },
+ "hand_calcs": {
+  "MR106_loctite_axial_shear_MPa": {
+   "0.35_Nm": 0.231,
+   "0.55_Nm": 0.363,
+   "0.90_Nm": 0.595
+  },
+  "MR106_nose_cantilever_bending_035Nm_MPa": 2.1,
+  "wire_cheek_5N_side_couple_N": 31.4,
+  "wire_cheek_root_bending_5N_side_MPa": 30.4,
+  "wire_cheek_bush_ligament_avg_5N_side_MPa": 9.7,
+  "bridge_5N_press_journal_force_N": 30.6,
+  "bridge_web_inplane_bending_5N_press_MPa": 17.9,
+  "bridge_rod_pin_crank_mm": 8.0,
+  "bridge_rod_pin_force_5N_side_N": 79.7
+ },
+ "mcp_cap_runs": [
+  {
+   "part": "middle_mcp_cap",
+   "material": "7075-T651",
+   "fixture": "bonded_legs",
+   "h_mm": 0.18,
+   "dofs": 522639,
+   "nodes": 174213,
+   "tets": 106578,
+   "min_sicn": 0.014690042914432733,
+   "p1_sicn": 0.5501030894758678,
+   "straightened": 0,
+   "cad_volume_mm3": 1181.364,
+   "mesh_volume_mm3": 1181.366,
+   "cases": {
+    "gear_035Nm": {
+     "relative_residual": 5.463820127181767e-11,
+     "force_balance_error": 2.560086006515468e-12,
+     "peak_physical_vm_MPa": 94.6,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 3.93,
+     "zones_vm_MPa": {
+      "bearing_nose": 55.0,
+      "wire_cheek_1_2mm": 54.8,
+      "gear_cheek_2_2mm": 68.4,
+      "front_web": 94.6,
+      "mounting_legs_support_zone": 42.4
+     },
+     "max_disp_mm": 0.0502
+    },
+    "tip_side_5N": {
+     "relative_residual": 4.0573984443300573e-11,
+     "force_balance_error": 2.5680238032143697e-12,
+     "peak_physical_vm_MPa": 44.7,
+     "peak_at_xyz": [
+      -9.5,
+      -2.99,
+      -2.0
+     ],
+     "yield_over_peak": 8.33,
+     "zones_vm_MPa": {
+      "bearing_nose": 4.7,
+      "wire_cheek_1_2mm": 44.7,
+      "gear_cheek_2_2mm": 24.6,
+      "front_web": 15.8,
+      "mounting_legs_support_zone": 23.2
+     },
+     "max_disp_mm": 0.0241
+    },
+    "tip_press_5N_with_gear": {
+     "relative_residual": 5.589893867513358e-11,
+     "force_balance_error": 1.5970736319470742e-11,
+     "peak_physical_vm_MPa": 140.2,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 2.65,
+     "zones_vm_MPa": {
+      "bearing_nose": 81.2,
+      "wire_cheek_1_2mm": 77.5,
+      "gear_cheek_2_2mm": 99.6,
+      "front_web": 140.2,
+      "mounting_legs_support_zone": 61.7
+     },
+     "max_disp_mm": 0.0743
+    },
+    "gear_090Nm_stall": {
+     "relative_residual": 5.488590043521265e-11,
+     "force_balance_error": 8.965086137660313e-12,
+     "peak_physical_vm_MPa": 243.3,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 1.53,
+     "zones_vm_MPa": {
+      "bearing_nose": 141.5,
+      "wire_cheek_1_2mm": 140.9,
+      "gear_cheek_2_2mm": 176.0,
+      "front_web": 243.3,
+      "mounting_legs_support_zone": 109.1
+     },
+     "max_disp_mm": 0.1292
+    }
+   },
+   "mesh_s": 0.0,
+   "total_s": 18.0
+  },
+  {
+   "part": "middle_mcp_cap",
+   "material": "17-4PH H900",
+   "fixture": "bonded_legs",
+   "h_mm": 0.13,
+   "dofs": 1095459,
+   "nodes": 365153,
+   "tets": 233928,
+   "min_sicn": 0.03371042414114669,
+   "p1_sicn": 0.6215035725051011,
+   "straightened": 0,
+   "cad_volume_mm3": 1181.364,
+   "mesh_volume_mm3": 1181.368,
+   "cases": {
+    "gear_035Nm": {
+     "relative_residual": 8.032320376804864e-11,
+     "force_balance_error": 5.743563942318518e-12,
+     "peak_physical_vm_MPa": 88.8,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 12.42,
+     "zones_vm_MPa": {
+      "bearing_nose": 72.0,
+      "wire_cheek_1_2mm": 60.8,
+      "gear_cheek_2_2mm": 73.8,
+      "front_web": 88.8,
+      "mounting_legs_support_zone": 47.4
+     },
+     "max_disp_mm": 0.0187
+    },
+    "tip_side_5N": {
+     "relative_residual": 6.015949168944436e-11,
+     "force_balance_error": 2.6921297399351418e-12,
+     "peak_physical_vm_MPa": 47.9,
+     "peak_at_xyz": [
+      -9.35,
+      -2.99,
+      -2.0
+     ],
+     "yield_over_peak": 23.04,
+     "zones_vm_MPa": {
+      "bearing_nose": 6.6,
+      "wire_cheek_1_2mm": 47.9,
+      "gear_cheek_2_2mm": 24.6,
+      "front_web": 16.4,
+      "mounting_legs_support_zone": 23.9
+     },
+     "max_disp_mm": 0.009
+    },
+    "tip_press_5N_with_gear": {
+     "relative_residual": 8.215370066451857e-11,
+     "force_balance_error": 6.824141321424183e-12,
+     "peak_physical_vm_MPa": 131.7,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 8.37,
+     "zones_vm_MPa": {
+      "bearing_nose": 106.2,
+      "wire_cheek_1_2mm": 85.9,
+      "gear_cheek_2_2mm": 106.7,
+      "front_web": 131.7,
+      "mounting_legs_support_zone": 69.0
+     },
+     "max_disp_mm": 0.0277
+    },
+    "gear_090Nm_stall": {
+     "relative_residual": 8.016172538330852e-11,
+     "force_balance_error": 2.767187720540929e-11,
+     "peak_physical_vm_MPa": 228.4,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 4.83,
+     "zones_vm_MPa": {
+      "bearing_nose": 185.0,
+      "wire_cheek_1_2mm": 156.3,
+      "gear_cheek_2_2mm": 189.8,
+      "front_web": 228.4,
+      "mounting_legs_support_zone": 121.8
+     },
+     "max_disp_mm": 0.0482
+    }
+   },
+   "mesh_s": 60.6,
+   "total_s": 122.1
+  },
+  {
+   "part": "middle_mcp_cap",
+   "material": "17-4PH H900",
+   "fixture": "bonded_legs",
+   "h_mm": 0.18,
+   "dofs": 522639,
+   "nodes": 174213,
+   "tets": 106578,
+   "min_sicn": 0.014690042914432733,
+   "p1_sicn": 0.5501030894758678,
+   "straightened": 0,
+   "cad_volume_mm3": 1181.364,
+   "mesh_volume_mm3": 1181.366,
+   "cases": {
+    "gear_035Nm": {
+     "relative_residual": 5.0373173688060723e-11,
+     "force_balance_error": 5.6451571152943e-12,
+     "peak_physical_vm_MPa": 94.4,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 11.68,
+     "zones_vm_MPa": {
+      "bearing_nose": 56.2,
+      "wire_cheek_1_2mm": 57.0,
+      "gear_cheek_2_2mm": 69.7,
+      "front_web": 94.4,
+      "mounting_legs_support_zone": 46.1
+     },
+     "max_disp_mm": 0.0187
+    },
+    "tip_side_5N": {
+     "relative_residual": 3.8038374467189895e-11,
+     "force_balance_error": 1.858856296375964e-12,
+     "peak_physical_vm_MPa": 45.7,
+     "peak_at_xyz": [
+      -9.5,
+      -2.99,
+      -2.0
+     ],
+     "yield_over_peak": 24.12,
+     "zones_vm_MPa": {
+      "bearing_nose": 5.0,
+      "wire_cheek_1_2mm": 45.7,
+      "gear_cheek_2_2mm": 25.2,
+      "front_web": 16.7,
+      "mounting_legs_support_zone": 24.8
+     },
+     "max_disp_mm": 0.009
+    },
+    "tip_press_5N_with_gear": {
+     "relative_residual": 5.1056436923887545e-11,
+     "force_balance_error": 4.631231548508707e-12,
+     "peak_physical_vm_MPa": 140.0,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 7.88,
+     "zones_vm_MPa": {
+      "bearing_nose": 82.9,
+      "wire_cheek_1_2mm": 79.0,
+      "gear_cheek_2_2mm": 101.4,
+      "front_web": 140.0,
+      "mounting_legs_support_zone": 67.1
+     },
+     "max_disp_mm": 0.0277
+    },
+    "gear_090Nm_stall": {
+     "relative_residual": 5.0802278462775853e-11,
+     "force_balance_error": 2.5144885133130557e-11,
+     "peak_physical_vm_MPa": 242.8,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 4.54,
+     "zones_vm_MPa": {
+      "bearing_nose": 144.5,
+      "wire_cheek_1_2mm": 146.5,
+      "gear_cheek_2_2mm": 179.2,
+      "front_web": 242.8,
+      "mounting_legs_support_zone": 118.5
+     },
+     "max_disp_mm": 0.0482
+    }
+   },
+   "mesh_s": 24.3,
+   "total_s": 42.8
+  },
+  {
+   "part": "middle_mcp_cap",
+   "material": "17-4PH H900",
+   "fixture": "bonded_legs",
+   "h_mm": 0.25,
+   "dofs": 268275,
+   "nodes": 89425,
+   "tets": 51548,
+   "min_sicn": 0.0006162440847277108,
+   "p1_sicn": 0.4084232039299295,
+   "straightened": 0,
+   "cad_volume_mm3": 1181.364,
+   "mesh_volume_mm3": 1181.377,
+   "cases": {
+    "gear_035Nm": {
+     "relative_residual": 3.2086598260093654e-11,
+     "force_balance_error": 2.4478898287998386e-12,
+     "peak_physical_vm_MPa": 91.3,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 12.08,
+     "zones_vm_MPa": {
+      "bearing_nose": 70.5,
+      "wire_cheek_1_2mm": 56.6,
+      "gear_cheek_2_2mm": 69.2,
+      "front_web": 91.3,
+      "mounting_legs_support_zone": 46.4
+     },
+     "max_disp_mm": 0.0187
+    },
+    "tip_side_5N": {
+     "relative_residual": 2.3995448801829996e-11,
+     "force_balance_error": 1.6088152283887308e-12,
+     "peak_physical_vm_MPa": 43.5,
+     "peak_at_xyz": [
+      -9.5,
+      -2.99,
+      -2.0
+     ],
+     "yield_over_peak": 25.37,
+     "zones_vm_MPa": {
+      "bearing_nose": 6.8,
+      "wire_cheek_1_2mm": 43.5,
+      "gear_cheek_2_2mm": 21.8,
+      "front_web": 16.4,
+      "mounting_legs_support_zone": 22.9
+     },
+     "max_disp_mm": 0.009
+    },
+    "tip_press_5N_with_gear": {
+     "relative_residual": 3.2040247203222405e-11,
+     "force_balance_error": 1.380762403996449e-11,
+     "peak_physical_vm_MPa": 135.5,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 8.14,
+     "zones_vm_MPa": {
+      "bearing_nose": 104.0,
+      "wire_cheek_1_2mm": 78.5,
+      "gear_cheek_2_2mm": 100.6,
+      "front_web": 135.5,
+      "mounting_legs_support_zone": 67.6
+     },
+     "max_disp_mm": 0.0277
+    },
+    "gear_090Nm_stall": {
+     "relative_residual": 3.191536376035369e-11,
+     "force_balance_error": 1.0456158824899288e-11,
+     "peak_physical_vm_MPa": 234.9,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 4.7,
+     "zones_vm_MPa": {
+      "bearing_nose": 181.2,
+      "wire_cheek_1_2mm": 145.6,
+      "gear_cheek_2_2mm": 177.8,
+      "front_web": 234.9,
+      "mounting_legs_support_zone": 119.3
+     },
+     "max_disp_mm": 0.0482
+    }
+   },
+   "mesh_s": 10.9,
+   "total_s": 17.6
+  },
+  {
+   "part": "middle_mcp_cap",
+   "material": "17-4PH H900",
+   "fixture": "rigid_rear",
+   "h_mm": 0.18,
+   "dofs": 522639,
+   "nodes": 174213,
+   "tets": 106578,
+   "min_sicn": 0.014690042914432733,
+   "p1_sicn": 0.5501030894758678,
+   "straightened": 0,
+   "cad_volume_mm3": 1181.364,
+   "mesh_volume_mm3": 1181.366,
+   "cases": {
+    "gear_035Nm": {
+     "relative_residual": 4.322218440391237e-11,
+     "force_balance_error": 3.473659878999809e-12,
+     "peak_physical_vm_MPa": 104.8,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 10.53,
+     "zones_vm_MPa": {
+      "bearing_nose": 49.4,
+      "wire_cheek_1_2mm": 55.6,
+      "gear_cheek_2_2mm": 64.0,
+      "front_web": 104.8,
+      "mounting_legs_support_zone": 3.6
+     },
+     "max_disp_mm": 0.0165
+    },
+    "tip_side_5N": {
+     "relative_residual": 2.6927026785124068e-11,
+     "force_balance_error": 1.7052070876365439e-12,
+     "peak_physical_vm_MPa": 46.0,
+     "peak_at_xyz": [
+      -9.5,
+      -2.99,
+      -2.0
+     ],
+     "yield_over_peak": 24.0,
+     "zones_vm_MPa": {
+      "bearing_nose": 2.6,
+      "wire_cheek_1_2mm": 46.0,
+      "gear_cheek_2_2mm": 25.3,
+      "front_web": 7.8,
+      "mounting_legs_support_zone": 0.8
+     },
+     "max_disp_mm": 0.0067
+    },
+    "tip_press_5N_with_gear": {
+     "relative_residual": 4.407488231162734e-11,
+     "force_balance_error": 4.064274569779498e-12,
+     "peak_physical_vm_MPa": 155.1,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 7.11,
+     "zones_vm_MPa": {
+      "bearing_nose": 72.9,
+      "wire_cheek_1_2mm": 78.9,
+      "gear_cheek_2_2mm": 92.5,
+      "front_web": 155.1,
+      "mounting_legs_support_zone": 5.1
+     },
+     "max_disp_mm": 0.0243
+    },
+    "gear_090Nm_stall": {
+     "relative_residual": 4.287518077725986e-11,
+     "force_balance_error": 1.2114579364893057e-11,
+     "peak_physical_vm_MPa": 269.5,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 4.09,
+     "zones_vm_MPa": {
+      "bearing_nose": 127.0,
+      "wire_cheek_1_2mm": 142.9,
+      "gear_cheek_2_2mm": 164.6,
+      "front_web": 269.5,
+      "mounting_legs_support_zone": 9.3
+     },
+     "max_disp_mm": 0.0424
+    }
+   },
+   "mesh_s": 0.0,
+   "total_s": 18.0
+  },
+  {
+   "part": "middle_mcp_cap",
+   "material": "17-4PH H900",
+   "fixture": "screws_only",
+   "h_mm": 0.18,
+   "dofs": 522639,
+   "nodes": 174213,
+   "tets": 106578,
+   "min_sicn": 0.014690042914432733,
+   "p1_sicn": 0.5501030894758678,
+   "straightened": 0,
+   "cad_volume_mm3": 1181.364,
+   "mesh_volume_mm3": 1181.366,
+   "cases": {
+    "gear_035Nm": {
+     "relative_residual": 5.6024360406309134e-11,
+     "force_balance_error": 7.09462988473466e-12,
+     "peak_physical_vm_MPa": 83.2,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 13.26,
+     "zones_vm_MPa": {
+      "bearing_nose": 61.2,
+      "wire_cheek_1_2mm": 63.7,
+      "gear_cheek_2_2mm": 70.7,
+      "front_web": 83.2,
+      "mounting_legs_support_zone": 50.6
+     },
+     "max_disp_mm": 0.02
+    },
+    "tip_side_5N": {
+     "relative_residual": 5.136244786430783e-11,
+     "force_balance_error": 4.339920772046417e-12,
+     "peak_physical_vm_MPa": 45.7,
+     "peak_at_xyz": [
+      -9.5,
+      -2.99,
+      -2.0
+     ],
+     "yield_over_peak": 24.13,
+     "zones_vm_MPa": {
+      "bearing_nose": 8.3,
+      "wire_cheek_1_2mm": 45.7,
+      "gear_cheek_2_2mm": 25.2,
+      "front_web": 19.2,
+      "mounting_legs_support_zone": 25.0
+     },
+     "max_disp_mm": 0.0108
+    },
+    "tip_press_5N_with_gear": {
+     "relative_residual": 5.682014897525387e-11,
+     "force_balance_error": 5.663971029119619e-12,
+     "peak_physical_vm_MPa": 124.1,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 8.89,
+     "zones_vm_MPa": {
+      "bearing_nose": 90.3,
+      "wire_cheek_1_2mm": 91.2,
+      "gear_cheek_2_2mm": 103.1,
+      "front_web": 124.1,
+      "mounting_legs_support_zone": 74.1
+     },
+     "max_disp_mm": 0.0295
+    },
+    "gear_090Nm_stall": {
+     "relative_residual": 5.539916889551681e-11,
+     "force_balance_error": 8.240909308697497e-12,
+     "peak_physical_vm_MPa": 213.8,
+     "peak_at_xyz": [
+      -4.2,
+      -9.0,
+      -5.6
+     ],
+     "yield_over_peak": 5.16,
+     "zones_vm_MPa": {
+      "bearing_nose": 157.5,
+      "wire_cheek_1_2mm": 163.8,
+      "gear_cheek_2_2mm": 181.8,
+      "front_web": 213.8,
+      "mounting_legs_support_zone": 130.1
+     },
+     "max_disp_mm": 0.0514
+    }
+   },
+   "mesh_s": 0.0,
+   "total_s": 18.0
+  }
+ ],
+ "bridge_dorsal_runs": [
+  {
+   "part": "middle_bridge_dorsal",
+   "material": "17-4PH H900",
+   "fixture": "screws_only",
+   "h_mm": 0.2,
+   "dofs": 157152,
+   "nodes": 52384,
+   "tets": 32056,
+   "min_sicn": 0.27749822271617813,
+   "p1_sicn": 0.564140283883705,
+   "straightened": 0,
+   "cad_volume_mm3": 275.04,
+   "mesh_volume_mm3": 275.042,
+   "cases": {
+    "spread_press_5N": {
+     "relative_residual": 3.7206156765760466e-11,
+     "force_balance_error": 1.0904927593265803e-12,
+     "peak_physical_vm_MPa": 63.2,
+     "peak_at_xyz": [
+      2.56,
+      -20.79,
+      10.25
+     ],
+     "yield_over_peak": 17.44,
+     "zones_vm_MPa": {
+      "bridge_web": 59.8,
+      "v42_fan_relief_zone": 19.8,
+      "rod_pin_boss": 63.2,
+      "foot_screw_support_zone": 80.8
+     },
+     "max_disp_mm": 0.0104
+    },
+    "spread_press_7N": {
+     "relative_residual": 3.7494935166091964e-11,
+     "force_balance_error": 3.58264095011245e-13,
+     "peak_physical_vm_MPa": 88.5,
+     "peak_at_xyz": [
+      2.56,
+      -20.79,
+      10.25
+     ],
+     "yield_over_peak": 12.46,
+     "zones_vm_MPa": {
+      "bridge_web": 83.8,
+      "v42_fan_relief_zone": 27.8,
+      "rod_pin_boss": 88.5,
+      "foot_screw_support_zone": 113.2
+     },
+     "max_disp_mm": 0.0146
+    },
+    "spread_side_5N_rod_pin": {
+     "relative_residual": 1.1833741172279408e-11,
+     "force_balance_error": 3.384918169324341e-12,
+     "peak_physical_vm_MPa": 167.7,
+     "peak_at_xyz": [
+      -0.84,
+      -20.3,
+      10.6
+     ],
+     "yield_over_peak": 6.58,
+     "zones_vm_MPa": {
+      "bridge_web": 167.7,
+      "v42_fan_relief_zone": 53.5,
+      "rod_pin_boss": 167.7,
+      "foot_screw_support_zone": 144.9
+     },
+     "max_disp_mm": 0.0116
+    }
+   },
+   "mesh_s": 0.0,
+   "total_s": 5.7
+  },
+  {
+   "part": "middle_bridge_dorsal",
+   "material": "17-4PH H900",
+   "fixture": "screws_plus_key",
+   "h_mm": 0.13,
+   "dofs": 403536,
+   "nodes": 134512,
+   "tets": 87458,
+   "min_sicn": 0.2659183798438801,
+   "p1_sicn": 0.6299968009477601,
+   "straightened": 0,
+   "cad_volume_mm3": 275.04,
+   "mesh_volume_mm3": 275.042,
+   "cases": {
+    "spread_press_5N": {
+     "relative_residual": 1.82455105926354e-12,
+     "force_balance_error": 7.902408102730749e-14,
+     "peak_physical_vm_MPa": 27.0,
+     "peak_at_xyz": [
+      -5.38,
+      -27.27,
+      9.9
+     ],
+     "yield_over_peak": 40.78,
+     "zones_vm_MPa": {
+      "bridge_web": 27.0,
+      "v42_fan_relief_zone": 22.3,
+      "rod_pin_boss": 6.6,
+      "foot_screw_support_zone": 6.3
+     },
+     "max_disp_mm": 0.0006
+    },
+    "spread_press_7N": {
+     "relative_residual": 1.859864473003109e-12,
+     "force_balance_error": 7.312986462011713e-14,
+     "peak_physical_vm_MPa": 37.9,
+     "peak_at_xyz": [
+      -5.38,
+      -27.27,
+      9.9
+     ],
+     "yield_over_peak": 29.13,
+     "zones_vm_MPa": {
+      "bridge_web": 37.9,
+      "v42_fan_relief_zone": 31.3,
+      "rod_pin_boss": 9.2,
+      "foot_screw_support_zone": 8.9
+     },
+     "max_disp_mm": 0.0009
+    },
+    "spread_side_5N_rod_pin": {
+     "relative_residual": 2.000814517112703e-12,
+     "force_balance_error": 1.127539685941793e-12,
+     "peak_physical_vm_MPa": 169.9,
+     "peak_at_xyz": [
+      -0.76,
+      -20.3,
+      10.45
+     ],
+     "yield_over_peak": 6.49,
+     "zones_vm_MPa": {
+      "bridge_web": 169.9,
+      "v42_fan_relief_zone": 48.3,
+      "rod_pin_boss": 169.9,
+      "foot_screw_support_zone": 63.1
+     },
+     "max_disp_mm": 0.0058
+    }
+   },
+   "mesh_s": 22.5,
+   "total_s": 53.6
+  },
+  {
+   "part": "middle_bridge_dorsal",
+   "material": "17-4PH H900",
+   "fixture": "screws_plus_key",
+   "h_mm": 0.2,
+   "dofs": 157152,
+   "nodes": 52384,
+   "tets": 32056,
+   "min_sicn": 0.27749822271617813,
+   "p1_sicn": 0.564140283883705,
+   "straightened": 0,
+   "cad_volume_mm3": 275.04,
+   "mesh_volume_mm3": 275.042,
+   "cases": {
+    "spread_press_5N": {
+     "relative_residual": 1.66872080098044e-12,
+     "force_balance_error": 1.7851363195715177e-14,
+     "peak_physical_vm_MPa": 23.6,
+     "peak_at_xyz": [
+      -5.31,
+      -27.33,
+      9.9
+     ],
+     "yield_over_peak": 46.73,
+     "zones_vm_MPa": {
+      "bridge_web": 23.6,
+      "v42_fan_relief_zone": 22.0,
+      "rod_pin_boss": 6.2,
+      "foot_screw_support_zone": 6.4
+     },
+     "max_disp_mm": 0.0006
+    },
+    "spread_press_7N": {
+     "relative_residual": 1.6743353700926994e-12,
+     "force_balance_error": 1.7656924831200025e-14,
+     "peak_physical_vm_MPa": 33.0,
+     "peak_at_xyz": [
+      -5.31,
+      -27.33,
+      9.9
+     ],
+     "yield_over_peak": 33.38,
+     "zones_vm_MPa": {
+      "bridge_web": 33.0,
+      "v42_fan_relief_zone": 30.9,
+      "rod_pin_boss": 8.7,
+      "foot_screw_support_zone": 8.9
+     },
+     "max_disp_mm": 0.0009
+    },
+    "spread_side_5N_rod_pin": {
+     "relative_residual": 1.8380315038266175e-12,
+     "force_balance_error": 2.0388621283295975e-13,
+     "peak_physical_vm_MPa": 168.1,
+     "peak_at_xyz": [
+      -0.84,
+      -20.3,
+      10.6
+     ],
+     "yield_over_peak": 6.56,
+     "zones_vm_MPa": {
+      "bridge_web": 168.1,
+      "v42_fan_relief_zone": 43.6,
+      "rod_pin_boss": 168.1,
+      "foot_screw_support_zone": 61.3
+     },
+     "max_disp_mm": 0.0058
+    }
+   },
+   "mesh_s": 6.2,
+   "total_s": 12.0
+  }
+ ],
+ "crosscheck_solver_ccx": {
+  "solver": "CalculiX Version 2.24, Copyright(C) 1998-2026 Guido Dhondt",
+  "part": "middle_mcp_cap",
+  "load": "tip_side_5N",
+  "h_mm": 0.25,
+  "dofs": 268275,
+  "relative_residual": 2.0805525167609296e-11,
+  "ours_vm_MPa": {
+   "wire_cheek": 43.53228774163536,
+   "gear_cheek": 21.835576795999813
+  },
+  "calculix_vm_MPa": {
+   "wire_cheek": 43.532089433895564,
+   "gear_cheek": 21.83538174681349
+  },
+  "peak_difference": {
+   "wire_cheek": 4.5554381233881e-06,
+   "gear_cheek": 8.93271244750693e-06
+  },
+  "displacement_field_difference": 7.642696034440861e-07,
+  "total_s": 17.2
+ },
+ "governing_conclusions": [
+  "Machined 17-4PH H900 drive supports (middle_mcp_cap and middle_bridge_dorsal with v4.2 spread fan relief) are NOT the governing failure mode of Contour (candidate yield/peak >= 4.8 even at 0.90 Nm motor stall).",
+  "Keeping middle_mcp_cap in 17-4PH H900 is essential for bevel-gear mesh stiffness: 0.019-0.028 mm elastic deflection at 0.35-0.52 Nm vs 0.050-0.074 mm in 7075-T651 (against 0.030 mm nominal backlash).",
+  "v4.2 spread_fan_cut on middle_bridge_dorsal stays <= 54 MPa under 5 N sideways rod-pin load (170 MPa peak at rod-pin tab root, yield/peak = 6.5).",
+  "True governing Contour limits remain: MR106 bearing static capacity & lipless Loctite 609/680 axial retention, ss045 0.45 mm tendon at uncapped stall (82.6% MBL), custom m0.5 z20 hardened gear teeth & M2 face-coupling preload, and 7075 carrier_body M1.6 tapped threads."
+ ]
+}

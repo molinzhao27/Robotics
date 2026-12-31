@@ -1,0 +1,8 @@
+item,qty hand,qty with stand,used at,accept
+M3 x 18 socket cap screw (ISO 4762 / DIN 912 full thread),17,17,15 flexion hinges and 2 split wrist,"head up to 5.5 wide and 3.0 high, fully threaded; buy 1 for fit then spares"
+M3 x 14 socket cap screw (ISO 4762 / DIN 912 full thread),5,5,5 base pivots (spread/opposition; no washers),"fully threaded; no washers on spread/opp; do not use M3x12 on hand"
+M3 x 12 socket cap screw (ISO 4762 / DIN 912 full thread; optional stand only),0,4,optional desk stand only (4 mounting holes; not used on hand),"fully threaded; optional stand only, no washers"
+DIN 985 M3 nylon insert locknut,22,26,every screw (22 hand + 4 optional stand),"5.5 across flats, up to 4.0 high; verify prevailing nylon drag"
+DIN 433 / ISO 7092 M3 small washer (3.2 x 6.0 x 0.50),15,15,one under each of 15 flexion socket HEADS only (never under nut/wrist/spread),"ID 3.20-3.38, OD 5.70-6.00, t 0.45-0.55; must drop freely in 6.20 bore; DIN 125 OD 7 won't fit"
+PETG,see reviewed projects,see reviewed projects,R120 L8 hand and gauge,include brims and purge allowance
+2.5 mm hex key,1,1,every screw,"long arm required for 18 mm deep wrist screws"

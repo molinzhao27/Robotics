@@ -1,0 +1,138 @@
+{
+  "schema": "hand20.export.v1",
+  "module": "prototype",
+  "variant": "passive_index_slim",
+  "units": "mm",
+  "pose": "neutral",
+  "diagnostic": false,
+  "errors": [],
+  "parts": [
+    {
+      "name": "index_spread_yoke",
+      "stl": "index_spread_yoke.stl",
+      "step": "index_spread_yoke.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "34f66b273c5fa4e01da7d3ec90428d151a155e19ca74911e0f27f7b78d41084a",
+      "volume_mm3": 756.953,
+      "down_in_source": "+z",
+      "contact_mm2": 208.667,
+      "size_mm": [
+        13.195,
+        40.0,
+        22.05
+      ]
+    },
+    {
+      "name": "index_mcp_bridge",
+      "stl": "index_mcp_bridge.stl",
+      "step": "index_mcp_bridge.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "29ac84bf35a10e6715893eabcd555bcd1f9b7e185232a5728bae54354e0b1d3b",
+      "volume_mm3": 1571.8457,
+      "down_in_source": "-z",
+      "contact_mm2": 111.301,
+      "size_mm": [
+        11.6,
+        23.864,
+        10.4
+      ]
+    },
+    {
+      "name": "index_mcp_arm",
+      "stl": "index_mcp_arm.stl",
+      "step": "index_mcp_arm.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "080d668f8ac3c14d5379ce9d06260840aa4ab86e8c78f9b7ed73a3ca64a622a9",
+      "volume_mm3": 473.6878,
+      "down_in_source": "+x",
+      "contact_mm2": 161.747,
+      "size_mm": [
+        13.195,
+        23.95,
+        6.3
+      ]
+    },
+    {
+      "name": "index_pip_seat",
+      "stl": "index_pip_seat.stl",
+      "step": "index_pip_seat.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "5f6bb4f930cc359f6ea8e2dd88c28ef30a73f972148f7364cf1d9e0148534e27",
+      "volume_mm3": 424.0973,
+      "down_in_source": "-x",
+      "contact_mm2": 169.724,
+      "size_mm": [
+        18.8,
+        25.6,
+        2.5
+      ]
+    },
+    {
+      "name": "index_pip_yoke",
+      "stl": "index_pip_yoke.stl",
+      "step": "index_pip_yoke.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "cf80bd567db27270ab38201cbc0d66fec366a849a2e149df9c3af9f0dedbf5c3",
+      "volume_mm3": 946.0351,
+      "down_in_source": "-x",
+      "contact_mm2": 143.449,
+      "size_mm": [
+        18.8,
+        41.241,
+        14.4
+      ]
+    },
+    {
+      "name": "index_dip_arm",
+      "stl": "index_dip_arm.stl",
+      "step": "index_dip_arm.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "f8d378f94a2193c4ce2a02b75216c61d2f7a5f24dce81438670d69a75a8d8e48",
+      "volume_mm3": 473.6878,
+      "down_in_source": "+x",
+      "contact_mm2": 161.747,
+      "size_mm": [
+        13.195,
+        23.95,
+        6.3
+      ]
+    },
+    {
+      "name": "index_dip_tip",
+      "stl": "index_dip_tip.stl",
+      "step": "index_dip_tip.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "91c456d11e29d58b8b67691513b8ea49a117a0e7e2ec8c5f811d57e00e519d1b",
+      "volume_mm3": 1216.3849,
+      "down_in_source": "-z",
+      "contact_mm2": 101.105,
+      "size_mm": [
+        13.6,
+        10.26,
+        11.6
+      ]
+    }
+  ],
+  "physical_test": false
+}

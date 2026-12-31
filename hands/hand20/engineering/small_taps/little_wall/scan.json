@@ -1,0 +1,123 @@
+{
+ "mechanism": {
+  "poses": 29,
+  "solids": [
+   "little_mcp_link",
+   "little_mcp_cheek",
+   "little_pip_cheek",
+   "little_pip_rotor_screw_1",
+   "little_pip_rotor_screw_2",
+   "little_pip_rotor_screw_3",
+   "little_pip_rotor_screw_4",
+   "little_pip_rotor_screw_5",
+   "little_dip_ear_screw_1",
+   "little_dip_ear_screw_2",
+   "little_dip_ear_screw_3",
+   "little_dip_ear_screw_4",
+   "little_pip_cheek_screw_1",
+   "little_pip_cheek_screw_2",
+   "little_dip_link",
+   "little_dip_tip",
+   "little_dip_rotor_screw_1",
+   "little_dip_rotor_screw_2",
+   "little_dip_rotor_screw_3",
+   "little_dip_rotor_screw_4",
+   "little_dip_rotor_screw_5",
+   "little_dip_tip_screw_1",
+   "little_dip_tip_screw_2",
+   "drive_little_pip_stator",
+   "drive_little_pip_rotor",
+   "drive_little_pip_contacts",
+   "drive_little_dip_stator",
+   "drive_little_dip_rotor",
+   "drive_little_dip_contacts"
+  ],
+  "nearest": {
+   "little_pip_cheek": {
+    "gap": 2.5,
+    "overlap_mm3": 0.0,
+    "pose": {
+     "little_pip": 0.0,
+     "little_dip": 0.0
+    }
+   },
+   "little_dip_ear_screw_2": {
+    "gap": 0.9127,
+    "overlap_mm3": 0.0,
+    "pose": {
+     "little_pip": 0.0,
+     "little_dip": 0.0
+    }
+   },
+   "little_dip_ear_screw_3": {
+    "gap": 0.9127,
+    "overlap_mm3": 0.0,
+    "pose": {
+     "little_pip": 0.0,
+     "little_dip": 0.0
+    }
+   },
+   "little_pip_cheek_screw_1": {
+    "gap": 0.3391,
+    "overlap_mm3": 0.0,
+    "pose": {
+     "little_pip": 0.0,
+     "little_dip": 0.0
+    }
+   },
+   "little_pip_cheek_screw_2": {
+    "gap": 0.3391,
+    "overlap_mm3": 0.0,
+    "pose": {
+     "little_pip": 0.0,
+     "little_dip": 0.0
+    }
+   },
+   "drive_little_dip_stator": {
+    "gap": 0.4487,
+    "overlap_mm3": 0.0,
+    "pose": {
+     "little_pip": 0.0,
+     "little_dip": 0.0
+    }
+   }
+  },
+  "wire_solids_checked": 48,
+  "motor_seated": 0.4487,
+  "motor_sliding_in": 0.4487,
+  "ear_screw_lanes": 0.5698,
+  "centring_cup_axial_gap": 0.7
+ },
+ "pip_cover": {
+  "poses": 29,
+  "solids": [
+   "plate_little_pip_back"
+  ],
+  "nearest": {
+   "plate_little_pip_back": {
+    "gap": 1.2893,
+    "overlap_mm3": 0.0,
+    "pose": {
+     "little_pip": 0.0,
+     "little_dip": 0.0
+    }
+   }
+  }
+ },
+ "mcp_cover": {
+  "poses": 29,
+  "solids": [
+   "plate_little_mcp_back",
+   "plate_little_mcp_clamp"
+  ],
+  "nearest": {}
+ },
+ "tip_cover": {
+  "poses": 29,
+  "solids": [
+   "plate_little_dip_cup",
+   "plate_little_dip_nail"
+  ],
+  "nearest": {}
+ }
+}

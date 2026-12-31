@@ -1,0 +1,81 @@
+{
+ "schema": "cuff_release.entry.v1",
+ "status": "Geometry of the hard parts only. Not a donning test.",
+ "sources": {
+  "slim/palm.py": "661e74ac8016be14eecaf2ace075d9b3901c4c00dd033c3158d5e64a51bf4956",
+  "slim/profile.py": "f7a753f8704224dc692ce3862eff609e90281b9c71d56a3e72cf52ffbc73abd5",
+  "slim/architecture/profile.json": "ece28c7a6544778cd8ac1f73fe6442ad8ed321ced54e6c809fa430fd55c2b26b",
+  "slim/architecture/stack.py": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+  "slim/fingers.py": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+  "slim/thumb.py": "eee78cd630313518f26116e8dc1ac1b03476663ff2b1260f2a86078c0af762c6",
+  "slim/drives.py": "1c51624b771b71a59c751322eda80b73b784be348becb2dc121a656ac2041166",
+  "slim/links.py": "539488ff04cd6fb7d588ec202f1d3fcd40f87a585988fb1b263b27aea136ec13",
+  "slim/tipshape.py": "47c2c1a54b5cd024d45f705bbd728973bf1223882a8c67f2f6efe17011fafa8e",
+  "slim/assembly.py": "0b53e10f85dffb15eb389a54af7e42b5f5189607642eb84639ef9149cae14707",
+  "slim/electronics.py": "afaad1b8c78f693d4453ac2d336832be5e757e097568bca376ce6f6120deb28c",
+  "slim/wiring/feeds.py": "193361a2468c0eabd2f95be60ce1d44afa30aa7e3d17d338f684043887483344",
+  "slim/wiring/routes.py": "80025dd7d1162242a326ff8e7e971a35a4ce9fc2376c23f000970b323dce9ea6",
+  "slim/wiring/rod.py": "076c74ef3405347107a47e54e401cf8f8cab0dd8fdd4dc9536f1024ea54e0ef5",
+  "slim/wiring/shapes.py": "4db310d2b57a1ac1778c821ed4819ce38dc29e17b776de6cb56226aebb434728",
+  "slim/wiring/simulate.py": "3c19042a97a27af05208a7fd2f0f6c3082a01b678d1f9879bec9d08490393ad3",
+  "slim/wiring/shapes.npz": "bdfbac37301d8d7ecd0f85cfff74f9a7d2ee40c12479b0038e1402dfaee4b78a",
+  "handcad/core.py": "7e6d4238e11323ef5d2c4ef527ff0e8028db6bcbf27e273bdd2bf73d0cd3c225",
+  "handcad/skeleton.py": "bdbfe4004a11bee7151e5402e5d2f6d9ac75b09262222beab9b2707c84c68e20",
+  "handcad/mounts.py": "0870d736756a9f9958d4839b0fc5957c3d301369354400ed3723aa022da0b1bc",
+  "handcad/palm.py": "84eb91e09a092ce90a7a91285b90c256ea81cba2bedffb70738cbb632f7e4fef",
+  "handcad/drives.py": "542ac70f84d1e4503eb406831fdfc1e4e039a79037cc2bc05a137744fd582756",
+  "handcad/assembly.py": "6913a5b0f7352017559b3d5910039395afdcd1063210d87da7813701e63ac731",
+  "config/skeleton.json": "44fbfda1008674faaa596f598173eb50c3db5eff298df4924d0a5ea1d22c267e",
+  "qualification/cuff_release/retention/entry.py": "320081a98c8528ab936e42b9b9e3872dee37b91e5077896c2ff4803b88c75126"
+ },
+ "loops": {
+  "rest": {
+   "level_mm": 279.2,
+   "best_mm": 278.0,
+   "turn_deg": 0,
+   "tilt_deg": -12
+  },
+  "neutral": {
+   "level_mm": 336.1,
+   "best_mm": 334.8,
+   "turn_deg": 12,
+   "tilt_deg": 0
+  },
+  "open": {
+   "level_mm": 326.3,
+   "best_mm": 322.7,
+   "turn_deg": 12,
+   "tilt_deg": -12
+  },
+  "thumb straight out": {
+   "level_mm": 336.8,
+   "best_mm": 334.8,
+   "turn_deg": 12,
+   "tilt_deg": 0
+  },
+  "thumb folded in at its base 20": {
+   "level_mm": 298.5,
+   "best_mm": 298.5,
+   "turn_deg": 0,
+   "tilt_deg": 0
+  },
+  "thumb across the palm 35": {
+   "level_mm": 267.8,
+   "best_mm": 265.2,
+   "turn_deg": 0,
+   "tilt_deg": -12
+  },
+  "thumb across the palm 60": {
+   "level_mm": 267.4,
+   "best_mm": 263.2,
+   "turn_deg": 0,
+   "tilt_deg": -12
+  },
+  "donning139 mild tuck": {
+   "level_mm": 297.8,
+   "best_mm": 294.7,
+   "turn_deg": 0,
+   "tilt_deg": -12
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "index_mcp": {
+  "poses": 67,
+  "q_range": [
+   -5.0,
+   95.0
+  ],
+  "tooth_pitches": 5.56,
+  "normal_backlash_heel_mm": [
+   0.0303,
+   0.0304
+  ],
+  "joint_play_deg": [
+   0.369,
+   0.371
+  ],
+  "transmission_error_arcmin": {
+   "one_flank": 0.098,
+   "other_flank": 0.084
+  },
+  "min_gap_centred_mm": [
+   0.0099,
+   0.0105
+  ],
+  "overlap_at_centre_mm3": 0.0,
+  "contact_cone_distance_mm": [
+   4.64,
+   7.08
+  ],
+  "poses_with_two_or_more_contacts": 36
+ },
+ "index_pip": {
+  "poses": 75,
+  "q_range": [
+   0.0,
+   110.0
+  ],
+  "tooth_pitches": 6.11,
+  "normal_backlash_heel_mm": [
+   0.0303,
+   0.0304
+  ],
+  "joint_play_deg": [
+   0.369,
+   0.371
+  ],
+  "transmission_error_arcmin": {
+   "one_flank": 0.098,
+   "other_flank": 0.098
+  },
+  "min_gap_centred_mm": [
+   0.0099,
+   0.0106
+  ],
+  "overlap_at_centre_mm3": 0.0,
+  "contact_cone_distance_mm": [
+   4.64,
+   7.08
+  ],
+  "poses_with_two_or_more_contacts": 47
+ },
+ "little_mcp": {
+  "poses": 63,
+  "q_range": [
+   -5.0,
+   87.0
+  ],
+  "tooth_pitches": 5.11,
+  "normal_backlash_heel_mm": [
+   0.0302,
+   0.0304
+  ],
+  "joint_play_deg": [
+   0.369,
+   0.371
+  ],
+  "transmission_error_arcmin": {
+   "one_flank": 0.098,
+   "other_flank": 0.084
+  },
+  "min_gap_centred_mm": [
+   0.0099,
+   0.0105
+  ],
+  "overlap_at_centre_mm3": 0.0,
+  "contact_cone_distance_mm": [
+   4.64,
+   7.08
+  ],
+  "poses_with_two_or_more_contacts": 37
+ },
+ "little_pip": {
+  "poses": 75,
+  "q_range": [
+   0.0,
+   110.0
+  ],
+  "tooth_pitches": 6.11,
+  "normal_backlash_heel_mm": [
+   0.0303,
+   0.0304
+  ],
+  "joint_play_deg": [
+   0.369,
+   0.371
+  ],
+  "transmission_error_arcmin": {
+   "one_flank": 0.098,
+   "other_flank": 0.098
+  },
+  "min_gap_centred_mm": [
+   0.0099,
+   0.0106
+  ],
+  "overlap_at_centre_mm3": 0.0,
+  "contact_cone_distance_mm": [
+   4.64,
+   7.08
+  ],
+  "poses_with_two_or_more_contacts": 47
+ }
+}

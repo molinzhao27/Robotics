@@ -1,0 +1,1604 @@
+{
+  "elapsed_s": 36.9,
+  "machining": {
+    "index": {
+      "part_count": 64,
+      "invalid_or_split": [],
+      "total_metal_g": 43.78,
+      "series": [
+        {
+          "name": "carrier_body",
+          "link": "carrier",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 842.5,
+          "mass_g": 2.37,
+          "bbox": [
+            -8.8,
+            8.8,
+            -32.12,
+            -11.25,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "mcp_cap",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1181.4,
+          "mass_g": 9.16,
+          "bbox": [
+            -9.5,
+            8.8,
+            -18.61,
+            3.6,
+            -8.6,
+            11.05
+          ]
+        },
+        {
+          "name": "bridge_dorsal",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 275.5,
+          "mass_g": 2.14,
+          "bbox": [
+            -9.5,
+            6.2,
+            -28.0,
+            -20.0,
+            7.75,
+            14.67
+          ]
+        },
+        {
+          "name": "bridge_palmar",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 255.3,
+          "mass_g": 1.98,
+          "bbox": [
+            -9.5,
+            6.2,
+            -28.0,
+            -20.0,
+            -13.2,
+            -7.75
+          ]
+        },
+        {
+          "name": "mcp_bush_n",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "mcp_bush_p",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "proximal_body",
+          "link": "proximal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 2229.1,
+          "mass_g": 6.26,
+          "bbox": [
+            -8.8,
+            8.8,
+            -4.07,
+            35.21,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "pip_cap",
+          "link": "proximal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1107.9,
+          "mass_g": 8.59,
+          "bbox": [
+            -9.5,
+            8.8,
+            27.85,
+            49.66,
+            -8.6,
+            9.75
+          ]
+        },
+        {
+          "name": "pip_bush_n",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            43.82,
+            48.3,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "pip_bush_p",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            43.82,
+            48.3,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "middle_body",
+          "link": "middle",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 2574.5,
+          "mass_g": 7.23,
+          "bbox": [
+            -5.44,
+            5.41,
+            -4.08,
+            28.84,
+            -5.6,
+            6.8
+          ]
+        },
+        {
+          "name": "distal_fork",
+          "link": "distal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1693.8,
+          "mass_g": 4.76,
+          "bbox": [
+            -7.61,
+            7.71,
+            -7.56,
+            18.6,
+            -7.56,
+            7.56
+          ]
+        },
+        {
+          "name": "distal_tip",
+          "link": "distal",
+          "material": "PA12-MJF",
+          "process": "print",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 472.5,
+          "mass_g": 0.48,
+          "bbox": [
+            -7.02,
+            6.87,
+            16.04,
+            24.06,
+            -4.98,
+            6.21
+          ]
+        },
+        {
+          "name": "dip_axle",
+          "link": "distal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 104.1,
+          "mass_g": 0.81,
+          "bbox": [
+            -7.15,
+            7.65,
+            -2.3,
+            2.3,
+            -2.3,
+            2.3
+          ]
+        }
+      ]
+    },
+    "middle": {
+      "part_count": 64,
+      "invalid_or_split": [],
+      "total_metal_g": 45.25,
+      "series": [
+        {
+          "name": "carrier_body",
+          "link": "carrier",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 843.5,
+          "mass_g": 2.37,
+          "bbox": [
+            -8.8,
+            8.8,
+            -32.12,
+            -11.25,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "mcp_cap",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1181.4,
+          "mass_g": 9.16,
+          "bbox": [
+            -9.5,
+            8.8,
+            -18.61,
+            3.6,
+            -8.6,
+            11.05
+          ]
+        },
+        {
+          "name": "bridge_dorsal",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 275.0,
+          "mass_g": 2.13,
+          "bbox": [
+            -9.5,
+            6.2,
+            -28.0,
+            -19.17,
+            7.75,
+            13.83
+          ]
+        },
+        {
+          "name": "bridge_palmar",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 255.4,
+          "mass_g": 1.98,
+          "bbox": [
+            -9.5,
+            6.2,
+            -28.0,
+            -20.0,
+            -13.2,
+            -7.75
+          ]
+        },
+        {
+          "name": "mcp_bush_n",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "mcp_bush_p",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "proximal_body",
+          "link": "proximal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 2473.4,
+          "mass_g": 6.95,
+          "bbox": [
+            -8.8,
+            8.8,
+            -4.07,
+            39.11,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "pip_cap",
+          "link": "proximal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1107.3,
+          "mass_g": 8.58,
+          "bbox": [
+            -9.5,
+            8.8,
+            31.75,
+            53.56,
+            -8.6,
+            9.75
+          ]
+        },
+        {
+          "name": "pip_bush_n",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            47.72,
+            52.2,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "pip_bush_p",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            47.72,
+            52.2,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "middle_body",
+          "link": "middle",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 2842.1,
+          "mass_g": 7.99,
+          "bbox": [
+            -5.44,
+            5.41,
+            -4.08,
+            30.94,
+            -5.6,
+            6.8
+          ]
+        },
+        {
+          "name": "distal_fork",
+          "link": "distal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1706.3,
+          "mass_g": 4.79,
+          "bbox": [
+            -7.61,
+            7.71,
+            -7.56,
+            18.6,
+            -7.56,
+            7.56
+          ]
+        },
+        {
+          "name": "distal_tip",
+          "link": "distal",
+          "material": "PA12-MJF",
+          "process": "print",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 664.1,
+          "mass_g": 0.67,
+          "bbox": [
+            -7.05,
+            7.05,
+            16.01,
+            25.67,
+            -5.64,
+            6.27
+          ]
+        },
+        {
+          "name": "dip_axle",
+          "link": "distal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 104.1,
+          "mass_g": 0.81,
+          "bbox": [
+            -7.15,
+            7.65,
+            -2.3,
+            2.3,
+            -2.3,
+            2.3
+          ]
+        }
+      ]
+    },
+    "ring": {
+      "part_count": 64,
+      "invalid_or_split": [],
+      "total_metal_g": 43.89,
+      "series": [
+        {
+          "name": "carrier_body",
+          "link": "carrier",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 844.7,
+          "mass_g": 2.37,
+          "bbox": [
+            -8.8,
+            8.8,
+            -32.12,
+            -11.25,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "mcp_cap",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1181.4,
+          "mass_g": 9.16,
+          "bbox": [
+            -9.5,
+            8.8,
+            -18.61,
+            3.6,
+            -8.6,
+            11.05
+          ]
+        },
+        {
+          "name": "bridge_dorsal",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 289.0,
+          "mass_g": 2.24,
+          "bbox": [
+            -9.5,
+            6.2,
+            -28.0,
+            -18.63,
+            7.75,
+            15.3
+          ]
+        },
+        {
+          "name": "bridge_palmar",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 255.4,
+          "mass_g": 1.98,
+          "bbox": [
+            -9.5,
+            6.2,
+            -28.0,
+            -20.0,
+            -13.2,
+            -7.75
+          ]
+        },
+        {
+          "name": "mcp_bush_n",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "mcp_bush_p",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "proximal_body",
+          "link": "proximal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 2211.6,
+          "mass_g": 6.21,
+          "bbox": [
+            -8.8,
+            8.8,
+            -4.07,
+            34.93,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "pip_cap",
+          "link": "proximal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1107.9,
+          "mass_g": 8.59,
+          "bbox": [
+            -9.5,
+            8.8,
+            27.57,
+            49.38,
+            -8.6,
+            9.75
+          ]
+        },
+        {
+          "name": "pip_bush_n",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            43.54,
+            48.02,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "pip_bush_p",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            43.54,
+            48.02,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "middle_body",
+          "link": "middle",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 2606.4,
+          "mass_g": 7.32,
+          "bbox": [
+            -5.44,
+            5.41,
+            -4.08,
+            29.09,
+            -5.6,
+            6.8
+          ]
+        },
+        {
+          "name": "distal_fork",
+          "link": "distal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1679.5,
+          "mass_g": 4.72,
+          "bbox": [
+            -7.61,
+            7.71,
+            -7.56,
+            18.6,
+            -7.56,
+            7.56
+          ]
+        },
+        {
+          "name": "distal_tip",
+          "link": "distal",
+          "material": "PA12-MJF",
+          "process": "print",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 386.6,
+          "mass_g": 0.39,
+          "bbox": [
+            -6.74,
+            6.9,
+            16.08,
+            23.28,
+            -4.56,
+            6.17
+          ]
+        },
+        {
+          "name": "dip_axle",
+          "link": "distal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 104.1,
+          "mass_g": 0.81,
+          "bbox": [
+            -7.15,
+            7.65,
+            -2.3,
+            2.3,
+            -2.3,
+            2.3
+          ]
+        }
+      ]
+    },
+    "little": {
+      "part_count": 64,
+      "invalid_or_split": [],
+      "total_metal_g": 39.71,
+      "series": [
+        {
+          "name": "carrier_body",
+          "link": "carrier",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 836.2,
+          "mass_g": 2.35,
+          "bbox": [
+            -8.8,
+            8.8,
+            -34.72,
+            -13.85,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "mcp_cap",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1329.4,
+          "mass_g": 10.3,
+          "bbox": [
+            -9.5,
+            8.8,
+            -21.21,
+            3.6,
+            -8.6,
+            8.6
+          ]
+        },
+        {
+          "name": "bridge_dorsal",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 299.0,
+          "mass_g": 2.32,
+          "bbox": [
+            -9.5,
+            6.2,
+            -29.86,
+            -20.0,
+            7.75,
+            18.98
+          ]
+        },
+        {
+          "name": "bridge_palmar",
+          "link": "carrier",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 249.8,
+          "mass_g": 1.94,
+          "bbox": [
+            -9.5,
+            6.2,
+            -29.5,
+            -20.0,
+            -13.2,
+            -7.75
+          ]
+        },
+        {
+          "name": "mcp_bush_n",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "mcp_bush_p",
+          "link": "carrier",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            -2.24,
+            2.24,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "proximal_body",
+          "link": "proximal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1585.7,
+          "mass_g": 4.46,
+          "bbox": [
+            -8.81,
+            8.8,
+            -4.06,
+            25.72,
+            -8.61,
+            8.6
+          ]
+        },
+        {
+          "name": "pip_cap",
+          "link": "proximal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1045.7,
+          "mass_g": 8.1,
+          "bbox": [
+            -9.5,
+            8.8,
+            18.36,
+            39.57,
+            -8.6,
+            9.15
+          ]
+        },
+        {
+          "name": "pip_bush_n",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 10.3,
+          "mass_g": 0.09,
+          "bbox": [
+            -9.5,
+            -8.3,
+            33.73,
+            38.21,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "pip_bush_p",
+          "link": "proximal",
+          "material": "bronze-PTFE",
+          "process": "custom-length",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 18.9,
+          "mass_g": 0.16,
+          "bbox": [
+            6.6,
+            8.8,
+            33.73,
+            38.21,
+            -2.24,
+            2.24
+          ]
+        },
+        {
+          "name": "middle_body",
+          "link": "middle",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1622.5,
+          "mass_g": 4.56,
+          "bbox": [
+            -5.44,
+            5.41,
+            -4.08,
+            21.37,
+            -5.6,
+            6.8
+          ]
+        },
+        {
+          "name": "distal_fork",
+          "link": "distal",
+          "material": "7075-T6",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 1562.6,
+          "mass_g": 4.39,
+          "bbox": [
+            -7.61,
+            7.71,
+            -7.56,
+            18.6,
+            -7.56,
+            7.56
+          ]
+        },
+        {
+          "name": "distal_tip",
+          "link": "distal",
+          "material": "PA12-MJF",
+          "process": "print",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 171.5,
+          "mass_g": 0.17,
+          "bbox": [
+            -6.17,
+            5.91,
+            16.11,
+            20.85,
+            -3.62,
+            5.9
+          ]
+        },
+        {
+          "name": "dip_axle",
+          "link": "distal",
+          "material": "17-4PH H900",
+          "process": "machine",
+          "solids": 1,
+          "valid": true,
+          "vol_mm3": 104.1,
+          "mass_g": 0.81,
+          "bbox": [
+            -7.15,
+            7.65,
+            -2.3,
+            2.3,
+            -2.3,
+            2.3
+          ]
+        }
+      ]
+    },
+    "thumb_tip": {
+      "name": "thumb_ip_tip_v3",
+      "valid": true,
+      "solids": 1,
+      "vol_mm3": 1452.0,
+      "mass_g": 1.47,
+      "bbox": [
+        -9.59,
+        9.59,
+        12.71,
+        27.89,
+        -6.39,
+        5.83
+      ]
+    }
+  },
+  "static_overlaps_mm3": {
+    "index": {},
+    "middle": {},
+    "ring": {},
+    "little": {}
+  },
+  "v3_tip_limits": {
+    "index": {
+      "L3": 24.61,
+      "y_tip": 23.96,
+      "min_palmar_margin_mm": 1.379,
+      "min_dorsal_margin_mm": 1.429,
+      "min_width_margin_mm": 0.125,
+      "max_palmar_block_mm": 0.0,
+      "stations": [
+        {
+          "y_dip": 8,
+          "z_d": 6.04,
+          "z_p": -5.8,
+          "w": 7.11,
+          "margin_palmar_mm": 3.02,
+          "margin_dorsal_mm": 2.679,
+          "margin_width_mm": 2.556,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 10,
+          "z_d": 6.1,
+          "z_p": -5.8,
+          "w": 7.04,
+          "margin_palmar_mm": 2.78,
+          "margin_dorsal_mm": 2.388,
+          "margin_width_mm": 2.304,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 12,
+          "z_d": 6.13,
+          "z_p": -5.8,
+          "w": 6.96,
+          "margin_palmar_mm": 2.42,
+          "margin_dorsal_mm": 2.241,
+          "margin_width_mm": 2.049,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 14,
+          "z_d": 6.12,
+          "z_p": -5.62,
+          "w": 6.88,
+          "margin_palmar_mm": 1.958,
+          "margin_dorsal_mm": 2.204,
+          "margin_width_mm": 1.662,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 16,
+          "z_d": 6.06,
+          "z_p": -4.92,
+          "w": 6.81,
+          "margin_palmar_mm": 1.66,
+          "margin_dorsal_mm": 2.185,
+          "margin_width_mm": 1.062,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 18,
+          "z_d": 5.99,
+          "z_p": -3.82,
+          "w": 6.48,
+          "margin_palmar_mm": 1.454,
+          "margin_dorsal_mm": 2.082,
+          "margin_width_mm": 0.526,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 20,
+          "z_d": 5.8,
+          "z_p": -2.31,
+          "w": 5.69,
+          "margin_palmar_mm": 1.379,
+          "margin_dorsal_mm": 1.857,
+          "margin_width_mm": 0.178,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 22,
+          "z_d": 5.15,
+          "z_p": -0.31,
+          "w": 4.2,
+          "margin_palmar_mm": 1.485,
+          "margin_dorsal_mm": 1.586,
+          "margin_width_mm": 0.125,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 23.5,
+          "z_d": 3.93,
+          "z_p": 1.76,
+          "w": 1.98,
+          "margin_palmar_mm": 1.697,
+          "margin_dorsal_mm": 1.429,
+          "margin_width_mm": 0.592,
+          "palmar_block_mm": 0.0
+        }
+      ]
+    },
+    "little": {
+      "L3": 21.45,
+      "y_tip": 20.8,
+      "min_palmar_margin_mm": 1.665,
+      "min_dorsal_margin_mm": 1.547,
+      "min_width_margin_mm": 0.235,
+      "max_palmar_block_mm": 0.0,
+      "stations": [
+        {
+          "y_dip": 8,
+          "z_d": 5.91,
+          "z_p": -5.55,
+          "w": 6.65,
+          "margin_palmar_mm": 3.16,
+          "margin_dorsal_mm": 2.843,
+          "margin_width_mm": 1.854,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 10,
+          "z_d": 5.97,
+          "z_p": -5.55,
+          "w": 6.55,
+          "margin_palmar_mm": 2.83,
+          "margin_dorsal_mm": 2.641,
+          "margin_width_mm": 1.779,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 12,
+          "z_d": 5.98,
+          "z_p": -5.52,
+          "w": 6.46,
+          "margin_palmar_mm": 2.255,
+          "margin_dorsal_mm": 2.575,
+          "margin_width_mm": 1.579,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 14,
+          "z_d": 5.92,
+          "z_p": -4.87,
+          "w": 6.38,
+          "margin_palmar_mm": 1.865,
+          "margin_dorsal_mm": 2.466,
+          "margin_width_mm": 1.065,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 16,
+          "z_d": 5.83,
+          "z_p": -3.67,
+          "w": 6.01,
+          "margin_palmar_mm": 1.671,
+          "margin_dorsal_mm": 2.214,
+          "margin_width_mm": 0.534,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 18,
+          "z_d": 5.46,
+          "z_p": -1.91,
+          "w": 5.0,
+          "margin_palmar_mm": 1.665,
+          "margin_dorsal_mm": 1.832,
+          "margin_width_mm": 0.235,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 20,
+          "z_d": 4.12,
+          "z_p": 0.61,
+          "w": 2.75,
+          "margin_palmar_mm": 1.862,
+          "margin_dorsal_mm": 1.547,
+          "margin_width_mm": 0.452,
+          "palmar_block_mm": 0.0
+        }
+      ]
+    },
+    "thumb": {
+      "L3": 28.396,
+      "y_tip": 27.75,
+      "min_palmar_margin_mm": 2.818,
+      "min_dorsal_margin_mm": 3.11,
+      "min_width_margin_mm": 0.724,
+      "max_palmar_block_mm": 0.0,
+      "stations": [
+        {
+          "y_dip": 14,
+          "z_d": 5.48,
+          "z_p": -6.2,
+          "w": 9.24,
+          "margin_palmar_mm": 4.56,
+          "margin_dorsal_mm": 4.421,
+          "margin_width_mm": 2.894,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 16,
+          "z_d": 5.6,
+          "z_p": -6.2,
+          "w": 8.94,
+          "margin_palmar_mm": 4.101,
+          "margin_dorsal_mm": 4.112,
+          "margin_width_mm": 2.744,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 18,
+          "z_d": 5.65,
+          "z_p": -5.81,
+          "w": 8.83,
+          "margin_palmar_mm": 3.676,
+          "margin_dorsal_mm": 3.861,
+          "margin_width_mm": 2.148,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 20,
+          "z_d": 5.62,
+          "z_p": -5.0,
+          "w": 8.49,
+          "margin_palmar_mm": 3.321,
+          "margin_dorsal_mm": 3.623,
+          "margin_width_mm": 1.518,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 22,
+          "z_d": 5.49,
+          "z_p": -3.82,
+          "w": 7.8,
+          "margin_palmar_mm": 3.01,
+          "margin_dorsal_mm": 3.339,
+          "margin_width_mm": 1.008,
+          "palmar_block_mm": 0.0
+        },
+        {
+          "y_dip": 23.5,
+          "z_d": 5.24,
+          "z_p": -2.69,
+          "w": 6.96,
+          "margin_palmar_mm": 2.818,
+          "margin_dorsal_mm": 3.11,
+          "margin_width_mm": 0.724,
+          "palmar_block_mm": 0.0
+        }
+      ]
+    }
+  },
+  "cable_c02": {
+    "index": {
+      "lip_mcp|mcp_cap": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "lip_mcp|proximal_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 1.148
+      },
+      "keeper_pip|pip_cap": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.01
+      },
+      "keeper_pip|middle_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 17.776
+      },
+      "eyelet_D|carrier_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "eyelet_P|carrier_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "c02_side_plate|distal_fork": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "c02_side_plate|distal_tip": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.105
+      },
+      "c02_slider|distal_fork": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.08
+      },
+      "c02_tension_screw|distal_fork": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "c02_hex_driver_access_mm3": 0.0,
+      "tip_screw_driver_access_mm3": 0.0
+    },
+    "little": {
+      "lip_mcp|mcp_cap": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "lip_mcp|proximal_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.4
+      },
+      "keeper_pip|pip_cap": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.01
+      },
+      "keeper_pip|middle_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 15.157
+      },
+      "eyelet_D|carrier_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "eyelet_P|carrier_body": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "c02_side_plate|distal_fork": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "c02_side_plate|distal_tip": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.105
+      },
+      "c02_slider|distal_fork": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.08
+      },
+      "c02_tension_screw|distal_fork": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.0
+      },
+      "c02_hex_driver_access_mm3": 0.0,
+      "tip_screw_driver_access_mm3": 0.0
+    }
+  },
+  "dynamic_sweeps_mm": {
+    "index": {
+      "mcp": {
+        "carrier_body|proximal_body": [
+          4.174,
+          95.0
+        ],
+        "mcp_cap|proximal_body": [
+          1.678,
+          -5.0
+        ],
+        "bridge_dorsal|proximal_body": [
+          16.702,
+          -5.0
+        ],
+        "bridge_palmar|proximal_body": [
+          10.401,
+          95.0
+        ]
+      },
+      "pip": {
+        "proximal_body|middle_body": [
+          3.422,
+          110.0
+        ],
+        "pip_cap|middle_body": [
+          0.452,
+          110.0
+        ]
+      },
+      "dip": {
+        "middle_body|distal_fork": [
+          0.3,
+          80.0
+        ],
+        "middle_body|distal_tip": [
+          12.124,
+          80.0
+        ]
+      }
+    },
+    "middle": {
+      "mcp": {
+        "carrier_body|proximal_body": [
+          7.68,
+          95.0
+        ],
+        "mcp_cap|proximal_body": [
+          1.678,
+          -5.0
+        ],
+        "bridge_dorsal|proximal_body": [
+          15.876,
+          -5.0
+        ],
+        "bridge_palmar|proximal_body": [
+          11.163,
+          95.0
+        ]
+      },
+      "pip": {
+        "proximal_body|middle_body": [
+          3.426,
+          110.0
+        ],
+        "pip_cap|middle_body": [
+          0.452,
+          110.0
+        ]
+      },
+      "dip": {
+        "middle_body|distal_fork": [
+          0.3,
+          80.0
+        ],
+        "middle_body|distal_tip": [
+          12.003,
+          80.0
+        ]
+      }
+    },
+    "ring": {
+      "mcp": {
+        "carrier_body|proximal_body": [
+          3.939,
+          95.0
+        ],
+        "mcp_cap|proximal_body": [
+          1.678,
+          -5.0
+        ],
+        "bridge_dorsal|proximal_body": [
+          15.337,
+          -5.0
+        ],
+        "bridge_palmar|proximal_body": [
+          10.4,
+          95.0
+        ]
+      },
+      "pip": {
+        "proximal_body|middle_body": [
+          3.423,
+          110.0
+        ],
+        "pip_cap|middle_body": [
+          0.452,
+          110.0
+        ]
+      },
+      "dip": {
+        "middle_body|distal_fork": [
+          0.3,
+          80.0
+        ],
+        "middle_body|distal_tip": [
+          12.214,
+          80.0
+        ]
+      }
+    },
+    "little": {
+      "mcp": {
+        "carrier_body|proximal_body": [
+          5.649,
+          87.0
+        ],
+        "mcp_cap|proximal_body": [
+          0.519,
+          87.0
+        ],
+        "bridge_dorsal|proximal_body": [
+          16.702,
+          -5.0
+        ],
+        "bridge_palmar|proximal_body": [
+          11.831,
+          87.0
+        ]
+      },
+      "pip": {
+        "proximal_body|middle_body": [
+          3.051,
+          110.0
+        ],
+        "pip_cap|middle_body": [
+          0.446,
+          110.0
+        ]
+      },
+      "dip": {
+        "middle_body|distal_fork": [
+          0.3,
+          80.0
+        ],
+        "middle_body|distal_tip": [
+          12.473,
+          80.0
+        ]
+      }
+    }
+  },
+  "hand_poses": {
+    "neutral": {
+      "min_inter_digit_gap_mm": 2.5,
+      "pair": "ring_mcp_cap|little_mcp_bush_n"
+    },
+    "rest": {
+      "min_inter_digit_gap_mm": 2.105,
+      "pair": "ring_mcp_cap|little_mcp_cap"
+    },
+    "open": {
+      "min_inter_digit_gap_mm": 3.235,
+      "pair": "index_carrier_body|middle_carrier_body"
+    },
+    "spread": {
+      "min_inter_digit_gap_mm": 2.793,
+      "pair": "index_carrier_body|middle_carrier_body"
+    },
+    "curl": {
+      "min_inter_digit_gap_mm": 1.643,
+      "pair": "ring_mcp_cap|little_mcp_cap"
+    },
+    "graceful": {
+      "min_inter_digit_gap_mm": 3.299,
+      "pair": "index_carrier_body|middle_carrier_body"
+    },
+    "fist": {
+      "min_inter_digit_gap_mm": 1.354,
+      "pair": "ring_pip_cap|little_pip_cap"
+    },
+    "pinch_index": {
+      "min_inter_digit_gap_mm": 2.5,
+      "pair": "ring_mcp_cap|little_mcp_bush_n"
+    },
+    "pinch_little": {
+      "min_inter_digit_gap_mm": 1.565,
+      "pair": "little_distal_fork|thumb_ip_tip_v3"
+    }
+  }
+}

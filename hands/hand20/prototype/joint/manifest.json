@@ -1,0 +1,120 @@
+{
+  "schema": "hand20.export.v1",
+  "module": "prototype",
+  "variant": "passive_joint",
+  "units": "mm",
+  "pose": "neutral",
+  "diagnostic": false,
+  "errors": [],
+  "parts": [
+    {
+      "name": "body",
+      "stl": "body.stl",
+      "step": "body.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "c86d5fcb6d8e8e32a4545e6f3cd9916ac2e9f7be71d8920738dd84e0fd6b3bd5",
+      "volume_mm3": 2278.0237,
+      "down_in_source": "+x",
+      "contact_mm2": 253.476,
+      "size_mm": [
+        16.6,
+        16.6,
+        11.8
+      ]
+    },
+    {
+      "name": "cup",
+      "stl": "cup.stl",
+      "step": "cup.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "20ef621b0763358f0e4f58fcf1bb0e4b6da41235b9b709aa20d46f75eeaad001",
+      "volume_mm3": 517.1391,
+      "down_in_source": "-x",
+      "contact_mm2": 192.394,
+      "size_mm": [
+        15.996,
+        15.998,
+        7.2
+      ]
+    },
+    {
+      "name": "rotor",
+      "stl": "rotor.stl",
+      "step": "rotor.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "2728f1a33d88a4fbedcd5261da45a0b0c9d2996020c9a2792418acaee7c3efcd",
+      "volume_mm3": 609.4559,
+      "down_in_source": "-x",
+      "contact_mm2": 118.226,
+      "size_mm": [
+        13.397,
+        13.399,
+        5.9
+      ]
+    },
+    {
+      "name": "adapter",
+      "stl": "adapter.stl",
+      "step": "adapter.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "357385471a30a2a9dd134ddc1ec86388c5666ebc8f6f153fa90b61c015ac4894",
+      "volume_mm3": 158.6722,
+      "down_in_source": "-x",
+      "contact_mm2": 100.3,
+      "size_mm": [
+        13.199,
+        13.197,
+        1.5
+      ]
+    },
+    {
+      "name": "seat",
+      "stl": "seat.stl",
+      "step": "seat.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "6b9e516c1ab0c9e42b14d75e6c6f1b24032afc3107fbda37fbec5bae517fbe53",
+      "volume_mm3": 924.7898,
+      "down_in_source": "-x",
+      "contact_mm2": 369.996,
+      "size_mm": [
+        18.8,
+        42.4,
+        2.5
+      ]
+    },
+    {
+      "name": "arm",
+      "stl": "arm.stl",
+      "step": "arm.step",
+      "material": "PETG",
+      "color": "#606060",
+      "printable": true,
+      "process": "print",
+      "stl_sha256": "9ae81263d916d09a9e0bfdc3c0b78544d9e7b8b48bc0905199a03e4b3b78b5b6",
+      "volume_mm3": 373.5128,
+      "down_in_source": "-x",
+      "contact_mm2": 237.639,
+      "size_mm": [
+        13.199,
+        24.847,
+        1.6
+      ]
+    }
+  ],
+  "physical_test": false
+}

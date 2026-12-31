@@ -1,0 +1,6 @@
+bus,digit,uart,rx,tx,de,input,output,world_x_mm
+B1,thumb,Serial1,0,1,2,J1,J6,-16
+B2,index,Serial2,7,8,3,J2,J7,-8
+B3,middle,Serial3,15,14,4,J3,J8,0
+B4,ring,Serial4,16,17,5,J4,J9,8
+B5,little,Serial5,21,20,6,J5,J10,16

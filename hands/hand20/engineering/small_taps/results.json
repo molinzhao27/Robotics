@@ -1,0 +1,356 @@
+{
+ "status": "BUILD HOLD. Nominal CAD and published tool data. Nothing cut or tested.",
+ "sources": {
+  "slim/links.py": "37832cfabc4f21163c1666b113fabc6e190fe1bbfa5881387af0237e30fe991b",
+  "slim/thumb.py": "eee78cd630313518f26116e8dc1ac1b03476663ff2b1260f2a86078c0af762c6",
+  "slim/tipshape.py": "1ab8d26659feeea5e393a9d550dd67ce731a2813a3d4a844f15212b8e9c861c6",
+  "slim/architecture/stack.py": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+  "slim/architecture/profile.json": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161"
+ },
+ "proposed": {
+  "full_thread_min": 2.6,
+  "drill_depth": [
+   3.5,
+   4.1
+  ],
+  "drill_diameter": [
+   1.25,
+   1.3
+  ]
+ },
+ "blind": {
+  "index_mcp_link": {
+   "z+5.55": {
+    "y": 25.199,
+    "beside_seat": 1.1549,
+    "past_seat": 1.1549,
+    "deepest_drill_wall": 1.3049,
+    "behind_point": {
+     "3.20": 7.642,
+     "3.50": 7.342,
+     "4.10": 6.742,
+     "4.50": 6.342
+    }
+   },
+   "z-5.55": {
+    "y": 25.199,
+    "beside_seat": 1.55,
+    "past_seat": 1.55,
+    "deepest_drill_wall": 1.7,
+    "behind_point": {
+     "3.20": 7.642,
+     "3.50": 7.342,
+     "4.10": 6.742,
+     "4.50": 6.342
+    }
+   }
+  },
+  "index_pip_link": {
+   "z+4.60": {
+    "y": 14.6479,
+    "beside_seat": 2.1033,
+    "past_seat": 1.3931,
+    "deepest_drill_wall": 1.5431,
+    "behind_point": {
+     "3.20": 7.1195,
+     "3.50": 6.8195,
+     "4.10": 6.2195,
+     "4.50": 5.8195
+    }
+   },
+   "z-4.60": {
+    "y": 14.6479,
+    "beside_seat": 1.7514,
+    "past_seat": 1.3931,
+    "deepest_drill_wall": 1.5431,
+    "behind_point": {
+     "3.20": 7.1195,
+     "3.50": 6.8195,
+     "4.10": 6.2195,
+     "4.50": 5.8195
+    }
+   }
+  },
+  "middle_mcp_link": {
+   "z+5.55": {
+    "y": 27.145,
+    "beside_seat": 1.1544,
+    "past_seat": 1.1544,
+    "deepest_drill_wall": 1.3044,
+    "behind_point": {
+     "3.20": 7.6428,
+     "3.50": 7.3428,
+     "4.10": 6.7428,
+     "4.50": 6.3428
+    }
+   },
+   "z-5.55": {
+    "y": 27.145,
+    "beside_seat": 1.55,
+    "past_seat": 1.55,
+    "deepest_drill_wall": 1.7,
+    "behind_point": {
+     "3.20": 7.6428,
+     "3.50": 7.3428,
+     "4.10": 6.7428,
+     "4.50": 6.3428
+    }
+   }
+  },
+  "middle_pip_link": {
+   "z+4.60": {
+    "y": 15.6994,
+    "beside_seat": 2.117,
+    "past_seat": 2.117,
+    "deepest_drill_wall": 2.267,
+    "behind_point": {
+     "3.20": 7.6047,
+     "3.50": 7.3047,
+     "4.10": 6.7047,
+     "4.50": 6.3047
+    }
+   },
+   "z-4.60": {
+    "y": 15.6994,
+    "beside_seat": 2.2288,
+    "past_seat": 2.2288,
+    "deepest_drill_wall": 2.3788,
+    "behind_point": {
+     "3.20": 7.6047,
+     "3.50": 7.3047,
+     "4.10": 6.7047,
+     "4.50": 6.3047
+    }
+   }
+  },
+  "ring_mcp_link": {
+   "z+5.55": {
+    "y": 25.056,
+    "beside_seat": 1.155,
+    "past_seat": 1.155,
+    "deepest_drill_wall": 1.305,
+    "behind_point": {
+     "3.20": 7.642,
+     "3.50": 7.342,
+     "4.10": 6.742,
+     "4.50": 6.342
+    }
+   },
+   "z-5.55": {
+    "y": 25.056,
+    "beside_seat": 1.55,
+    "past_seat": 1.55,
+    "deepest_drill_wall": 1.7,
+    "behind_point": {
+     "3.20": 7.642,
+     "3.50": 7.342,
+     "4.10": 6.742,
+     "4.50": 6.342
+    }
+   }
+  },
+  "ring_pip_link": {
+   "z+4.60": {
+    "y": 14.7719,
+    "beside_seat": 2.1068,
+    "past_seat": 1.5171,
+    "deepest_drill_wall": 1.6671,
+    "behind_point": {
+     "3.20": 7.2,
+     "3.50": 6.9,
+     "4.10": 6.3,
+     "4.50": 5.9
+    }
+   },
+   "z-4.60": {
+    "y": 14.7719,
+    "beside_seat": 1.8077,
+    "past_seat": 1.5171,
+    "deepest_drill_wall": 1.6671,
+    "behind_point": {
+     "3.20": 7.2,
+     "3.50": 6.9,
+     "4.10": 6.3,
+     "4.50": 5.9
+    }
+   }
+  },
+  "little_mcp_link": {
+   "z+5.55": {
+    "y": 15.8671,
+    "beside_seat": 1.3137,
+    "past_seat": 1.3137,
+    "deepest_drill_wall": 1.4637,
+    "behind_point": {
+     "3.20": 7.6418,
+     "3.50": 7.3418,
+     "4.10": 6.7418,
+     "4.50": 6.3418
+    }
+   },
+   "z-5.55": {
+    "y": 15.8671,
+    "beside_seat": 1.2,
+    "past_seat": 1.2,
+    "deepest_drill_wall": 1.35,
+    "behind_point": {
+     "3.20": 7.6418,
+     "3.50": 7.3418,
+     "4.10": 6.7418,
+     "4.50": 6.3418
+    }
+   }
+  },
+  "little_pip_link": {
+   "z+4.35": {
+    "y": 13.2188,
+    "beside_seat": 1.1162,
+    "past_seat": 0.1582,
+    "deepest_drill_wall": 0.3082,
+    "behind_point": {
+     "3.20": 5.8569,
+     "3.50": 5.5569,
+     "4.10": 4.9569,
+     "4.50": 4.5569
+    }
+   },
+   "z-4.35": {
+    "y": 13.2188,
+    "beside_seat": 1.1162,
+    "past_seat": 0.1582,
+    "deepest_drill_wall": 0.3082,
+    "behind_point": {
+     "3.20": 5.8569,
+     "3.50": 5.5569,
+     "4.10": 4.9569,
+     "4.50": 4.5569
+    }
+   }
+  }
+ },
+ "little_pip_thread": {
+  "CAD cylinder": {
+   "radius": 0.8,
+   "wall": 0.1582,
+   "moved": 0.0782
+  },
+  "P1 tap, sharp V": {
+   "radius": 0.8506,
+   "wall": 0.1076,
+   "moved": 0.0276
+  },
+  "6H reference major": {
+   "radius": 0.868,
+   "wall": 0.0902,
+   "moved": 0.0102
+  },
+  "6H limit, sharp V": {
+   "radius": 0.8806,
+   "wall": 0.0776,
+   "moved": -0.0024
+  }
+ },
+ "depth_demand": {
+  "tap end only, no clearance": 3.125,
+  "flat-ended tap, one pitch clear (Kennametal)": 3.475,
+  "external centre 0.80, one pitch clear, 118 deg drill": 3.8995,
+  "external centre 0.80, one pitch clear, 140 deg drill": 4.0475,
+  "external centre 0.80, one pitch clear, no credit for the drill point": 4.275,
+  "one pitch plus 1 mm (Tapmatic)": 4.475,
+  "thread mill, tip at most one flute length ahead": 3.06
+ },
+ "cheek_screw": {
+  "least": {
+   "length": 3.8,
+   "floor": 2.0,
+   "engaged": 1.8,
+   "pitches": 5.1429,
+   "tip_x": 0.05,
+   "spare_full_thread": 0.8
+  },
+  "nominal": {
+   "length": 4.0,
+   "floor": 1.8,
+   "engaged": 2.2,
+   "pitches": 6.2857,
+   "tip_x": 0.45,
+   "spare_full_thread": 0.4
+  },
+  "deepest accepted": {
+   "length": 4.1,
+   "floor": 1.6,
+   "engaged": 2.5,
+   "pitches": 7.1429,
+   "tip_x": 0.75,
+   "spare_full_thread": 0.1
+  },
+  "4.10, floor 0.26 thin": {
+   "length": 4.1,
+   "floor": 1.54,
+   "engaged": 2.56,
+   "pitches": 7.3143,
+   "tip_x": 0.81,
+   "spare_full_thread": 0.04
+  },
+  "4.24, rejected by the sort": {
+   "length": 4.24,
+   "floor": 1.54,
+   "engaged": 2.7,
+   "pitches": 7.7143,
+   "tip_x": 0.95,
+   "spare_full_thread": -0.1
+  }
+ },
+ "through": {
+  "little_dip_link x-3.0": {
+   "thread": "M1.6x0.35",
+   "exit_edge": {
+    "CAD cylinder": 0.455,
+    "P1 tap, sharp V": 0.4044,
+    "6H reference major": 0.387,
+    "6H limit, sharp V": 0.3744
+   },
+   "runout_blocked_mm3": 0.0
+  },
+  "little_dip_link x+3.0": {
+   "thread": "M1.6x0.35",
+   "exit_edge": {
+    "CAD cylinder": 0.455,
+    "P1 tap, sharp V": 0.4044,
+    "6H reference major": 0.387,
+    "6H limit, sharp V": 0.3744
+   },
+   "runout_blocked_mm3": 0.0
+  },
+  "thumb_ip_blade x-2.4": {
+   "thread": "M2x0.4",
+   "exit_edge": {
+    "CAD cylinder": 0.4,
+    "P1 tap, sharp V": 0.3443,
+    "6H reference major": 0.326,
+    "6H limit, sharp V": 0.3118
+   },
+   "runout_blocked_mm3": 0.0
+  },
+  "thumb_ip_blade x+3.2": {
+   "thread": "M2x0.4",
+   "exit_edge": {
+    "CAD cylinder": 0.4,
+    "P1 tap, sharp V": 0.3443,
+    "6H reference major": 0.326,
+    "6H limit, sharp V": 0.3118
+   },
+   "runout_blocked_mm3": 0.0
+  }
+ },
+ "coating": {
+  "growth_per_surface_um": [
+   2.5,
+   6.25
+  ],
+  "coating_um": [
+   5.0,
+   12.5
+  ]
+ }
+}

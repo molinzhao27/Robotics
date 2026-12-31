@@ -1,0 +1,22 @@
+{
+  "note": "Lengths from slim/architecture/profile.json s0.2. Masses are engineering/loads/masses.csv summed per moving link, y is distance from the link's own joint. Baseline drives are listed apart so they can be swapped.",
+  "lengths": {"index": [46.064, 25.241, 24.610], "middle": [49.956, 27.344, 26.187], "ring": [45.778, 25.489, 23.857], "little": [31.165, 22.577, 21.455], "thumb": [24.378, 30.815, 28.396]},
+  "structure_g_y": {
+    "index":  [[6.915, 21.673], [3.830, 12.416], [4.325, 10.732]],
+    "middle": [[7.189, 23.386], [3.839, 13.406], [4.540, 11.295]],
+    "ring":   [[6.895, 21.548], [3.839, 12.533], [4.222, 10.467]],
+    "little": [[3.838, 15.204], [3.255, 10.972], [3.892, 9.646]]
+  },
+  "rotor_g": 2.4,
+  "bend_max": {"pip": 110, "dip": 80},
+  "tip_allowance": 2.0,
+  "child_clear_radius": 12.0,
+  "ear_radius": 10.745,
+  "poses": {
+    "straight": {"index": [0,0,0], "middle": [0,0,0], "ring": [0,0,0], "little": [0,0,0]},
+    "hook": {"index": [5,85,55], "middle": [5,85,55], "ring": [5,85,55], "little": [5,85,55]},
+    "fist": {"index": [59,94,61], "middle": [72,96,62], "ring": [76,90,55], "little": [72,85,50]}
+  },
+  "assumed": {"skin_each_side": 0.6, "running_gap": 0.2, "pin_arm": 1.0, "body_gap": 0.3},
+  "target": {"outer_width": [16, 19], "tier2": {"pip": 19.5, "dip": 17.5, "pad": 16.5}, "slim_j1506_hard": 22.45}
+}

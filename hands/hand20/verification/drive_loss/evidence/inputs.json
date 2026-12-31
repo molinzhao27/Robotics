@@ -1,0 +1,52 @@
+{
+  "source_revision": "92076fab9eeab58aa73ee56787d6cd75c80cb694",
+  "pickup_sha256sums": "fd758a7c5bc158b073861d4610deac53235943fdb28d0e80b325c4bbe6ae6d4f",
+  "native_source_sha256": "3d9c1291a8766337a08e55aa084cba38c65ae5067dc395a675bf0a06a62446ae",
+  "changed_files": {
+    "slim/simulation/grasp.py": "c26dc3e6c4bea537a2f926853a7da29374d6e8f359a0b248f3008763eb723a35",
+    "slim/simulation/search/ball_oblique/search.py": "9b4e18780ec3bf94bea8cc477cfc80d5cd7984d309e40bb6ca085fac3ed05b71"
+  },
+  "matching_native_hashes": 31,
+  "additional_pins": {
+    "slim/simulation/assumptions.json": "1aa7ce046918d4f2cbe95d9ab693c1023a76c54a508294576a9b99471d453207"
+  },
+  "study_sha256": "53baa85170664bf0302ee4d8bcb7f6445c036d344e2098af8dd9700456e82458",
+  "dt_s": 0.001,
+  "cut_step": 3550,
+  "end_step": 4550,
+  "state_kind": "mjSTATE_INTEGRATION",
+  "nominal_control_identical": true,
+  "new_native_clearance_replay": false,
+  "hardware_rating": false,
+  "manifest_sha256": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+  "wire_stamp": "0ba8aacb2a20a409",
+  "sealed_model_sha256": "85dcebc5ad4336f577edd8ca5c62db0156e870d074a1f353acf257fa6ef0922c",
+  "assumptions": {
+    "servo": {
+      "torque_cap_Nm": 0.21,
+      "kp_Nm_rad": 4.0,
+      "kv_Nm_s_rad": 0.085,
+      "reflected_inertia_kg_m2": 0.00025,
+      "passive_damping_Nm_s_rad": 0.006,
+      "breakaway_Nm": 0.004
+    },
+    "contact": {
+      "sliding_friction": 0.25,
+      "slick_friction": 0.08,
+      "elastomer_friction": 0.55,
+      "time_constant_s": 0.006
+    },
+    "drive": {
+      "rated_torque_Nm": 0.35,
+      "max_torque_Nm": 0.9,
+      "rated_speed_rpm": 150,
+      "status": "Packaging evidence only. No sample measured. Fit, control and thermal release blocked."
+    }
+  },
+  "mujoco": "4.2.0",
+  "numpy": "2.5.5",
+  "case_names": [
+    "fit_stop_75_nominal",
+    "fit_strip_32_nominal"
+  ]
+}

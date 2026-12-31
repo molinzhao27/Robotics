@@ -1,0 +1,270 @@
+{
+ "reviewed": {
+  "electronics": "9aef6cfefee11cb36c45a7d6ebfa7fd8bcb7b868",
+  "harness": "be7299e06ae015308a3ff0c4b9bc5ce0ea3ab4d4"
+ },
+ "sha256": {
+  "interposer.kicad_pcb": "2c20a1d8e578b14cb271ed676b58e8719658b0f118d6dd24e034ed402878d743",
+  "handcad/electronics.py": "ce83c69aff608590918f597d623b1dd636ea3356396c946f13a5cd649dee1ec1",
+  "handcad/skeleton.py": "8b8ee75bce24154008da13333b6a0606c5935d6767b62432e5825a212524882f",
+  "mosrac_j1506_drawing.pdf": "0a5d18944022e5075d96b9d3a0c033bf63990f572025dd0f6e356516122e7dd1",
+  "hirose_df57_2026-12.pdf": "e808a9918cc27b62cf3aa163d15c06260222ce26e40012e70f44c59ed7f4eda7",
+  "hirose_df57_2018-06.pdf": "14b5dbdd2b1a5de7f1c86685396f2eaee155b5b6d7350566b1bd01af099b9c32",
+  "ti_tps2663.pdf": "bb61314ace65ed37684bd07f541fc676081d7cf81cb24020e7c5c2065bfe16b2",
+  "ti_iso1430.pdf": "82abfbcca01cb38301afa22717bd25cf16a2a37b1e609bb66a75fde72b14b7eb"
+ },
+ "native": {
+  "study": {
+   "kicad": "9.0.9",
+   "unconnected": 20,
+   "violations": {
+    "lib_footprint_issues": 14
+   }
+  },
+  "route_trial": {
+   "kicad": "9.0.9",
+   "unconnected": 0,
+   "violations": {
+    "lib_footprint_issues": 14
+   }
+  },
+  "smd_parts_in_placement_file": 0
+ },
+ "looms": [
+  {
+   "span": "wrist to J1",
+   "length_mm": 43.2,
+   "min_R_mm": 2.14,
+   "min_R_flat_mm": 3.44,
+   "min_R_edge_mm": 2.47
+  },
+  {
+   "span": "J6 to thumb_opposition",
+   "length_mm": 34.9,
+   "min_R_mm": 1.41,
+   "min_R_flat_mm": 1.77,
+   "min_R_edge_mm": 1.51
+  },
+  {
+   "span": "thumb_opposition to thumb_cmc",
+   "length_mm": 56.7,
+   "min_R_mm": 3.43,
+   "min_R_flat_mm": 3.44,
+   "min_R_edge_mm": 8.47,
+   "crosses": "thumb_opposition",
+   "normal_dot_axis": 1.0,
+   "max_deg": 85,
+   "outer_wire_difference_mm": 4.75
+  },
+  {
+   "span": "thumb_cmc to thumb_mcp",
+   "length_mm": 27.2,
+   "min_R_mm": 5.03,
+   "min_R_flat_mm": 5.33,
+   "min_R_edge_mm": 5.27,
+   "crosses": "thumb_cmc",
+   "normal_dot_axis": 1.0,
+   "max_deg": 65,
+   "outer_wire_difference_mm": 3.63
+  },
+  {
+   "span": "thumb_mcp to thumb_ip",
+   "length_mm": 28.3,
+   "min_R_mm": 2.72,
+   "min_R_flat_mm": 19.49,
+   "min_R_edge_mm": 2.73,
+   "crosses": "thumb_mcp",
+   "normal_dot_axis": 1.0,
+   "max_deg": 75,
+   "outer_wire_difference_mm": 4.19
+  },
+  {
+   "span": "wrist to J2",
+   "length_mm": 39.3,
+   "min_R_mm": 2.37,
+   "min_R_flat_mm": 3.75,
+   "min_R_edge_mm": 2.73
+  },
+  {
+   "span": "J7 to index_spread",
+   "length_mm": 79.5,
+   "min_R_mm": 2.05,
+   "min_R_flat_mm": 2.05,
+   "min_R_edge_mm": 3.72
+  },
+  {
+   "span": "index_spread to index_mcp",
+   "length_mm": 31.9,
+   "min_R_mm": 2.35,
+   "min_R_flat_mm": 2.42,
+   "min_R_edge_mm": 4.97,
+   "crosses": "index_spread",
+   "normal_dot_axis": 1.0,
+   "max_deg": 18,
+   "outer_wire_difference_mm": 1.01
+  },
+  {
+   "span": "index_mcp to index_pip",
+   "length_mm": 43.4,
+   "min_R_mm": 4.77,
+   "min_R_flat_mm": 27.94,
+   "min_R_edge_mm": 4.78,
+   "crosses": "index_mcp",
+   "normal_dot_axis": 1.0,
+   "max_deg": 95,
+   "outer_wire_difference_mm": 5.31
+  },
+  {
+   "span": "index_pip to index_dip",
+   "length_mm": 22.6,
+   "min_R_mm": 2.36,
+   "min_R_flat_mm": 10.85,
+   "min_R_edge_mm": 2.38,
+   "crosses": "index_pip",
+   "normal_dot_axis": 1.0,
+   "max_deg": 110,
+   "outer_wire_difference_mm": 6.14
+  },
+  {
+   "span": "wrist to J3",
+   "length_mm": 37.2,
+   "min_R_mm": 2.16,
+   "min_R_flat_mm": 2.16,
+   "min_R_edge_mm": null
+  },
+  {
+   "span": "J8 to middle_spread",
+   "length_mm": 63.2,
+   "min_R_mm": 2.05,
+   "min_R_flat_mm": 2.05,
+   "min_R_edge_mm": 4.65
+  },
+  {
+   "span": "middle_spread to middle_mcp",
+   "length_mm": 31.9,
+   "min_R_mm": 2.35,
+   "min_R_flat_mm": 2.42,
+   "min_R_edge_mm": 4.97,
+   "crosses": "middle_spread",
+   "normal_dot_axis": 1.0,
+   "max_deg": 18,
+   "outer_wire_difference_mm": 1.01
+  },
+  {
+   "span": "middle_mcp to middle_pip",
+   "length_mm": 47.1,
+   "min_R_mm": 5.61,
+   "min_R_flat_mm": 25.26,
+   "min_R_edge_mm": 5.63,
+   "crosses": "middle_mcp",
+   "normal_dot_axis": 1.0,
+   "max_deg": 95,
+   "outer_wire_difference_mm": 5.31
+  },
+  {
+   "span": "middle_pip to middle_dip",
+   "length_mm": 24.8,
+   "min_R_mm": 2.5,
+   "min_R_flat_mm": 16.34,
+   "min_R_edge_mm": 2.51,
+   "crosses": "middle_pip",
+   "normal_dot_axis": 1.0,
+   "max_deg": 110,
+   "outer_wire_difference_mm": 6.14
+  },
+  {
+   "span": "wrist to J4",
+   "length_mm": 39.3,
+   "min_R_mm": 2.37,
+   "min_R_flat_mm": 3.75,
+   "min_R_edge_mm": 2.73
+  },
+  {
+   "span": "J9 to ring_spread",
+   "length_mm": 48.8,
+   "min_R_mm": 2.05,
+   "min_R_flat_mm": 2.05,
+   "min_R_edge_mm": 4.83
+  },
+  {
+   "span": "ring_spread to ring_mcp",
+   "length_mm": 31.9,
+   "min_R_mm": 2.35,
+   "min_R_flat_mm": 2.42,
+   "min_R_edge_mm": 4.97,
+   "crosses": "ring_spread",
+   "normal_dot_axis": 1.0,
+   "max_deg": 18,
+   "outer_wire_difference_mm": 1.01
+  },
+  {
+   "span": "ring_mcp to ring_pip",
+   "length_mm": 43.1,
+   "min_R_mm": 4.72,
+   "min_R_flat_mm": 28.16,
+   "min_R_edge_mm": 4.73,
+   "crosses": "ring_mcp",
+   "normal_dot_axis": 1.0,
+   "max_deg": 95,
+   "outer_wire_difference_mm": 5.31
+  },
+  {
+   "span": "ring_pip to ring_dip",
+   "length_mm": 22.9,
+   "min_R_mm": 2.38,
+   "min_R_flat_mm": 11.44,
+   "min_R_edge_mm": 2.4,
+   "crosses": "ring_pip",
+   "normal_dot_axis": 1.0,
+   "max_deg": 110,
+   "outer_wire_difference_mm": 6.14
+  },
+  {
+   "span": "wrist to J5",
+   "length_mm": 43.2,
+   "min_R_mm": 2.14,
+   "min_R_flat_mm": 3.44,
+   "min_R_edge_mm": 2.47
+  },
+  {
+   "span": "J10 to little_spread",
+   "length_mm": 48.5,
+   "min_R_mm": 2.05,
+   "min_R_flat_mm": 2.05,
+   "min_R_edge_mm": 2.75
+  },
+  {
+   "span": "little_spread to little_mcp",
+   "length_mm": 31.9,
+   "min_R_mm": 2.35,
+   "min_R_flat_mm": 2.42,
+   "min_R_edge_mm": 4.97,
+   "crosses": "little_spread",
+   "normal_dot_axis": 1.0,
+   "max_deg": 18,
+   "outer_wire_difference_mm": 1.01
+  },
+  {
+   "span": "little_mcp to little_pip",
+   "length_mm": 28.7,
+   "min_R_mm": 2.74,
+   "min_R_flat_mm": 19.7,
+   "min_R_edge_mm": 2.76,
+   "crosses": "little_mcp",
+   "normal_dot_axis": 1.0,
+   "max_deg": 95,
+   "outer_wire_difference_mm": 5.31
+  },
+  {
+   "span": "little_pip to little_dip",
+   "length_mm": 20.0,
+   "min_R_mm": 2.2,
+   "min_R_flat_mm": 5.56,
+   "min_R_edge_mm": 2.22,
+   "crosses": "little_pip",
+   "normal_dot_axis": 1.0,
+   "max_deg": 110,
+   "outer_wire_difference_mm": 6.14
+  }
+ ]
+}

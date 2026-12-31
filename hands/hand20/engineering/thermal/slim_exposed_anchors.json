@@ -1,0 +1,430 @@
+{
+ "schema": "hand20.thermal.neutral.v2",
+ "production_sources": {
+  "config/skeleton.json": "44fbfda1008674faaa596f598173eb50c3db5eff298df4924d0a5ea1d22c267e",
+  "handcad/__init__.py": "0c48904105fa6aa6ce18e63b3ff0fe5e990363943697ebb48476dc4c628d1ee3",
+  "handcad/assembly.py": "6913a5b0f7352017559b3d5910039395afdcd1063210d87da7813701e63ac731",
+  "handcad/core.py": "7e6d4238e11323ef5d2c4ef527ff0e8028db6bcbf27e273bdd2bf73d0cd3c225",
+  "handcad/drives.py": "542ac70f84d1e4503eb406831fdfc1e4e039a79037cc2bc05a137744fd582756",
+  "handcad/export.py": "ade4eae9251416275f88961dbcde78ae77dcd570514d23035ec2aca74b918113",
+  "handcad/export_mesh.py": "141939727d442bed1067246764a4ca7c48b813fa15e1905b9b0e5b0b8c48b88c",
+  "handcad/export_step.py": "d39f0bb0f310f76e57b13af1490317cc997f2e077cb6b9c0d577ae1a86d3363e",
+  "handcad/skeleton.py": "bdbfe4004a11bee7151e5402e5d2f6d9ac75b09262222beab9b2707c84c68e20",
+  "slim/__init__.py": "a245e8750efc083a5cdca06f9dc88bdba78e6c40669863d04fed338ee75afa59",
+  "slim/architecture/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "slim/architecture/motion_sources.py": "ae3ba30d9e9868ec2497dd7fbfe41128dbfba89a42459e88df106a392ed44a3e",
+  "slim/architecture/profile.json": "065c7ac18f44363fc9144e2e4ec0b74dd28e2f8f62b390d5ad4f671f95edc6c5",
+  "slim/architecture/stack.py": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+  "slim/assembly.py": "0b53e10f85dffb15eb389a54af7e42b5f5189607642eb84639ef9149cae14707",
+  "slim/build.py": "11d1db2115c884e771c5611575f51d55a30d55d2d5ac822565a5f4c8cdfa5f93",
+  "slim/drives.py": "1c51624b771b71a59c751322eda80b73b784be348becb2dc121a656ac2041166",
+  "slim/electronics.py": "afaad1b8c78f693d4453ac2d336832be5e757e097568bca376ce6f6120deb28c",
+  "slim/export.py": "c1e97876ef2a8cfd37939e0df36c2a7dcd20a0b6ae2bd978b732877baf7da434",
+  "slim/fingers.py": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+  "slim/links.py": "539488ff04cd6fb7d588ec202f1d3fcd40f87a585988fb1b263b27aea136ec13",
+  "slim/mechanical.py": "aebdc4ce69336ce1a05134a0458a91b72eb104b87ade62ca73514ab1ce27557b",
+  "slim/mechanical_digits.py": "5c2eb741b17bad977dee1ee3d3519235d82067b2ca7d67bb84da693bebbb8926",
+  "slim/mechanical_palm.py": "8df88615ba12bd33259f2bbe44cf7e59d66ba2714ff0a87fba8a2b0ad3212bd9",
+  "slim/mechanical_shell.py": "4c12fca7c1a7b5321c25abe2d83ce22b73af5ae8227ad3e42a706fc474497716",
+  "slim/mechanical_sweep.py": "55dccb4d4a3aaac635f681ea67fe56426ac08d24a0f36aba5c4a394dc2346426",
+  "slim/palm.py": "661e74ac8016be14eecaf2ace075d9b3901c4c00dd033c3158d5e64a51bf4956",
+  "slim/profile.py": "85401675aad6b11430091d92f962a61e7e2d0baa33983d4d9cdffbec99c4dad1",
+  "slim/thumb.py": "c62b3e0c058dc9abf371126fabf0ef564e41d4e6a8c562e538b28abfc81c8817",
+  "slim/tipshape.py": "47c2c1a54b5cd024d45f705bbd728973bf1223882a8c67f2f6efe17011fafa8e",
+  "slim/wiring/__init__.py": "50a211aec2e6a67f98d231810bff00bae526a8b379fa03daa5018c94a75cb7c0",
+  "slim/wiring/feeds.py": "193361a2468c0eabd2f95be60ce1d44afa30aa7e3d17d338f684043887483344",
+  "slim/wiring/rod.py": "076c74ef3405347107a47e54e401cf8f8cab0dd8fdd4dc9536f1024ea54e0ef5",
+  "slim/wiring/routes.py": "cc4f42150e9b3781f9f9a56898d430cd09ea8ae516b93cc598b04eaae03606db",
+  "slim/wiring/shapes.npz": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+  "slim/wiring/shapes.py": "4db310d2b57a1ac1778c821ed4819ce38dc29e17b776de6cb56226aebb434728",
+  "slim/wiring/simulate.py": "3c19042a97a27af05208a7fd2f0f6c3082a01b678d1f9879bec9d08490393ad3",
+  "slim/wiring/wrist_feed.py": "94cc5f56e16e218cb1a93adf10502cc1f1c8f5dab3ea833c9ce5d120b0a4734e",
+  "tools/white_finish/__init__.py": "69d829cc21844f8f2f0f273f00d64d92aeda5085bb712310de99b319740113fe",
+  "tools/white_finish/role_map.py": "bba305c7426910be0e2643aa365ef0bfabd096590c02debf04bdb0b18eada9ee",
+  "requirements.txt#cad": "b040a63c0e7548a24a486d2c9c6e3ad585178c65477198c3e6b104479f4887ec"
+ },
+ "sources": {
+  "slim/wiring/summary.json": "5d5bf0a7983a2b768193e43ca7cdfaa7afe4363f952027fcf12952a37cc46618",
+  "slim/architecture/motion_guard.py": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+  "slim/reach/results/waypoints.json": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+  "slim/reach/results/contacts.json": "74e453d0499a321e2645542fbc68ec689218caa57317d8991ecb775a278d0f6f",
+  "slim/loads/ledger.py": "8b0de3846de25ca56aacaeb06a20282c819b9219207539731fd70c6c9eec92dd",
+  "slim/loads/variants.py": "4dab6ae9cb9cc8334accd4f3e2aeccee2375ddfb8ffe15d5bf9de3e4c60a082e",
+  "slim/simulation/assumptions.json": "1aa7ce046918d4f2cbe95d9ab693c1023a76c54a508294576a9b99471d453207",
+  "verification/skin_material/audit.py": "6f80057b72b9a204c073c7e7a28f7fcd736e1b914c89165f69f5b69f5b9a0262",
+  "verification/skin_material/materials.json": "15a7cb87625fe08f892cf34cf5c67fba556ee2b24b32978ada4058a275b4f00e",
+  "engineering/thermal/model.py": "72eb4a0dacd9245b18c55709357d941bbe34526bfec2c38d4ec197dde56a437b",
+  "engineering/thermal/assumptions.json": "4711e89933fb12f00af64e05e3934781751278f1537a8971ed1cd180c12e5b99",
+  "engineering/thermal/slim_assumptions.json": "d6a0e7318d45067ce39a3393d08dde4406f17d873bf307e39de694d086b3b681"
+ },
+ "exports": {
+  "bare": {
+   "parts": 412,
+   "step_solids": 627,
+   "manifest_sha256": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+   "step_sha256": "3cd65e14718ad695230af568ea33a27ba798a1bec36ed782e13af9b7aef331bd"
+  },
+  "working": {
+   "parts": 416,
+   "step_solids": 631,
+   "manifest_sha256": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+   "step_sha256": "3c2bfec94d0f5ef0c38ff77b9272bb9f3b7638311201cb10ef64a5b23147d881",
+   "proof_sha256": "0f2dccdf0235c0aad7e6f32da9d79d78d365fe7e12c9536486e8187547361afb"
+  },
+  "plate": {
+   "parts": 443,
+   "step_solids": 658,
+   "manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+   "step_sha256": "5785cd47a8dd40da276a7cfeaf92ddce51aa45968c176ebd1a34ffed2c3461f9"
+  },
+  "seam": {
+   "parts": 431,
+   "step_solids": 1930,
+   "manifest_sha256": "5764b42d90663499aa945730948106debdc1fed57953d6c5fdb35f002ebd8721",
+   "step_sha256": "796650bf564a7e9caa0aea4c1707d73113e6fc6c830ccfd4ef3877aa7b651c48"
+  },
+  "pearl": {
+   "parts": 419,
+   "step_solids": 634,
+   "manifest_sha256": "2025830634c431e896c9bf82e61acad69110bdc5d163355ba6602c12b028178e",
+   "step_sha256": "22d6734fd914c989926c0fcc4d91046214809a31c707d03f8c986a89a198dd8c"
+  }
+ },
+ "skeleton_digest": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+ "wiring_stamp": "0ba8aacb2a20a409",
+ "dense_g": {
+  "bare": 843.3088,
+  "working": 849.0117,
+  "plate": 879.6489
+ },
+ "plate_detail": {
+  "screw_delta_g": 0.1985,
+  "tpu_mm3": 1446.1822,
+  "tpu_g_cm3": 1.2
+ },
+ "covers": {
+  "working": {
+   "footprint_mm2": {
+    "index:3": 842.5,
+    "little:3": 712.3,
+    "middle:3": 914.2,
+    "ring:3": 821.4
+   },
+   "wall_mm": 1.0,
+   "mass_g": 5.7029
+  },
+  "plate": {
+   "mass_g_range": [
+    31.9,
+    37.04
+   ],
+   "mass_g": 34.47,
+   "footprint_mm2": {
+    "index:3": 1046.3,
+    "index:1": 1224.7,
+    "index:2": 468.7,
+    "index:0": 566.9,
+    "little:3": 880.9,
+    "little:1": 734.7,
+    "little:2": 389.7,
+    "little:0": 566.9,
+    "middle:3": 1137.2,
+    "middle:1": 1428.7,
+    "middle:2": 532.7,
+    "middle:0": 566.9,
+    "palm": 6140.2,
+    "ring:3": 1018.7,
+    "ring:1": 1225.9,
+    "ring:2": 472.0,
+    "ring:0": 566.9,
+    "thumb:3": 566.1,
+    "thumb:2": 560.3
+   },
+   "wall_mm": 1.25
+  },
+  "seam": {
+   "mass_g_range": [
+    12.19,
+    17.78
+   ],
+   "mass_g": 14.985,
+   "area_mm2": 57067.0,
+   "shell_mm3": 31750.94,
+   "wall_mm": 0.55638
+  },
+  "pearl": {
+   "mass_g_range": [
+    29.73,
+    40.85
+   ],
+   "mass_g": 35.29,
+   "area_mm2": 54420.0,
+   "shell_mm3": 34287.36,
+   "wall_mm": 0.630051
+  }
+ },
+ "drive_parent_link": {
+  "index_dip": "index_pip",
+  "index_mcp": "index_spread",
+  "index_pip": "index_mcp",
+  "index_spread": "palm",
+  "little_dip": "little_pip",
+  "little_mcp": "little_spread",
+  "little_pip": "little_mcp",
+  "little_spread": "palm",
+  "middle_dip": "middle_pip",
+  "middle_mcp": "middle_spread",
+  "middle_pip": "middle_mcp",
+  "middle_spread": "palm",
+  "ring_dip": "ring_pip",
+  "ring_mcp": "ring_spread",
+  "ring_pip": "ring_mcp",
+  "ring_spread": "palm",
+  "thumb_cmc": "thumb_opposition",
+  "thumb_ip": "thumb_mcp",
+  "thumb_mcp": "thumb_cmc",
+  "thumb_opposition": "palm"
+ },
+ "mass_g": {
+  "index_pip": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.61,
+   "PETG": 0.6843,
+   "7075-T6 aluminium": 4.3579
+  },
+  "index_dip": {
+   "SUS304 output": 2.4,
+   "7075-T6 aluminium": 1.9265,
+   "SUSXM7 stainless steel": 0.37,
+   "PETG": 1.2478
+  },
+  "index_spread": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.49,
+   "17-4PH H900 stainless steel": 11.5061
+  },
+  "index_mcp": {
+   "SUS304 output": 2.4,
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "PETG": 3.428,
+   "SUSXM7 stainless steel": 0.61,
+   "17-4PH H900 stainless steel": 29.8364
+  },
+  "palm": {
+   "plated copper (assumed)": 0.05,
+   "SUS304 / motor assembly": 117.95,
+   "Stainless steel": 1.6281,
+   "Brass": 4.3981,
+   "Steel": 4.5814,
+   "PET sheet": 0.0417,
+   "PETG": 64.0388,
+   "7075-T6 aluminium": 8.0334,
+   "FR-4": 3.0234,
+   "waxed lacing tape (A-A-52081-C-3 Size 3, unconfirmed)": 0.0743
+  },
+  "little_pip": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.61,
+   "PETG": 0.1943,
+   "7075-T6 aluminium": 3.1002
+  },
+  "little_dip": {
+   "SUS304 output": 2.4,
+   "7075-T6 aluminium": 1.6623,
+   "SUSXM7 stainless steel": 0.37,
+   "PETG": 0.9142
+  },
+  "little_spread": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.49,
+   "17-4PH H900 stainless steel": 11.5061
+  },
+  "little_mcp": {
+   "SUS304 output": 2.4,
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "PETG": 1.4399,
+   "SUSXM7 stainless steel": 0.61,
+   "17-4PH H900 stainless steel": 19.8063
+  },
+  "middle_pip": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.61,
+   "PETG": 0.9841,
+   "7075-T6 aluminium": 5.3716
+  },
+  "middle_dip": {
+   "SUS304 output": 2.4,
+   "7075-T6 aluminium": 2.039,
+   "SUSXM7 stainless steel": 0.37,
+   "PETG": 1.4712
+  },
+  "middle_spread": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.49,
+   "17-4PH H900 stainless steel": 11.5061
+  },
+  "middle_mcp": {
+   "SUS304 output": 2.4,
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "PETG": 3.9325,
+   "SUSXM7 stainless steel": 0.61,
+   "17-4PH H900 stainless steel": 32.0798
+  },
+  "ring_pip": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.61,
+   "PETG": 0.7197,
+   "7075-T6 aluminium": 4.4769
+  },
+  "ring_dip": {
+   "SUS304 output": 2.4,
+   "7075-T6 aluminium": 1.8822,
+   "SUSXM7 stainless steel": 0.37,
+   "PETG": 1.1857
+  },
+  "ring_spread": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.49,
+   "17-4PH H900 stainless steel": 11.5061
+  },
+  "ring_mcp": {
+   "SUS304 output": 2.4,
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "PETG": 3.3909,
+   "SUSXM7 stainless steel": 0.61,
+   "17-4PH H900 stainless steel": 29.6714
+  },
+  "thumb_opposition": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.49,
+   "7075-T6 aluminium": 4.1133
+  },
+  "thumb_cmc": {
+   "SUS304 output": 2.4,
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUSXM7 stainless steel": 0.49,
+   "17-4PH H900 stainless steel": 11.735
+  },
+  "thumb_mcp": {
+   "plated copper (assumed)": 0.01,
+   "SUS304 / motor assembly": 23.59,
+   "SUS304 output": 2.4,
+   "SUSXM7 stainless steel": 0.49,
+   "7075-T6 aluminium": 5.7021
+  },
+  "thumb_ip": {
+   "SUS304 output": 2.4,
+   "7075-T6 aluminium": 1.8871,
+   "Polyurethane elastomer, nominal Shore A 40": 1.0693,
+   "SUSXM7 stainless steel": 0.25,
+   "PETG": 0.6528,
+   "1.4567 stainless steel, A2-50": 0.4627
+  }
+ },
+ "stl_area_mm2": {
+  "index_pip": 4621.5,
+  "index_dip": 2545.9,
+  "index_spread": 3949.1,
+  "index_mcp": 7192.5,
+  "palm": 51773.9,
+  "little_pip": 4137.3,
+  "little_dip": 2264.4,
+  "little_spread": 3949.1,
+  "little_mcp": 5138.4,
+  "middle_pip": 4821.9,
+  "middle_dip": 2693.2,
+  "middle_spread": 3949.1,
+  "middle_mcp": 7649.9,
+  "ring_pip": 4645.2,
+  "ring_dip": 2493.3,
+  "ring_spread": 3949.1,
+  "ring_mcp": 7158.9,
+  "thumb_opposition": 3841.6,
+  "thumb_cmc": 3928.9,
+  "thumb_mcp": 4086.9,
+  "thumb_ip": 3394.8
+ },
+ "segment_mm": {
+  "index": [
+   24.0,
+   46.064,
+   25.241,
+   28.11
+  ],
+  "middle": [
+   24.0,
+   49.956,
+   27.344,
+   29.687
+  ],
+  "ring": [
+   24.0,
+   45.778,
+   25.489,
+   27.607
+  ],
+  "little": [
+   24.0,
+   31.165,
+   22.577,
+   25.455
+  ],
+  "thumb": [
+   26.0,
+   24.378,
+   30.815,
+   28.396
+  ]
+ },
+ "wire_mm": {
+  "B2-S4": 36.218,
+  "B2-S2": 32.14,
+  "B2-S3": 54.245,
+  "B2-S1": 56.837,
+  "B1-S0": 38.675,
+  "B2-S0": 35.828,
+  "B3-S0": 35.862,
+  "B4-S0": 36.22,
+  "B5-S0": 39.332,
+  "B5-S4": 36.352,
+  "B5-S2": 32.02,
+  "B5-S3": 39.455,
+  "B5-S1": 49.435,
+  "B3-S4": 37.123,
+  "B3-S2": 32.07,
+  "B3-S3": 58.117,
+  "B3-S1": 44.225,
+  "B4-S4": 35.793,
+  "B4-S2": 32.07,
+  "B4-S3": 53.958,
+  "B4-S1": 42.242,
+  "B1-S2": 37.415,
+  "B1-S4": 37.275,
+  "B1-S3": 61.487,
+  "B1-S1": 51.735
+ },
+ "wire_total_mm": 4184.52
+}

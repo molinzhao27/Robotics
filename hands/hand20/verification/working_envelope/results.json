@@ -1,0 +1,393 @@
+{
+  "schema": "hand20.working_envelope.v3",
+  "inputs": {
+    "mount": "HAND20_R120_L8",
+    "variant": "working",
+    "parts": 416,
+    "skeleton_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+    "profile_file_sha256": "065c7ac18f44363fc9144e2e4ec0b74dd28e2f8f62b390d5ad4f671f95edc6c5",
+    "working_manifest_sha256": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+    "working_files_sha256": {
+      "manifest.json": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+      "working_hand.json": "0f2dccdf0235c0aad7e6f32da9d79d78d365fe7e12c9536486e8187547361afb",
+      "assembly.step": "3c2bfec94d0f5ef0c38ff77b9272bb9f3b7638311201cb10ef64a5b23147d881",
+      "assembly.glb": "441019c7d311b8a782b2dba4f17dd87bbaf0e0c53a344a59d22b83eb3edfdf91"
+    },
+    "core_manifest_sha256": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+    "plate_manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+    "wire_stamp": "0ba8aacb2a20a409",
+    "wire_shapes_sha256": "786f0674f5a422d8605882424c5459882338129426352686a28be55ea823e2e5",
+    "guard_sha256": "0a9e0f6aac6856543f4c18e55f61b19af8159496b2817dd258590d6cd22af7a9",
+    "scene_sha256": "5b63a88b6dd3c76dfe92732b7817c44fc3d0c0e4086afbb5ee78637da8bf73c1",
+    "motion_method_sha256": "166c4117d7058d1bfa3507548890986188dce09f4821f2969efbd5b555b07a59",
+    "inventory_file_sha256": "71d07a1f01666f4a07bf4c2ec65be07531f3fcea36b0f6877e2bbfc4969b4d00",
+    "allowlist_file_sha256": "51c9f62bbb9c1e419bc4cd48a70728741cf1418ca8ad4c6d9f268b279426f099",
+    "waypoints_sha256": "336cc44d7fbe7a389a02c7dca5e9532fbef9282ce88adf1fea571709bb6c78d8",
+    "contacts_sha256": "74e453d0499a321e2645542fbc68ec689218caa57317d8991ecb775a278d0f6f",
+    "release_sha256": "696bce0fa6a28483e06f910e1e8b3313f636890a8177af33b9cecbc9f815acf7",
+    "program_sha256": "2ac2b141c2a092dd7b45f3d02f0602f240517d315aa078c186094be82e7e30c0",
+    "profile_sha256": "f73037e5c20567623caaef7aa307417fd6bacef3d74b0de211ba2c0d6f29072e",
+    "method_sha256": "19019923b413dd6d58edd8c5a62b922f7714a5af6e1eb799c4df3820729268af",
+    "wire_evidence_sha256": "e59f777730945dc614de477883c703c0040dbcbf0a309184a9ebc41d07cdf988",
+    "report_sources_sha256": {
+      "current.py": "6bd97ecbffc15592cb193835a0fdc274002a0c88e837f84f123d64a4c550c608",
+      "binding.py": "c78271cb06692aacce62594079bc70f16d7b5e179165ac26f462ccd11ffcef36",
+      "receipts.py": "3b7fa0b7fac03f72dd5d63943d510a9a76b78258c4a1a54b5583ea8038cd410c"
+    }
+  },
+  "scope": "Nominal 416 working hand, verified motion receipts and sampled G1 rear reach.",
+  "physical_release": false,
+  "motor_approval": false,
+  "room_ok": false,
+  "cut_authorized": false,
+  "strict_10_85_passed": false,
+  "strict_10_85": {
+    "index_spread": {
+      "over": 0.333789,
+      "at_deg": -15.0,
+      "passed": false
+    },
+    "middle_spread": {
+      "over": 0.059306,
+      "at_deg": 7.0,
+      "passed": false
+    },
+    "ring_spread": {
+      "over": 0.09366,
+      "at_deg": 8.0,
+      "passed": false
+    },
+    "little_spread": {
+      "over": 0.300965,
+      "at_deg": 16.0,
+      "passed": false
+    },
+    "thumb_opposition": {
+      "over": 0.464077,
+      "at_deg": 85.0,
+      "passed": false
+    },
+    "thumb_cmc": {
+      "over": -0.17,
+      "at_deg": 65.0,
+      "passed": true
+    }
+  },
+  "failed_crossings": [
+    "index_spread",
+    "middle_spread",
+    "ring_spread",
+    "little_spread",
+    "thumb_opposition"
+  ],
+  "monitored_crossings": 6,
+  "moving_crossings": 15,
+  "working_rules": {
+    "cup_curl_gap_mm": 2.2,
+    "required_gap_mm": {
+      "rigid": 0.4,
+      "hinge": 0.2,
+      "loom": 0.1,
+      "loom_hinge": 0.02,
+      "pads": 0.0
+    }
+  },
+  "program": {
+    "total_routes": 56,
+    "standard_routes": 44,
+    "display_routes": 12,
+    "timing_cases": 336,
+    "hinges": 20,
+    "accepted_legs": 51,
+    "refused_legs": 1,
+    "directions": 2,
+    "nominal_parts": 416,
+    "loom_meshes": 25,
+    "strict_load_release": false,
+    "used_legs": 46,
+    "refused_routes": 0
+  },
+  "raw_motion_witnesses": {
+    "hinge": {
+      "gap_mm": 0.4,
+      "pair": [
+        "drive_index_pip_stator",
+        "index_pip_link"
+      ],
+      "t": 1.0,
+      "source": "index_pip"
+    },
+    "loom_hinge": {
+      "gap_mm": 0.3314,
+      "pair": [
+        "drive_thumb_mcp_stator",
+        "loom_thumb_mcp"
+      ],
+      "t": 0.0,
+      "source": "thumb_cmc"
+    },
+    "loom": {
+      "gap_mm": 0.6959,
+      "pair": [
+        "loom_little_dip",
+        "loom_little_pip"
+      ],
+      "t": 0.5,
+      "source": "neutral>open"
+    },
+    "rigid": {
+      "gap_mm": 0.8109,
+      "pair": [
+        "plate_index_dip_cup",
+        "thumb_ip_pad"
+      ],
+      "t": 1.0,
+      "source": "pregrasp_index>near_index"
+    },
+    "pads": {
+      "gap_mm": 0.165,
+      "pair": [
+        "plate_index_dip_cup",
+        "thumb_ip_pad"
+      ],
+      "t": 1.0,
+      "source": "ready_ok>round_ok"
+    },
+    "target": {
+      "gap_mm": 1.9142,
+      "pair": [
+        "index_dip_tip",
+        "thumb_ip_pad"
+      ],
+      "t": 1.0,
+      "source": "near_index>pinch_index target"
+    }
+  },
+  "program_rear_reach": {
+    "directed_timing_cases": 336,
+    "ordered_knots": 2870,
+    "distinct_joint_angles": 255,
+    "free_span_sag_mm": 0.0005,
+    "design_plane_mm": 10.85,
+    "sampling": "Every listed knot including signed timing breaks. No bound between knots.",
+    "native": {
+      "distinct_poses": 161,
+      "peak_by_crossing": {
+        "index_spread": {
+          "over": 0.333789,
+          "at_deg": -15.0,
+          "lane": 4,
+          "route": "open+fan>pinch_index+fan",
+          "stress_percent": 0,
+          "knot_index": 0,
+          "centre_world_mm": [
+            -37.925449,
+            67.872842,
+            -10.238789
+          ]
+        },
+        "middle_spread": {
+          "over": 0.029626,
+          "at_deg": -5.4,
+          "lane": 4,
+          "route": "open+fan>pinch_index+fan",
+          "stress_percent": 0,
+          "knot_index": 0,
+          "centre_world_mm": [
+            -12.811048,
+            69.773099,
+            -9.094626
+          ]
+        },
+        "ring_spread": {
+          "over": -0.009676,
+          "at_deg": -0.8738184512575087,
+          "lane": 4,
+          "route": "open>pinch_ring",
+          "stress_percent": 0,
+          "knot_index": 3,
+          "centre_world_mm": [
+            11.393827,
+            64.943412,
+            -10.525324
+          ]
+        },
+        "little_spread": {
+          "over": 0.221196,
+          "at_deg": 14.3,
+          "lane": 1,
+          "route": "open+fan>pinch_index+fan",
+          "stress_percent": 0,
+          "knot_index": 0,
+          "centre_world_mm": [
+            35.545779,
+            59.102673,
+            -14.436196
+          ]
+        },
+        "thumb_opposition": {
+          "over": 0.421058,
+          "at_deg": 82.9999995725099,
+          "lane": 4,
+          "route": "open>pinch_little",
+          "stress_percent": 0,
+          "knot_index": 2,
+          "centre_world_mm": [
+            -32.209781,
+            30.443865,
+            4.950605
+          ]
+        },
+        "thumb_cmc": {
+          "over": -0.17,
+          "at_deg": 2.4172120231242538,
+          "lane": 1,
+          "route": "open>pinch_index",
+          "stress_percent": 0,
+          "knot_index": 0,
+          "centre_world_mm": [
+            -63.014121,
+            36.601688,
+            -7.063975
+          ]
+        }
+      }
+    },
+    "display": {
+      "distinct_poses": 51,
+      "peak_by_crossing": {
+        "index_spread": {
+          "over": 0.138913,
+          "at_deg": -9.89,
+          "lane": 4,
+          "route": "open>spread",
+          "stress_percent": 0,
+          "knot_index": 1,
+          "centre_world_mm": [
+            -36.934444,
+            67.629115,
+            -10.043913
+          ]
+        },
+        "middle_spread": {
+          "over": 0.004518,
+          "at_deg": -2.91,
+          "lane": 4,
+          "route": "open>spread",
+          "stress_percent": 0,
+          "knot_index": 1,
+          "centre_world_mm": [
+            -12.450418,
+            69.692765,
+            -9.069518
+          ]
+        },
+        "ring_spread": {
+          "over": -0.014403,
+          "at_deg": 2.2,
+          "lane": 4,
+          "route": "neutral>open",
+          "stress_percent": 0,
+          "knot_index": 1,
+          "centre_world_mm": [
+            11.578181,
+            65.10045,
+            -10.520597
+          ]
+        },
+        "little_spread": {
+          "over": 0.002125,
+          "at_deg": 8.54,
+          "lane": 4,
+          "route": "open>spread",
+          "stress_percent": 0,
+          "knot_index": 1,
+          "centre_world_mm": [
+            34.806453,
+            54.361874,
+            -14.217125
+          ]
+        },
+        "thumb_opposition": {
+          "over": 0.261746,
+          "at_deg": 21.806885892136506,
+          "lane": 1,
+          "route": "neutral>rest",
+          "stress_percent": -10,
+          "knot_index": 5,
+          "centre_world_mm": [
+            -36.776203,
+            28.343143,
+            6.545742
+          ]
+        },
+        "thumb_cmc": {
+          "over": -0.17,
+          "at_deg": 0.0,
+          "lane": 1,
+          "route": "neutral>open",
+          "stress_percent": 0,
+          "knot_index": 0,
+          "centre_world_mm": [
+            -62.989544,
+            36.644019,
+            -7.080731
+          ]
+        }
+      }
+    }
+  },
+  "round_ok": {
+    "display_only": true,
+    "strict_contact_released": false,
+    "thumb_pitch_deg": 81.30505127114816,
+    "max_pitch_deg": 80.0,
+    "legs": [
+      "ready_ok>round_ok",
+      "neutral>ready_ok",
+      "open>ready_ok",
+      "personal>ready_ok",
+      "rest>ready_ok"
+    ],
+    "blocked_leg": "near_ok>round_ok",
+    "blocked_stress_percent": -10,
+    "blocked_stage": 2,
+    "blocked_pair": [
+      "plate_index_dip_cup",
+      "thumb_ip_pad"
+    ]
+  },
+  "sampled_external_clearance_mm": {
+    "rigid": 0.6177785001011293,
+    "loom": 1.3011407499529113
+  },
+  "cad_overlap_counts": {
+    "terminals": 10,
+    "bundles": 5
+  },
+  "cmc_cut_window_study": {
+    "window_mm": [
+      0.05,
+      0.2
+    ],
+    "total_cases": 50,
+    "cases": 34,
+    "converged": 34,
+    "bend_pass": 34,
+    "within_12_30": 34,
+    "fixed_cap_fits": 4,
+    "jacket_separated": 30,
+    "pocket_failures": 9,
+    "cut_authorized": false
+  },
+  "palm_at_85_deg": {
+    "stl_sha256": "cb5a5669f07769b5cfaa01e124daa05aa1cacc1ee406aeaad490fd09aa2bef9f",
+    "production_mm": 0.8332869905438001,
+    "rejected_guide_mm": -0.037362192152889995
+  },
+  "exclusions": [
+    "No physical measurements, fatigue, loads or motor qualification.",
+    "No optional guard or cover included. No qualification of build tolerances.",
+    "Signed timing checks cover only the registered offsets and routes."
+  ]
+}

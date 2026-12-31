@@ -1,0 +1,5 @@
+# Headless dynamics and CAD manifest replay, Python 3.12
+mujoco==4.2.0
+numpy==2.5.5
+scipy==1.18.1
+trimesh==5.2.6

@@ -1,0 +1,550 @@
+{
+  "handcad/balanced.py": {
+    "current_sha256": "46bc44f3f58a4c09efc9a4102a18a93df8505fc5a8a50c7476e8e19142f1e6ad",
+    "restore": [
+      [
+        9,
+        10,
+        ""
+      ],
+      [
+        106,
+        108,
+        "def _offset(shape, depth) -> cq.Solid:\n    \"\"\"Closed body whose surface lies `depth` inside the skin.\n"
+      ],
+      [
+        128,
+        137,
+        "    return solid(cage, solve_limits(cage, p - n * d[:, None], shape.control, smooth=3e-3))\n"
+      ],
+      [
+        272,
+        274,
+        "def nail_surface(skin, digit, T, c, m=17):\n    \"\"\"Points and outward normals of the nail bed on the knit, as smooth grids\n"
+      ],
+      [
+        300,
+        306,
+        ""
+      ],
+      [
+        432,
+        434,
+        "        outer, inner = solid(shape.layout.cage, shape.control), _offset(shape, shape.thickness)\n"
+      ],
+      [
+        448,
+        453,
+        "    core = _offset(shape, shape.thickness + .05)\n"
+      ],
+      [
+        462,
+        463,
+        "        parts.append(part(f\"{digit}_nail\", END[digit], _nail(skin, digit, T, rig.sk.lengths(digit)[2]),\n"
+      ]
+    ]
+  },
+  "handcad/balanced_shape.py": {
+    "current_sha256": "f6bbbdf81856aa080634c97a2ff65eb3357c2376848478a557ef68c68160a346",
+    "restore": [
+      [
+        91,
+        95,
+        ""
+      ],
+      [
+        113,
+        115,
+        ""
+      ],
+      [
+        636,
+        641,
+        ""
+      ],
+      [
+        658,
+        659,
+        "            a0 = cmc[:3, :3] @ _rot(1, twist)\n"
+      ],
+      [
+        667,
+        669,
+        ""
+      ],
+      [
+        780,
+        792,
+        ""
+      ],
+      [
+        799,
+        812,
+        "    with np.load(rig.contacts) as d:\n        for link in d.files:\n            q, digit = d[link].astype(float), link.split(\"_\")[0]\n            if digit in FINGERS and \"@\" not in link:\n                x, _, z = ((q - F[link][:3, 3]) @ F[link][:3, :3]).T\n                corner = (np.abs(z) > 5.5) & (x > rig.rear - .02) & (x < rig.front + .02)\n                keep = np.ones(len(q), bool)\n                if digit != \"index\":\n                    keep &= (x > -10.5) | corner\n                if digit != \"little\":\n                    keep &= (x < 10.5) | corner\n                q = q[keep]\n            out[link] = q\n"
+      ],
+      [
+        980,
+        993,
+        ""
+      ],
+      [
+        1068,
+        1073,
+        "    return Shape(lay, C, t, {\"pose\": pose_key if isinstance(pose_key, str) else \"custom\",\n                             \"envelope_shortfall_mm\": worst, \"contacts\": touched})\n"
+      ]
+    ]
+  },
+  "handcad/organic.py": {
+    "current_sha256": "107bfc07450fbf4d7624f08df3da059a8f1d9c4944266a405eb15c105d4fb2fc",
+    "restore": [
+      [
+        12,
+        13,
+        ""
+      ],
+      [
+        23,
+        26,
+        "from .organic_nails import build_nails\nfrom .organic_shape import COLS, DENSE, LOOP, _labels, T_BODY, T_HINGE, T_TIP, Hand, fit, layout\n"
+      ],
+      [
+        83,
+        89,
+        "    cage, keep = _glove_cage(hand)\n"
+      ],
+      [
+        111,
+        112,
+        "    return np.concatenate([outer, *lip, inner]), s\n"
+      ],
+      [
+        174,
+        321,
+        ""
+      ],
+      [
+        327,
+        333,
+        ""
+      ]
+    ]
+  },
+  "handcad/organic_fit.py": {
+    "current_sha256": "009a5e5583e4f29a05d7d82093c87fa0f8440641e2910be6d932062be45e6c25",
+    "restore": [
+      [
+        14,
+        15,
+        "from .organic_shape import DIGITS, _dense, _labels\n"
+      ],
+      [
+        73,
+        79,
+        "    cage, C, s = organic.control(hand, pose)\n"
+      ],
+      [
+        80,
+        81,
+        "    b = (cage.bezier @ C).reshape(-1, 4, 4, 3)[half:2 * half]\n"
+      ],
+      [
+        88,
+        89,
+        "def inside(q, tri, batch=200):\n"
+      ],
+      [
+        166,
+        213,
+        ""
+      ],
+      [
+        217,
+        221,
+        ""
+      ],
+      [
+        236,
+        240,
+        "    order = np.argsort(size)\n    out = []\n    # Groups of like size keep the search radius small around the fine lip.\n    groups = [g for g in np.array_split(order, 4) if len(g)]\n"
+      ],
+      [
+        241,
+        242,
+        ""
+      ],
+      [
+        245,
+        262,
+        "            near = trees[i].sparse_distance_matrix(\n                trees[j], size[a].max() + size[b].max(), output_type=\"coo_matrix\")\n            p, q = a[near.row], b[near.col]\n            keep = near.data < size[p] + size[q]\n            keep &= p < q if i == j else True\n            keep &= ~(ids[p][:, :, None] == ids[q][:, None]).any((1, 2))\n            p, q = p[keep], q[keep]\n            for k in range(0, len(p), chunk):\n                x, y = p[k:k + chunk], q[k:k + chunk]\n                hit = _pierce(tri[x], tri[y]) | _pierce(tri[y], tri[x])\n                out.append(np.stack([x[hit], y[hit]], 1))\n    return np.concatenate(out)\n"
+      ],
+      [
+        308,
+        345,
+        ""
+      ],
+      [
+        347,
+        348,
+        "    tri, _, face = skin_mesh(hand, pose, m)\n    cage = organic._glove_cage(hand)[0]\n    half = (len(cage.quads) - (organic.LIP_ROWS + 1) * organic.LOOP) // 2\n    return tri[face < half]\n"
+      ]
+    ]
+  },
+  "handcad/organic_nails.py": {
+    "current_sha256": "15a5a450c9f155471ecbebe82e43139436145753bbf7b274d33416d4c8a070fd",
+    "restore": [
+      [
+        36,
+        37,
+        "    \"middle\": dict(width_frac=0.80, length=15.7, tip_inset=0.69, embed=0.02, crown=0.14),\n"
+      ]
+    ]
+  },
+  "handcad/organic_shape.py": {
+    "current_sha256": "f4efb3b3e495a7a19e33b1f8df631fae56ba20f12f1482b5451d71fcfdc1905f",
+    "restore": [
+      [
+        91,
+        94,
+        ""
+      ],
+      [
+        385,
+        386,
+        "                                   c - (c - s) * (1 - np.sqrt(1 - f * f)) * 1.15,\n"
+      ],
+      [
+        395,
+        401,
+        "    twist = np.radians(-70)\n"
+      ],
+      [
+        415,
+        420,
+        "            R = a[:3, :3] @ _rot(0, np.radians(lean - sink * SLIDE[r]))\n            T[ids] = a[:3, 3] + a[:3, :3] @ (0, y, z) + np.stack([q[0], 0*q[0], q[1]], 1) @ R.T\n"
+      ],
+      [
+        424,
+        425,
+        "            a0 = cmc[:3, :3] @ _rot(1, twist)\n"
+      ],
+      [
+        455,
+        457,
+        "        t = ROW_Y[j] / 100.\n"
+      ],
+      [
+        472,
+        474,
+        "            y = ROW_Y[j] * (1 - near) + near * (b[:, 1] - (100. - ROW_Y[j]) * .95)\n            z = z * (1 - near**2) + near**2 * (b[:, 2] + side * (100 - ROW_Y[j]) * .16)\n"
+      ],
+      [
+        629,
+        635,
+        ""
+      ],
+      [
+        640,
+        642,
+        "    items = [s for s in solids(hand, p) if keep is None or keep(s[0])]\n"
+      ],
+      [
+        696,
+        698,
+        ""
+      ],
+      [
+        705,
+        707,
+        ""
+      ],
+      [
+        711,
+        714,
+        ""
+      ],
+      [
+        740,
+        760,
+        "    \"\"\"Solve the drape. Where a crease is too tight for the wall, the skin is\n    given some tension there and the whole pose is solved again against the hardware.\"\"\"\n    lay, extra, best, stuck = layout(hand), None, None, False\n    for turn in range(hand.unfold + 1):\n        s = _solve(hand, pose_key, steps, tol, extra, stuck)\n        bad = creased(s) if hand.unfold else ()\n        s.report[\"creased\"], s.report[\"turns\"] = len(bad), turn\n"
+      ],
+      [
+        761,
+        764,
+        "        rank = short < 2 * tol, short <= STUCK, -len(bad)\n"
+      ],
+      [
+        766,
+        770,
+        ""
+      ],
+      [
+        771,
+        772,
+        "            stuck = True                    # same tension, but out of the thumb crease\n"
+      ],
+      [
+        774,
+        778,
+        "            break\n"
+      ],
+      [
+        788,
+        989,
+        "def _solve(hand, pose_key, steps, tol, extra, stuck=False) -> Shape:\n"
+      ],
+      [
+        995,
+        997,
+        "    S, Su, Sv = cage.sampler(DENSE)\n    # Use denser (7x7) sampling ONLY on the middle & ring DORSAL distal palm knuckle\n    # quads (columns 5..14, replacing their 5x5 samples) so sharp dorsal spread-yoke\n"
+      ],
+      [
+        998,
+        999,
+        "    knuckle_verts = set(lay.dorsal[-2][5:15]) | set(lay.dorsal[-1][5:15])\n"
+      ],
+      [
+        1003,
+        1008,
+        "    if knuckle_q.any():\n        S7, Su7, Sv7 = cage.sampler(7)\n        b_idx = np.flatnonzero(np.repeat(~knuckle_q, DENSE ** 2))\n        k_idx = np.flatnonzero(np.repeat(knuckle_q, 49))\n        S = sp.vstack([S[b_idx], S7[k_idx]]).tocsr()\n        Su = sp.vstack([Su[b_idx], Su7[k_idx]]).tocsr()\n        Sv = sp.vstack([Sv[b_idx], Sv7[k_idx]]).tocsr()\n"
+      ],
+      [
+        1053,
+        1057,
+        "    C = C0 = lu.solve(rhs0)\n    quad = np.repeat(np.array([max(q) for q in _labels(lay)[cage.quads[~knuckle_q]]]), DENSE**2)\n    if knuckle_q.any():\n        q7 = np.repeat(np.array([max(q) for q in _labels(lay)[cage.quads[knuckle_q]]]), 49)\n        quad = np.concatenate([quad, q7])\n"
+      ],
+      [
+        1075,
+        1076,
+        "        miss = ts + np.where(lat, hand.side_air, CLEAR) - d\n        along = np.einsum(\"ij,ij->i\", g, N)\n        # Fingers and palm always wrap their own hardware. Where the thumb folds\n        # over the palm its tube and the palm back off instead of passing through.\n        behind = along < -.2\n        yields = (quad == 4) | ((quad < 0) & other)\n        miss[behind & ~yields & (d > 0)] = -1.\n        behind &= yields\n        miss[behind] = np.where(d[behind] < CLEAR, CLEAR - d[behind], -1.)\n        # Below the crease the closed end is not part of the glove.\n        miss[P[:, 1] < hand.hem - .4] = -1.\n"
+      ],
+      [
+        1083,
+        1086,
+        ""
+      ],
+      [
+        1088,
+        1096,
+        "        n_base = int((~knuckle_q).sum()) * (DENSE ** 2)\n        patch = miss[:n_base].reshape(-1, DENSE**2)\n        fresh_base = np.zeros_like(patch, bool)\n        fresh_base[np.arange(len(patch)), patch.argmax(1)] = patch.max(1) > 0\n        if len(miss) > n_base:\n            p7 = miss[n_base:].reshape(-1, 49)\n            fresh_7 = np.zeros_like(p7, bool)\n            fresh_7[np.arange(len(p7)), p7.argmax(1)] = p7.max(1) > 0\n            fresh = np.concatenate([fresh_base.ravel(), fresh_7.ravel()])\n        else:\n            fresh = fresh_base.ravel()\n"
+      ]
+    ]
+  },
+  "slim/balanced.py": {
+    "current_sha256": "a2dac662749eca0f85ec2dbe13ca54619cbeed9b85b235874d529142f8254a8e",
+    "restore": [
+      [
+        9,
+        11,
+        ""
+      ],
+      [
+        18,
+        19,
+        ""
+      ],
+      [
+        21,
+        23,
+        "# The single sheet folds through itself in the thumb web from 28 degrees of opposition.\n# 26.5 (personal) is clean. That takes out every pinch, by name or as custom angles.\n"
+      ],
+      [
+        24,
+        26,
+        "NO_DRAPE = _cover.NO_DRAPE | {p for p in profile.POSES if profile.pose(p)[\"thumb_opposition\"] > OPPOSITION}\n"
+      ],
+      [
+        51,
+        53,
+        "# Same columns as balanced_shape.THENAR, for the shallow s0.2 thumb base.\n# Monotonic y/lean progression ensures ring 0->1->2->3->4 never fold backward\n# on the palmar side in opposed poses (rest/hero) while preserving silhouette.\n# The index base stands 3.5 mm nearer the thumb than it did. With z of ring 0 at 4.5 the\n# web floor folds through itself in the hero pose. 5.25 to 7 are clean.\n"
+      ],
+      [
+        54,
+        58,
+        "          (-2.5, 2.5, -40, -45, 14.0, 14.2, .65, .14),\n          ( 1.8, 1.0, -26, -48, 13.2, 13.0, .85, .25),\n          ( 6.0, 0.,  -12, -53, 13.0, 12.5, .97, .45),\n          (10.5, 0.,    0, -57, 13.5, 12.3, 1.0, .60))\n"
+      ],
+      [
+        59,
+        60,
+        "# Rearmost released part is at X = -10.80. The knit may lie in the rest of the\n# service reserve behind it, which ends at rear_keepout_x = -11.25.\n"
+      ],
+      [
+        79,
+        102,
+        ""
+      ],
+      [
+        103,
+        106,
+        "    name=\"slim_s0.2\", sk=profile, rear=REAR, front=FRONT,\n"
+      ],
+      [
+        124,
+        126,
+        "    if profile.pose(pose)[\"thumb_opposition\"] > OPPOSITION:\n"
+      ],
+      [
+        127,
+        135,
+        ""
+      ]
+    ]
+  },
+  "slim/balanced_relief.py": {
+    "current_sha256": "bb05e6dc58d1ea4856c7644709dfbe059f8974307e86238b203964688bfaa409"
+  },
+  "slim/organic.py": {
+    "current_sha256": "e1fc233fc527e95c1a58fe907feded91735af07b70631322f26479e5f0a893bb",
+    "restore": [
+      [
+        7,
+        8,
+        ""
+      ],
+      [
+        16,
+        17,
+        "from handcad.organic_shape import Hand, _planes, _wrap\n"
+      ],
+      [
+        25,
+        27,
+        "# Refused, not hidden: the pose puts the skins of thumb and index 1.4 mm into each other\n# and those of index and middle 1.0 mm. More room at the thumb CMC yoke cannot help that.\nNO_DRAPE = (\"pinch\",)\n"
+      ],
+      [
+        57,
+        62,
+        "_THUMB_ZP = np.array([-10.0, -10.1, -10.0, -9.8, -9.1, -7.9, -6.7, -4.9, -2.4, 0.75, 4.05])\n"
+      ],
+      [
+        63,
+        89,
+        ""
+      ],
+      [
+        116,
+        127,
+        "    return soft(up, plate), -soft(-down, plate)\n"
+      ],
+      [
+        151,
+        152,
+        "        pip, dip, shaft = near(a - s), 0., s / a\n"
+      ],
+      [
+        172,
+        173,
+        "        up = 10.95 - .55 * shaft if bone == 0 else 10.4 - .8 * _ease(s / b)\n"
+      ],
+      [
+        175,
+        177,
+        "            # The MCP drive sits 70 degrees round from the CMC drive. Between them\n            # only a round section clears both.\n"
+      ],
+      [
+        182,
+        184,
+        ""
+      ],
+      [
+        185,
+        186,
+        ""
+      ],
+      [
+        189,
+        192,
+        "        left = (left + lean) * _oval(s, 7., c, 2.5)\n        right = (right + 1.05 * _ease(s / 10.) - lean) * _oval(s, 11., c, 2.5)\n        turn = _ease((s - 3.) / 15.)\n        n = [6.4 - 3.7 * turn, 5.6 - 3.0 * turn, 5.6 - 2.5 * turn, 6.6 - 3.4 * turn]\n"
+      ],
+      [
+        193,
+        195,
+        "        left *= _oval(s, 3., c, 2.1)\n        right = (right + .12 * _ease(s / 6.)) * _oval(s, 7.4, c, 1.95)\n"
+      ],
+      [
+        196,
+        197,
+        "        n = [2.2 + (k - 2.2) * (1 - _ease((s - 6.) / 10.)) for k in (outer, inner, inner, outer)]\n"
+      ],
+      [
+        201,
+        202,
+        ""
+      ],
+      [
+        207,
+        271,
+        ""
+      ],
+      [
+        273,
+        274,
+        "    hard = [q.shape for q in palm.build() if q.process != \"buy\" or \"cuff\" in q.name]\n"
+      ],
+      [
+        304,
+        313,
+        ""
+      ],
+      [
+        320,
+        322,
+        "                   ((-35., 70., 1.9), (-8., 77., .8), (16., 73., .4), (39., 66., .2)))\n"
+      ],
+      [
+        332,
+        343,
+        ""
+      ],
+      [
+        346,
+        352,
+        ""
+      ],
+      [
+        369,
+        370,
+        "            continue  # board/connectors already clear inside palm by > 5 mm\n"
+      ],
+      [
+        371,
+        371,
+        "            continue\n        v, _ = q.shape.tessellate(0.45, 0.8)\n        pts = np.array([a.toTuple() for a in v], float)\n        pts = pts[pts[:, 1] > 4.0]\n        if len(pts) < 8:\n"
+      ],
+      [
+        375,
+        382,
+        ""
+      ],
+      [
+        383,
+        385,
+        "        loc = pts @ invT[:3, :3].T + invT[:3, 3]\n        y_lo, y_hi = float(loc[:, 1].min()), float(loc[:, 1].max())\n        step = 12.0\n        n_seg = max(1, int(np.ceil((y_hi - y_lo) / step)))\n        edges = np.linspace(y_lo - 0.1, y_hi + 0.1, n_seg + 1)\n"
+      ],
+      [
+        386,
+        388,
+        "            seg = pts[(loc[:, 1] >= a) & (loc[:, 1] <= b)]\n            if len(seg) < 6:\n"
+      ],
+      [
+        391,
+        394,
+        "            chunk = np.vstack([seg, axis_pt])\n            if np.ptp(chunk, axis=0).min() < 0.25:\n                continue\n            try:\n                e, c, r = _wrap(chunk)\n            except Exception:\n                continue\n            out.append((q.link, eye, _planes(e, c, r, eye), True))      # lies flat, thin air\n"
+      ],
+      [
+        402,
+        419,
+        ""
+      ],
+      [
+        422,
+        423,
+        "                (.74, .50, .28, .12), (97.0, 106.5, 105.5, 101.0, 88.0), PALM, THENAR,\n"
+      ],
+      [
+        424,
+        425,
+        "                PAD, 4, True, WRIST)\n"
+      ]
+    ]
+  }
+}

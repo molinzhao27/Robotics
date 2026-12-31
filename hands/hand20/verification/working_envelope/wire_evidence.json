@@ -1,0 +1,254 @@
+{
+  "source_sha256": {
+    "nominal.json": "9633c4be92bc0102c84d015e8490a97a153f45926827610ac1af3bb23a9a4a9b",
+    "neighbours.json": "80e0e5684ffaea39f28cf618b4fea73d4e282708e0cbf57295ddd853351d22fa",
+    "terminals.json": "c3eac6709af279cff5f13dd4200ffbc2cabdaa17fba37d7848d9f22a585cef92",
+    "tolerance.json": "5c00cafcbf29ae29a29349487c0f3eda450c6208828486a40fbcb24e8bf1b8c4",
+    "sections.json": "f8354f0c7641b4eb1bad7e92a8e903917b30abda7c67bec8ce268b4d9c855ed5"
+  },
+  "wire_stamp": "0ba8aacb2a20a409",
+  "method_sha256": "19019923b413dd6d58edd8c5a62b922f7714a5af6e1eb799c4df3820729268af",
+  "rear": {
+    "source_sha256": {
+      "summary.json": "2802ec52819281541bafbdf3803564da7e9ca407883b7dc74d1c55449ed7b32c",
+      "contact-thumb_opposition.json": "02e1056e4af2c76dbcab96a778d2105689add7657665782838be18d928040757"
+    },
+    "manifest_sha256": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+    "cad_tap_intersections": {
+      "tap_index_spread": {
+        "span": "index_spread",
+        "q": 2.0,
+        "lane": 3,
+        "gap_mm": -0.012586243860373825,
+        "volume_mm3": 9.179394770254176e-05
+      },
+      "tap_index_mcp": {
+        "span": "index_spread",
+        "q": -15.0,
+        "lane": 2,
+        "gap_mm": -0.006174495375296518,
+        "volume_mm3": 6.262359006780298e-05
+      },
+      "tap_middle_spread": {
+        "span": "middle_spread",
+        "q": 7.0,
+        "lane": 4,
+        "gap_mm": -0.02624698459799707,
+        "volume_mm3": 0.0003816538246122148
+      },
+      "tap_middle_mcp": {
+        "span": "middle_spread",
+        "q": -7.0,
+        "lane": 2,
+        "gap_mm": -0.006683195583013446,
+        "volume_mm3": 7.073586761505454e-05
+      },
+      "tap_ring_spread": {
+        "span": "ring_spread",
+        "q": 8.0,
+        "lane": 4,
+        "gap_mm": -0.02950936418683686,
+        "volume_mm3": 0.0004947846486598655
+      },
+      "tap_ring_mcp": {
+        "span": "ring_spread",
+        "q": -7.0,
+        "lane": 2,
+        "gap_mm": -0.0066831954219597756,
+        "volume_mm3": 7.07358712725155e-05
+      },
+      "tap_little_spread": {
+        "span": "little_spread",
+        "q": 6.5,
+        "lane": 4,
+        "gap_mm": -0.024290571131148908,
+        "volume_mm3": 0.00032660910660210676
+      },
+      "tap_little_mcp": {
+        "span": "little_spread",
+        "q": -3.0,
+        "lane": 2,
+        "gap_mm": -0.0075259452123147,
+        "volume_mm3": 8.468488276013478e-05
+      },
+      "tap_thumb_opposition": {
+        "span": "thumb_opposition",
+        "q": 65.0,
+        "lane": 2,
+        "gap_mm": -0.04922305069551752,
+        "volume_mm3": 0.0014510409533106062
+      },
+      "tap_thumb_cmc": {
+        "span": "thumb_opposition",
+        "q": -20.0,
+        "lane": 4,
+        "gap_mm": -0.03716234514826339,
+        "volume_mm3": 0.0013598764423241854
+      }
+    },
+    "cad_jacket_gaps_mm": {
+      "index_spread": {
+        "gap_mm": -0.0007953145981558496,
+        "angle_deg": -13.5
+      },
+      "middle_spread": {
+        "gap_mm": -0.00012103372089533604,
+        "angle_deg": 0.0
+      },
+      "ring_spread": {
+        "gap_mm": -0.00024295479610547677,
+        "angle_deg": 0.5
+      },
+      "little_spread": {
+        "gap_mm": -0.004780883724947227,
+        "angle_deg": 13.533614923601709
+      },
+      "thumb_opposition": {
+        "gap_mm": -0.004268204986294433,
+        "angle_deg": 84.0
+      }
+    },
+    "sampled_external_rigid": {
+      "mm": 0.6177785001011293,
+      "raw_mm": 0.6578035001011293,
+      "at": 42.5,
+      "part": "drive_thumb_opposition_stator",
+      "case": "isolated"
+    },
+    "sampled_external_loom": {
+      "mm": 1.3011407499529113,
+      "raw_mm": 1.3761657499529112,
+      "at": 85.0,
+      "part": "loom_index_spread",
+      "case": "isolated"
+    },
+    "palm_at_85_deg": {
+      "stl_sha256": "cb5a5669f07769b5cfaa01e124daa05aa1cacc1ee406aeaad490fd09aa2bef9f",
+      "production_mm": 0.8332869905438001,
+      "rejected_guide_mm": -0.037362192152889995
+    }
+  },
+  "strict_10_85": {
+    "index_spread": {
+      "over": 0.333789,
+      "at_deg": -15.0,
+      "passed": false
+    },
+    "middle_spread": {
+      "over": 0.059306,
+      "at_deg": 7.0,
+      "passed": false
+    },
+    "ring_spread": {
+      "over": 0.09366,
+      "at_deg": 8.0,
+      "passed": false
+    },
+    "little_spread": {
+      "over": 0.300965,
+      "at_deg": 16.0,
+      "passed": false
+    },
+    "thumb_opposition": {
+      "over": 0.464077,
+      "at_deg": 85.0,
+      "passed": false
+    },
+    "thumb_cmc": {
+      "over": -0.17,
+      "at_deg": 65.0,
+      "passed": true
+    }
+  },
+  "nominal_doubled_growth_pocket_margin_mm": {
+    "index_spread": 0.146211,
+    "middle_spread": 0.170694,
+    "ring_spread": 0.139584,
+    "little_spread": 0.129035,
+    "thumb_opposition": 0.065923,
+    "thumb_cmc": 0.0
+  },
+  "intra_bundle_negative_gaps": {
+    "index_spread": {
+      "lanes": [
+        1,
+        2
+      ],
+      "angle_deg": -13.5,
+      "gap_mm": -0.000795429
+    },
+    "middle_spread": {
+      "lanes": [
+        1,
+        2
+      ],
+      "angle_deg": 0.0,
+      "gap_mm": -0.000121055
+    },
+    "ring_spread": {
+      "lanes": [
+        1,
+        2
+      ],
+      "angle_deg": 0.5,
+      "gap_mm": -0.000243044
+    },
+    "little_spread": {
+      "lanes": [
+        2,
+        3
+      ],
+      "angle_deg": 13.533614923601709,
+      "gap_mm": -0.004781151
+    },
+    "thumb_opposition": {
+      "lanes": [
+        3,
+        4
+      ],
+      "angle_deg": 84.0,
+      "gap_mm": -0.004268459
+    }
+  },
+  "opposition_foil_contacts": {
+    "thumb_opposition_T17": {
+      "part": "tap_thumb_opposition",
+      "stl_sha256": "bfeaf3a8370a1d58192badc784be3045ef36d3b13e8ffadc3d2e9f3a794df62a",
+      "gap_mm": -0.048894182,
+      "angle_deg": 65.0,
+      "lane": 2
+    },
+    "thumb_opposition_T18": {
+      "part": "tap_thumb_cmc",
+      "stl_sha256": "4de774dc6f26a45b6555af3d8b19ed519718800910804d39df7fb4ec658330b0",
+      "gap_mm": -0.03662207,
+      "angle_deg": -20.0,
+      "lane": 4
+    }
+  },
+  "cmc_cut_window_study": {
+    "window_mm": [
+      0.05,
+      0.2
+    ],
+    "total_cases": 50,
+    "cases": 34,
+    "converged": 34,
+    "bend_pass": 34,
+    "within_12_30": 34,
+    "fixed_cap_fits": 4,
+    "jacket_separated": 30,
+    "pocket_failures": 9,
+    "cut_authorized": false
+  },
+  "cmc_lift_020": {
+    "local_xyz_mm": [
+      -10.385,
+      5.578955042855866,
+      4.944650202976255
+    ],
+    "physical_overrun_mm": -0.15000000000000213,
+    "enlarged_overrun_mm": 0.01999999999999791,
+    "pocket_positive_Z_margin_at_most_mm": -4.344650202976255
+  }
+}

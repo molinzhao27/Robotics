@@ -1,0 +1,1454 @@
+{
+  "schema": "hand20.passfit104_first_assembly.v2",
+  "scope": "Independent unpowered FIRST ASSEMBLY B-Rep check on delivered 67-body passive STEP. No CAD edits, no slicer, no print-success assurances, zero host/snapshot paths.",
+  "inputs_sha256": {
+    "assembly_with_hardware_step": "6002c23ffa004c8616a01f2031e164f35ff82a9c57f5e46ba37b7a7d097bce17",
+    "assembly_step": "6b8d595103b0d11124f76e85f0eff8cbe121a60a952905ddebc753ec2784c30f",
+    "gauge_step": "0a59514827715b39159bec3857130fe2d64486d8ae839e062ad4f05e1d3a9724"
+  },
+  "parse_and_parity": {
+    "units_67": [
+      "SI_UNIT($,.RADIAN.)",
+      "SI_UNIT($,.STERADIAN.)",
+      "SI_UNIT(.MILLI.,.METRE.)"
+    ],
+    "units_23": [
+      "SI_UNIT($,.RADIAN.)",
+      "SI_UNIT($,.STERADIAN.)",
+      "SI_UNIT(.MILLI.,.METRE.)"
+    ],
+    "leaves_67_count": 67,
+    "petg_count": 23,
+    "fastener_count": 44,
+    "leaves_23_count": 23,
+    "all_67_brep_valid": true,
+    "max_vol_diff_vs_23_mm3": 0.0,
+    "max_centroid_diff_vs_23_mm": 0.0,
+    "max_bbox_diff_vs_23_mm": 0.0,
+    "separate_gauge": [
+      {
+        "name": "Open CASCADE STEP translator 7.9 24",
+        "valid": true,
+        "volume_mm3": 13612.58
+      }
+    ]
+  },
+  "exact_brep_intersections": {
+    "total_pairs": 2211,
+    "bbox_filtered_candidates": 147,
+    "coaxial_threaded_mates_verified": 22,
+    "mate_geometry_note": "Delivered STEP models screws as smooth \u00d83.00 mm (r=1.50 mm) shanks and DIN 985 nuts with smooth \u00d83.10 mm (r=1.55 mm) bores -> 0.0500 mm nominal radial gap, 0.0 mm\u00b3 B-Rep overlap across all 22 coaxial pairs.",
+    "intentional_threaded_mates_overlap_count": 0,
+    "petg_vs_petg_collisions_count": 0,
+    "fastener_vs_petg_fouling_count": 0,
+    "fastener_vs_other_fastener_count": 0,
+    "petg_vs_petg_collisions": [],
+    "fastener_vs_petg_fouling": [],
+    "fastener_vs_other_fastener": [],
+    "petg_zero_clearance_contacts_lt_0_05mm": [
+      {
+        "part_a": "index_1_knuckle",
+        "part_b": "palm",
+        "min_brep_dist_mm": 0.0
+      },
+      {
+        "part_a": "little_1_knuckle",
+        "part_b": "palm",
+        "min_brep_dist_mm": 0.0
+      },
+      {
+        "part_a": "middle_1_knuckle",
+        "part_b": "palm",
+        "min_brep_dist_mm": 0.0
+      },
+      {
+        "part_a": "palm",
+        "part_b": "ring_1_knuckle",
+        "min_brep_dist_mm": 0.0
+      },
+      {
+        "part_a": "palm",
+        "part_b": "thumb_1_base",
+        "min_brep_dist_mm": 0.0
+      },
+      {
+        "part_a": "palm",
+        "part_b": "true_cuff_wrist_distal",
+        "min_brep_dist_mm": 0.0
+      },
+      {
+        "part_a": "true_cuff_wrist_distal",
+        "part_b": "true_cuff_wrist_proximal",
+        "min_brep_dist_mm": 0.0
+      }
+    ]
+  },
+  "joint_summary": {
+    "total_joints": 22,
+    "short_no_nylon_lock_count": 0,
+    "marginal_nylon_lock_count": 0,
+    "nominal_ok_tolerance_sensitive_count": 20,
+    "excess_protrusion_count": 0,
+    "tool_access_head_blocked_count": 5,
+    "nut_access_nut_blocked_count": 22,
+    "open_face_nuts_not_captive_count": 0,
+    "unseated_head_count": 0,
+    "unseated_nut_count": 0
+  },
+  "joints": [
+    {
+      "joint": "index_dip",
+      "screw": "index_dip_screw",
+      "nut": "index_dip_nut",
+      "axis_head_to_tip": [
+        1.0,
+        -0.0,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "index_3_middle"
+      ],
+      "nut_seated_on": [
+        "index_3_middle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "index_3_middle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "index_3_middle",
+            "ray_overlap_mm3": 4.131,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "middle_3_middle",
+            "ray_overlap_mm3": 565.488,
+            "first_hit_mm": 4.25
+          },
+          {
+            "part": "passive_middle_tip",
+            "ray_overlap_mm3": 18.92,
+            "first_hit_mm": 12.34
+          }
+        ]
+      }
+    },
+    {
+      "joint": "index_mcp",
+      "screw": "index_mcp_screw",
+      "nut": "index_mcp_nut",
+      "axis_head_to_tip": [
+        1.0,
+        -0.0,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "index_1_knuckle"
+      ],
+      "nut_seated_on": [
+        "index_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "index_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "index_1_knuckle",
+            "ray_overlap_mm3": 4.133,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "middle_1_knuckle",
+            "ray_overlap_mm3": 267.73,
+            "first_hit_mm": 3.0
+          },
+          {
+            "part": "middle_2_proximal",
+            "ray_overlap_mm3": 151.792,
+            "first_hit_mm": 11.01
+          }
+        ]
+      }
+    },
+    {
+      "joint": "index_pip",
+      "screw": "index_pip_screw",
+      "nut": "index_pip_nut",
+      "axis_head_to_tip": [
+        1.0,
+        -0.0,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "index_2_proximal"
+      ],
+      "nut_seated_on": [
+        "index_2_proximal"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "index_2_proximal",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "index_2_proximal",
+            "ray_overlap_mm3": 4.131,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "middle_2_proximal",
+            "ray_overlap_mm3": 493.617,
+            "first_hit_mm": 3.83
+          },
+          {
+            "part": "middle_3_middle",
+            "ray_overlap_mm3": 116.732,
+            "first_hit_mm": 11.85
+          }
+        ]
+      }
+    },
+    {
+      "joint": "index_spread",
+      "screw": "index_spread_screw",
+      "nut": "index_spread_nut",
+      "axis_head_to_tip": [
+        -0.0006,
+        0.0,
+        -1.0
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0015,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 15.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "palm"
+      ],
+      "nut_seated_on": [
+        "index_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "index_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "index_1_knuckle",
+            "ray_overlap_mm3": 7.376,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "little_dip",
+      "screw": "little_dip_screw",
+      "nut": "little_dip_nut",
+      "axis_head_to_tip": [
+        -0.9985,
+        0.0541,
+        -0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "little_3_middle"
+      ],
+      "nut_seated_on": [
+        "little_3_middle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "little_3_middle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "little_3_middle",
+            "ray_overlap_mm3": 4.133,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "ring_2_proximal",
+            "ray_overlap_mm3": 363.32,
+            "first_hit_mm": 2.97
+          },
+          {
+            "part": "ring_3_middle",
+            "ray_overlap_mm3": 181.968,
+            "first_hit_mm": 10.97
+          }
+        ]
+      }
+    },
+    {
+      "joint": "little_mcp",
+      "screw": "little_mcp_screw",
+      "nut": "little_mcp_nut",
+      "axis_head_to_tip": [
+        -0.9985,
+        0.0541,
+        -0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "little_1_knuckle"
+      ],
+      "nut_seated_on": [
+        "little_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "little_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "little_1_knuckle",
+            "ray_overlap_mm3": 4.131,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "ring_1_knuckle",
+            "ray_overlap_mm3": 623.388,
+            "first_hit_mm": 2.69
+          }
+        ]
+      }
+    },
+    {
+      "joint": "little_pip",
+      "screw": "little_pip_screw",
+      "nut": "little_pip_nut",
+      "axis_head_to_tip": [
+        -0.9985,
+        0.0541,
+        -0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "little_2_proximal"
+      ],
+      "nut_seated_on": [
+        "little_2_proximal"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "little_2_proximal",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "little_2_proximal",
+            "ray_overlap_mm3": 4.133,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "ring_2_proximal",
+            "ray_overlap_mm3": 596.501,
+            "first_hit_mm": 3.75
+          }
+        ]
+      }
+    },
+    {
+      "joint": "little_spread",
+      "screw": "little_spread_screw",
+      "nut": "little_spread_nut",
+      "axis_head_to_tip": [
+        -0.0006,
+        0.0,
+        -1.0
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0015,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 15.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "palm"
+      ],
+      "nut_seated_on": [
+        "little_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "little_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "little_1_knuckle",
+            "ray_overlap_mm3": 7.376,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "middle_dip",
+      "screw": "middle_dip_screw",
+      "nut": "middle_dip_nut",
+      "axis_head_to_tip": [
+        0.9998,
+        -0.0175,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "middle_3_middle"
+      ],
+      "nut_seated_on": [
+        "middle_3_middle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "middle_3_middle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 4.02,
+        "blocked_by": [
+          {
+            "part": "index_3_middle",
+            "ray_overlap_mm3": 106.167,
+            "first_hit_mm": 4.02
+          },
+          {
+            "part": "passive_index_tip",
+            "ray_overlap_mm3": 51.541,
+            "first_hit_mm": 11.88
+          }
+        ]
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "middle_3_middle",
+            "ray_overlap_mm3": 4.131,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "ring_3_middle",
+            "ray_overlap_mm3": 128.861,
+            "first_hit_mm": 6.03
+          },
+          {
+            "part": "passive_ring_tip",
+            "ray_overlap_mm3": 245.429,
+            "first_hit_mm": 10.71
+          }
+        ]
+      }
+    },
+    {
+      "joint": "middle_mcp",
+      "screw": "middle_mcp_screw",
+      "nut": "middle_mcp_nut",
+      "axis_head_to_tip": [
+        0.9998,
+        -0.0175,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "middle_1_knuckle"
+      ],
+      "nut_seated_on": [
+        "middle_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "middle_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 2.7,
+        "blocked_by": [
+          {
+            "part": "index_1_knuckle",
+            "ray_overlap_mm3": 74.486,
+            "first_hit_mm": 2.7
+          },
+          {
+            "part": "index_2_proximal",
+            "ray_overlap_mm3": 47.104,
+            "first_hit_mm": 10.68
+          }
+        ]
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "middle_1_knuckle",
+            "ray_overlap_mm3": 4.133,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "ring_1_knuckle",
+            "ray_overlap_mm3": 380.956,
+            "first_hit_mm": 3.65
+          },
+          {
+            "part": "ring_2_proximal",
+            "ray_overlap_mm3": 189.577,
+            "first_hit_mm": 11.6
+          }
+        ]
+      }
+    },
+    {
+      "joint": "middle_pip",
+      "screw": "middle_pip_screw",
+      "nut": "middle_pip_nut",
+      "axis_head_to_tip": [
+        0.9998,
+        -0.0175,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "middle_2_proximal"
+      ],
+      "nut_seated_on": [
+        "middle_2_proximal"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "middle_2_proximal",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 3.54,
+        "blocked_by": [
+          {
+            "part": "index_2_proximal",
+            "ray_overlap_mm3": 125.48,
+            "first_hit_mm": 3.54
+          },
+          {
+            "part": "index_3_middle",
+            "ray_overlap_mm3": 51.48,
+            "first_hit_mm": 11.55
+          }
+        ]
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "middle_2_proximal",
+            "ray_overlap_mm3": 4.131,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "ring_2_proximal",
+            "ray_overlap_mm3": 279.12,
+            "first_hit_mm": 5.17
+          },
+          {
+            "part": "ring_3_middle",
+            "ray_overlap_mm3": 271.42,
+            "first_hit_mm": 5.33
+          }
+        ]
+      }
+    },
+    {
+      "joint": "middle_spread",
+      "screw": "middle_spread_screw",
+      "nut": "middle_spread_nut",
+      "axis_head_to_tip": [
+        -0.0006,
+        0.0,
+        -1.0
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0015,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 15.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "palm"
+      ],
+      "nut_seated_on": [
+        "middle_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "middle_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "middle_1_knuckle",
+            "ray_overlap_mm3": 5.482,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "ring_dip",
+      "screw": "ring_dip_screw",
+      "nut": "ring_dip_nut",
+      "axis_head_to_tip": [
+        -0.9988,
+        0.0488,
+        -0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "ring_3_middle"
+      ],
+      "nut_seated_on": [
+        "ring_3_middle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "ring_3_middle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "ring_3_middle",
+            "ray_overlap_mm3": 4.133,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "middle_3_middle",
+            "ray_overlap_mm3": 552.853,
+            "first_hit_mm": 5.72
+          }
+        ]
+      }
+    },
+    {
+      "joint": "ring_mcp",
+      "screw": "ring_mcp_screw",
+      "nut": "ring_mcp_nut",
+      "axis_head_to_tip": [
+        -0.9988,
+        0.0488,
+        -0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "ring_1_knuckle"
+      ],
+      "nut_seated_on": [
+        "ring_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "ring_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 2.35,
+        "blocked_by": [
+          {
+            "part": "little_1_knuckle",
+            "ray_overlap_mm3": 24.253,
+            "first_hit_mm": 2.35
+          },
+          {
+            "part": "little_2_proximal",
+            "ray_overlap_mm3": 132.293,
+            "first_hit_mm": 2.36
+          }
+        ]
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "ring_1_knuckle",
+            "ray_overlap_mm3": 4.131,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "middle_1_knuckle",
+            "ray_overlap_mm3": 348.543,
+            "first_hit_mm": 3.48
+          },
+          {
+            "part": "middle_2_proximal",
+            "ray_overlap_mm3": 178.386,
+            "first_hit_mm": 11.49
+          }
+        ]
+      }
+    },
+    {
+      "joint": "ring_pip",
+      "screw": "ring_pip_screw",
+      "nut": "ring_pip_nut",
+      "axis_head_to_tip": [
+        -0.9988,
+        0.0488,
+        -0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "ring_2_proximal"
+      ],
+      "nut_seated_on": [
+        "ring_2_proximal"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "ring_2_proximal",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 2.59,
+        "blocked_by": [
+          {
+            "part": "little_3_middle",
+            "ray_overlap_mm3": 114.771,
+            "first_hit_mm": 2.59
+          },
+          {
+            "part": "passive_little_tip",
+            "ray_overlap_mm3": 51.473,
+            "first_hit_mm": 10.58
+          }
+        ]
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "ring_2_proximal",
+            "ray_overlap_mm3": 4.133,
+            "first_hit_mm": 0.0
+          },
+          {
+            "part": "middle_2_proximal",
+            "ray_overlap_mm3": 506.589,
+            "first_hit_mm": 5.0
+          },
+          {
+            "part": "middle_3_middle",
+            "ray_overlap_mm3": 60.036,
+            "first_hit_mm": 13.04
+          }
+        ]
+      }
+    },
+    {
+      "joint": "ring_spread",
+      "screw": "ring_spread_screw",
+      "nut": "ring_spread_nut",
+      "axis_head_to_tip": [
+        -0.0006,
+        0.0,
+        -1.0
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0015,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 15.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "palm"
+      ],
+      "nut_seated_on": [
+        "ring_1_knuckle"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "ring_1_knuckle",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "ring_1_knuckle",
+            "ray_overlap_mm3": 7.376,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "thumb_cmc",
+      "screw": "thumb_cmc_screw",
+      "nut": "thumb_cmc_nut",
+      "axis_head_to_tip": [
+        0.7201,
+        0.6037,
+        -0.342
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "thumb_2_cross"
+      ],
+      "nut_seated_on": [
+        "thumb_2_cross"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "thumb_2_cross",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "thumb_2_cross",
+            "ray_overlap_mm3": 4.124,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "thumb_ip",
+      "screw": "thumb_ip_screw",
+      "nut": "thumb_ip_nut",
+      "axis_head_to_tip": [
+        0.4921,
+        0.413,
+        0.7663
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "thumb_3_proximal"
+      ],
+      "nut_seated_on": [
+        "thumb_3_proximal"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "thumb_3_proximal",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "thumb_3_proximal",
+            "ray_overlap_mm3": 4.131,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "thumb_mcp",
+      "screw": "thumb_mcp_screw",
+      "nut": "thumb_mcp_nut",
+      "axis_head_to_tip": [
+        0.4927,
+        0.4128,
+        0.766
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0014,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "thumb_2_cross"
+      ],
+      "nut_seated_on": [
+        "thumb_2_cross"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "thumb_2_cross",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "thumb_2_cross",
+            "ray_overlap_mm3": 4.124,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "thumb_opposition",
+      "screw": "thumb_opposition_screw",
+      "nut": "thumb_opposition_nut",
+      "axis_head_to_tip": [
+        -0.2624,
+        -0.2202,
+        -0.9395
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0015,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 15.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 12.0,
+      "grip_stack_mm": 7.8,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.2,
+      "protrusion_past_nut_top_mm": 0.2,
+      "worst_case_engagement_mm": 3.6,
+      "nylon_engagement_status": "NOMINAL_OK_TOLERANCE_SENSITIVE",
+      "head_seated_on": [
+        "palm"
+      ],
+      "nut_seated_on": [
+        "thumb_1_base"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "thumb_1_base",
+          "wall_ring_mm3": 31.1
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "thumb_1_base",
+            "ray_overlap_mm3": 19.184,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "wrist_a",
+      "screw": "wrist_screw_a",
+      "nut": "wrist_nut_a",
+      "axis_head_to_tip": [
+        0.0,
+        1.0,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0015,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.6,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.4,
+      "protrusion_past_nut_top_mm": 0.4,
+      "worst_case_engagement_mm": 3.8,
+      "nylon_engagement_status": "FULL_NYLON_LOCK_OK",
+      "head_seated_on": [
+        "true_cuff_wrist_proximal"
+      ],
+      "nut_seated_on": [
+        "palm"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "palm",
+          "wall_ring_mm3": 22.43
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "palm",
+            "ray_overlap_mm3": 679.315,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "joint": "wrist_b",
+      "screw": "wrist_screw_b",
+      "nut": "wrist_nut_b",
+      "axis_head_to_tip": [
+        0.0,
+        1.0,
+        0.0004
+      ],
+      "screw_cyl_radii_mm": [
+        1.5,
+        2.75
+      ],
+      "nut_cyl_radii_mm": [
+        1.55
+      ],
+      "mate_radial_offset_mm": 0.0015,
+      "mate_min_brep_dist_mm": 0.05,
+      "total_len_mm": 19.0,
+      "head_height_mm": 3.0,
+      "shank_len_mm": 16.0,
+      "grip_stack_mm": 11.6,
+      "nut_height_mm": 4.0,
+      "engagement_into_nut_mm": 4.4,
+      "protrusion_past_nut_top_mm": 0.4,
+      "worst_case_engagement_mm": 3.8,
+      "nylon_engagement_status": "FULL_NYLON_LOCK_OK",
+      "head_seated_on": [
+        "true_cuff_wrist_proximal"
+      ],
+      "nut_seated_on": [
+        "palm"
+      ],
+      "nut_captive_pocket_in": [
+        {
+          "part": "palm",
+          "wall_ring_mm3": 22.43
+        }
+      ],
+      "tool_access_head_side": {
+        "clear_distance_mm": 35.0,
+        "blocked_by": []
+      },
+      "nut_access_nut_side": {
+        "clear_distance_mm": 0.0,
+        "blocked_by": [
+          {
+            "part": "palm",
+            "ray_overlap_mm3": 679.315,
+            "first_hit_mm": 0.0
+          }
+        ]
+      }
+    }
+  ],
+  "uncertainty_and_assembly_notes": [
+    "PETG FDM shrinkage & elephant-foot uncertainty (+/-0.15..0.25 mm on \u00d83.4 mm through-bores and 5.5 mm AF hex pockets) can convert nominal slip fits into press fits requiring light filing or 3.2-3.4 mm drill reaming.",
+    "All 20 finger/thumb joints have nominal 4.20 mm engagement into 4.00 mm DIN 985 M3 nylocs (+0.20 mm tip protrusion). Because ISO 4762 M3 screws carry a 0.5-0.8 mm chamfered lead-in tip and -0.35 mm length tolerance, +0.25 mm of FDM clevis stack growth drops engagement to ~3.60 mm (barely exiting the nylon ring).",
+    "No tapped PETG threads are used; all 22 joints rely on M3 DIN 985 nylon locknuts. Clamp load is unmeasured and subject to PETG viscoelastic creep under sustained preload.",
+    "No assurances of actual print success; physical printing and assembly remain unproved."
+  ]
+}

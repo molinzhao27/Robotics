@@ -1,0 +1,263 @@
+{
+ "evidence": "CAD only. No part was printed. No screw was measured, fitted or tightened.",
+ "stl_sha256": {
+  "arch_fit": "cc3466f8088d8f97dd3784e74860b6b8ce9a3c8e9b3c22d6ca7510b811c70f33",
+  "arch_push": "f4385c556d86406d7eaecb7a14032dca0a25fe4778f4e697dc56d07f102a87a7",
+  "bar": "d027b936e60ed7fbac12b7de0928d4a4a1e870f33c758d3adf8d7694da7b8d16",
+  "base": "2dfd32642757989a0a0453a3ca3f570f6bac32de52cacd503db94e659d984917",
+  "check_back": "e22aa7235afb4b55f49df87dfc02ef2798d1b855654a02265fda995b0f22cc61",
+  "check_bend": "e5e6eb31193d5494db92f7707734473d782dc85b21dded5e61d5b7b0e45fc011",
+  "cheek": "2f2362d0d740f31982eb2b08fe99614745ad7fa4f336f287d86d9efd327ec12e",
+  "lever": "092fcf0662ca9c45d5f8b6b0ffb9e45aa8fdff8df0b507bc733799dadbf74279"
+ },
+ "choice": {
+  "pivot": "M3x16 full thread socket cap, head up to 5.7 x 3.1, 2.5 mm key, 1 off",
+  "locknut": "M3 nylon insert, up to 5.5 across flats x 4.0, 1 off",
+  "cheek_and_arch": "ISO 4762 M1.6x6 socket cap, head up to 3.14 x 1.60, 1.5 mm key, 3 off"
+ },
+ "m16_heads": {
+  "pocket_mm": {
+   "cheek_1": 3.6,
+   "cheek_2": 3.6,
+   "arch": 3.6
+  },
+  "room_after_shrink_mm": {
+   "cheek_1": {
+    "NBK SNZCXS low head": 1.0,
+    "ISO 4762 plain": 0.4,
+    "ISO 4762 knurled": 0.26
+   },
+   "cheek_2": {
+    "NBK SNZCXS low head": 1.0,
+    "ISO 4762 plain": 0.4,
+    "ISO 4762 knurled": 0.26
+   },
+   "arch": {
+    "NBK SNZCXS low head": 1.0,
+    "ISO 4762 plain": 0.4,
+    "ISO 4762 knurled": 0.26
+   }
+  },
+  "bearing_mm2": {
+   "cheek_1": {
+    "head_2.40": 1.98,
+    "iso_4762_least": 3.27
+   },
+   "cheek_2": {
+    "head_2.40": 1.98,
+    "iso_4762_least": 3.27
+   },
+   "arch": {
+    "head_2.40": 1.98,
+    "iso_4762_least": 3.27
+   }
+  },
+  "largest_head_mm": [
+   3.14,
+   1.6
+  ],
+  "gap_mm": {
+   "cheek_1": {
+    "arch_fit": 16.59,
+    "arch_push": 16.59,
+    "bar": 7.46,
+    "hinge_nut_and_tail": 18.74
+   },
+   "cheek_2": {
+    "arch_fit": 14.14,
+    "arch_push": 14.14,
+    "bar": 12.58,
+    "hinge_nut_and_tail": 18.74
+   },
+   "arch": {
+    "arch_fit": 4.0,
+    "arch_push": 4.0,
+    "bar": 9.81,
+    "hinge_nut_and_tail": 4.85
+   }
+  },
+  "key_gap_mm": {
+   "cheek_1": 0.93,
+   "cheek_2": 0.93,
+   "arch": 0.93
+  },
+  "lever": {
+   "from_deg": -60,
+   "to_deg": 126,
+   "step_deg": 3,
+   "least_gap_mm": 6.05,
+   "at_deg": 126,
+   "between_steps_mm": 1.64
+  }
+ },
+ "m16_length": {
+  "short": {
+   "cheek": {
+    "in_base_mm": 3.96,
+    "full_circle_mm": 0.8,
+    "share_of_circle_at_mouth": 0.437,
+    "mean_share_of_circle": 0.549,
+    "full_circle_equivalent_mm": 2.2,
+    "to_hole_end_mm": 2.79,
+    "major_overlap_with_hole_radius_mm": 0.08
+   },
+   "arch_push": {
+    "in_arch_mm": 1.76,
+    "share_of_circle": 1.0,
+    "to_front_face_mm": 3.74
+   },
+   "arch_fit": {
+    "in_arch_mm": 1.76,
+    "share_of_circle": 1.0,
+    "to_front_face_mm": 3.74
+   }
+  },
+  "nominal": {
+   "cheek": {
+    "in_base_mm": 4.2,
+    "full_circle_mm": 1.0,
+    "share_of_circle_at_mouth": 0.437,
+    "mean_share_of_circle": 0.571,
+    "full_circle_equivalent_mm": 2.4,
+    "to_hole_end_mm": 2.55,
+    "major_overlap_with_hole_radius_mm": 0.08
+   },
+   "arch_push": {
+    "in_arch_mm": 2.0,
+    "share_of_circle": 1.0,
+    "to_front_face_mm": 3.5
+   },
+   "arch_fit": {
+    "in_arch_mm": 2.0,
+    "share_of_circle": 1.0,
+    "to_front_face_mm": 3.5
+   }
+  },
+  "long": {
+   "cheek": {
+    "in_base_mm": 4.44,
+    "full_circle_mm": 1.2,
+    "share_of_circle_at_mouth": 0.437,
+    "mean_share_of_circle": 0.59,
+    "full_circle_equivalent_mm": 2.6,
+    "to_hole_end_mm": 2.31,
+    "major_overlap_with_hole_radius_mm": 0.08
+   },
+   "arch_push": {
+    "in_arch_mm": 2.24,
+    "share_of_circle": 1.0,
+    "to_front_face_mm": 3.26
+   },
+   "arch_fit": {
+    "in_arch_mm": 2.24,
+    "share_of_circle": 1.0,
+    "to_front_face_mm": 3.26
+   }
+  }
+ },
+ "pivot": {
+  "M3x12": {
+   "nominal": {
+    "tip_x": -0.8,
+    "in_nut_mm": 1.65,
+    "past_nut_mm": -2.35,
+    "behind_base_mm": -0.95
+   },
+   "short": {
+    "tip_x": -0.45,
+    "in_nut_mm": 1.3,
+    "past_nut_mm": -2.7,
+    "behind_base_mm": -1.3
+   },
+   "long": {
+    "tip_x": -1.15,
+    "in_nut_mm": 2.0,
+    "past_nut_mm": -2.0,
+    "behind_base_mm": -0.6
+   }
+  },
+  "M3x16": {
+   "nominal": {
+    "tip_x": -4.8,
+    "in_nut_mm": 4.0,
+    "past_nut_mm": 1.65,
+    "behind_base_mm": 3.05
+   },
+   "short": {
+    "tip_x": -4.45,
+    "in_nut_mm": 4.0,
+    "past_nut_mm": 1.3,
+    "behind_base_mm": 2.7
+   },
+   "long": {
+    "tip_x": -5.15,
+    "in_nut_mm": 4.0,
+    "past_nut_mm": 2.0,
+    "behind_base_mm": 3.4
+   }
+  }
+ },
+ "pivot_gaps": {
+  "tail_to_lever": 6.907,
+  "tail_to_cheek": 5.225,
+  "tail_to_bar": 6.468,
+  "tail_to_arch_push": 6.329,
+  "tail_to_arch_fit": 6.329,
+  "head_to": {
+   "base": 1.751,
+   "cheek": 14.09,
+   "bar": 7.689,
+   "arch_push": 6.266,
+   "arch_fit": 6.266,
+   "check_back": 13.2,
+   "check_bend": 12.27
+  },
+  "overlap_mm3": {
+   "screw/arch_fit": 0.0,
+   "screw/arch_push": 0.0,
+   "screw/bar": 0.0,
+   "screw/base": 0.0,
+   "screw/cheek": 0.0,
+   "screw/lever": 0.0,
+   "nut/arch_fit": 0.0,
+   "nut/arch_push": 0.0,
+   "nut/bar": 0.0,
+   "nut/base": 0.0,
+   "nut/cheek": 0.0,
+   "nut/lever": 0.0
+  }
+ },
+ "cheek": {
+  "M1.6x4": {
+   "in_base_mm": 2.2,
+   "full_circle_mm": 0.0,
+   "share_of_circle_at_mouth": 0.437,
+   "mean_share_of_circle": 0.437,
+   "full_circle_equivalent_mm": 0.96,
+   "to_hole_end_mm": 4.55,
+   "major_overlap_with_hole_radius_mm": 0.08
+  },
+  "M1.6x5": {
+   "in_base_mm": 3.2,
+   "full_circle_mm": 0.0,
+   "share_of_circle_at_mouth": 0.437,
+   "mean_share_of_circle": 0.437,
+   "full_circle_equivalent_mm": 1.4,
+   "to_hole_end_mm": 3.55,
+   "major_overlap_with_hole_radius_mm": 0.08
+  },
+  "M1.6x6": {
+   "in_base_mm": 4.2,
+   "full_circle_mm": 1.0,
+   "share_of_circle_at_mouth": 0.437,
+   "mean_share_of_circle": 0.571,
+   "full_circle_equivalent_mm": 2.4,
+   "to_hole_end_mm": 2.55,
+   "major_overlap_with_hole_radius_mm": 0.08
+  }
+ },
+ "cheek_wall_mm": {
+  "beside_x4": 1.23,
+  "beyond_x4_to_x6": 1.23
+ }
+}

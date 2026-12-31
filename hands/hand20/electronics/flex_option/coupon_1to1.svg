@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="110mm" height="56mm" viewBox="0 0 110 56">
+  <title>HAND20 Option F4 Dynamic Flex Bench Coupon (1:1 Scale, mm) - NOT FOR PRODUCTION</title>
+  <rect x="0" y="0" width="110" height="56" fill="#FFFFFF"/>
+  <!-- Title & Warning -->
+  <text x="5" y="5.5" font-family="Helvetica,Arial,sans-serif" font-size="2.6" font-weight="bold" fill="#102A43">HAND20 MCP-to-PIP Dynamic Flex Bench Coupon (Option F4, 1:1 mm) — STUDY ONLY / NO GERBERS</text>
+  <text x="5" y="9.0" font-family="Helvetica,Arial,sans-serif" font-size="1.9" fill="#486581">Stack: 1L adhesiveless 18 um (1/2 oz) RA Cu on 25 um PI + 12.5/15 um coverlay (h = 0.080 mm, IPC-2223 100x = 8.0 mm)</text>
+  <!-- Stiffener zones -->
+  <rect x="14.00" y="20.00" width="11.00" height="12.00" fill="#D9E2EC" fill-opacity="0.55" stroke="#486581" stroke-width="0.15" stroke-dasharray="0.8,0.6"/>
+  <rect x="85.00" y="20.00" width="11.00" height="12.00" fill="#D9E2EC" fill-opacity="0.55" stroke="#486581" stroke-width="0.15" stroke-dasharray="0.8,0.6"/>
+  <!-- Coupon outline -->
+  <path d="M 14.00,20.00 L 26.50,20.00 C 28.00,20.00 27.50,24.40 28.50,24.40 L 81.50,24.40 C 82.50,24.40 82.00,20.00 83.50,20.00 L 96.00,20.00 L 96.00,32.00 L 83.50,32.00 C 82.00,32.00 82.50,27.60 81.50,27.60 L 28.50,27.60 C 27.50,27.60 28.00,32.00 26.50,32.00 L 14.00,32.00 Z" fill="#FDF2E9" fill-opacity="0.45" stroke="#102A43" stroke-width="0.22"/>
+  <!-- Copper conductors in dynamic zone -->
+  <rect x="26.00" y="24.625" width="58.00" height="1.000" fill="#B5483A" fill-opacity="0.85"/>
+  <rect x="26.00" y="25.775" width="58.00" height="0.150" fill="#3E7F6B" fill-opacity="0.85"/>
+  <rect x="26.00" y="26.075" width="58.00" height="0.150" fill="#C9A54B" fill-opacity="0.85"/>
+  <rect x="26.00" y="26.375" width="58.00" height="1.000" fill="#2B2F31" fill-opacity="0.85"/>
+  <!-- 4-wire Kelvin Force/Sense pads on stiffened tabs -->
+  <rect x="16.00" y="21.74" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="18.40" y="21.74" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="16.00" y="24.28" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="18.40" y="24.28" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="16.00" y="26.82" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="18.40" y="26.82" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="16.00" y="29.36" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="18.40" y="29.36" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="90.00" y="21.74" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="92.40" y="21.74" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="90.00" y="24.28" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="92.40" y="24.28" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="90.00" y="26.82" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="92.40" y="26.82" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="90.00" y="29.36" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <rect x="92.40" y="29.36" width="1.60" height="0.90" rx="0.15" fill="#D4A017" stroke="#7A5C00" stroke-width="0.10"/>
+  <!-- Dimension callouts -->
+  <line x1="28.50" y1="15.5" x2="81.50" y2="15.5" stroke="#102A43" stroke-width="0.15"/>
+  <line x1="28.50" y1="14.5" x2="28.50" y2="24.2" stroke="#829AB1" stroke-width="0.10" stroke-dasharray="0.5,0.5"/>
+  <line x1="81.50" y1="14.5" x2="81.50" y2="24.2" stroke="#829AB1" stroke-width="0.10" stroke-dasharray="0.5,0.5"/>
+  <text x="55" y="14.8" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="2.0" fill="#102A43">Dynamic flex zone = 53.0 mm (middle_mcp) x 3.20 mm wide</text>
+  <line x1="14.00" y1="37.0" x2="96.00" y2="37.0" stroke="#102A43" stroke-width="0.15"/>
+  <text x="55" y="39.5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="2.0" fill="#102A43">Overall coupon = 82.0 mm | Stiffener ends 1.5 mm before R2 tear-stop transition</text>
+  <!-- RA Copper grain direction & bend axis -->
+  <line x1="35" y1="43.5" x2="75" y2="43.5" stroke="#B5483A" stroke-width="0.25"/>
+  <polygon points="75,43.5 73.2,42.8 73.2,44.2" fill="#B5483A"/>
+  <text x="55" y="46.2" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="1.8" fill="#B5483A">RA Cu rolling grain direction (parallel to length; bend axis perpendicular to length)</text>
+  <!-- 10 mm 1:1 print calibration bar -->
+  <rect x="5" y="49.5" width="10.00" height="1.50" fill="#102A43"/>
+  <text x="16.5" y="51.0" font-family="Helvetica,Arial,sans-serif" font-size="1.8" fill="#102A43">10.00 mm calibration bar (verify 1:1 scale before cutting)</text>
+  <text x="105" y="51.0" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="1.7" fill="#627D98">No motor pinout assumed; 4-wire Kelvin test only</text>
+</svg>

@@ -1,0 +1,2 @@
+date,printer,material,nozzle_mm,layer_height_mm,first_layer_mm,tab_x_20mm_meas,tab_y_10mm_meas,shrinkage_x_pct,shrinkage_y_pct,tip_len_26p187_meas,tip_width_22p80_meas,tip_depth_19p20_meas,elephant_foot_ok,medial_gauge_fit,plan_gauge_fit,nail_groove_legible,sheet_100mm_bar_meas,notes
+# Record actual caliper and visual inspection readings below (leave blank until printed on Kobra X).

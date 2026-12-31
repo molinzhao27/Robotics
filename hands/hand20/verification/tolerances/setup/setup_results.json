@@ -1,0 +1,175 @@
+{
+ "contract": "hand20.slim.v0.2",
+ "physical_test": false,
+ "sha256": {
+  "slim/palm.py": "eae92437ff705726647fa5c8ad3607ea4f4d21b66edf1ded0457d0060f9cf34b",
+  "slim/links.py": "37832cfabc4f21163c1666b113fabc6e190fe1bbfa5881387af0237e30fe991b",
+  "slim/fingers.py": "c7585246d13939a47d58246537165cabf8043e8c7ad8ac16d5a2d47d586c28fe",
+  "slim/tipshape.py": "1ab8d26659feeea5e393a9d550dd67ce731a2813a3d4a844f15212b8e9c861c6",
+  "slim/architecture/stack.py": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+  "slim/profile.py": "75342809438f91b803f2d1d2dcfdea3019b5c0960a56439540e3a62f2f4b72c5"
+ },
+ "metrology": {
+  "datum_registration": {
+   "seat_flat_x_mm": 8.9,
+   "tab_flat_x_mm": 7.25,
+   "machined_step_seat_to_tab_mm": 1.65,
+   "nominal_step_seat_to_links_mm": 2.3,
+   "carrier_max_x_mm": 8.3,
+   "seat_overhang_past_carrier_mm": 0.6,
+   "datum_two_step_span_mm": 20.5,
+   "datum_two_step_uncertainty_deg": 0.056,
+   "datum_single_flat_uncertainty_deg": 0.095
+  },
+  "fingers": {
+   "index": {
+    "y_mcp_mm": 24.0,
+    "y_pip_mm": 70.06,
+    "y_dip_mm": 95.3,
+    "span_mcp_to_dip_mm": 71.31,
+    "dti_chord_uncertainty_deg": 0.016,
+    "dti_seat_to_dip_uncertainty_deg": 0.012,
+    "dti_total_worst_deg": 0.068,
+    "meets_010_deg_budget": true,
+    "feeler_005_equiv_deg": 0.04,
+    "feeler_010_equiv_deg": 0.08,
+    "dip_signal_at_010_deg_mm": 0.166,
+    "dip_signal_at_380_deg_fault_mm": 6.32
+   },
+   "middle": {
+    "y_mcp_mm": 24.0,
+    "y_pip_mm": 73.96,
+    "y_dip_mm": 101.3,
+    "span_mcp_to_dip_mm": 77.3,
+    "dti_chord_uncertainty_deg": 0.015,
+    "dti_seat_to_dip_uncertainty_deg": 0.011,
+    "dti_total_worst_deg": 0.067,
+    "meets_010_deg_budget": true,
+    "feeler_005_equiv_deg": 0.037,
+    "feeler_010_equiv_deg": 0.074,
+    "dip_signal_at_010_deg_mm": 0.177,
+    "dip_signal_at_380_deg_fault_mm": 6.72
+   },
+   "ring": {
+    "y_mcp_mm": 24.0,
+    "y_pip_mm": 69.78,
+    "y_dip_mm": 95.27,
+    "span_mcp_to_dip_mm": 71.27,
+    "dti_chord_uncertainty_deg": 0.016,
+    "dti_seat_to_dip_uncertainty_deg": 0.012,
+    "dti_total_worst_deg": 0.068,
+    "meets_010_deg_budget": true,
+    "feeler_005_equiv_deg": 0.04,
+    "feeler_010_equiv_deg": 0.08,
+    "dip_signal_at_010_deg_mm": 0.166,
+    "dip_signal_at_380_deg_fault_mm": 6.32
+   },
+   "little": {
+    "y_mcp_mm": 24.0,
+    "y_pip_mm": 55.16,
+    "y_dip_mm": 77.74,
+    "span_mcp_to_dip_mm": 53.74,
+    "dti_chord_uncertainty_deg": 0.021,
+    "dti_seat_to_dip_uncertainty_deg": 0.015,
+    "dti_total_worst_deg": 0.071,
+    "meets_010_deg_budget": true,
+    "feeler_005_equiv_deg": 0.053,
+    "feeler_010_equiv_deg": 0.107,
+    "dip_signal_at_010_deg_mm": 0.136,
+    "dip_signal_at_380_deg_fault_mm": 5.16
+   }
+  },
+  "not_achievable_controls": {
+   "printed_gauge_over_24mm_yoke_deg": 0.477,
+   "printed_gauge_over_77mm_chord_deg": 0.148,
+   "why_print_not_datum": "Kobra X PETG +-0.20 mm print band gives 0.48 deg over 24 mm yoke and 0.15 deg over 77 mm chord; print holds parts only, never defines Datum A.",
+   "why_caliper_insufficient": "Handheld digital caliper lacks square registration to palm.seat() and suffers >= 0.10 mm jaw-yaw error (> 0.24 deg)."
+  }
+ },
+ "cad": {
+  "carrier_bbox_mm": {
+   "x": [
+    -18.0,
+    8.3
+   ],
+   "y": [
+    -21.0,
+    22.0
+   ],
+   "z": [
+    -16.5,
+    -1.75
+   ],
+   "volume_cm3": 6.38
+  },
+  "printability": {
+   "bed_face": "-Z (Z = -16.50 mm, flat)",
+   "support_required": false,
+   "min_insert_wall_mm": 1.4,
+   "beads_at_042mm": 3.33
+  },
+  "tool_access_mm": {
+   "t4_5x_rotor_screws_to_carrier": 13.183,
+   "wera_2x_seat_screws_to_carrier": 2.502,
+   "dti_corridor_to_carrier": 0.585,
+   "external_parallel_to_carrier": 0.6
+  },
+  "per_finger_cad": {
+   "index": {
+    "seat_contact_mm": 0.0,
+    "seat_overlap_mm3": 0.0,
+    "ear_screws_clearance_mm": 2.012,
+    "spread_stator_clearance_mm": 2.0,
+    "tail_keepout_clearance_mm": 1.25,
+    "moving_metal_clearance_mm": 3.6,
+    "moving_print_clearance_mm": 13.187,
+    "parallel_to_seat_contact_mm": 0.0,
+    "parallel_to_carrier_gap_mm": 0.6
+   },
+   "middle": {
+    "seat_contact_mm": 0.0,
+    "seat_overlap_mm3": 0.0,
+    "ear_screws_clearance_mm": 2.012,
+    "spread_stator_clearance_mm": 2.0,
+    "tail_keepout_clearance_mm": 1.25,
+    "moving_metal_clearance_mm": 3.6,
+    "moving_print_clearance_mm": 13.187,
+    "parallel_to_seat_contact_mm": 0.0,
+    "parallel_to_carrier_gap_mm": 0.6
+   },
+   "ring": {
+    "seat_contact_mm": 0.0,
+    "seat_overlap_mm3": 0.0,
+    "ear_screws_clearance_mm": 2.012,
+    "spread_stator_clearance_mm": 2.0,
+    "tail_keepout_clearance_mm": 1.25,
+    "moving_metal_clearance_mm": 3.6,
+    "moving_print_clearance_mm": 13.187,
+    "parallel_to_seat_contact_mm": 0.0,
+    "parallel_to_carrier_gap_mm": 0.6
+   },
+   "little": {
+    "seat_contact_mm": 0.0,
+    "seat_overlap_mm3": 0.0,
+    "ear_screws_clearance_mm": 2.012,
+    "spread_stator_clearance_mm": 2.0,
+    "tail_keepout_clearance_mm": 1.25,
+    "moving_metal_clearance_mm": 3.6,
+    "moving_print_clearance_mm": 13.187,
+    "parallel_to_seat_contact_mm": 0.0,
+    "parallel_to_carrier_gap_mm": 0.6
+   }
+  },
+  "negative_controls": {
+   "omit_ear_clearance_overlap_mm3": 9.0478,
+   "fault_detected": true
+  },
+  "elapsed_s": 35.36,
+  "staged_exports": {
+   "step": "spread_setup_carrier.step",
+   "stl": "spread_setup_carrier.stl",
+   "step_sha256": "309711219f793e9f64ef2225d2bfe4deb4a0ced91469f84bcc756c0268494cfe",
+   "stl_sha256": "6e8bea82ff7c07dc2899b1e13198860594188676ac39f46d0111400dc55748e2"
+  }
+ }
+}

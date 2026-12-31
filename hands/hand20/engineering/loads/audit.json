@@ -1,0 +1,141 @@
+{
+  "schema": "hand20.loads_audit.v1",
+  "manifest_sha256": "52ad611535447d5363e15f72fc7833a5695d4228780d5c64fb89d4acb43386a3",
+  "skeleton_sha256": "e81a96bd368a03cb42f651383284f8b4b86d11eeae55f561fe013429a07a4fcd",
+  "versions": {
+    "cadquery": "2.8.0",
+    "trimesh": "5.2.6"
+  },
+  "source_sha256": {
+    "handcad/__init__.py": "0c48904105fa6aa6ce18e63b3ff0fe5e990363943697ebb48476dc4c628d1ee3",
+    "handcad/assembly.py": "6913a5b0f7352017559b3d5910039395afdcd1063210d87da7813701e63ac731",
+    "handcad/core.py": "7e6d4238e11323ef5d2c4ef527ff0e8028db6bcbf27e273bdd2bf73d0cd3c225",
+    "handcad/drives.py": "542ac70f84d1e4503eb406831fdfc1e4e039a79037cc2bc05a137744fd582756",
+    "handcad/electronics.py": "ce83c69aff608590918f597d623b1dd636ea3356396c946f13a5cd649dee1ec1",
+    "handcad/fingers.py": "390dc5924cfdea2cbf49aa2a4f61a6b8f666d62ab920f87ae2e7bb70a6ed5a70",
+    "handcad/mounts.py": "0870d736756a9f9958d4839b0fc5957c3d301369354400ed3723aa022da0b1bc",
+    "handcad/palm.py": "84eb91e09a092ce90a7a91285b90c256ea81cba2bedffb70738cbb632f7e4fef",
+    "handcad/skeleton.py": "bdbfe4004a11bee7151e5402e5d2f6d9ac75b09262222beab9b2707c84c68e20",
+    "handcad/thumb.py": "4a92a334abbf3d40ae6f98934441a3a9bd7459262d000cda55a35c196274d148",
+    "handcad/transmission.py": "d3ddb77cec11f874a285ce71d77cc623961a93d9a90f61733cf1835a1fab5c10",
+    "config/skeleton.json": "44fbfda1008674faaa596f598173eb50c3db5eff298df4924d0a5ea1d22c267e",
+    "config/actuator-evidence.json": "0cb7258725d3b945e0507020527e00cb0aa47d7777f2384edbb533471bad476f"
+  },
+  "masses_sha256": "8c322417fc5c57a58cf66f00a708d8d7eba1e04146882a3d7c9e0d7c5996fb96",
+  "inertials_sha256": "2be7c461602066392e325945e774fc314890a67291447f6b78690fdb9cd30d3e",
+  "export": {
+    "parts": 431,
+    "solids": 571,
+    "by_group": {
+      "drive": 60,
+      "finger": 94,
+      "transmission": 120,
+      "palm": 80,
+      "electronics": 57,
+      "thumb": 20
+    },
+    "ledger_parts": 376
+  },
+  "ledger_vs_simulation": {
+    "max_link_mass_g": 3.6665855351891707e-06,
+    "max_link_centre_mm": 0.0008160924539470335,
+    "max_relative_volume": 1.719015840784266e-06
+  },
+  "link_mass_g": {
+    "palm": 211.5335,
+    "index_spread": 29.1629,
+    "index_mcp": 32.7264,
+    "index_pip": 29.6942,
+    "index_dip": 6.9315,
+    "middle_spread": 29.1629,
+    "middle_mcp": 32.9918,
+    "middle_pip": 29.7009,
+    "middle_dip": 7.2052,
+    "ring_spread": 29.1629,
+    "ring_mcp": 32.7069,
+    "ring_pip": 29.7012,
+    "ring_dip": 6.8173,
+    "little_spread": 29.1629,
+    "little_mcp": 29.6997,
+    "little_pip": 29.3864,
+    "little_dip": 6.4536,
+    "thumb_opposition": 29.1713,
+    "thumb_cmc": 29.0823,
+    "thumb_mcp": 29.6998,
+    "thumb_ip": 7.8126
+  },
+  "hardware": {
+    "screws": 222,
+    "inserts": 28,
+    "purchased_records": 271,
+    "screws_by_size": {
+      "M1.6x0.35 x 4, SNZCXS-M1.6-4": 80,
+      "M1.6x0.35 x 5, SNZCXS-M1.6-5": 100,
+      "M2x0.4 x 14, no SKU": 6,
+      "M2x0.4 x 16, no SKU": 10,
+      "M2x0.4 x 5, SLH-M2-5": 8,
+      "M2x0.4 x 6, SLH-M2-6": 10,
+      "M2x0.4 x 6, SSHS-M2-6-SD": 2,
+      "M2x0.4 x 6, no SKU": 6
+    },
+    "inserts_by_sku": {
+      "RX-M2x4": 24,
+      "RX-M3x5,7": 4
+    },
+    "screws_without_sku": 22
+  },
+  "omitted": {
+    "records": 55,
+    "volume_mm3": 7005.8,
+    "by_role": {
+      "digit": {
+        "n": 5,
+        "volume_mm3": 666.0
+      },
+      "loom": {
+        "n": 25,
+        "volume_mm3": 3352.0
+      },
+      "rear tap": {
+        "n": 20,
+        "volume_mm3": 2321.8
+      },
+      "wrist": {
+        "n": 5,
+        "volume_mm3": 666.0
+      }
+    }
+  },
+  "sensitivity": {
+    "as modelled": {
+      "mass_g": 697.966,
+      "min_tip_N": 2.9917,
+      "pose": "spread",
+      "joint": "middle_mcp",
+      "max_gravity_Nm": 0.06275,
+      "gravity_joint": "middle_spread",
+      "mount_Nm": 0.7896,
+      "mount_pose": "personal"
+    },
+    "omitted envelopes filled at 1.5 g/cm3 (hypothetical)": {
+      "mass_g": 708.475,
+      "min_tip_N": 2.9884,
+      "pose": "spread",
+      "joint": "middle_mcp",
+      "max_gravity_Nm": 0.0633,
+      "gravity_joint": "middle_spread",
+      "mount_Nm": 0.7986,
+      "mount_pose": "personal"
+    },
+    "omitted envelopes filled at 3.0 g/cm3 (hypothetical)": {
+      "mass_g": 718.984,
+      "min_tip_N": 2.9852,
+      "pose": "spread",
+      "joint": "middle_mcp",
+      "max_gravity_Nm": 0.06385,
+      "gravity_joint": "middle_spread",
+      "mount_Nm": 0.8077,
+      "mount_pose": "personal"
+    }
+  }
+}

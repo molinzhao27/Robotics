@@ -1,0 +1,80 @@
+{
+ "schema": "hand20.little-pinch-seat-candidate.v2",
+ "status": "R120 L8 unloaded approach for an unqualified offline press",
+ "authoritative": false,
+ "motor_approval": false,
+ "path_id": "rest>contact_little",
+ "note": "Transit is the open hand. Approach and retreat here describe the unloaded path only. The press and release require separate simulation.",
+ "sources": {
+  "working_manifest_sha256": "270d2c5e621987aa3de8211b20be5b6f5e727e3a252e9521e6b09a69179d7f2d",
+  "plate_manifest_sha256": "a74cb659f049cb3285a0efa7daf14679226228214810ba281d7ce270e9391e3f",
+  "core_manifest_sha256": "39f877d91d82c3597da06eaa818b31114043b6e7f816878cc392f2ac2c1dd816",
+  "wire_stamp": "0ba8aacb2a20a409"
+ },
+ "transit_deg": {
+  "index_spread": -8.0,
+  "index_mcp": 0.0,
+  "index_pip": 0.0,
+  "index_dip": 0.0,
+  "middle_spread": -2.0,
+  "middle_mcp": 0.0,
+  "middle_pip": 0.0,
+  "middle_dip": 0.0,
+  "ring_spread": 2.2,
+  "ring_mcp": 0.0,
+  "ring_pip": 0.0,
+  "ring_dip": 0.0,
+  "little_spread": 6.9,
+  "little_mcp": 0.0,
+  "little_pip": 0.0,
+  "little_dip": 0.0,
+  "thumb_opposition": -0.09170372785645932,
+  "thumb_cmc": 2.4172120231242538,
+  "thumb_mcp": 23.929102592116763,
+  "thumb_ip": 6.37440046210185
+ },
+ "pregrasp_deg": {
+  "little_spread": 11.15304363921458,
+  "little_mcp": 64.56660127437385,
+  "little_pip": 44.10906486498582,
+  "little_dip": 6.029757135921811,
+  "thumb_opposition": 80.52304178804351,
+  "thumb_cmc": 28.74804340211752,
+  "thumb_mcp": 29.834134630542653,
+  "thumb_ip": 0.47433975063384315
+ },
+ "near_deg": {
+  "little_spread": 13.533614923601709,
+  "little_mcp": 69.68317901591503,
+  "little_pip": 47.754726592786454,
+  "little_dip": 7.151431754443585,
+  "thumb_opposition": 82.9999995725099,
+  "thumb_cmc": 26.999495145542205,
+  "thumb_mcp": 31.84953066296806,
+  "thumb_ip": 1.0000009946592494
+ },
+ "seat_deg": {
+  "little_spread": 11.1206972359506,
+  "little_mcp": 69.99960194523045,
+  "little_pip": 47.588022938069535,
+  "little_dip": 7.000004482041593,
+  "thumb_opposition": 82.9999995725099,
+  "thumb_cmc": 26.999495145542205,
+  "thumb_mcp": 31.84953066296806,
+  "thumb_ip": 1.0000009946592494
+ },
+ "approach": [
+  "rest",
+  "transit",
+  "pregrasp",
+  "near",
+  "seat"
+ ],
+ "retreat": [
+  "seat",
+  "near",
+  "pregrasp",
+  "transit",
+  "rest"
+ ]
+}

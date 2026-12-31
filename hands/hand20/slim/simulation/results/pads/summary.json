@@ -1,0 +1,2042 @@
+{
+  "rig": "slim",
+  "provisional": true,
+  "mass_basis": "stand-in geometry",
+  "profile_schema": "hand20.slim.v0.2",
+  "geometry_id": "317bffc4d07710d720f77f6e46e536e359cfd0bef1cf82840a48412fc79f0c79",
+  "mass_g": 778.8772,
+  "pose_rules": [
+    "slim.profile.motion_warnings",
+    "slim.fingers.feasible"
+  ],
+  "placeholder_modules": [],
+  "placeholder_parts": 4,
+  "trial_pads": true,
+  "inputs_sha256_16": {
+    "assembly.py": "15a90a73b812e31b",
+    "build.py": "11d1db2115c884e7",
+    "drives.py": "1c51624b771b71a5",
+    "electronics.py": "143d6ff393bcb591",
+    "export.py": "5814aa9452964a49",
+    "fingers.py": "c7585246d13939a4",
+    "links.py": "cd3e2dba3a0cd7ae",
+    "palm.py": "eae92437ff705726",
+    "profile.py": "f74d319bb4191a87",
+    "thumb.py": "c7c5c04eba345135",
+    "profile.json": "be59e782a6434110",
+    "export manifest": "cee3ff556ff5a3ae"
+  },
+  "mujoco": "4.2.0",
+  "numpy": "2.5.5",
+  "sha256": {
+    "hand": "85c37018d22ec6f4d2d480487c2d70ceb9ef391404ff8c3bc5cf22de4dd31a56",
+    "inertials": "1b04abbe898ec333e7e838272d2213348657e93798f658c31a2fbafbe0e8f3a1",
+    "assumptions": "1aa7ce046918d4f2cbe95d9ab693c1023a76c54a508294576a9b99471d453207",
+    "grasps": "7668a023461e6e2406e254b47dcf9ec2af9a4cdf12e5979caaf4aec8ed9743a4"
+  },
+  "servo": {
+    "torque_cap_Nm": 0.21,
+    "kp_Nm_rad": 4.0,
+    "kv_Nm_s_rad": 0.085,
+    "reflected_inertia_kg_m2": 0.00025,
+    "passive_damping_Nm_s_rad": 0.006,
+    "breakaway_Nm": 0.004
+  },
+  "contact": {
+    "sliding_friction": 0.25,
+    "slick_friction": 0.08,
+    "elastomer_friction": 0.55,
+    "time_constant_s": 0.006
+  },
+  "rated_output_Nm": 0.35,
+  "hold_s": 2.0,
+  "digit_order": [
+    "index",
+    "middle",
+    "ring",
+    "little",
+    "thumb"
+  ],
+  "rig_checks": {
+    "joints": 20,
+    "controls": 20,
+    "fk_samples": 212,
+    "fk_max_error": {
+      "origin_mm": 7.680211861548597e-12,
+      "rotation_deg": 6.8891071370043244e-12,
+      "axis_vector": 1.0488548149116912e-13,
+      "tip_mm": 1.0500497095500315e-11
+    },
+    "poses": {
+      "neutral": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.961,
+        "drive_pair": [
+          "ring_mcp",
+          "little_mcp"
+        ],
+        "warnings": []
+      },
+      "personal": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.9492,
+        "drive_pair": [
+          "ring_mcp",
+          "little_mcp"
+        ],
+        "warnings": []
+      },
+      "spread": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 3.2275,
+        "drive_pair": [
+          "middle_mcp",
+          "ring_mcp"
+        ],
+        "warnings": []
+      },
+      "rest": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.961,
+        "drive_pair": [
+          "ring_mcp",
+          "little_mcp"
+        ],
+        "warnings": []
+      },
+      "pinch_index": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.961,
+        "drive_pair": [
+          "ring_mcp",
+          "little_mcp"
+        ],
+        "warnings": [],
+        "pad_proxy_gap_mm": 0.9385,
+        "palmar_angle_deg": 109.653
+      },
+      "pinch_middle": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.961,
+        "drive_pair": [
+          "ring_mcp",
+          "little_mcp"
+        ],
+        "warnings": [
+          "thumb_cmc below 5 while opposition is 20 to 70"
+        ],
+        "pad_proxy_gap_mm": 1.0995,
+        "palmar_angle_deg": 105.046
+      },
+      "pinch_ring": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.7172,
+        "drive_pair": [
+          "ring_pip",
+          "little_dip"
+        ],
+        "warnings": [
+          "thumb_cmc below 5 while opposition is 20 to 70"
+        ],
+        "pad_proxy_gap_mm": 0.9444,
+        "palmar_angle_deg": 93.724
+      },
+      "pinch_little": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 1.2121,
+        "drive_pair": [
+          "index_mcp",
+          "middle_mcp"
+        ],
+        "warnings": [],
+        "pad_proxy_gap_mm": 0.396,
+        "palmar_angle_deg": 86.011
+      },
+      "fist": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.8296,
+        "drive_pair": [
+          "middle_dip",
+          "thumb_ip"
+        ],
+        "warnings": []
+      },
+      "pinch": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 0.961,
+        "drive_pair": [
+          "ring_mcp",
+          "little_mcp"
+        ],
+        "warnings": [],
+        "pad_proxy_gap_mm": 0.9385,
+        "palmar_angle_deg": 109.653
+      },
+      "hero": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 2.4717,
+        "drive_pair": [
+          "index_mcp",
+          "middle_mcp"
+        ],
+        "warnings": []
+      },
+      "open": {
+        "proxy_contacts": 0,
+        "drive_box_gap_mm": 3.0328,
+        "drive_pair": [
+          "middle_mcp",
+          "ring_mcp"
+        ],
+        "warnings": []
+      }
+    },
+    "powered_rest_3s": {
+      "palm_down": {
+        "error_deg": 0.54999,
+        "drift_last_s_deg": 6.901061635368646e-08,
+        "tip_error_mm": 1.0098,
+        "contacts": 0,
+        "bending_check_Nm": 1.1797368637544992e-11
+      },
+      "palm_up": {
+        "error_deg": 0.55622,
+        "drift_last_s_deg": 7.443439080754875e-08,
+        "tip_error_mm": 1.0231,
+        "contacts": 0,
+        "bending_check_Nm": 1.1338707750496724e-11
+      },
+      "fingers_down": {
+        "error_deg": 0.30206,
+        "drift_last_s_deg": 1.8059312049553196e-06,
+        "tip_error_mm": 0.622,
+        "contacts": 0,
+        "bending_check_Nm": 1.0596931535392096e-11
+      },
+      "thumb_down": {
+        "error_deg": 0.9317,
+        "drift_last_s_deg": 4.250711510663667e-06,
+        "tip_error_mm": 1.5779,
+        "contacts": 0,
+        "bending_check_Nm": 1.4638353029727824e-11
+      }
+    },
+    "checks": {
+      "fk": true,
+      "rest": true,
+      "bearing_transform": true,
+      "individual_commands": true
+    }
+  },
+  "setups": [
+    {
+      "name": "cylinder",
+      "shape": "cylinder",
+      "size_mm": [
+        20,
+        72
+      ],
+      "mass_g": 95,
+      "center_mm": [
+        1.087,
+        98.836,
+        -38.658
+      ],
+      "pre": [
+        [
+          -1.103,
+          2.182,
+          9.218,
+          2.13
+        ],
+        [
+          0.39,
+          8.702,
+          9.027,
+          13.194
+        ],
+        [
+          -0.56,
+          -4.604,
+          7.359,
+          0.996
+        ],
+        [
+          -0.644,
+          3.83,
+          1.26,
+          2.818
+        ],
+        [
+          57.156,
+          40.299,
+          52.435,
+          21.598
+        ]
+      ],
+      "grip": [
+        [
+          0.728,
+          45.725,
+          49.956,
+          45.25
+        ],
+        [
+          0.101,
+          49.605,
+          58.395,
+          50.821
+        ],
+        [
+          -0.814,
+          32.215,
+          45.359,
+          52.699
+        ],
+        [
+          0.218,
+          25.719,
+          7.463,
+          55.011
+        ],
+        [
+          46.289,
+          25.765,
+          41.811,
+          33.588
+        ]
+      ],
+      "digits": [
+        "index",
+        "middle",
+        "ring",
+        "little",
+        "thumb"
+      ],
+      "across": true,
+      "stand_mm": 0,
+      "geometry_id": "317bffc4d07710d720f77f6e46e536e359cfd0bef1cf82840a48412fc79f0c79"
+    },
+    {
+      "name": "lateral",
+      "shape": "box",
+      "size_mm": [
+        5,
+        12,
+        45
+      ],
+      "mass_g": 32,
+      "center_mm": [
+        -50.887,
+        110.087,
+        -58.841
+      ],
+      "pre": [
+        [
+          0.563,
+          17.318,
+          81.494,
+          42.208
+        ],
+        [
+          3.0,
+          54.0,
+          42.0,
+          30.0
+        ],
+        [
+          4.0,
+          55.0,
+          45.0,
+          32.0
+        ],
+        [
+          6.0,
+          53.0,
+          49.0,
+          34.0
+        ],
+        [
+          14.597,
+          24.951,
+          15.371,
+          9.354
+        ]
+      ],
+      "grip": [
+        [
+          -1.142,
+          54.207,
+          79.491,
+          14.625
+        ],
+        [
+          3.0,
+          54.0,
+          42.0,
+          30.0
+        ],
+        [
+          4.0,
+          55.0,
+          45.0,
+          32.0
+        ],
+        [
+          6.0,
+          53.0,
+          49.0,
+          34.0
+        ],
+        [
+          24.549,
+          36.219,
+          19.151,
+          10.313
+        ]
+      ],
+      "digits": [
+        "index",
+        "thumb"
+      ],
+      "across": false,
+      "stand_mm": 0,
+      "geometry_id": "317bffc4d07710d720f77f6e46e536e359cfd0bef1cf82840a48412fc79f0c79"
+    },
+    {
+      "name": "sphere",
+      "shape": "sphere",
+      "size_mm": [
+        20
+      ],
+      "mass_g": 32,
+      "center_mm": [
+        -22.994,
+        86.207,
+        -80.952
+      ],
+      "pre": [
+        [
+          -11.735,
+          52.402,
+          36.507,
+          10.303
+        ],
+        [
+          -1.907,
+          49.254,
+          48.978,
+          2.057
+        ],
+        [
+          -2.633,
+          5.102,
+          5.976,
+          7.772
+        ],
+        [
+          0.058,
+          6.567,
+          16.273,
+          0.0
+        ],
+        [
+          12.309,
+          61.97,
+          39.524,
+          0.405
+        ]
+      ],
+      "grip": [
+        [
+          -4.464,
+          57.709,
+          40.711,
+          14.527
+        ],
+        [
+          -4.503,
+          54.164,
+          57.254,
+          6.064
+        ],
+        [
+          -1.46,
+          5.102,
+          5.976,
+          7.772
+        ],
+        [
+          0.032,
+          6.567,
+          16.273,
+          0.0
+        ],
+        [
+          18.498,
+          54.228,
+          49.487,
+          3.248
+        ]
+      ],
+      "digits": [
+        "index",
+        "middle",
+        "thumb"
+      ],
+      "across": true,
+      "stand_mm": 95,
+      "geometry_id": "317bffc4d07710d720f77f6e46e536e359cfd0bef1cf82840a48412fc79f0c79"
+    },
+    {
+      "name": "sphere_side",
+      "shape": "sphere",
+      "size_mm": [
+        18
+      ],
+      "mass_g": 32,
+      "center_mm": [
+        -44.783,
+        120.035,
+        -65.599
+      ],
+      "pre": [
+        [
+          -3.585,
+          35.147,
+          16.564,
+          24.515
+        ],
+        [
+          -4.493,
+          10.582,
+          14.198,
+          1.481
+        ],
+        [
+          -2.935,
+          6.535,
+          12.885,
+          3.756
+        ],
+        [
+          1.944,
+          6.622,
+          12.737,
+          3.384
+        ],
+        [
+          30.162,
+          36.148,
+          7.135,
+          7.139
+        ]
+      ],
+      "grip": [
+        [
+          -5.7,
+          41.891,
+          20.453,
+          28.949
+        ],
+        [
+          -4.493,
+          10.582,
+          14.198,
+          1.481
+        ],
+        [
+          -2.935,
+          6.535,
+          12.885,
+          3.756
+        ],
+        [
+          1.944,
+          6.622,
+          12.737,
+          3.384
+        ],
+        [
+          34.164,
+          26.706,
+          0.0,
+          0.601
+        ]
+      ],
+      "digits": [
+        "index",
+        "thumb"
+      ],
+      "across": true,
+      "stand_mm": 95,
+      "geometry_id": "317bffc4d07710d720f77f6e46e536e359cfd0bef1cf82840a48412fc79f0c79"
+    }
+  ],
+  "retained": {
+    "slab": {
+      "cylinder": [
+        "baseline",
+        "half_step",
+        "double_mass",
+        "shake",
+        "up_-2mm",
+        "along_-2mm",
+        "depth_-2mm",
+        "up_+2mm",
+        "along_+2mm",
+        "depth_+2mm",
+        "mu_0.15",
+        "mu_0.20",
+        "soft_pads"
+      ],
+      "lateral": [
+        "baseline",
+        "half_step",
+        "slick",
+        "double_mass",
+        "shake",
+        "up_-2mm",
+        "along_-2mm",
+        "depth_-2mm",
+        "up_+2mm",
+        "along_+2mm",
+        "depth_+2mm",
+        "mu_0.15",
+        "mu_0.20",
+        "soft_pads"
+      ],
+      "sphere": [],
+      "sphere_side": [
+        "along_+2mm"
+      ]
+    }
+  },
+  "experiments": {
+    "slab": {
+      "cylinder": {
+        "outcome": {
+          "surface": "slab",
+          "trial": "cylinder",
+          "case": "baseline",
+          "mass_g": 95,
+          "retained": true,
+          "failed": "",
+          "initial_gap_mm": 20.00093,
+          "initial_self_overlap_mm": 0.0,
+          "preclose_motion_mm": 0.02613,
+          "contact_s": 1.147,
+          "end_lift_mm": 59.66325,
+          "wrist_lift_mm": 59.93879,
+          "min_hold_clearance_mm": 59.23913,
+          "max_slip_mm": 0.83947,
+          "hold_slip_mm": 0.38946,
+          "max_rotation_deg": 0.89766,
+          "opposed_fraction": 1.0,
+          "mean_up_N": 0.93159,
+          "weight_N": 0.93195,
+          "max_hold_support_N": 0.0,
+          "hand_support_touch_s": 0.0,
+          "peak_squeeze_N": 12.57111,
+          "mean_hold_squeeze_N": 9.86864,
+          "end_normal_N": 9.69569,
+          "object_overlap_mm": 0.30424,
+          "self_overlap_mm": 0.0,
+          "peak_torque_Nm": 0.16397,
+          "peak_rpm": 17.3596,
+          "excess_deg": 0.0,
+          "at_cap_s": 0.0
+        },
+        "palm_quat_wxyz": [
+          0.707106781,
+          0.0,
+          0.707106781,
+          0.0
+        ],
+        "drive_screen_50Hz": {
+          "samples": 228,
+          "drive_box_min_mm": 0.8282,
+          "drive_pair": [
+            "ring_mcp",
+            "little_mcp"
+          ],
+          "profile_warnings": {}
+        },
+        "hold_patches": [
+          {
+            "geom": "cad_189_index_mcp_link",
+            "link": "index_mcp",
+            "mean_N": 1.2364,
+            "point_mm": [
+              -1.442,
+              30.556,
+              -7.866
+            ],
+            "outward": [
+              -0.0003,
+              0.0912,
+              -0.9958
+            ]
+          },
+          {
+            "geom": "cad_196_index_mcp_cheek",
+            "link": "index_mcp",
+            "mean_N": 1.2532,
+            "point_mm": [
+              -4.699,
+              30.556,
+              -7.866
+            ],
+            "outward": [
+              -0.0001,
+              0.0856,
+              -0.9963
+            ]
+          },
+          {
+            "geom": "cad_282_middle_mcp_link",
+            "link": "middle_mcp",
+            "mean_N": 1.0656,
+            "point_mm": [
+              6.449,
+              34.189,
+              -7.885
+            ],
+            "outward": [
+              0.0154,
+              -0.0,
+              -0.9999
+            ]
+          },
+          {
+            "geom": "cad_466_little_mcp_link",
+            "link": "little_mcp",
+            "mean_N": 0.3427,
+            "point_mm": [
+              0.298,
+              32.154,
+              -8.89
+            ],
+            "outward": [
+              0.0017,
+              0.0031,
+              -1.0
+            ]
+          },
+          {
+            "geom": "cad_467_little_mcp_link",
+            "link": "little_mcp",
+            "mean_N": 0.5708,
+            "point_mm": [
+              0.531,
+              32.256,
+              -8.889
+            ],
+            "outward": [
+              0.0024,
+              -0.0,
+              -1.0
+            ]
+          },
+          {
+            "geom": "cad_560_thumb_ip_blade",
+            "link": "thumb_ip",
+            "mean_N": 3.8039,
+            "point_mm": [
+              11.081,
+              -5.674,
+              4.442
+            ],
+            "outward": [
+              0.7857,
+              -0.4826,
+              0.3869
+            ]
+          },
+          {
+            "geom": "cad_795_soft_middle_dip_pad",
+            "link": "middle_dip",
+            "mean_N": 0.7189,
+            "point_mm": [
+              5.099,
+              14.2,
+              -7.469
+            ],
+            "outward": [
+              0.0329,
+              -0.0104,
+              -0.9994
+            ]
+          },
+          {
+            "geom": "cad_796_soft_middle_dip_pad",
+            "link": "middle_dip",
+            "mean_N": 0.8727,
+            "point_mm": [
+              5.499,
+              14.2,
+              -7.462
+            ],
+            "outward": [
+              0.0329,
+              -0.0096,
+              -0.9994
+            ]
+          }
+        ],
+        "support_touch_first_s": {},
+        "deepest_self_contacts_mm": {},
+        "triangle_audit": {
+          "contact": {
+            "force_on_real_surface": 1.0,
+            "max_point_to_surface_mm": 0.094,
+            "parts": {
+              "index_mcp_cheek": {
+                "share": 0.1175,
+                "max_gap_mm": 0.032
+              },
+              "index_mcp_link": {
+                "share": 0.1304,
+                "max_gap_mm": 0.032
+              },
+              "little_mcp_link": {
+                "share": 0.0903,
+                "max_gap_mm": 0.008
+              },
+              "middle_dip_pad": {
+                "share": 0.1699,
+                "max_gap_mm": 0.001
+              },
+              "middle_mcp_link": {
+                "share": 0.1145,
+                "max_gap_mm": 0.037
+              },
+              "thumb_ip_blade": {
+                "share": 0.3774,
+                "max_gap_mm": 0.094
+              }
+            }
+          },
+          "contact_hygiene": {
+            "screw_head_contact": false,
+            "fixture_contact": false,
+            "brace_or_non_pad_contact": true,
+            "screw_head_parts": {},
+            "fixture_geoms": {},
+            "brace_or_non_pad_parts": {
+              "index_mcp_cheek": 0.1175
+            },
+            "pad_or_link_share": 0.8825
+          },
+          "path": {
+            "samples": 25,
+            "object_depth_mm": 0.304,
+            "object_depth_part": "thumb_ip_blade",
+            "mated_at_neutral": 0,
+            "new_part_contacts": []
+          },
+          "friction_use": {
+            "index_mcp": 0.25,
+            "little_mcp": 0.25,
+            "middle_dip": 0.141,
+            "middle_mcp": 0.2469,
+            "thumb_ip": 0.0417
+          },
+          "hold_center_range_mm": 0.337
+        }
+      },
+      "lateral": {
+        "outcome": {
+          "surface": "slab",
+          "trial": "lateral",
+          "case": "baseline",
+          "mass_g": 32,
+          "retained": true,
+          "failed": "",
+          "initial_gap_mm": 26.97433,
+          "initial_self_overlap_mm": 0.0,
+          "preclose_motion_mm": 0.02496,
+          "contact_s": 0.976,
+          "end_lift_mm": 63.09943,
+          "wrist_lift_mm": 60.0,
+          "min_hold_clearance_mm": 62.18407,
+          "max_slip_mm": 0.62828,
+          "hold_slip_mm": 0.46151,
+          "max_rotation_deg": 1.30603,
+          "opposed_fraction": 1.0,
+          "mean_up_N": 0.3138,
+          "weight_N": 0.31392,
+          "max_hold_support_N": 0.0,
+          "hand_support_touch_s": 0.0,
+          "peak_squeeze_N": 6.42124,
+          "mean_hold_squeeze_N": 6.02894,
+          "end_normal_N": 6.00997,
+          "object_overlap_mm": 0.12985,
+          "self_overlap_mm": 0.0,
+          "peak_torque_Nm": 0.21,
+          "peak_rpm": 12.20224,
+          "excess_deg": 0.0,
+          "at_cap_s": 3.148
+        },
+        "palm_quat_wxyz": [
+          0.707106781,
+          -0.707106781,
+          0.0,
+          0.0
+        ],
+        "drive_screen_50Hz": {
+          "samples": 228,
+          "drive_box_min_mm": 1.8774,
+          "drive_pair": [
+            "index_mcp",
+            "middle_mcp"
+          ],
+          "profile_warnings": {}
+        },
+        "hold_patches": [
+          {
+            "geom": "cad_24_drive_index_dip_stator",
+            "link": "index_pip",
+            "mean_N": 1.2629,
+            "point_mm": [
+              -9.521,
+              28.765,
+              -6.675
+            ],
+            "outward": [
+              -0.9937,
+              0.0524,
+              -0.0991
+            ]
+          },
+          {
+            "geom": "cad_561_thumb_ip_blade",
+            "link": "thumb_ip",
+            "mean_N": 0.286,
+            "point_mm": [
+              11.192,
+              0.344,
+              -7.271
+            ],
+            "outward": [
+              0.3827,
+              0.0923,
+              -0.9192
+            ]
+          },
+          {
+            "geom": "cad_562_thumb_ip_blade",
+            "link": "thumb_ip",
+            "mean_N": 0.5615,
+            "point_mm": [
+              11.191,
+              0.668,
+              -7.242
+            ],
+            "outward": [
+              0.3827,
+              0.0923,
+              -0.9192
+            ]
+          },
+          {
+            "geom": "cad_575_soft_thumb_ip_pad",
+            "link": "thumb_ip",
+            "mean_N": 2.1517,
+            "point_mm": [
+              10.67,
+              11.413,
+              -6.42
+            ],
+            "outward": [
+              0.3916,
+              0.0802,
+              -0.9166
+            ]
+          },
+          {
+            "geom": "cad_787_soft_index_dip_pad",
+            "link": "index_dip",
+            "mean_N": 1.7673,
+            "point_mm": [
+              -8.433,
+              21.787,
+              -4.677
+            ],
+            "outward": [
+              -0.9963,
+              0.0606,
+              -0.0606
+            ]
+          }
+        ],
+        "support_touch_first_s": {},
+        "deepest_self_contacts_mm": {},
+        "triangle_audit": {
+          "contact": {
+            "force_on_real_surface": 1.0,
+            "max_point_to_surface_mm": 0.062,
+            "parts": {
+              "drive_index_dip_stator": {
+                "share": 0.2114,
+                "max_gap_mm": 0.027
+              },
+              "index_dip_pad": {
+                "share": 0.2911,
+                "max_gap_mm": 0.053
+              },
+              "thumb_ip_blade": {
+                "share": 0.1431,
+                "max_gap_mm": 0.01
+              },
+              "thumb_ip_pad": {
+                "share": 0.3544,
+                "max_gap_mm": 0.062
+              }
+            }
+          },
+          "contact_hygiene": {
+            "screw_head_contact": false,
+            "fixture_contact": false,
+            "brace_or_non_pad_contact": true,
+            "screw_head_parts": {},
+            "fixture_geoms": {},
+            "brace_or_non_pad_parts": {
+              "drive_index_dip_stator": 0.2114
+            },
+            "pad_or_link_share": 0.7886
+          },
+          "path": {
+            "samples": 25,
+            "object_depth_mm": 0.125,
+            "object_depth_part": "thumb_ip_pad",
+            "mated_at_neutral": 0,
+            "new_part_contacts": []
+          },
+          "friction_use": {
+            "index_dip": 0.1301,
+            "index_pip": 0.1675,
+            "thumb_ip": 0.25
+          },
+          "hold_center_range_mm": 0.4001
+        }
+      },
+      "sphere": {
+        "outcome": {
+          "surface": "slab",
+          "trial": "sphere",
+          "case": "baseline",
+          "mass_g": 32,
+          "retained": false,
+          "failed": "lifted unsupported weight_balance opposed slip rotation",
+          "initial_gap_mm": 27.29597,
+          "initial_self_overlap_mm": 0.0,
+          "preclose_motion_mm": 0.04116,
+          "contact_s": 1.137,
+          "end_lift_mm": -95.04099,
+          "wrist_lift_mm": 59.84275,
+          "min_hold_clearance_mm": -97.81584,
+          "max_slip_mm": 681.73541,
+          "hold_slip_mm": 680.04537,
+          "max_rotation_deg": 179.98027,
+          "opposed_fraction": 0.41236,
+          "mean_up_N": 0.05928,
+          "weight_N": 0.31392,
+          "max_hold_support_N": 14.86525,
+          "hand_support_touch_s": 0.0,
+          "peak_squeeze_N": 11.68092,
+          "mean_hold_squeeze_N": 1.54416,
+          "end_normal_N": 0.0,
+          "object_overlap_mm": 0.57539,
+          "self_overlap_mm": 0.0,
+          "peak_torque_Nm": 0.21,
+          "peak_rpm": 15.22963,
+          "excess_deg": 2e-05,
+          "at_cap_s": 1.518
+        },
+        "palm_quat_wxyz": [
+          0.707106781,
+          0.0,
+          0.707106781,
+          0.0
+        ],
+        "drive_screen_50Hz": {
+          "samples": 228,
+          "drive_box_min_mm": 1.3067,
+          "drive_pair": [
+            "index_mcp",
+            "middle_mcp"
+          ],
+          "profile_warnings": {}
+        },
+        "hold_patches": [
+          {
+            "geom": "cad_574_soft_thumb_ip_pad",
+            "link": "thumb_ip",
+            "mean_N": 0.8528,
+            "point_mm": [
+              7.966,
+              23.446,
+              -5.004
+            ],
+            "outward": [
+              0.9716,
+              0.2346,
+              -0.0283
+            ]
+          },
+          {
+            "geom": "cad_575_soft_thumb_ip_pad",
+            "link": "thumb_ip",
+            "mean_N": 2.9782,
+            "point_mm": [
+              8.554,
+              21.969,
+              -4.993
+            ],
+            "outward": [
+              0.9493,
+              0.3115,
+              -0.0362
+            ]
+          },
+          {
+            "geom": "cad_791_soft_index_dip_pad",
+            "link": "index_dip",
+            "mean_N": 1.3092,
+            "point_mm": [
+              6.513,
+              22.212,
+              -7.137
+            ],
+            "outward": [
+              0.3467,
+              0.193,
+              -0.9178
+            ]
+          },
+          {
+            "geom": "cad_792_soft_middle_dip_pad",
+            "link": "middle_dip",
+            "mean_N": 1.947,
+            "point_mm": [
+              -6.18,
+              23.637,
+              -7.215
+            ],
+            "outward": [
+              -0.2189,
+              0.1453,
+              -0.9648
+            ]
+          },
+          {
+            "geom": "cad_793_soft_middle_dip_pad",
+            "link": "middle_dip",
+            "mean_N": 0.8193,
+            "point_mm": [
+              -5.082,
+              23.624,
+              -7.401
+            ],
+            "outward": [
+              -0.2709,
+              0.1443,
+              -0.9515
+            ]
+          }
+        ],
+        "support_touch_first_s": {},
+        "deepest_self_contacts_mm": {},
+        "triangle_audit": {
+          "contact": {
+            "force_on_real_surface": 1.0,
+            "max_point_to_surface_mm": 0.276,
+            "parts": {
+              "index_dip_pad": {
+                "share": 0.1791,
+                "max_gap_mm": 0.137
+              },
+              "middle_dip_pad": {
+                "share": 0.3306,
+                "max_gap_mm": 0.206
+              },
+              "thumb_ip_pad": {
+                "share": 0.4903,
+                "max_gap_mm": 0.276
+              }
+            }
+          },
+          "contact_hygiene": {
+            "screw_head_contact": false,
+            "fixture_contact": false,
+            "brace_or_non_pad_contact": false,
+            "screw_head_parts": {},
+            "fixture_geoms": {},
+            "brace_or_non_pad_parts": {},
+            "pad_or_link_share": 1.0
+          },
+          "path": {
+            "samples": 25,
+            "object_depth_mm": 0.0,
+            "object_depth_part": "",
+            "mated_at_neutral": 0,
+            "new_part_contacts": []
+          },
+          "friction_use": {
+            "index_dip": 0.25,
+            "middle_dip": 0.25,
+            "thumb_ip": 0.25
+          },
+          "hold_center_range_mm": 516.1856
+        }
+      },
+      "sphere_side": {
+        "outcome": {
+          "surface": "slab",
+          "trial": "sphere_side",
+          "case": "baseline",
+          "mass_g": 32,
+          "retained": false,
+          "failed": "lifted unsupported weight_balance opposed slip rotation",
+          "initial_gap_mm": 24.07692,
+          "initial_self_overlap_mm": 0.0,
+          "preclose_motion_mm": 0.04116,
+          "contact_s": 1.077,
+          "end_lift_mm": -37.94145,
+          "wrist_lift_mm": 60.00541,
+          "min_hold_clearance_mm": -37.94145,
+          "max_slip_mm": 108.52945,
+          "hold_slip_mm": 107.52381,
+          "max_rotation_deg": 126.25094,
+          "opposed_fraction": 0.92982,
+          "mean_up_N": 0.27982,
+          "weight_N": 0.31392,
+          "max_hold_support_N": 11.91272,
+          "hand_support_touch_s": 0.0,
+          "peak_squeeze_N": 6.76817,
+          "mean_hold_squeeze_N": 5.78997,
+          "end_normal_N": 0.0,
+          "object_overlap_mm": 0.39552,
+          "self_overlap_mm": 0.0,
+          "peak_torque_Nm": 0.21,
+          "peak_rpm": 27.3438,
+          "excess_deg": 0.0,
+          "at_cap_s": 3.053
+        },
+        "palm_quat_wxyz": [
+          0.707106781,
+          0.0,
+          0.707106781,
+          0.0
+        ],
+        "drive_screen_50Hz": {
+          "samples": 228,
+          "drive_box_min_mm": 1.0495,
+          "drive_pair": [
+            "index_mcp",
+            "middle_mcp"
+          ],
+          "profile_warnings": {}
+        },
+        "hold_patches": [
+          {
+            "geom": "cad_574_soft_thumb_ip_pad",
+            "link": "thumb_ip",
+            "mean_N": 1.5272,
+            "point_mm": [
+              7.932,
+              23.383,
+              -5.048
+            ],
+            "outward": [
+              0.8392,
+              0.5369,
+              -0.0789
+            ]
+          },
+          {
+            "geom": "cad_575_soft_thumb_ip_pad",
+            "link": "thumb_ip",
+            "mean_N": 1.5721,
+            "point_mm": [
+              8.06,
+              23.195,
+              -5.032
+            ],
+            "outward": [
+              0.8324,
+              0.5473,
+              -0.0804
+            ]
+          },
+          {
+            "geom": "cad_787_soft_index_dip_pad",
+            "link": "index_dip",
+            "mean_N": 1.876,
+            "point_mm": [
+              -5.857,
+              14.203,
+              -7.318
+            ],
+            "outward": [
+              -0.1297,
+              -0.0162,
+              -0.9909
+            ]
+          },
+          {
+            "geom": "cad_788_soft_index_dip_pad",
+            "link": "index_dip",
+            "mean_N": 1.3132,
+            "point_mm": [
+              -5.064,
+              14.202,
+              -7.392
+            ],
+            "outward": [
+              -0.1663,
+              -0.0163,
+              -0.9851
+            ]
+          }
+        ],
+        "support_touch_first_s": {},
+        "deepest_self_contacts_mm": {},
+        "triangle_audit": {
+          "contact": {
+            "force_on_real_surface": 1.0,
+            "max_point_to_surface_mm": 0.137,
+            "parts": {
+              "index_dip_pad": {
+                "share": 0.5066,
+                "max_gap_mm": 0.01
+              },
+              "thumb_ip_pad": {
+                "share": 0.4934,
+                "max_gap_mm": 0.137
+              }
+            }
+          },
+          "contact_hygiene": {
+            "screw_head_contact": false,
+            "fixture_contact": false,
+            "brace_or_non_pad_contact": false,
+            "screw_head_parts": {},
+            "fixture_geoms": {},
+            "brace_or_non_pad_parts": {},
+            "pad_or_link_share": 1.0
+          },
+          "path": {
+            "samples": 25,
+            "object_depth_mm": 0.0,
+            "object_depth_part": "",
+            "mated_at_neutral": 0,
+            "new_part_contacts": []
+          },
+          "friction_use": {
+            "index_dip": 0.25,
+            "thumb_ip": 0.25
+          },
+          "hold_center_range_mm": 96.8924
+        }
+      }
+    }
+  },
+  "soft_pads_slab_audit": {
+    "cylinder": {
+      "outcome": {
+        "surface": "slab",
+        "trial": "cylinder",
+        "case": "soft_pads",
+        "mass_g": 95,
+        "retained": true,
+        "failed": "",
+        "initial_gap_mm": 20.00093,
+        "initial_self_overlap_mm": 0.0,
+        "preclose_motion_mm": 0.02613,
+        "contact_s": 1.147,
+        "end_lift_mm": 59.62872,
+        "wrist_lift_mm": 59.93313,
+        "min_hold_clearance_mm": 59.20567,
+        "max_slip_mm": 0.88458,
+        "hold_slip_mm": 0.39593,
+        "max_rotation_deg": 0.93589,
+        "opposed_fraction": 1.0,
+        "mean_up_N": 0.93159,
+        "weight_N": 0.93195,
+        "max_hold_support_N": 0.0,
+        "hand_support_touch_s": 0.0,
+        "peak_squeeze_N": 13.54887,
+        "mean_hold_squeeze_N": 9.87843,
+        "end_normal_N": 9.70308,
+        "object_overlap_mm": 0.30415,
+        "self_overlap_mm": 0.0,
+        "peak_torque_Nm": 0.16385,
+        "peak_rpm": 17.3596,
+        "excess_deg": 0.0,
+        "at_cap_s": 0.0
+      },
+      "hold_patches": [
+        {
+          "geom": "cad_189_index_mcp_link",
+          "link": "index_mcp",
+          "mean_N": 1.2355,
+          "point_mm": [
+            -1.382,
+            30.556,
+            -7.866
+          ],
+          "outward": [
+            -0.0002,
+            0.0915,
+            -0.9958
+          ]
+        },
+        {
+          "geom": "cad_191_index_mcp_link",
+          "link": "index_mcp",
+          "mean_N": 0.0131,
+          "point_mm": [
+            0.75,
+            39.266,
+            -8.898
+          ],
+          "outward": [
+            0.0157,
+            -0.3368,
+            -0.9415
+          ]
+        },
+        {
+          "geom": "cad_196_index_mcp_cheek",
+          "link": "index_mcp",
+          "mean_N": 1.2508,
+          "point_mm": [
+            -4.62,
+            30.556,
+            -7.866
+          ],
+          "outward": [
+            -0.0001,
+            0.0864,
+            -0.9962
+          ]
+        },
+        {
+          "geom": "cad_282_middle_mcp_link",
+          "link": "middle_mcp",
+          "mean_N": 1.067,
+          "point_mm": [
+            6.449,
+            34.192,
+            -7.885
+          ],
+          "outward": [
+            0.0154,
+            -0.0,
+            -0.9999
+          ]
+        },
+        {
+          "geom": "cad_466_little_mcp_link",
+          "link": "little_mcp",
+          "mean_N": 0.3421,
+          "point_mm": [
+            0.298,
+            32.153,
+            -8.89
+          ],
+          "outward": [
+            0.0017,
+            0.003,
+            -1.0
+          ]
+        },
+        {
+          "geom": "cad_467_little_mcp_link",
+          "link": "little_mcp",
+          "mean_N": 0.5699,
+          "point_mm": [
+            0.533,
+            32.256,
+            -8.889
+          ],
+          "outward": [
+            0.0024,
+            -0.0,
+            -1.0
+          ]
+        },
+        {
+          "geom": "cad_560_thumb_ip_blade",
+          "link": "thumb_ip",
+          "mean_N": 3.8013,
+          "point_mm": [
+            11.081,
+            -5.674,
+            4.442
+          ],
+          "outward": [
+            0.7856,
+            -0.4823,
+            0.3876
+          ]
+        },
+        {
+          "geom": "cad_795_soft_middle_dip_pad",
+          "link": "middle_dip",
+          "mean_N": 0.7237,
+          "point_mm": [
+            5.099,
+            14.2,
+            -7.469
+          ],
+          "outward": [
+            0.0328,
+            -0.0104,
+            -0.9994
+          ]
+        },
+        {
+          "geom": "cad_796_soft_middle_dip_pad",
+          "link": "middle_dip",
+          "mean_N": 0.8771,
+          "point_mm": [
+            5.499,
+            14.2,
+            -7.462
+          ],
+          "outward": [
+            0.0328,
+            -0.0095,
+            -0.9994
+          ]
+        }
+      ],
+      "support_touch_first_s": {},
+      "triangle_audit": {
+        "contact": {
+          "force_on_real_surface": 1.0,
+          "max_point_to_surface_mm": 0.475,
+          "parts": {
+            "index_mcp_cheek": {
+              "share": 0.116,
+              "max_gap_mm": 0.032
+            },
+            "index_mcp_link": {
+              "share": 0.1317,
+              "max_gap_mm": 0.032
+            },
+            "index_pip_link": {
+              "share": 0.0,
+              "max_gap_mm": 0.475
+            },
+            "little_mcp_link": {
+              "share": 0.0898,
+              "max_gap_mm": 0.008
+            },
+            "middle_dip_pad": {
+              "share": 0.1713,
+              "max_gap_mm": 0.001
+            },
+            "middle_mcp_cheek": {
+              "share": 0.0003,
+              "max_gap_mm": 0.0
+            },
+            "middle_mcp_link": {
+              "share": 0.1147,
+              "max_gap_mm": 0.038
+            },
+            "thumb_ip_blade": {
+              "share": 0.3762,
+              "max_gap_mm": 0.094
+            }
+          }
+        },
+        "contact_hygiene": {
+          "screw_head_contact": false,
+          "fixture_contact": false,
+          "brace_or_non_pad_contact": true,
+          "screw_head_parts": {},
+          "fixture_geoms": {},
+          "brace_or_non_pad_parts": {
+            "index_mcp_cheek": 0.116,
+            "middle_mcp_cheek": 0.0003
+          },
+          "pad_or_link_share": 0.8837
+        },
+        "path": {
+          "samples": 25,
+          "object_depth_mm": 0.304,
+          "object_depth_part": "thumb_ip_blade",
+          "mated_at_neutral": 0,
+          "new_part_contacts": []
+        },
+        "friction_use": {
+          "index_mcp": 0.25,
+          "little_mcp": 0.25,
+          "middle_dip": 0.1651,
+          "middle_mcp": 0.2476,
+          "thumb_ip": 0.0434
+        },
+        "hold_center_range_mm": 0.3407
+      }
+    },
+    "lateral": {
+      "outcome": {
+        "surface": "slab",
+        "trial": "lateral",
+        "case": "soft_pads",
+        "mass_g": 32,
+        "retained": true,
+        "failed": "",
+        "initial_gap_mm": 26.97433,
+        "initial_self_overlap_mm": 0.0,
+        "preclose_motion_mm": 0.02496,
+        "contact_s": 0.976,
+        "end_lift_mm": 63.77719,
+        "wrist_lift_mm": 60.0,
+        "min_hold_clearance_mm": 63.27752,
+        "max_slip_mm": 0.73448,
+        "hold_slip_mm": 0.53726,
+        "max_rotation_deg": 1.35489,
+        "opposed_fraction": 1.0,
+        "mean_up_N": 0.3138,
+        "weight_N": 0.31392,
+        "max_hold_support_N": 0.0,
+        "hand_support_touch_s": 0.0,
+        "peak_squeeze_N": 6.62535,
+        "mean_hold_squeeze_N": 6.05609,
+        "end_normal_N": 6.02368,
+        "object_overlap_mm": 0.12554,
+        "self_overlap_mm": 0.0,
+        "peak_torque_Nm": 0.21,
+        "peak_rpm": 12.20224,
+        "excess_deg": 0.0,
+        "at_cap_s": 3.148
+      },
+      "hold_patches": [
+        {
+          "geom": "cad_24_drive_index_dip_stator",
+          "link": "index_pip",
+          "mean_N": 1.2875,
+          "point_mm": [
+            -9.521,
+            28.765,
+            -6.675
+          ],
+          "outward": [
+            -0.9937,
+            0.0524,
+            -0.0991
+          ]
+        },
+        {
+          "geom": "cad_561_thumb_ip_blade",
+          "link": "thumb_ip",
+          "mean_N": 0.2984,
+          "point_mm": [
+            11.192,
+            0.334,
+            -7.271
+          ],
+          "outward": [
+            0.3823,
+            0.0921,
+            -0.9195
+          ]
+        },
+        {
+          "geom": "cad_562_thumb_ip_blade",
+          "link": "thumb_ip",
+          "mean_N": 0.5722,
+          "point_mm": [
+            11.191,
+            0.668,
+            -7.242
+          ],
+          "outward": [
+            0.3823,
+            0.0921,
+            -0.9194
+          ]
+        },
+        {
+          "geom": "cad_575_soft_thumb_ip_pad",
+          "link": "thumb_ip",
+          "mean_N": 2.1427,
+          "point_mm": [
+            10.67,
+            11.413,
+            -6.42
+          ],
+          "outward": [
+            0.3916,
+            0.0802,
+            -0.9166
+          ]
+        },
+        {
+          "geom": "cad_787_soft_index_dip_pad",
+          "link": "index_dip",
+          "mean_N": 1.7558,
+          "point_mm": [
+            -8.433,
+            21.787,
+            -4.677
+          ],
+          "outward": [
+            -0.9963,
+            0.0606,
+            -0.0606
+          ]
+        }
+      ],
+      "support_touch_first_s": {},
+      "triangle_audit": {
+        "contact": {
+          "force_on_real_surface": 1.0,
+          "max_point_to_surface_mm": 0.062,
+          "parts": {
+            "drive_index_dip_stator": {
+              "share": 0.2157,
+              "max_gap_mm": 0.028
+            },
+            "drive_thumb_ip_stator": {
+              "share": 0.0006,
+              "max_gap_mm": 0.002
+            },
+            "index_dip_pad": {
+              "share": 0.2866,
+              "max_gap_mm": 0.053
+            },
+            "thumb_ip_blade": {
+              "share": 0.1483,
+              "max_gap_mm": 0.011
+            },
+            "thumb_ip_pad": {
+              "share": 0.3487,
+              "max_gap_mm": 0.062
+            }
+          }
+        },
+        "contact_hygiene": {
+          "screw_head_contact": false,
+          "fixture_contact": false,
+          "brace_or_non_pad_contact": true,
+          "screw_head_parts": {},
+          "fixture_geoms": {},
+          "brace_or_non_pad_parts": {
+            "drive_index_dip_stator": 0.2157,
+            "drive_thumb_ip_stator": 0.0006
+          },
+          "pad_or_link_share": 0.7836
+        },
+        "path": {
+          "samples": 25,
+          "object_depth_mm": 0.126,
+          "object_depth_part": "thumb_ip_pad",
+          "mated_at_neutral": 0,
+          "new_part_contacts": []
+        },
+        "friction_use": {
+          "index_dip": 0.1851,
+          "index_pip": 0.2313,
+          "thumb_ip": 0.25
+        },
+        "hold_center_range_mm": 0.482
+      }
+    },
+    "sphere": {
+      "outcome": {
+        "surface": "slab",
+        "trial": "sphere",
+        "case": "soft_pads",
+        "mass_g": 32,
+        "retained": false,
+        "failed": "slip",
+        "initial_gap_mm": 27.29597,
+        "initial_self_overlap_mm": 0.0,
+        "preclose_motion_mm": 0.04116,
+        "contact_s": 1.137,
+        "end_lift_mm": 52.8155,
+        "wrist_lift_mm": 59.79381,
+        "min_hold_clearance_mm": 52.8155,
+        "max_slip_mm": 6.86169,
+        "hold_slip_mm": 3.22943,
+        "max_rotation_deg": 9.07663,
+        "opposed_fraction": 1.0,
+        "mean_up_N": 0.31379,
+        "weight_N": 0.31392,
+        "max_hold_support_N": 0.0,
+        "hand_support_touch_s": 0.0,
+        "peak_squeeze_N": 12.18878,
+        "mean_hold_squeeze_N": 6.929,
+        "end_normal_N": 5.67583,
+        "object_overlap_mm": 0.57416,
+        "self_overlap_mm": 0.0,
+        "peak_torque_Nm": 0.21,
+        "peak_rpm": 5.88253,
+        "excess_deg": 2e-05,
+        "at_cap_s": 2.871
+      },
+      "hold_patches": [
+        {
+          "geom": "cad_574_soft_thumb_ip_pad",
+          "link": "thumb_ip",
+          "mean_N": 1.0182,
+          "point_mm": [
+            7.959,
+            23.35,
+            -5.332
+          ],
+          "outward": [
+            0.9496,
+            0.2883,
+            -0.1107
+          ]
+        },
+        {
+          "geom": "cad_575_soft_thumb_ip_pad",
+          "link": "thumb_ip",
+          "mean_N": 2.3675,
+          "point_mm": [
+            8.443,
+            22.307,
+            -5.129
+          ],
+          "outward": [
+            0.9308,
+            0.3418,
+            -0.1176
+          ]
+        },
+        {
+          "geom": "cad_791_soft_index_dip_pad",
+          "link": "index_dip",
+          "mean_N": 0.8673,
+          "point_mm": [
+            6.661,
+            22.217,
+            -7.104
+          ],
+          "outward": [
+            0.4036,
+            0.2045,
+            -0.8911
+          ]
+        },
+        {
+          "geom": "cad_792_soft_middle_dip_pad",
+          "link": "middle_dip",
+          "mean_N": 1.6952,
+          "point_mm": [
+            -5.951,
+            23.639,
+            -7.282
+          ],
+          "outward": [
+            -0.1543,
+            0.1552,
+            -0.9749
+          ]
+        },
+        {
+          "geom": "cad_793_soft_middle_dip_pad",
+          "link": "middle_dip",
+          "mean_N": 0.9915,
+          "point_mm": [
+            -5.084,
+            23.621,
+            -7.384
+          ],
+          "outward": [
+            -0.1903,
+            0.1532,
+            -0.9686
+          ]
+        }
+      ],
+      "support_touch_first_s": {},
+      "triangle_audit": {
+        "contact": {
+          "force_on_real_surface": 1.0,
+          "max_point_to_surface_mm": 0.276,
+          "parts": {
+            "index_dip_pad": {
+              "share": 0.1431,
+              "max_gap_mm": 0.147
+            },
+            "middle_dip_pad": {
+              "share": 0.3668,
+              "max_gap_mm": 0.205
+            },
+            "thumb_ip_pad": {
+              "share": 0.4901,
+              "max_gap_mm": 0.276
+            }
+          }
+        },
+        "contact_hygiene": {
+          "screw_head_contact": false,
+          "fixture_contact": false,
+          "brace_or_non_pad_contact": false,
+          "screw_head_parts": {},
+          "fixture_geoms": {},
+          "brace_or_non_pad_parts": {},
+          "pad_or_link_share": 1.0
+        },
+        "path": {
+          "samples": 25,
+          "object_depth_mm": 0.0,
+          "object_depth_part": "",
+          "mated_at_neutral": 0,
+          "new_part_contacts": []
+        },
+        "friction_use": {
+          "index_dip": 0.55,
+          "middle_dip": 0.381,
+          "thumb_ip": 0.545
+        },
+        "hold_center_range_mm": 2.9174
+      }
+    },
+    "sphere_side": {
+      "outcome": {
+        "surface": "slab",
+        "trial": "sphere_side",
+        "case": "soft_pads",
+        "mass_g": 32,
+        "retained": false,
+        "failed": "rotation",
+        "initial_gap_mm": 24.07692,
+        "initial_self_overlap_mm": 0.0,
+        "preclose_motion_mm": 0.04116,
+        "contact_s": 1.077,
+        "end_lift_mm": 56.3595,
+        "wrist_lift_mm": 59.99304,
+        "min_hold_clearance_mm": 56.3595,
+        "max_slip_mm": 3.85688,
+        "hold_slip_mm": 2.7598,
+        "max_rotation_deg": 39.38515,
+        "opposed_fraction": 1.0,
+        "mean_up_N": 0.31378,
+        "weight_N": 0.31392,
+        "max_hold_support_N": 0.0,
+        "hand_support_touch_s": 0.0,
+        "peak_squeeze_N": 6.76948,
+        "mean_hold_squeeze_N": 6.39504,
+        "end_normal_N": 6.23357,
+        "object_overlap_mm": 0.39617,
+        "self_overlap_mm": 0.0,
+        "peak_torque_Nm": 0.21,
+        "peak_rpm": 5.00122,
+        "excess_deg": 0.0,
+        "at_cap_s": 3.242
+      },
+      "hold_patches": [
+        {
+          "geom": "cad_574_soft_thumb_ip_pad",
+          "link": "thumb_ip",
+          "mean_N": 1.5563,
+          "point_mm": [
+            7.932,
+            23.377,
+            -5.077
+          ],
+          "outward": [
+            0.8399,
+            0.5349,
+            -0.0835
+          ]
+        },
+        {
+          "geom": "cad_575_soft_thumb_ip_pad",
+          "link": "thumb_ip",
+          "mean_N": 1.6054,
+          "point_mm": [
+            8.061,
+            23.185,
+            -5.062
+          ],
+          "outward": [
+            0.833,
+            0.5455,
+            -0.085
+          ]
+        },
+        {
+          "geom": "cad_787_soft_index_dip_pad",
+          "link": "index_dip",
+          "mean_N": 1.8999,
+          "point_mm": [
+            -5.845,
+            14.202,
+            -7.32
+          ],
+          "outward": [
+            -0.1242,
+            -0.016,
+            -0.9915
+          ]
+        },
+        {
+          "geom": "cad_788_soft_index_dip_pad",
+          "link": "index_dip",
+          "mean_N": 1.3347,
+          "point_mm": [
+            -5.082,
+            14.202,
+            -7.389
+          ],
+          "outward": [
+            -0.1614,
+            -0.016,
+            -0.9859
+          ]
+        }
+      ],
+      "support_touch_first_s": {},
+      "triangle_audit": {
+        "contact": {
+          "force_on_real_surface": 1.0,
+          "max_point_to_surface_mm": 0.137,
+          "parts": {
+            "index_dip_pad": {
+              "share": 0.5056,
+              "max_gap_mm": 0.01
+            },
+            "thumb_ip_pad": {
+              "share": 0.4944,
+              "max_gap_mm": 0.137
+            }
+          }
+        },
+        "contact_hygiene": {
+          "screw_head_contact": false,
+          "fixture_contact": false,
+          "brace_or_non_pad_contact": false,
+          "screw_head_parts": {},
+          "fixture_geoms": {},
+          "brace_or_non_pad_parts": {},
+          "pad_or_link_share": 1.0
+        },
+        "path": {
+          "samples": 25,
+          "object_depth_mm": 0.0,
+          "object_depth_part": "",
+          "mated_at_neutral": 0,
+          "new_part_contacts": []
+        },
+        "friction_use": {
+          "index_dip": 0.2818,
+          "thumb_ip": 0.2798
+        },
+        "hold_center_range_mm": 2.5926
+      }
+    }
+  },
+  "negative_controls": true,
+  "release_controls": true
+}

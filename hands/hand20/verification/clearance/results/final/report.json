@@ -1,0 +1,4791 @@
+{
+  "schema": "hand20.clearance.staged_paths.v1",
+  "status": "review",
+  "mode": "final",
+  "units": {
+    "length": "mm",
+    "volume": "mm3",
+    "angle": "degree"
+  },
+  "continuous_proof": false,
+  "sources": {
+    "versions": {
+      "python": "3.12.3",
+      "cadquery": "2.8.0",
+      "ocp": "7.9.3.1",
+      "numpy": "2.5.5",
+      "fcl": "0.7.0.11"
+    },
+    "profile_schema": "hand20.slim.v0.2",
+    "sha256": {
+      "handcad.assembly": "6913a5b0f7352017559b3d5910039395afdcd1063210d87da7813701e63ac731",
+      "handcad.core": "7e6d4238e11323ef5d2c4ef527ff0e8028db6bcbf27e273bdd2bf73d0cd3c225",
+      "handcad.skeleton": "bdbfe4004a11bee7151e5402e5d2f6d9ac75b09262222beab9b2707c84c68e20",
+      "slim.architecture": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "slim.architecture.stack": "29ef84701524d060302fec349c8d5c00c98ba5b741dbcd1808dc14e60a35d576",
+      "slim.assembly": "b2aa7cbad59e94284fdb253ffe26d643a0d19b4ebcda3863a434afa4150ce164",
+      "slim.electronics": "143d6ff393bcb5917e03eecf5998293b67374f9ffd8501fd2600c0d664625217",
+      "slim.profile": "75342809438f91b803f2d1d2dcfdea3019b5c0960a56439540e3a62f2f4b72c5",
+      "slim.reach": "1d515bd1ca28c3be82f694f3a0e38b290a7a44524273b3d6ddd563b82a9f859a",
+      "slim.reach.paths": "9e005eccc2b7a051427613e03975f4cb17a105a5c1d06694d760cf165e88ab3d",
+      "slim.wiring": "50a211aec2e6a67f98d231810bff00bae526a8b379fa03daa5018c94a75cb7c0",
+      "slim.wiring.feeds": "cd78beab47f6d9ef42717bbb407ed7fe7193a1166d22264a65add1cf891671db",
+      "slim.wiring.rod": "076c74ef3405347107a47e54e401cf8f8cab0dd8fdd4dc9536f1024ea54e0ef5",
+      "slim.wiring.routes": "56668dd852e50270cdb76f8c1702d61f141bad36824736dc4c635c1edc31d5f1",
+      "slim.wiring.shapes": "becc75ebcde39e043e2215d7fccc628dd519dde988c50e788928c98586c4703c",
+      "slim.wiring.simulate": "98866d7b926536dec17dd765676f3c6df6a982d36903f9c5e7af85f3c03c7ffe",
+      "verification.clearance": "7681d1c3f17a98745b72f8db3d9e9ea884a7b9b863ff0cb4762f97f5090b0383",
+      "verification.clearance.__main__": "46b29805bfba1aa4702774be95b4c0ec0d5d0c5c8c94509d7cab5295bd13c875",
+      "verification.clearance.geometry": "76fb9a9d49b64119f79831039989ea69cd7b2a9700e998b9c442a169178aaf0c",
+      "verification.clearance.model": "521b1e5f771e352b86dc23dfe81b21f93c92bd8fe8b5b3b24b4cd782b93c2b55",
+      "verification.clearance.pairs": "647882609d0997b042394d7608a6b0cbeb849f8e1fa420fc8e2c65b5d8f453c1",
+      "slim/architecture/profile.json": "3fdec0ce035cdc95303b262168bad637825900c30dd35bb3f21c62804488e161",
+      "slim/reach/results/waypoints.json": "31b4cd2a154b0e9ce3f5da287de5a88b10314259408b0a341c6b75ed2d258f86",
+      "slim.profile.CONFIG": "7961ee5f7b875663d47a39857923bca81b5372099cf9186e1db341f5da328f18"
+    }
+  },
+  "elapsed_s": 832.08,
+  "inventory": {
+    "total_mechanism_parts": 412,
+    "rigid_parts_in_fcl": 365,
+    "deformable_wire_looms": 25,
+    "wire_vs_solid_target_parts": 357,
+    "excluded_from_nonterminal_wire_vs_solid": {
+      "count": 30,
+      "reason": "Expected route_terminal endpoints (20 rear motor taps and 10 interposer connector keepout boxes); explicitly excluded ONLY from non-terminal FCL wire_vs_solid screening and verified separately in full 412-part OCCT B-rep.",
+      "parts": [
+        "interposer_j1",
+        "interposer_j10",
+        "interposer_j2",
+        "interposer_j3",
+        "interposer_j4",
+        "interposer_j5",
+        "interposer_j6",
+        "interposer_j7",
+        "interposer_j8",
+        "interposer_j9",
+        "tap_index_dip",
+        "tap_index_mcp",
+        "tap_index_pip",
+        "tap_index_spread",
+        "tap_little_dip",
+        "tap_little_mcp",
+        "tap_little_pip",
+        "tap_little_spread",
+        "tap_middle_dip",
+        "tap_middle_mcp",
+        "tap_middle_pip",
+        "tap_middle_spread",
+        "tap_ring_dip",
+        "tap_ring_mcp",
+        "tap_ring_pip",
+        "tap_ring_spread",
+        "tap_thumb_cmc",
+        "tap_thumb_ip",
+        "tap_thumb_mcp",
+        "tap_thumb_opposition"
+      ]
+    },
+    "non_adjacent_rigid_link_pairs": 190,
+    "fcl_chord_mm": 0.02,
+    "wire_od_mm": 0.63
+  },
+  "electronics_single_transform_audit": {
+    "fist": {
+      "parts": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    },
+    "pinch_little": {
+      "parts": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    },
+    "pinch_middle": {
+      "parts": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    },
+    "pinch_ring": {
+      "parts": 57,
+      "max_box_diff_mm": 0.0,
+      "max_vol_diff_mm3": 0.0
+    }
+  },
+  "coverage": {
+    "stored_paths_selected": 44,
+    "directed_staged_transitions": 88,
+    "straight_comparison_transitions": 44,
+    "steps_per_leg": 5,
+    "unique_poses_evaluated_fcl_wire": 650,
+    "total_staged_samples": 968,
+    "brep_narrowphase_executed": true
+  },
+  "summary": {
+    "staged_kinematic_surrogate_warnings": 0,
+    "staged_fcl_rigid_non_adjacent_min_mm": 1.4579,
+    "staged_wire_on_wire_moving_min_mm": 0.5201,
+    "staged_wiring_vs_solid_moving_min_mm": 0.4924,
+    "staged_wiring_vs_solid_sub_0_40mm_samples": 0,
+    "straight_fcl_rigid_lt_0_40mm_paths": 10,
+    "straight_surrogate_warning_paths": 23,
+    "brep_412_hard_findings": 0,
+    "brep_412_errors": 0,
+    "straight_negative_control_passed": true
+  },
+  "staged_paths": [
+    {
+      "id": "open>contact_index",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index->contact_index@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index>open",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open+fan>contact_index+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index+fan->contact_index+fan@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index+fan>open+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open>contact_middle",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4285,
+        "at": "via1->pregrasp_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle>open",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4285,
+        "at": "contact_middle->pregrasp_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open+fan>contact_middle+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "via1->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle+fan>open+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open>contact_ring",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "via1->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring>open",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "contact_ring->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring->pregrasp_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open+fan>contact_ring+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "via1->pregrasp_ring+fan@1.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring+fan>open+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open>contact_little",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little>open",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open+fan>contact_little+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little+fan>open+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open>fist",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "via1->fist@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "open->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist>open",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "fist->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "fist->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open+fan>fist+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "via1->fist+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "open+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist+fan>open+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "fist+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal>contact_index",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index->contact_index@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "personal->pregrasp_index@0.50",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index>personal",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "pregrasp_index->personal@0.50",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal+fan>contact_index+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index+fan->contact_index+fan@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "personal+fan->pregrasp_index+fan@0.50",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index+fan>personal+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "pregrasp_index+fan->personal+fan@0.50",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal>contact_middle",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4285,
+        "at": "personal->pregrasp_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "personal->pregrasp_middle@0.25",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle>personal",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4285,
+        "at": "contact_middle->pregrasp_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "pregrasp_middle->personal@0.75",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal+fan>contact_middle+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "personal+fan->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "personal+fan->pregrasp_middle+fan@0.25",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle+fan>personal+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "pregrasp_middle+fan->personal+fan@0.75",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal>contact_ring",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "personal->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->pregrasp_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "personal->pregrasp_ring@0.25",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring>personal",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "contact_ring->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring->pregrasp_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "pregrasp_ring->personal@0.75",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal+fan>contact_ring+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6521,
+        "at": "personal+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "personal+fan->pregrasp_ring+fan@0.25",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring+fan>personal+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6521,
+        "at": "pregrasp_ring+fan->personal+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal>contact_little",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little>personal",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal+fan>contact_little+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little+fan>personal+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal>fist",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "via1->fist@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "personal->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "personal->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist>personal",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "fist->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "fist->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "fist->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "personal+fan>fist+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "via1->fist+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "personal+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "personal+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist+fan>personal+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "fist+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "fist+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest>contact_index",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index->contact_index@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "rest->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index>rest",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "loom_index_mcp",
+          "index_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest+fan>contact_index+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index+fan->contact_index+fan@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index+fan>rest+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "pregrasp_index+fan->rest+fan@0.50",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest>contact_middle",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4285,
+        "at": "via1->pregrasp_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest->via1@0.50",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle>rest",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4285,
+        "at": "contact_middle->pregrasp_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "via1->rest@0.50",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest+fan>contact_middle+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "via1->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle+fan>rest+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "via1->rest+fan@0.50",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest>contact_ring",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "via1->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest->via1@0.50",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring>rest",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "contact_ring->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring->pregrasp_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "pregrasp_ring->via1@0.75",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest+fan>contact_ring+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring+fan>rest+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest>contact_little",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little>rest",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest+fan>contact_little+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little+fan>rest+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest>fist",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "via1->fist@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "rest->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "rest->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist>rest",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "fist->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "fist->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "fist->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest+fan>fist+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "via1->fist+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "rest+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist+fan>rest+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index>contact_middle",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "loom_index_mcp",
+          "index_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle>contact_index",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index->contact_index@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index+fan>contact_middle+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_index+fan->pregrasp_index+fan@0.00",
+        "pair": [
+          "loom_index_mcp",
+          "index_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle+fan>contact_index+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "pregrasp_index+fan->contact_index+fan@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_middle+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle>contact_ring",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "pregrasp_middle->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring>contact_middle",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4221,
+        "at": "contact_ring->pregrasp_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring->pregrasp_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_ring->pregrasp_ring@0.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle+fan>contact_ring+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "contact_middle+fan->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "pregrasp_middle+fan->pregrasp_ring+fan@0.50",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring+fan>contact_middle+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3905,
+        "at": "pregrasp_ring+fan->pregrasp_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring>contact_little",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring->pregrasp_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little>contact_ring",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little->pregrasp_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_ring+fan>contact_little+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring+fan->pregrasp_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "pregrasp_little+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_little+fan>contact_ring+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_little+fan->pregrasp_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index>fist",
+      "legs": 4,
+      "samples": 17,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "via2->fist@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index->pregrasp_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4991,
+        "at": "pregrasp_index->via1@0.25",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist>contact_index",
+      "legs": 4,
+      "samples": 17,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "fist->via2@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "fist->via2@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4991,
+        "at": "via1->pregrasp_index@0.75",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_index+fan>fist+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "via1->fist+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "pregrasp_index+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "pregrasp_index+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist+fan>contact_index+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.5201,
+        "at": "fist+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "loom_thumb_mcp"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4943,
+        "at": "fist+fan->via1@1.00",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle>fist",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "via1->fist@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->pregrasp_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "via1->fist@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist>contact_middle",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.5405,
+        "at": "fist->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "fist->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "fist->via1@0.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "contact_middle+fan>fist+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "via1->fist+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->pregrasp_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "via1->fist+fan@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "fist+fan>contact_middle+fan",
+      "legs": 3,
+      "samples": 13,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4579,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "middle_pip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "fist+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open>rest",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6646,
+        "at": "via1->rest@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest>open",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6646,
+        "at": "rest->via1@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open+fan>rest+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "via1->rest+fan@1.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest+fan>open+fan",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "via1->open+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "open>hero",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 4.207,
+        "at": "via1->hero@1.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "hero>open",
+      "legs": 2,
+      "samples": 9,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 4.207,
+        "at": "hero->via1@0.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "hero->via1@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "hero->via1@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "rest>hero",
+      "legs": 1,
+      "samples": 5,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6646,
+        "at": "rest->hero@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->hero@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest->hero@0.25",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "hero>rest",
+      "legs": 1,
+      "samples": 5,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6646,
+        "at": "hero->rest@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "hero->rest@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "hero->rest@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    }
+  ],
+  "straight_comparison": [
+    {
+      "id": "STRAIGHT:open>contact_index",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 5,
+        "altered_samples": 5
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "open->contact_index@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->contact_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->contact_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open+fan>contact_index+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 5,
+        "altered_samples": 5
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "open+fan->contact_index+fan@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->contact_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->contact_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open>contact_middle",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 5,
+        "altered_samples": 5
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4339,
+        "at": "open->contact_middle@0.60",
+        "pair": [
+          "palm",
+          "thumb_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->contact_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->contact_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open+fan>contact_middle+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 5,
+        "altered_samples": 5
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4339,
+        "at": "open+fan->contact_middle+fan@0.60",
+        "pair": [
+          "palm",
+          "thumb_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->contact_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->contact_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open>contact_ring",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 7,
+        "altered_samples": 7
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4783,
+        "at": "open->contact_ring@0.50",
+        "pair": [
+          "palm",
+          "thumb_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->contact_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->contact_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open+fan>contact_ring+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 7,
+        "altered_samples": 7
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 1.4783,
+        "at": "open+fan->contact_ring+fan@0.50",
+        "pair": [
+          "palm",
+          "thumb_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->contact_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->contact_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open>contact_little",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 4,
+        "altered_samples": 4
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3667,
+        "at": "open->contact_little@0.50",
+        "pair": [
+          "palm",
+          "thumb_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->contact_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "open->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open+fan>contact_little+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 4,
+        "altered_samples": 4
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3667,
+        "at": "open+fan->contact_little+fan@0.50",
+        "pair": [
+          "palm",
+          "thumb_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->contact_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "open+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open>fist",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 1,
+        "altered_samples": 1
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "open->fist@0.80",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->fist@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->fist@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open+fan>fist+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 1,
+        "altered_samples": 1
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "open+fan->fist+fan@0.80",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->fist+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->fist+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal>contact_index",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 3,
+        "altered_samples": 3
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "personal->contact_index@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->contact_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "personal->contact_index@0.20",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal+fan>contact_index+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 3,
+        "altered_samples": 3
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "personal+fan->contact_index+fan@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->contact_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "personal+fan->contact_index+fan@0.20",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal>contact_middle",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4725,
+        "at": "personal->contact_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->contact_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "personal->contact_middle@0.20",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal+fan>contact_middle+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4368,
+        "at": "personal+fan->contact_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->contact_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "personal+fan->contact_middle+fan@0.20",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal>contact_ring",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4237,
+        "at": "personal->contact_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->contact_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "personal->contact_ring@0.20",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal+fan>contact_ring+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6521,
+        "at": "personal+fan->contact_ring+fan@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->contact_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4996,
+        "at": "personal+fan->contact_ring+fan@0.20",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal>contact_little",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "personal->contact_little@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->contact_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "personal->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal+fan>contact_little+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "personal+fan->contact_little+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->contact_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "personal+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal>fist",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "personal->fist@0.80",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal->fist@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4994,
+        "at": "personal->fist@0.30",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:personal+fan>fist+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "personal+fan->fist+fan@0.80",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "personal+fan->fist+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4994,
+        "at": "personal+fan->fist+fan@0.30",
+        "pair": [
+          "loom_thumb_mcp",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest>contact_index",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 3,
+        "altered_samples": 3
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "rest->contact_index@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->contact_index@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest->contact_index@0.50",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest+fan>contact_index+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 3,
+        "altered_samples": 3
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "rest+fan->contact_index+fan@1.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->contact_index+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest+fan->contact_index+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest>contact_middle",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 2,
+        "altered_samples": 2
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4725,
+        "at": "rest->contact_middle@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->contact_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest->contact_middle@0.30",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest+fan>contact_middle+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 2,
+        "altered_samples": 2
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4368,
+        "at": "rest+fan->contact_middle+fan@1.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->contact_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest+fan->contact_middle+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest>contact_ring",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 1,
+        "altered_samples": 1
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4237,
+        "at": "rest->contact_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->contact_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest->contact_ring@0.20",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest+fan>contact_ring+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 1,
+        "altered_samples": 1
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "rest+fan->contact_ring+fan@0.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->contact_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest+fan->contact_ring+fan@0.00",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest>contact_little",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4002,
+        "at": "rest->contact_little@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->contact_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "rest->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest+fan>contact_little+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "rest+fan->contact_little+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->contact_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "rest+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest>fist",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "rest->fist@0.70",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->fist@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "rest->fist@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest+fan>fist+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "rest+fan->fist+fan@0.70",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest+fan->fist+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "rest+fan->fist+fan@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_index>contact_middle",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index->contact_middle@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index->contact_middle@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_index->contact_middle@0.00",
+        "pair": [
+          "loom_index_mcp",
+          "index_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_index+fan>contact_middle+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3277,
+        "at": "contact_index+fan->contact_middle+fan@0.00",
+        "pair": [
+          "index_pip",
+          "middle_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index+fan->contact_middle+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4998,
+        "at": "contact_index+fan->contact_middle+fan@0.00",
+        "pair": [
+          "loom_index_mcp",
+          "index_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_middle>contact_ring",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4237,
+        "at": "contact_middle->contact_ring@1.00",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->contact_ring@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "contact_middle->contact_ring@0.60",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_middle+fan>contact_ring+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.4368,
+        "at": "contact_middle+fan->contact_ring+fan@0.00",
+        "pair": [
+          "middle_pip",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->contact_ring+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "contact_middle+fan->contact_ring+fan@0.40",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_ring>contact_little",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.3779,
+        "at": "contact_ring->contact_little@0.30",
+        "pair": [
+          "little_pip",
+          "ring_pip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring->contact_little@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_ring->contact_little@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_ring+fan>contact_little+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.476,
+        "at": "contact_ring+fan->contact_little+fan@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_ring+fan->contact_little+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4924,
+        "at": "contact_ring+fan->contact_little+fan@1.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_index>fist",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "contact_index->fist@0.10",
+        "pair": [
+          "index_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index->fist@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "contact_index->fist@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_index+fan>fist+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "contact_index+fan->fist+fan@0.10",
+        "pair": [
+          "index_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_index+fan->fist+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "contact_index+fan->fist+fan@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_middle>fist",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 2,
+        "altered_samples": 2
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "contact_middle->fist@0.10",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle->fist@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "contact_middle->fist@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:contact_middle+fan>fist+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 2,
+        "altered_samples": 2
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 0.0,
+        "at": "contact_middle+fan->fist+fan@0.10",
+        "pair": [
+          "middle_dip",
+          "thumb_ip"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "contact_middle+fan->fist+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4995,
+        "at": "contact_middle+fan->fist+fan@1.00",
+        "pair": [
+          "loom_thumb_ip",
+          "thumb_cmc"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open>rest",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 1,
+        "altered_samples": 1
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6646,
+        "at": "open->rest@1.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->rest@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->rest@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open+fan>rest+fan",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 1,
+        "altered_samples": 1
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 3.3182,
+        "at": "open+fan->rest+fan@1.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open+fan->rest+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open+fan->rest+fan@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:open>hero",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 1,
+        "altered_samples": 1
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 4.207,
+        "at": "open->hero@1.00",
+        "pair": [
+          "index_mcp",
+          "middle_spread"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "open->hero@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4936,
+        "at": "open->hero@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "thumb_opposition"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    },
+    {
+      "id": "STRAIGHT:rest>hero",
+      "legs": 1,
+      "samples": 11,
+      "kinematic_surrogate": {
+        "warning_samples": 0,
+        "altered_samples": 0
+      },
+      "fcl_rigid_non_adjacent": {
+        "min_gap_mm": 2.6646,
+        "at": "rest->hero@0.00",
+        "pair": [
+          "little_spread",
+          "ring_mcp"
+        ]
+      },
+      "wire_on_wire": {
+        "moving_min_gap_mm": 0.8924,
+        "at": "rest->hero@0.00",
+        "pair": [
+          "loom_thumb_cmc",
+          "loom_thumb_opposition"
+        ]
+      },
+      "wiring_vs_solid": {
+        "moving_min_gap_mm": 0.4997,
+        "at": "rest->hero@0.30",
+        "pair": [
+          "loom_little_mcp",
+          "little_spread"
+        ],
+        "sub_0_40mm_samples": 0
+      }
+    }
+  ],
+  "hook_motion": {
+    "id": "neutral>hook",
+    "legs": 1,
+    "samples": 7,
+    "kinematic_surrogate": {
+      "warning_samples": 0,
+      "altered_samples": 0
+    },
+    "fcl_rigid_non_adjacent": {
+      "min_gap_mm": 2.6646,
+      "at": "neutral->hook@0.00",
+      "pair": [
+        "little_spread",
+        "ring_mcp"
+      ]
+    },
+    "wire_on_wire": {
+      "moving_min_gap_mm": 0.8924,
+      "at": "neutral->hook@0.00",
+      "pair": [
+        "loom_thumb_cmc",
+        "loom_thumb_opposition"
+      ]
+    },
+    "wiring_vs_solid": {
+      "moving_min_gap_mm": 0.4935,
+      "at": "neutral->hook@0.00",
+      "pair": [
+        "loom_thumb_cmc",
+        "thumb_opposition"
+      ],
+      "sub_0_40mm_samples": 0
+    }
+  },
+  "brep_412_narrowphase": {
+    "named_all_12": {
+      "status": "review",
+      "parts": 412,
+      "poses": [
+        "fist",
+        "hero",
+        "neutral",
+        "open",
+        "personal",
+        "pinch",
+        "pinch_index",
+        "pinch_little",
+        "pinch_middle",
+        "pinch_ring",
+        "rest",
+        "spread"
+      ],
+      "exact_jobs": 8216,
+      "counts": {
+        "hard": 0,
+        "review": 571,
+        "info": 925,
+        "clear": 6720,
+        "error": 0
+      },
+      "channels": {
+        "rigid": {
+          "info": 719,
+          "clear": 3484
+        },
+        "routing": {
+          "info": 205,
+          "clear": 3151,
+          "review": 568
+        },
+        "soft": {
+          "clear": 102,
+          "review": 3,
+          "info": 1
+        }
+      },
+      "hardware_mismatches": 0,
+      "spread_warnings": 0,
+      "coupled_warnings": 0,
+      "unsupported": {},
+      "exit_code": 0
+    },
+    "staged_priority": {
+      "status": "review",
+      "parts": 412,
+      "poses": [
+        "hook",
+        "mid_rest_fist_leg2",
+        "via1_ci_fist",
+        "via1_open_fist",
+        "via1_rest_fist"
+      ],
+      "exact_jobs": 4157,
+      "counts": {
+        "hard": 0,
+        "review": 236,
+        "info": 776,
+        "clear": 3145,
+        "error": 0
+      },
+      "channels": {
+        "rigid": {
+          "info": 662,
+          "clear": 1823
+        },
+        "routing": {
+          "clear": 1308,
+          "info": 113,
+          "review": 233
+        },
+        "soft": {
+          "clear": 16,
+          "review": 3,
+          "info": 1
+        }
+      },
+      "hardware_mismatches": 0,
+      "spread_warnings": 0,
+      "coupled_warnings": 0,
+      "unsupported": {},
+      "exit_code": 0
+    },
+    "straight_negative_control": {
+      "status": "fail",
+      "parts": 412,
+      "poses": [
+        "fist",
+        "open",
+        "open:fist@1/5",
+        "open:fist@2/5",
+        "open:fist@3/5",
+        "open:fist@4/5"
+      ],
+      "exact_jobs": 111,
+      "counts": {
+        "hard": 1,
+        "review": 3,
+        "info": 0,
+        "clear": 107,
+        "error": 0
+      },
+      "channels": {
+        "routing": {
+          "clear": 21
+        },
+        "rigid": {
+          "clear": 77,
+          "hard": 1
+        },
+        "soft": {
+          "clear": 10,
+          "review": 3
+        }
+      },
+      "hardware_mismatches": 0,
+      "spread_warnings": 0,
+      "coupled_warnings": 0,
+      "unsupported": {},
+      "exit_code": 1,
+      "expected_fail": true,
+      "control_passed": true
+    }
+  }
+}
