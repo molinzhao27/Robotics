@@ -22,8 +22,21 @@ OMITTED = [
 ]
 
 
+def sample_features():
+    """Include published axial dimensions omitted from the packaging profile."""
+    drawing = json.loads((HERE.parent / "config" / "actuator-evidence.json").read_text())["drawing_mm"]
+    return OEM["features"] | {
+        "front_section": {"band": drawing["front_section_range"], "log": "front section"},
+        "shoulder_to_rear_seam": {
+            "band": drawing["front_shoulder_to_rear_seam"], "log": "shoulder to rear seam"
+        },
+    }
+
+
 def limits(name):
-    f = OEM["features"][name]
+    if name == "output_thread_depth":
+        return None, "design engagement cap only; no published measured-depth acceptance band (Q9 HOLD)"
+    f = OEM["features"][name] if name in OEM["features"] else sample_features()[name]
     if f["band"] is not None:
         return f["band"], "published"
     return [f["nominal"] - f["screen"], f["nominal"] + f["screen"]], "our screen"
@@ -31,7 +44,15 @@ def limits(name):
 
 def judge(name, value, bound=0.0):
     """ok only when value ± bound lies wholly inside, mismatch when wholly outside."""
-    (lo, hi), basis = limits(name)
+    if not math.isfinite(bound) or bound < 0:
+        raise ValueError("bound must be finite and non-negative")
+    band, basis = limits(name)
+    if band is None:
+        return {
+            "feature": name, "value": value, "limits": None, "basis": basis,
+            "engagement_cap_mm": OEM["features"][name]["nominal"], "result": "hold",
+        }
+    lo, hi = band
     row = {"feature": name, "value": value, "limits": [round(lo, 6), round(hi, 6)], "basis": basis}
     if not math.isfinite(value) or value + bound < lo - 1e-9 or value - bound > hi + 1e-9:
         return row | {"result": "mismatch"}
@@ -72,7 +93,8 @@ def text(result):
 
 def log(path):
     """Read every sample row. Blank rows and missing bounds stay unresolved."""
-    names = {f["log"]: k for k, f in OEM["features"].items()}
+    features = sample_features()
+    names = {f["log"]: k for k, f in features.items()}
     seen, rows = set(), []
     with open(path, newline="") as handle:
         for row in csv.DictReader(handle):
@@ -83,6 +105,10 @@ def log(path):
             if row["unit"] != "mm":
                 raise ValueError(f"{row['quantity']}: use mm")
             values = [float(row[f"reading_{i}"]) for i in (1, 2, 3) if row[f"reading_{i}"].strip()]
+            if name == "output_thread_depth":
+                # A recorded observation is not thread clearance or permission.
+                rows.extend(judge(name, v) for v in (values or [None]))
+                continue
             if not values or not row["absolute_bound"].strip():
                 rows.append({"feature": name, "result": "unread" if not values else "no bound"})
                 continue
@@ -90,7 +116,10 @@ def log(path):
             if not (math.isfinite(bound) and bound >= 0):
                 raise ValueError(f"{row['quantity']}: bound must be zero or more")
             rows.extend(judge(name, v, bound) for v in values)
-    rows.extend({"feature": k, "result": "unread"} for k in OEM["features"] if k not in seen)
+    rows.extend(
+        judge(k, None) if k == "output_thread_depth" else {"feature": k, "result": "unread"}
+        for k in features if k not in seen
+    )
     return rows
 
 
@@ -105,17 +134,22 @@ def main():
         return int(bool(result["mismatched"]))
     rows = log(args.log)
     for r in rows:
-        value = "" if r.get("value") is None else f"{r['value']:.3f} in {r['limits']} ({r['basis']})"
+        if r["result"] == "hold":
+            value = f"{r['basis']}; cap {r['engagement_cap_mm']:.2f} mm"
+            if r.get("value") is not None:
+                value = f"recorded {r['value']:.3f} mm; " + value
+        else:
+            value = "" if r.get("value") is None else f"{r['value']:.3f} in {r['limits']} ({r['basis']})"
         print(f"{r['result']:10} {r['feature']:20} {value}")
     results = {r["result"] for r in rows}
     if "mismatch" in results:
         print("MISMATCH. Stop and resolve the revision.")
         return 1
-    if results != {"ok"}:
-        print("INCOMPLETE. The sample is not yet shown to match the drawing.")
-        return 2
-    print("Listed dimensions match. Clocking, runout, leads and loads need their own checks.")
-    return 0
+    if results == {"ok", "hold"}:
+        print("Other listed dimensions pass their bands/screens. Output thread remains on Q9 HOLD.")
+    else:
+        print("INCOMPLETE. The sample is not yet shown to match the drawing; Q9 remains on HOLD.")
+    return 2
 
 
 if __name__ == "__main__":

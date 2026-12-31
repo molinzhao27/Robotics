@@ -1,5 +1,7 @@
 # HAND20 • First print and one-drive fit check
 
+All print packages remain on physical hold until actual [spool and process verification](../docs/kobra-filament.md). The following conditional unpowered bench plan is not a release.
+
 **Start with [01_ladder.stl](exports/01_ladder.stl) alone. No actuator needed.** Use the other four parts to rehearse assembly and removal, check packaging and learn how to measure a passive hinge. All lengths and diameters are in mm. The kit has passed CAD and mesh checks. Physical fit is unknown.
 
 **These five parts are only checked against each other.** The dummy has square ears and no screw holes, so a good dry fit cannot show that a mounting pattern suits a real J1506. Use [G1 and G2](GAUGES.md) for ear shape, hole positions, clocking and screw reach.

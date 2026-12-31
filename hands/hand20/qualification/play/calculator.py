@@ -24,7 +24,7 @@ from pathlib import Path
 
 DEFAULT_SCREEN_LOW_DEG = 0.05
 DEFAULT_SCREEN_HIGH_DEG = 0.09
-MIN_REPEATS = 3
+MIN_REPEATS = 5
 K_COVERAGE = 2.0
 
 
@@ -45,6 +45,13 @@ class Row:
     touch_note: str = ""
 
     def validate(self) -> None:
+        if type(self.trial_id) is not int or self.trial_id < 1:
+            raise ValueError("trial_id must be a positive integer")
+        values = (self.plane_deg, self.lever_arm_mm, self.lever_arm_u_mm,
+                  self.ind_res_mm, self.ind_mpe_mm, self.out_pos_mm,
+                  self.case_pos_mm, self.out_neg_mm, self.case_neg_mm)
+        if not all(math.isfinite(v) for v in values):
+            raise ValueError("Measurement readings and uncertainties must be finite")
         if self.stage not in ("rigid_dummy", "j1506"):
             raise ValueError(f"Invalid stage '{self.stage}'; expected 'rigid_dummy' or 'j1506'")
         if self.mode not in ("tilt_y", "tilt_z", "axial"):
@@ -57,6 +64,30 @@ class Row:
                 raise ValueError(f"lever_arm_mm must be > 0 for {self.mode}, got {self.lever_arm_mm}")
         if self.lever_arm_u_mm < 0.0 or self.ind_res_mm <= 0.0 or self.ind_mpe_mm < 0.0:
             raise ValueError("Uncertainties must be non-negative and ind_res_mm > 0")
+
+
+def _validate_rows(rows: list[Row]) -> None:
+    """Validate every record and require independent trial IDs per stage and mode."""
+    seen = set()
+    for row in rows:
+        row.validate()
+        key = (row.stage, row.mode, row.trial_id)
+        if key in seen:
+            raise ValueError(f"Duplicate trial ID for stage/mode: {key}")
+        seen.add(key)
+
+
+def _validate_mode_rows(mode: str, dummy_rows: list[Row], sample_rows: list[Row]) -> None:
+    _validate_rows(dummy_rows + sample_rows)
+    if any(r.stage != "rigid_dummy" or r.mode != mode for r in dummy_rows):
+        raise ValueError("Rigid dummy rows must match the requested mode")
+    if any(r.stage != "j1506" or r.mode != mode for r in sample_rows):
+        raise ValueError("Sample rows must match the requested mode")
+
+
+def _validate_screen(low: float, high: float) -> None:
+    if not (math.isfinite(low) and math.isfinite(high) and 0.0 < low <= high):
+        raise ValueError("Require finite 0 < screen_low_deg <= screen_high_deg")
 
 
 def row_deltas(r: Row) -> dict[str, float]:
@@ -102,8 +133,10 @@ def analyze_tilt_mode(
     screen_high_deg: float = DEFAULT_SCREEN_HIGH_DEG,
 ) -> dict:
     """Evaluate one tilt mode (tilt_y or tilt_z) with mandatory rigid_dummy qualification."""
-    if not (0.0 < screen_low_deg <= screen_high_deg):
-        raise ValueError("Require 0 < screen_low_deg <= screen_high_deg")
+    if mode not in ("tilt_y", "tilt_z"):
+        raise ValueError("Invalid tilt mode")
+    _validate_mode_rows(mode, dummy_rows, sample_rows)
+    _validate_screen(screen_low_deg, screen_high_deg)
 
     out: dict = {
         "mode": mode,
@@ -141,7 +174,7 @@ def analyze_tilt_mode(
         "min_resolvable_angle_deg_k2": round(mra_deg, 5),
         "resolves_screen_low": dummy_can_resolve_low,
     }
-    out["dummy_qualified"] = True
+    out["dummy_qualified"] = dummy_can_resolve_low
 
     if len(sample_rows) < MIN_REPEATS:
         out["verdict"] = "inconclusive_insufficient_sample_repeats"
@@ -178,7 +211,7 @@ def analyze_tilt_mode(
             f"Upper bound {hi_deg:.4f} deg < {screen_low_deg:.4f} deg and "
             f"rigid_dummy MRA {mra_deg:.4f} deg resolves the screen."
         )
-    elif lo_deg > screen_high_deg:
+    elif lo_deg > screen_high_deg and dummy_can_resolve_low:
         verdict = "exceeds_screen"
         reason = (
             f"Lower bound {lo_deg:.4f} deg > {screen_high_deg:.4f} deg; "
@@ -208,6 +241,7 @@ def analyze_tilt_mode(
 
 def analyze_axial_mode(dummy_rows: list[Row], sample_rows: list[Row]) -> dict:
     """Evaluate axial free play (mm) separated from stator case axial shift."""
+    _validate_mode_rows("axial", dummy_rows, sample_rows)
     out: dict = {
         "mode": "axial",
         "units": "mm (peak-to-peak differential axial play relative to stator case)",
@@ -292,6 +326,8 @@ def analyze_rows(
     screen_low_deg: float = DEFAULT_SCREEN_LOW_DEG,
     screen_high_deg: float = DEFAULT_SCREEN_HIGH_DEG,
 ) -> dict:
+    _validate_rows(rows)
+    _validate_screen(screen_low_deg, screen_high_deg)
     results = {}
     for mode in ("tilt_y", "tilt_z"):
         d = [r for r in rows if r.stage == "rigid_dummy" and r.mode == mode]
@@ -322,7 +358,7 @@ def main() -> None:
     rows = load_csv(args.csv)
     report = analyze_rows(rows, args.screen_low, args.screen_high)
     if args.json:
-        print(json.dumps(report, indent=2))
+        print(json.dumps(report, indent=2, allow_nan=False))
         return
 
     print(report["disclaimer"])

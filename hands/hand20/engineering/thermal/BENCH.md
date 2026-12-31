@@ -1,5 +1,7 @@
 # Passive bench measurements
 
+Use inert stand-ins for all tasks involving real-drive warming or handling while supplier permissions remain unknown.
+
 **Scope: no motor, drive or board is connected to any supply.** Parts are warmed from outside and watched as they cool. This measures how heat leaves. It cannot measure how much heat the drives make, and it gives no permission to power them.
 
 ## Before warming anything
@@ -21,7 +23,7 @@ Fine-wire thermocouples (36 AWG or thinner, so the leads carry little heat) with
 | 5 | Covers | Repeat steps 3 and 4 with textile, textile with foam, and silicone | cover ranking, the weakest result in the model |
 | 6 | Blocked and posed | Resting on soft foam, held in a closed pose, resting on a table | `f_open`, `f_blocked` |
 | 7 | Assembled finger, then hand | Same method with thermocouples at each joint and the palm | `R_link`, `R_base_palm`, `R_palm_wall` |
-| 8 | Breakaway torque, both ways | Push gauge at a measured radius, as in the electrical qualification plan | a bound on how much friction can help a hold (`eta_hold`) |
+| 8 | Breakaway torque, both ways | HOLD for a real drive until the supplier expressly approves disconnected handling/turning and a restrained fixture; see the electrical qualification plan. No manual backdrive under this passive cooling plan. | a bound on how much friction can help a hold (`eta_hold`) |
 
 Run each case three times. Remount the cover between runs. The names above are `assumptions.json` inputs. In `slim_assumptions.json` the same measurements replace the gap, emissivity and conductivity entries, `R_rotor`, `R_seat`, `R_base_frame`, `R_base_air` and `R_palm_wall`.
 

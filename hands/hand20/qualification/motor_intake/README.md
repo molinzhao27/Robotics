@@ -17,11 +17,13 @@ Concise, print-friendly **3-page A4 / US Letter** unpowered intake record and bl
     2. **Output face (looking `-X`: `+Y` right, `+Z` up):** arrowheads on axes, `5× M1.6×0.35` on `Ø10.20 ± 0.01` PCD, **`BLANK (+Z)`** clear outside rim, `4× M1.6` ears on `Ø19.20 ± 0.01` PCD.
     3. **Rear face (looking `+X`: `+Y` LEFT, `+Z` up):** arrowheads on axes, `handcad/drives.py::PAD_CENTRES` (`Z = ±5.3`, `Y = +3, +1, -1, -3 mm`, `Ø1.0` — marked **`CAD MODEL PADS ONLY`**) with leader callouts clear of the barrel ring (`Green 485-`, `Yellow 485+`, `Black P-`, `Red P+` upper L→R; reversed lower L→R; clocking vs `+Z` blank and pass-through marked **UNCONFIRMED**).
   - Plain-language **"What to Verify on One Sample"** table separating Published Drawing Facts (incl. title block `SUS304` material, `100:1` ratio), CAD/STEP Assumptions, and Unconfirmed/Blocked items, plus 5 handling rules.
-- **Page 2 — Unpowered External Measurements & Visual Checks (`ID-01..02`, `DIM-01..10`, `SLIM-01..03`, `ELEC-01..02`):**
-  - 17 spacious pen-friendly rows (`Reading 1`, `Reading 2`, `Reading 3`, `±Uncert.`, `Result`), clearly highlighting `DIM-09` (`2.2 MAX` output holes) and `ELEC-02` (electrical probing) as **HOLD**.
+- **Page 2 — Unpowered External Measurements & Visual Checks (`ID-01..02`, `DIM-01..10`, `SLIM-01..04`, `ELEC-01..02`, `CTRL-01`):**
+  - 19 spacious pen-friendly rows (`Reading 1`, `Reading 2`, `Reading 3`, `±Uncert.`, `Result`), clearly highlighting `DIM-09` (`2.2 MAX` output holes), `ELEC-02` (electrical probing), and `CTRL-01` (bus-control prerequisite) as **HOLD**.
 - **Page 3 — Nine Mandatory Written Supplier Questions (`SUP-01..09`), Six Hold Gates (`GATE-01..06`), Disposition Sign-Off & Cross-Links:**
-  - Exact 1-to-1 `item_id` parity with [j1506_first_article_intake.csv](j1506_first_article_intake.csv) (32 rows total), commercial `Q10` noted separately, separated fastener sorting gates (`S1r 2.80–3.10`, `S2e/S4t 3.80–4.05`, `S3c 3.80–4.10`, ear `<= 0.05`, `S8/S8p`), and cross-links to existing repo forms.
+  - Exact 1-to-1 `item_id` parity with [j1506_first_article_intake.csv](j1506_first_article_intake.csv) (34 rows total), commercial `Q10` noted separately, separated fastener sorting gates (`S1r 2.80–3.10`, `S2e/S4t 3.80–4.05`, `S3c 3.80–4.10`, ear `<= 0.05`, `S8/S8p`), and cross-links to existing repo forms.
   - Disposition options (`HOLD`, `READY FOR SUPPLIER REVIEW`, `READY FOR SEPARATE BENCH REVIEW (NO power)`) explicitly state that this unpowered intake alone **never** clears a 20-unit order or energization — all gates are prerequisites only.
+
+The outline calculator (`oem.py --log`) reports individual bands/screens and exits incomplete while Q9 is held. A passing axial lead budget is not a route, fit or motor approval.
 
 ## Generate & Verify
 

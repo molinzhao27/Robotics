@@ -14,6 +14,7 @@ import gzip
 import hashlib
 import io
 import json
+import math
 import os
 import re
 import shutil
@@ -891,6 +892,26 @@ def check_working_hand(root: Path, config: dict) -> list[str]:
         if not (folder / req_file).is_file():
             errors.append(f"{rel_dir}/{req_file} is missing")
 
+    # The internal checksum list alone cannot establish that a mesh is the
+    # one named in its part row. Hash each unique file once, then check all rows.
+    mesh_hashes = {}
+    for name, row in by_name.items():
+        rel = row.get("stl")
+        digest = row.get("stl_sha256")
+        if not isinstance(rel, str) or not rel or not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
+            errors.append(f"{rel_dir}/manifest.json {name}: missing or malformed STL identity")
+            continue
+        relative = Path(rel)
+        mesh = folder / relative
+        if (relative.is_absolute() or ".." in relative.parts or mesh.is_symlink()
+                or folder.resolve() not in mesh.resolve().parents or not mesh.is_file()):
+            errors.append(f"{rel_dir}/manifest.json {name}: missing or unsafe STL path")
+            continue
+        if mesh not in mesh_hashes:
+            mesh_hashes[mesh] = sha256(mesh)
+        if mesh_hashes[mesh] != digest:
+            errors.append(f"{rel_dir}/manifest.json {name}: mesh hash differs from manifest ({rel})")
+
     # 3. Proof & parent provenance checks (reject stale 219 and mismatched parents).
     if proof.get("schema") != "hand20.working_hand.v2":
         errors.append(f"{rel_dir}/working_hand.json schema must be hand20.working_hand.v2")
@@ -1189,6 +1210,29 @@ def _check_wire_sources(root: Path, sources: dict, errors: list[str]) -> None:
             errors.append(f"{rel}: missing or changed vs mechanical/manifest.json sources_sha256")
 
 
+def _same_part_value(a, b) -> bool:
+    """Match the Working producer's last-digit comparison for JSON values."""
+    if isinstance(a, dict) and isinstance(b, dict):
+        return a.keys() == b.keys() and all(_same_part_value(a[key], b[key]) for key in a)
+    if isinstance(a, list) and isinstance(b, list):
+        return len(a) == len(b) and all(_same_part_value(x, y) for x, y in zip(a, b))
+    if isinstance(a, float) or isinstance(b, float):
+        if type(a) not in (int, float) or type(b) not in (int, float):
+            return False
+        try:
+            return math.isfinite(a) and math.isfinite(b) and abs(a - b) <= 1e-6 + 1e-6 * abs(b)
+        except OverflowError:
+            return False
+    return type(a) is type(b) and a == b
+
+
+def _changed_parent_fields(actual: dict, expected: dict) -> list[str]:
+    return sorted(key for key in actual.keys() | expected.keys()
+                  if key not in actual or key not in expected
+                  or (actual[key] != expected[key] if key == "meta"
+                      else not _same_part_value(actual[key], expected[key])))
+
+
 def _check_primary_lineage(root: Path, variants: Path, manifests: dict, errors: list[str]) -> None:
     """hand20.export.v1 records the solve through Plate and working_hand.v2."""
     proof_path = variants / "working/working_hand.json"
@@ -1214,6 +1258,7 @@ def _check_primary_lineage(root: Path, variants: Path, manifests: dict, errors: 
     # The bare manifest has no source table. Each export must carry the
     # same 15 moving looms, five palm feeds and five wrist feeds.
     looms = {}
+    parts_by_variant = {}
     for variant, (count, field) in _PRIMARY_EXPORTS.items():
         mf = variants / variant / "manifest.json"
         name = mf.relative_to(root).as_posix()
@@ -1234,6 +1279,7 @@ def _check_primary_lineage(root: Path, variants: Path, manifests: dict, errors: 
                        if isinstance(row, dict) and isinstance(row.get("name"), str)}
             if len(by_name) != count:
                 errors.append(f"{name}: expected {count} distinct parts")
+            parts_by_variant[variant] = by_name
             looms[variant] = {k: v for k, v in by_name.items() if k.startswith("loom_")}
             if len(looms[variant]) != 25 or any(not re.fullmatch(r"[0-9a-f]{64}", str(row.get("stl_sha256", "")))
                                                 for row in looms[variant].values()):
@@ -1245,6 +1291,23 @@ def _check_primary_lineage(root: Path, variants: Path, manifests: dict, errors: 
     for variant in ("mechanism", "working"):
         if looms.get(variant) != looms.get("mechanical"):
             errors.append(f"{variant}/manifest.json: loom rows differ from Plate")
+    if set(parts_by_variant) == set(_PRIMARY_EXPORTS):
+        bare = parts_by_variant["mechanism"]
+        plate = parts_by_variant["mechanical"]
+        working = parts_by_variant["working"]
+        expected = dict(bare)
+        for cup in WORKING_CUPS:
+            if cup not in plate or cup in bare:
+                errors.append(f"working/manifest.json: missing or ambiguous Plate parent {cup}")
+            else:
+                expected[cup] = plate[cup]
+        for part in sorted(expected.keys() ^ working.keys()):
+            errors.append(f"working/manifest.json: part {part} differs from parent inventory")
+        for part in sorted(expected.keys() & working.keys()):
+            fields = _changed_parent_fields(working[part], expected[part])
+            if fields:
+                errors.append(f"working/manifest.json: {part} differs from parent in {', '.join(fields)}")
+
     sources = manifests.get("mechanical", {}).get("sources_sha256")
     if not isinstance(sources, dict) or not sources or any(
             not isinstance(d, str) or not re.fullmatch(r"[0-9a-f]{64}", d) for d in sources.values()):

@@ -12,7 +12,9 @@ It allows offline validation and read-only trajectory/glTF wire playback directl
   - `input_tests.json` preserves all 28 negative timing/input rejections and signed-lag checks.
   - `tools/working_program` fails closed (exit `2`, `0` stdout bytes) if any of the 27 proof files, 18 installed repo files, or 27 software files is missing or altered.
 
-## Reproducible Commands (Run from `<REPO_ROOT>/hand20`)
+## Reproducible Commands (Run from `hands/hand20`)
+
+Always pass the explicit `--proof verification/working416` path in a source checkout. The frozen reader’s default refers to the earlier external proof location; do not modify the pinned reader or its seal to change that default.
 ```sh
 # 1. Validate all 27 proof files, 18 installed files, 27 software files, and native allowlist parity
 python3 -B -m tools.working_program validate --proof verification/working416

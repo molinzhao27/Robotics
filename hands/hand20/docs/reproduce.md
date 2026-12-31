@@ -1,15 +1,18 @@
 # Reproduce HAND20 from source
 
-Run these commands from `hands/hand20` in a checkout. Use CPython 3.12 on Linux (x86-64) or Apple Silicon macOS. All design inputs come from checked-in source and configuration; generated files under `dist/` and `output/` are ignored by git.
+Run these commands from `hands/hand20` in a checkout. Use CPython 3.12 on Linux (x86-64) or Apple Silicon macOS. Canonical design sources and configuration are checked in; generated files under `dist/` and `output/` are ignored by git. Exact historical neutral exports, the review cache for pre-sliced print projects, and some simulation study archives are external local artifacts. See each kit’s prerequisites. A source-only hash audit does not establish that those artifacts are available.
 
 ## 1. Fast offline checks (standard library)
 
 ```sh
+python3.12 -I -B tools/release/check_canonical_proofs.py
+python3.12 -B -m unittest tools.release.test_check_canonical_proofs qualification.test_input_guards
 python3.12 -B tools/release/smoke.py
 python3.12 -B -m unittest delivery/test_delivery.py
 ```
 
 * `python3.12 -B electronics/check.py` verifies the checked-in R120 L8 wire bank (`0ba8aacb2a20a409`) and source-hash parity. For `--pcb`, install `kiutils==1.4.8` in an isolated venv (or append its site-packages to `PYTHONPATH` with `PYTHONDONTWRITEBYTECODE=1`; `kiutils` is not in `requirements*.txt` or `tools/runtime/tracks/*.txt`).
+* `tools/release/check_canonical_proofs.py` audits frozen R120 L8 bytes before project-code imports, including the unchanged Working/Plate/drive-loss/CMC evidence and reach cover delta. It is an identity check only, not a new CAD, collision, dynamics, or physical qualification run. On macOS, existing GNU `sha256sum -c SHA256SUMS` commands can use `shasum -a 256 -c SHA256SUMS`. The Python audit needs neither.
 * `tools/release/smoke.py` checks checked-in evidence hygiene (and with `--exports`, a historical baseline all-variant export).
 
 ## 2. Isolated Python environments & optional tools

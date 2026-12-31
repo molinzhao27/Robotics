@@ -1,5 +1,5 @@
 # HAND20 Slim | contract s0.2 — R120 L8 Main (2026-12-31)
-Sole active HAND20 main design. Baseline `handcad` and `contract.md` stay isolated as historical archives. Units mm and degrees, frames and signs unchanged. Frozen `slim/architecture/profile.json` (`065c7ac1…`, canonical `skeleton_sha256` `f73037e5…`, `slim/profile.py` `85401675…`, `slim/thumb.py` `c62b3e0c…`) carries the **R120 L8** lifted thumb carrier (`-120°` MCP seat roll, `+8°` CMC seat cant) together with Option C longer fingertips and the 12 R120 L8 named poses (`pinch == pinch_index` is the active strict contact pose from `reach256`, `open` = `open_fit`; visual `round_ok` is an independent viewer-only register `d459883d…`, NOT `pinch_index`). Fresh R120 L8 wire-bank, export, and motion-audit pins are pending refresh (see *Motion*).
+Sole active HAND20 main design. Baseline `handcad` and `contract.md` stay isolated as historical archives. Units mm and degrees, frames and signs unchanged. Frozen `slim/architecture/profile.json` (`065c7ac1…`, canonical `skeleton_sha256` `f73037e5…`, `slim/profile.py` `85401675…`, `slim/thumb.py` `c62b3e0c…`) carries the **R120 L8** lifted thumb carrier (`-120°` MCP seat roll, `+8°` CMC seat cant) together with Option C longer fingertips and the 12 R120 L8 named poses (`pinch == pinch_index` is the active strict contact pose from `reach256`, `open` = `open_fit`; visual `round_ok` is an independent viewer-only register `d459883d…`, NOT `pinch_index`). Canonical R120 L8 wire bank, neutral exports and sealed native inventories are present (see *Motion* and [STATUS](../../STATUS.md)).
 
 ## Active R120 L8 Main (`f73037e5…`)
 **Nominal CAD only.** Nothing here is a physical test, a load rating, or a motor approval.
@@ -65,12 +65,12 @@ Checked model: mid palm X `-20..42`, Y `2..50`, **underside no lower than Z `-10
 
 ## Assembly
 Build each digit off the palm, then fit it with its base motor and seat as one cartridge (fingers from the back, thumb from the palm side). `python -m slim.architecture.access` checks straight paths on the reference links:
-* All 20 motors slide into their seats from `+X`. All ear and rotor screws have a straight `Ø3.0 × 40` driver path.
+* All 20 motors slide into their seats from `+X` in the reference geometry. Do not treat the earlier access screen as proof of every assembled tool path. Canonical R120 L8 CAD reports five CMC output counterbores clash with a `Ø3 mm` shoulder (each `0.07766 mm³`); a `Ø2.50 mm` plain T4 blade requires physical measurement and fit verification. `thumb_opposition_ear_screw_2` also intersects the assembled palm guard; assemble off palm, guard last, and remove guard for servicing. See [STATUS](../../STATUS.md).
 * Behind a seat (`next-drive X < -1.75`) keep webs at least `8.9 mm` from the axis for driver clearance.
 * Fit cheeks after ear screws, looms last. Do not thread a soldered trunk through a `16.1 mm` seat.
 
 ## Poses
-`neutral, personal, spread, rest, open, hero, pinch, pinch_index, pinch_middle, pinch_ring, pinch_little, fist` (12 names; `pinch == pinch_index` is the active strict contact pose from `reach256`, `open` = `open_fit`; visual `round_ok` is an independent viewer-only register `d459883d…`, NOT `pinch_index`). **Kinematic targets only. Do not interpolate directly between them or export them as motor commands.** Use staged paths in `slim/reach` (`slim.reach.get_path`) only after they are regenerated and audited for R120 L8, and ask `motion_guard.staged_move` (or `tools.working_hand.motion.staged_move` for `416`) whether a move is cleared. A pinch pose is pre-contact only — it is not a grip and holds no load.
+`neutral, personal, spread, rest, open, hero, pinch, pinch_index, pinch_middle, pinch_ring, pinch_little, fist` (12 names; `pinch == pinch_index` is the active strict contact pose from `reach256`, `open` = `open_fit`; visual `round_ok` is an independent viewer-only register `d459883d…`, NOT `pinch_index`). **Kinematic targets only. Do not interpolate directly between them or export them as motor commands.** Use the audited staged paths in `slim/reach` (`slim.reach.get_path`) only while their canonical source identities match, and ask `motion_guard.staged_move` (or `tools.working_hand.motion.staged_move` for `416`) whether a move is cleared. A pinch pose is pre-contact only — it is not a grip and holds no load.
 
 ## Motion
 Three levels. Only the last two say anything about clearance, and none of them approves driving a motor.
@@ -83,7 +83,7 @@ Three levels. Only the last two say anything about clearance, and none of them a
 
 **An answer holds only for the files it was made from.** A full Plate export lists the hash of every project file behind its solids, poses, and wires ([motion_sources.py](motion_sources.py)). `pin` keeps the list, and `staged_move`, `allowlist`, and `Guard` compare it with the files on disk. One edit to any of them refuses every move until the next audit. To rebuild:
 
-1. Finish CAD, canonical R120 L8 wires (`slim.wiring.simulate`), poses, and `slim.reach` waypoints matching `065c7ac1…` / `f73037e5…`.
+1. Finish CAD, canonical R120 L8 wires (`slim.wiring.simulate`), poses, and `slim.reach` waypoints matching `065c7ac1…` / `f73037e5…`. Use a full bank solve after any source/specification change. Partial `--fixed` and `--moving` modes are only for unchanged inputs: they retain arrays from the old bank while stamping the output with current source identity, so they must never be used to certify changed geometry.
 2. `python -m slim.build --variant mechanical --pose neutral --final --out EXPORT` (and `tools.working_hand build` for `416`).
 3. `motion_audit pin`, `run`, `write` (and `tools.working_hand.motion pin`, `run`, `write`) from the same files.
 
@@ -91,7 +91,7 @@ Three levels. Only the last two say anything about clearance, and none of them a
 
 `motion_guard.archived_review()` shows an older audit as history. It is labelled, uses `archived_verdict`, and is never a clearance.
 
-**Current R120 L8 motion status: PENDING FRESH AUDIT.** Real motion approval on canonical R120 L8 (`f73037e5…`) is still pending fresh wire bank, fresh `443`/`416` exports, fresh `slim/reach` waypoints, and fresh `motion_audit` / `tools.working_hand.motion` pins. Earlier `226` `44/44` results belong strictly to the retired `-70°` skeleton (`f9616ce1…`) and are archived history only — never current R120 L8 clearance.
+**Current R120 L8 motion status: sealed nominal digital evidence.** Canonical native motion inventories and sealed audits cover 443 Plate and 416 Working (44 native routes each, plus 12 display-only Working routes via the offline program). The wire-bank stamp is `0ba8aacb2a20a409`; identity validation must still pass on current files before any use. The sealed producer and current cover-source difference are documented in [motion replay](../../tools/replay_motion/README.md); do not change pins or evidence in place. Earlier `226` `44/44` results belong strictly to the retired `-70°` skeleton (`f9616ce1…`). None of this proves continuous wire clearance, physical contact force, load or motor approval.
 
 `motion_guard` treats rigid parts and wires differently. Gaps between rigid parts, with covers, screws, and motors, are bounded between samples. **Wire gaps are a sampled estimate, not a proof of continuous clearance:** solved shapes, with a wire speed measured on them times 1.25. A blocked move reports `contact` apart from `below_target`. The guard needs a fresh export and `python-fcl`, and refuses a missing, extra, or changed part. Limits travel with each report in `not_checked`: nominal rigid parts, joints in step, no tolerance, bending, wire sag, connector plugs, pad squash, control error, or speed. Seam and Pearl skins are not covered.
 

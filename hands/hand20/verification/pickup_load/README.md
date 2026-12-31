@@ -4,12 +4,14 @@ This is a simulation experiment. All dimensions, controller schedules, masses an
 
 ## Inspect the evidence
 
-With the delivered tree as the current directory, run the following commands. The evidence tests use only the Python standard library. A skipped production test means the corresponding qualification is still unavailable.
+This directory in a source checkout contains the replay and evidence-test code, not the complete external pickup replay archive. The archive's top-level `SHA256SUMS` and `proof/` ledger (including `frozen.json`, `REPORT.md`, `summary.json`, and `trials.csv`) are separate local artifacts. Obtain the original matching archive and verify its independently supplied checksum manifest before trusting its results. Set `R120_OUT` explicitly to the absolute `proof/` directory. From `hands/hand20`:
 
 ```sh
-sha256sum -c --quiet SHA256SUMS
-python3 -B hand20/verification/pickup_load/test_pickup_load.py -v
+R120_OUT=/absolute/path/to/verified/archive/proof \
+  python3 -B verification/pickup_load/test_pickup_load.py -v
 ```
+
+The standard-library evidence tests do not rerun MuJoCo or verify non-supplied production evidence; a skipped archive/production test means the corresponding qualification is unavailable, not passed. Without the external archive these evidence tests are not a runnable clean-checkout verification. Use the source-only checks documented in [reproduce.md](../../docs/reproduce.md) instead. The original `sha256sum -c SHA256SUMS` command belongs at the verified external archive root, not the Robotics checkout. On macOS with no GNU sha256sum installed, `shasum -a 256 -c SHA256SUMS` checks the same manifest format.
 
 Read `proof/REPORT.md` and `proof/summary.json` first. The three ledgers are `proof/trials.csv`, `proof/motion.csv` and `proof/placement.csv`. Rows under `proof/preliminary` use the earlier R120 study input. `proof/mapped_prior` checks recorded study motion against actual revised geometry. Neither can earn a current pickup verdict. The trial ledger uses paths relative to `proof`. All cases use grams, millimetres, seconds, degrees, newtons and N·m unless marked otherwise.
 

@@ -40,10 +40,73 @@ def _dense(x, step=.3):
 
 
 def lines_gap(a, b):
-    """Surface gap between two bundles, from points 0.3 apart (error under 0.02)."""
+    """Legacy point-sampled estimate; can overstate the actual polyline gap.
+
+    Retained for historical study reproducibility. Use polyline_gap for new checks.
+    """
     a, b = _dense(a), _dense(b)
     d2 = (a * a).sum(1)[:, None] + (b * b).sum(1)[None] - 2 * a @ b.T
     return float(np.sqrt(max(d2.min(), 0)) - 2 * R)
+
+
+def _segments(lines):
+    points = np.asarray(lines, dtype=float)
+    if (points.ndim != 3 or points.shape[0] == 0 or points.shape[1] < 2
+            or points.shape[2] != 3 or not np.isfinite(points).all()):
+        raise ValueError('expected finite (strands, nodes >= 2, xyz) polylines')
+    return points[:, :-1].reshape(-1, 3), np.diff(points, axis=1).reshape(-1, 3)
+
+
+def _segment_gap2(a, u, b, v):
+    """Minimum squared distance for a block of segment pairs, including degenerate segments."""
+    u, v = u[:, None, :], v[None, :, :]
+    w = a[:, None, :] - b[None, :, :]
+
+    def dot(x, y):
+        return np.einsum('...i,...i->...', x, y)
+
+    def ratio(num, den):
+        return np.divide(num, den, out=np.zeros_like(num), where=den > 0.)
+
+    def residual2(x, axis, t):
+        e = x + t[..., None] * axis
+        return dot(e, e)
+
+    uu, uv, vv = dot(u, u), dot(u, v), dot(v, v)
+    uw, vw = dot(u, w), dot(v, w)
+
+    # A constrained minimum lies on one edge of the (s,t) unit square
+    # or in its interior. The edges cover parallel and zero-length segments.
+    s0 = np.clip(ratio(-uw, uu), 0., 1.)
+    s1 = np.clip(ratio(uv - uw, uu), 0., 1.)
+    t0 = np.clip(ratio(vw, vv), 0., 1.)
+    t1 = np.clip(ratio(vw + uv, vv), 0., 1.)
+    d2 = np.minimum.reduce((
+        residual2(w, -v, t0), residual2(w + u, -v, t1),
+        residual2(w, u, s0), residual2(w - v, u, s1),
+    ))
+
+    # Closest points on nonparallel infinite lines. Cross products avoid
+    # cancellation in uu*vv - uv**2 for nearly parallel segments.
+    n = np.cross(u, v)
+    nn = dot(n, n)
+    s = ratio(-dot(np.cross(w, v), n), nn)
+    t = ratio(-dot(np.cross(w, u), n), nn)
+    inside = (nn > 0.) & (0. <= s) & (s <= 1.) & (0. <= t) & (t <= 1.)
+    if inside.any():
+        e = w[inside] + s[inside, None] * np.broadcast_to(u, w.shape)[inside]
+        e -= t[inside, None] * np.broadcast_to(v, w.shape)[inside]
+        d2[inside] = np.minimum(d2[inside], dot(e, e))
+    return float(d2.min())
+
+
+def polyline_gap(a, b):
+    """Minimum gap of the supplied polyline tubes, not a curved-wire or physical proof."""
+    p, u = _segments(a)
+    q, v = _segments(b)
+    best2 = min(_segment_gap2(p[i:i+256], u[i:i+256], q[j:j+256], v[j:j+256])
+                for i in range(0, len(p), 256) for j in range(0, len(q), 256))
+    return float(np.sqrt(best2) - 2 * R)
 
 
 def digit_gaps(digit, steps=9):
@@ -56,13 +119,13 @@ def digit_gaps(digit, steps=9):
     F = drive_frame(names[0])
     local = (feed - F[:3, 3]) @ F[:3, :3]
     runs = {(k, float(q)): shapes._tails(shapes.crossing(names[k], q)) for k in range(3) for q in grid[k]}
-    rows['feed', names[0]] = min((lines_gap(local, runs[0, float(q)]), float(q)) for q in grid[0])
+    rows['feed', names[0]] = min((polyline_gap(local, runs[0, float(q)]), float(q)) for q in grid[0])
     for k in (0, 1):
         best = (np.inf,)
         for q in grid[k]:
             T = routes._relative(names[k], float(q))
             for p in grid[k+1]:
-                g = lines_gap(runs[k, float(q)], runs[k+1, float(p)] @ T[:3, :3].T + T[:3, 3])
+                g = polyline_gap(runs[k, float(q)], runs[k+1, float(p)] @ T[:3, :3].T + T[:3, 3])
                 best = min(best, (g, float(q), float(p)))
         rows[names[k], names[k+1]] = best
     best = (np.inf,)
@@ -70,7 +133,7 @@ def digit_gaps(digit, steps=9):
         for m in grid[1][::2]:
             T = routes._relative(names[0], float(q)) @ routes._relative(names[1], float(m))
             for p in grid[2][::2]:
-                g = lines_gap(runs[0, float(q)], runs[2, float(p)] @ T[:3, :3].T + T[:3, 3])
+                g = polyline_gap(runs[0, float(q)], runs[2, float(p)] @ T[:3, :3].T + T[:3, 3])
                 best = min(best, (g, float(q), float(m), float(p)))
     rows[names[0], names[2]] = best
     return {f'{a} / {b}': [round(float(v), 3) for v in r] for (a, b), r in rows.items()}
@@ -80,7 +143,7 @@ def cross_digit(p):
     """Closest bundles of different digits in one pose, wrist bundles included."""
     X = shapes.world(p)
     owner = {n: ('j', n) if n.startswith('loom_j') else n.split('_')[1] for n in X}
-    return min((lines_gap(X[a], X[b]), a, b) for a, b in combinations(X, 2) if owner[a] != owner[b])
+    return min((polyline_gap(X[a], X[b]), a, b) for a, b in combinations(X, 2) if owner[a] != owner[b])
 
 
 def solids(modules):

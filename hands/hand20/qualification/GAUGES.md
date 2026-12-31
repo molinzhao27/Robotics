@@ -1,5 +1,7 @@
 # G1 form gauge and wide-baseline G2 centring cup
 
+All print packages remain on physical hold until actual spool/process verification (see [Kobra filament](../docs/kobra-filament.md)). The following conditional unpowered plan is not a release.
+
 **Print these after the clearance ladder and before buying metal parts. Neither gauge is powered, threaded or strong enough to carry load.** They follow the published Mosrac J1506 outline. No drive has been measured, so a good fit on G1 shows that your parts match the drawing. It says nothing yet about a delivered drive.
 
 **G2 is for the wider baseline adapter and arm only.** In nominal CAD the old cup overlaps the Slim s0.2 root by 35 mm³. Use the [Slim coupon kit](slim/README.md) for the Slim root and rear lead space. Printed cups are for fit practice only.
@@ -79,7 +81,7 @@ Keep it disconnected and unpowered, and keep practice pilots on printed `G1`/dum
 
 1. Photograph the label and confirm the revision (`SUS304` housing, `100:1` ratio on `J01506-00000 V1.0`). The vendor STEP is named DQ1508 inside.
 2. Barrel OD at three stations (`Ø16.00 +0/-0.01` requires a `0.001 mm` micrometer — `0.01 mm` calipers cannot settle it), overall reference length `(19.10)`, both ear faces, and ear spans. Note `J01506-00000 V1.0` dimensions `7.20` (untoleranced) from the **fixed front housing shoulder** (`7.30`/`8.80` are derived from the rotating output extremity `+0.10 +0.005/-0.040`) and publishes only two toleranced axial dimensions: **`5 +0/-0.07`** (front section) and **`14.8 ±0.1`** (fixed shoulder to rear seam).
-3. Ear and output hole positions. The `±0.01` circles (`Ø19.2 ±0.01`, `Ø10.20 ±0.01`) need an optical or pin method. Calipers cannot settle them.
+3. Ear and output hole positions. The `±0.01` circles (`Ø19.2 ±0.01`, `Ø10.20 ±0.01`) need an optical method while Q9 is held; pins require written Q9 and a supplier-approved capped procedure. Calipers cannot settle them.
 4. Output face OD (`Ø13.40 +0/-0.005` requires a `0.001 mm` micrometer), projection in four places (`0.10 +0.005/-0.040`), and any proud insert at the blank station.
 5. **Max screw engagement limit (`2.20 MAX`, unknown minimum — HOLD pending `Q9`):** `J01506-00000 V1.0` calls out `5×M1.6×0.35 螺纹深度2.2MAX` with **no published minimum**, and the vendor STEP runs open-through `2.40 mm` with no floor — never treat `2.20 MAX` as a confirmed bore floor or minimum usable depth. Hold pin/thread insertion on an unknown drive until written OEM clarification (`Q9`) and a supplier-approved capped procedure.
 6. Visual rear-contact inspection (`J01506-00000 V1.0` uses **First-Angle Projection**, rear view looking `-X → +X`) and lead exit/bend against the `3.15` reserve (or `1.70` Slim tail budget). **STOP / HOLD on DMM continuity, diode, ohms, or HV insulation probing** of unknown motor pads until written supplier pinout/ESD constraints (`Q6`) and a supplier-approved unpowered test method are in hand (no energization; never rely on an inferred threshold to permit probing).
@@ -103,3 +105,5 @@ python -m pytest -q verification/interface
 The [checks](../verification/interface/) measure the exported STL and STEP files against a second reading of the drawing. Ten wrong forms must fail, including a Ø15 barrel, moved or square ears, mirrored output holes and holes that are too deep. The original dummy must fail as an OEM form too. Set `J1506_STEP` to your own downloaded vendor STEP for a direct comparison. That file is not stored here.
 
 Sources: [Mosrac J01506-00000 V1.0](https://www.mosrac.com/uploads/pdf/mosrac-j1506-motor-catalog.pdf), [NBK SNZCXS-M1.6](https://www.nbk1560.com/en-US/products/specialscrew/nedzicom/miniaturescrew/SNZCXS/SNZCXS-M1.6/). The NBK values were read from search excerpts of its pages because its PDF refused the download. Confirm them when ordering.
+
+The outline checker also includes the published front-section and shoulder-to-rear-seam bands. The output screw engagement cap is a separate Q9 hold, not a measured thread-depth acceptance band; `--log` remains incomplete until the hold has separate evidence. Do not probe a motor to complete this row.

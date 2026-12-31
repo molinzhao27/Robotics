@@ -484,6 +484,11 @@ class Front(Case):
              "glb_sha256": hashlib.sha256(b"organic").hexdigest()}])
         self.refused("older joint axes")
 
+    def test_filename_and_render_record_must_agree(self):
+        # The sidecar and GLB are valid, but the image cannot prove the named look.
+        picture(self.root, "mechanical_neutral_portrait", ["organic"])
+        self.refused("render filename disagrees with render record exports")
+
     def test_contour_is_kept_apart(self):
         for name in ("CONTOUR.md", "config/layout.json", "contourcad/build.py"):
             put(self.root, f"dist/contour/{name}", "{}")
@@ -1152,6 +1157,41 @@ class WorkingHandDelivery(unittest.TestCase):
         r_errs2 = check.check_r120_only(self.root, self.config)
         self.assertTrue(any("pre-v39 print library" in e for e in r_errs2), r_errs2)
         pmf.write_text(pmf_orig, encoding="utf-8")
+
+    def test_resealed_working_mesh_cannot_disagree_with_manifest(self):
+        folder = self.root / "dist/slim/working"
+        path = folder / "stl/part.stl"
+        path.write_text("solid other\nendsolid other\n")
+        sums = "".join(
+            f"{check.sha256(p)}  {p.relative_to(folder).as_posix()}\n"
+            for p in sorted(folder.rglob("*")) if p.is_file() and p.name != "SHA256SUMS"
+        )
+        (folder / "SHA256SUMS").write_text(sums)
+        errors = check.check_working_hand(self.root, self.config)
+        self.assertTrue(any("mesh hash differs from manifest" in error for error in errors), errors)
+
+    def test_resealed_working_part_swap_does_not_prove_parent_lineage(self):
+        folder = self.root / "dist/slim/working"
+        manifest_path = folder / "manifest.json"
+        proof_path = folder / "working_hand.json"
+        manifest = json.loads(manifest_path.read_bytes())
+        proof = json.loads(proof_path.read_bytes())
+        for part in ("bare_part_000", check.WORKING_CUPS[0]):
+            with self.subTest(part=part):
+                altered = json.loads(json.dumps(manifest))
+                row = next(row for row in altered["parts"] if row["name"] == part)
+                row["stl_sha256"] = "f" * 64
+                manifest_path.write_text(json.dumps(altered))
+                proof["manifest_sha256"] = check.sha256(manifest_path)
+                proof_path.write_text(json.dumps(proof))
+                # Keep the proof's declared counts and internal file manifest consistent.
+                sums = "".join(
+                    f"{check.sha256(path)}  {path.relative_to(folder).as_posix()}\n"
+                    for path in sorted(folder.rglob("*")) if path.is_file() and path.name != "SHA256SUMS"
+                )
+                (folder / "SHA256SUMS").write_text(sums)
+                errors = check.check_r120_only(self.root, self.config)
+                self.assertTrue(any(part in error and "parent" in error for error in errors), errors)
 
     def test_readypack258_positive_r120_binding_yoke_links_kit8_exclusion_and_relocation(self):
         import package  # noqa: E402

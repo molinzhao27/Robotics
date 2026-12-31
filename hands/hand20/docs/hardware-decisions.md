@@ -60,7 +60,7 @@ For the flexible bend strip, [Anycubic lists TPU 95A for single-material printin
 | Passive practice | Printed rotor/arm | M3 fasteners, no motor |
 
 > [!WARNING]
-> A `5 mm` screw in a Slim/R120 L8 one-piece root reaches ~`3.9 mm` into the motor. The published drawing allows `2.20 mm` max, and the vendor STEP shows through-holes into the reducer with no stop. Verify actual usable thread depth on a physical sample (`Q9`) before fitting screws.
+> A `5 mm` screw in a Slim/R120 L8 one-piece root reaches ~`3.9 mm` into the motor. The drawing calls out `2.20 MAX`; treat it only as a conservative maximum engagement design limit pending written Q9. The vendor STEP shows through-holes with no floor, not proof of usable thread depth. No insertion into an unknown sample until Q9 and a supplier-approved capped procedure.
 
 Ear screws are [SNZCXS-M1.6-4](https://www.nbk1560.com/en-US/products/specialscrew/nedzicom/miniaturescrew/SNZCXS/SNZCXS-M1.6/). Mosrac publishes no tightening torque for the drive.
 

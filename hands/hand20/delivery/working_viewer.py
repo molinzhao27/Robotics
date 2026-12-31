@@ -120,13 +120,20 @@ class Payloads(HTMLParser):
 
 
 def sections(spec):
-    """Pin geometry, joint values, routing, guards and samples independently of page formatting."""
+    """Pin geometry, routing, samples and safety disclosures independently of page formatting."""
     sk = spec["skeleton"]
     motion = sk["motion"]
-    items = {k: spec[k] for k in ("parts", "meshes", "wireRig")}
+    items = {k: spec[k] for k in ("parts", "meshes", "wireRig", "notes")}
     items.update(poses=sk["poses"], kinematics={k: v for k, v in sk.items() if k not in ("poses", "motion")},
                  guards=[p["guard"] for p in motion["paths"]], samples=motion["samples"])
     return {name: digest(canonical(value)) for name, value in items.items()}
+
+
+def check_sections(spec, contract):
+    actual = sections(spec)
+    require(actual.keys() == contract["sections"].keys(), "wrong set of reviewed viewer sections")
+    for name, stamp in actual.items():
+        require(contract["sections"][name] == stamp, f"changed viewer {name}")
 
 
 def check_motion(sk, source, contract):
@@ -178,8 +185,7 @@ def verified_poses(path: Path, root: Path, config: dict) -> tuple[str, ...]:
                 and len(meshes) == 317 and len(rig["bundles"]) == 15 and rig["curve"] == "g1-midpoint-v1",
                 "wrong parts, meshes or live wire rig")
         check_motion(spec["skeleton"], source, contract)
-        for name, stamp in sections(spec).items():
-            require(contract["sections"][name] == stamp, f"changed viewer {name}")
+        check_sections(spec, contract)
         require(page.receipts() == contract["geometry"], "changed geometry payloads")
         require(page.runtime() == contract["runtime"], "changed playback runtime")
     except (AttributeError, IndexError, KeyError, TypeError, RecursionError, OverflowError, AssertionError) as exc:

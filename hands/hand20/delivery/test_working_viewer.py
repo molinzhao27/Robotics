@@ -44,6 +44,33 @@ class ContractTests(unittest.TestCase):
         for flag in ("motor_approval", "load_qualified", "physical_release", "strict_pad_qualified"):
             self.assertIs(source[flag], False)
 
+    def test_reviewed_disclosures_are_pinned(self):
+        root = Path(__file__).resolve().parents[1]
+        contract = json.loads(viewer.CONTRACT.read_text(encoding="utf-8"))
+        notes = json.loads((root / "viewer/notes-working.json").read_text(encoding="utf-8"))
+        notes["stack"] = json.loads((root / "viewer/notes-slim.json").read_text(encoding="utf-8"))["stack"]
+        notes["risks"].append(dict(id="curl", title="The fingertip cups limit folding", view="screws",
+                                  joints=["little_spread", "little_mcp", "little_pip", "little_dip"],
+                                  body="With the little knuckle at 95°, the joint screen limits the middle and end joints to about 78° and 61° to protect the space around the drive."))
+        notes["facts"] = [
+            ["Mount", "−120°", "physical thumb roll with 8° lift"],
+            ["Parts", "416", "391 rigid bodies and components plus 25 cable bundles"],
+            ["Joints", "20", "one drive per joint"],
+            ["Staged moves", "56", "44 native routes and 12 display paths, each available in either direction"],
+            ["Source", contract["source"]["manifest"][:10], "neutral mesh manifest, wire bank " + contract["source"]["wires"][:8]],
+        ]
+        spec = {"parts": [], "meshes": [], "wireRig": {}, "notes": notes,
+                "skeleton": {"poses": {}, "motion": {"paths": [], "samples": []}}}
+        synthetic_contract = {"sections": viewer.sections(spec)}
+        synthetic_contract["sections"]["notes"] = contract["sections"]["notes"]
+        viewer.check_sections(spec, synthetic_contract)
+        for changed in ("disclaimer", "risks"):
+            with self.subTest(changed=changed):
+                forged = json.loads(json.dumps(spec))
+                forged["notes"][changed] = "Powered operation approved" if changed == "disclaimer" else []
+                with self.assertRaisesRegex(ValueError, "changed viewer notes"):
+                    viewer.check_sections(forged, synthetic_contract)
+
     def test_payload_must_be_active_and_unique(self):
         tag = '<script id="spec" type="application/json">{}</script>'
         for html in ("<!--" + tag + "-->", "<template>" + tag + "</template>", tag * 2,
@@ -183,6 +210,7 @@ def exercise(root, proof):
             ("source_allowlist", "source.allowlist_sha256", "0" * 64, "416 source"),
             ("source_inventory", "source.inventory_sha256", "0" * 64, "416 source"),
             ("source_motor", "source.motor_approval", 0, "416 source"),
+            ("unsafe_disclaimer", "notes.disclaimer", "Powered operation approved", "changed viewer notes"),
             ("source_load", "source.load_qualified", True, "416 source"),
             ("source_physical", "source.physical_release", True, "416 source"),
             ("source_pad", "source.strict_pad_qualified", True, "416 source"),

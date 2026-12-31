@@ -1,4 +1,5 @@
 """python3 -m unittest delivery/test_package.py    (in hands/hand20)"""
+import hashlib
 import json
 import sys
 import tempfile
@@ -112,6 +113,56 @@ class PortablePackage(unittest.TestCase):
         ok, _, errs = package.create(self.root, self.top / "bad.zip", self.config)
         self.assertFalse(ok)
         self.assertIn("plater_name", "\n".join(errs))
+
+    def test_source_link_free_r120_cad_zip_is_refused_before_creation(self):
+        config = dict(self.config, source_links=False)
+        self.assertTrue(build.build(self.root, config, draft=False)[0])
+        out = self.top / "no-source.zip"
+        ok, _, errors = package.create(self.root, out, config)
+        self.assertFalse(ok)
+        self.assertIn("source_links=true", "\n".join(errors))
+        self.assertFalse(out.exists())
+
+    def test_package_manifest_metadata_must_match_payload(self):
+        self.assertTrue(build.build(self.root, self.config, draft=False)[0])
+        out = self.top / "hand20.zip"
+        self.assertTrue(package.create(self.root, out, self.config)[0])
+        manifest_name = "hand20/PACKAGE.json"
+        checksums_name = "hand20/PACKAGE.SHA256SUMS"
+
+        def wrong_file_digest(manifest):
+            manifest["files"][0]["sha256"] = "0" * 64
+
+        def wrong_working_count(manifest):
+            manifest["working_hand"]["parts"] = 999
+
+        mutations = {
+            "file_count": lambda m: m.update(file_count=0),
+            "total_bytes": lambda m: m.update(total_bytes=0),
+            "files": wrong_file_digest,
+            "working_hand": wrong_working_count,
+            "draft": lambda m: m.pop("draft"),
+            "source_links": lambda m: m.update(source_links="true"),
+        }
+        for field, mutate in mutations.items():
+            with self.subTest(field=field):
+                bad = self.top / f"bad-{field}.zip"
+                with zipfile.ZipFile(out) as zin, zipfile.ZipFile(bad, "w") as zout:
+                    manifest = json.loads(zin.read(manifest_name))
+                    mutate(manifest)
+                    payload = (json.dumps(manifest, sort_keys=True) + "\n").encode()
+                    digest = hashlib.sha256(payload).hexdigest()
+                    sums = zin.read(checksums_name).decode().splitlines()
+                    sums = [f"{digest}  PACKAGE.json" if line.endswith("  PACKAGE.json") else line
+                            for line in sums]
+                    for info in zin.infolist():
+                        data = (payload if info.filename == manifest_name else
+                                ("\n".join(sums) + "\n").encode() if info.filename == checksums_name else
+                                zin.read(info))
+                        zout.writestr(info, data)
+                ok, _, errs, _ = package.verify(bad, self.config, require_release=True)
+                self.assertFalse(ok)
+                self.assertIn(field, "\n".join(errs))
 
     def test_private_path_and_traversal_rejected(self):
         put(self.root, "docs/architecture.md", f"# Leak\n{HOME}\n")

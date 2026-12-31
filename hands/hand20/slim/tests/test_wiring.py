@@ -187,6 +187,30 @@ def test_tap_rows_share_a_motor_back_without_overlap():
         assert min(routes.box_gap(*r) for r in rows) > .3
 
 
+def test_polyline_gap_distinguishes_segment_interior_from_samples():
+    a = np.array([[[-.14975, 0, 0], [.44925, 0, 0]]])
+    b = np.array([[[0, -.14975, .64], [0, .44925, .64]]])
+    assert check.polyline_gap(a, b) == pytest.approx(.01, abs=1e-12)
+    assert check.lines_gap(a, b) > .04  # historical sampling misses the segment interior
+    assert check.polyline_gap(b, a) == pytest.approx(.01, abs=1e-12)
+    assert check.polyline_gap(a[:, ::-1], b) == pytest.approx(.01, abs=1e-12)
+
+
+@pytest.mark.parametrize('a,b,want', [
+    ([[0, 0, 0], [1, 0, 0]], [[.5, 1, 0], [2, 1, 0]], .37),
+    ([[0, 0, 0], [0, 0, 0]], [[1, 0, 0], [2, 0, 0]], .37),
+    ([[0, 0, 0], [1, 0, 0]], [[2, 0, 0], [2, 2, 0]], .37),
+])
+def test_polyline_gap_parallel_degenerate_and_endpoint(a,b,want):
+    assert check.polyline_gap(np.array([a]), np.array([b])) == pytest.approx(want, abs=1e-12)
+
+
+def test_polyline_gap_keeps_strands_separate():
+    a = np.array([[[0, 0, 0], [0, 1, 0]], [[10, 0, 0], [10, 1, 0]]])
+    b = np.array([[[5, 0, 0], [5, 1, 0]]])
+    assert check.polyline_gap(a, b) == pytest.approx(4.37, abs=1e-12)
+
+
 @pytest.mark.parametrize('digit', feeds.PORTS)
 def test_bundles_of_one_digit_stay_apart(digit):
     assert min(v[0] for v in check.digit_gaps(digit, steps=5).values()) > .35

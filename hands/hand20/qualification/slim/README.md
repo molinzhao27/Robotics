@@ -31,7 +31,7 @@ You also need calipers, feeler gauges and a straight steel rule. A print is not 
 Correct for the measured key and gauge heights. If you cannot tell these apart, do not go on.
 
 ## 2. Measure the motor
-Keep it disconnected. Do not turn the output, clamp the ears or pull on wires.
+Keep it disconnected. Do not turn the output, clamp the ears or pull on wires. Real sample seating and any lead movement remain **HOLD** until written supplier handling and captive-lead constraints are known; use the inert full-envelope dummy until then. Never force, flatten, cut or presume a soldered joint or pinout. No electrical probing or thread insertion without Q6/Q9-approved methods.
 
 1. Stand the motor output down in `cup_trial`. It must drop in freely and rest on the fixed rim. If it binds, reprint with a larger `--barrel-bore`.
 2. Lower `tail_gauge` over the back until all four ears touch. Line the ears up evenly between the side notches. The double notch marks +Z, the side with no output hole.
@@ -50,7 +50,7 @@ python lead_budget.py --height 12.03 --rear 1.72 --lead 0.55 --bound 0.08
 | Leads leave the back | one layer, inside the 12 wide gate |
 | Leads and plug seen from the back | inside the Ø16 barrel outline, or the motor cannot enter its seat |
 
-If it fails, the command prints the rear space the motor needs. Send that to the contract owner. At the old 3.15 the finger row grows to about 99.6. Do not squash or sharply bend a lead to pass. **A bare motor cannot prove the 0.50 solder joint.** Repeat with the real joint and insulation in place.
+If it fails, the command prints the rear space the motor needs. Send that to the contract owner. At the old 3.15 the finger row grows to about 99.6. Do not squash or sharply bend a lead to pass. **A bare motor cannot prove the 0.50 solder joint.** Repeat only with the actual supplier-approved termination and insulation; no speculative soldering. The axial budget does not qualify radial clearance, the lead route or power.
 
 ## 3. Check the root
 Turn `tail_gauge` over, rails down, and lower the motor in back first until the ears rest on it, output up. This is also how it enters the metal seat.
@@ -62,7 +62,7 @@ Turn `tail_gauge` over, rails down, and lower the motor in back first until the 
 No screws in this step. The printed recesses have a cone below them, so a screw sits at the wrong depth. For the metal root, measure each screw and the floor under its head: length minus floor must be **1.70 to 2.00**.
 
 ## 4. Practise the cup
-Set the root by hand, slide the cup on from +X until it stops on the fixed rim, and check that a Ø3 driver reaches all five holes. Pull it straight off. It must never stay on when anything turns.
+Practise the cup only on the inert dummy. Any real motor screw insertion remains HOLD pending Q9. The Ø3 access gauge is this legacy cup’s CAD screen, not proof of canonical R120 CMC access. Set the dummy root by hand, slide the cup on from +X until it stops on the fixed rim, and check the gauge reaches all five holes. Pull it straight off. It must never stay on when anything turns.
 
 | Machined cup, worst root shift | mm |
 |---|---:|
@@ -70,7 +70,7 @@ Set the root by hand, slide the cup on from +X until it stops on the fixed rim, 
 | Sideways | 0.07 |
 | Pushed toward the neck | 0.21, no better than the screw holes alone |
 
-**So hold the neck gently back toward the closed side while starting the screws.** The 14 wide neck leaves the cup open there. The printed cup is for practice only, its shift is up to 0.83. The cup centres the output side, not the motor in its seat.
+**On the inert dummy, the reference procedure holds the neck gently back toward the closed side while starting the dummy screws.** The 14 wide neck leaves the cup open there. The printed cup is for practice only, its shift is up to 0.83. The cup centres the output side, not the motor in its seat.
 
 ## What was checked in CAD
 * `tail_gauge` rests on the ears with no overlap, lifts straight off, and passes four 0.80 wires on 0.50 joints with 0.40 left.

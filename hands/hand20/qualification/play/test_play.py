@@ -320,8 +320,8 @@ def test_calculator_negative_controls_and_case_flex_rejection():
     assert r_mid["modes"]["tilt_y"]["verdict"] == "inconclusive"
 
     # Axial free-play separation
-    ax_dummy = [_mk_row("rigid_dummy", "axial", i, 0.020, 0.020, -0.020, -0.020, R=0.0) for i in range(1, 4)]
-    ax_sample = [_mk_row("j1506", "axial", i, 0.045, 0.020, -0.045, -0.020, R=0.0) for i in range(1, 4)]
+    ax_dummy = [_mk_row("rigid_dummy", "axial", i, 0.020, 0.020, -0.020, -0.020, R=0.0) for i in range(1, 6)]
+    ax_sample = [_mk_row("j1506", "axial", i, 0.045, 0.020, -0.045, -0.020, R=0.0) for i in range(1, 6)]
     r_ax = calc.analyze_rows(ax_dummy + ax_sample)
     assert r_ax["modes"]["axial"]["j1506"]["mean_rel_axial_pp_mm"] == pytest.approx(0.050, abs=1e-4)
 

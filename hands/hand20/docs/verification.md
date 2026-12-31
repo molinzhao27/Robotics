@@ -2,12 +2,14 @@
 
 All results below are **nominal digital CAD, FEA, thermal, and simulation checks on HAND20 R120 L8**. **No physical hardware is available, and nothing has been printed, bought, measured, or powered yet.** First fit is a supported, stationary, disconnected inspection only; nothing here grants print clearance, machining approval, load rating, motor approval, or powered operation.
 
+The source checkout does not contain the generated neutral `dist/` exports or the complete external pickup replay archive. Checking sealed bytes verifies evidence identity, not a new collision or dynamics run.
+
 ## 1. Motion clearance (primary 416 working hand and 443 Plate)
 
 * **Working 416 motion program (sealed):** `44` native + `12` display = `56` paths (`112` directions, `474` waypoints, `922` samples, `336/336` signed timing cases, `88/88` native viewer directions) verified against frozen R120 L8 geometry and wire bank (`0ba8aacb2a20a409`). See [working-program.md](working-program.md).
 * **Plate 443 native clearance (sealed):** `20/20` hinges, `44/44` native paths, `88/88` ordered readbacks, `408` waypoint samples, `176` signed direction/offset cases, `14` negative controls blocked, and `19` mutation/identity tests rejected.
 * **Mandatory routing and pose boundaries:**
-  * **No direct fist shortcuts:** all six direct fist shortcuts collide at the `75%` sample. Route through `fold` (`via_fold`) and named terminal pad permissions only, stopping at contact.
+  * **No direct fist shortcuts:** all seven sampled direct fist shortcuts in Working 416 and all six in Plate 443 collide at the `75%` sample. Route through `fold` (`via_fold`) and named terminal pad permissions only, stopping at contact.
   * **`round_ok` (`81.305°` thumb pitch) is display-only:** exceeds the strict `80°` contact limit; `open>round_ok` stages through `ready_ok` (no shortcut, not verified physical contact).
   * **Manual passive dry-fit is separate:** move thumb first with fingers straight, then curl fingers, stop at first touch — never use passive posing for motor control.
 

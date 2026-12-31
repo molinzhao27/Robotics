@@ -118,6 +118,9 @@ def collect(root: Path, config: dict) -> tuple[list[tuple[str, Path]], list[str]
     """Return ([(rel_posix, abs_path), ...], errors) for the curated portable subset."""
     root = root.resolve()
     dist = root / "dist"
+    if (not config.get("source_links", True) and config.get("profile") == "slim"
+            and (root / config.get("variants", "dist/slim")).is_dir()):
+        return [], ["R120 L8 portable CAD package requires source_links=true to retain canonical profile/wire evidence; standalone HTML remains browseable"]
     errors, _ = check.check(root, config, sums=True)
     if errors:
         return [], errors
@@ -175,6 +178,24 @@ def _zipinfo(arcname: str) -> zipfile.ZipInfo:
     return info
 
 
+def _working_metadata(root: Path, config: dict) -> dict | None:
+    """Derive package metadata from the included working-hand proof, not a claim."""
+    wh_dir = root / (config.get("working_hand") or {}).get("folder", "dist/slim/working")
+    wh_proof_path = wh_dir / "working_hand.json"
+    if not wh_proof_path.is_file():
+        return None
+    wh_proof = json.loads(wh_proof_path.read_text(encoding="utf-8"))
+    if not isinstance(wh_proof, dict) or not isinstance(wh_proof.get("parents") or {}, dict):
+        raise ValueError("working_hand.json must contain an object with parent metadata")
+    return {
+        "variant": wh_proof.get("variant"),
+        "parts": wh_proof.get("parts"),
+        "manifest_sha256": wh_proof.get("manifest_sha256"),
+        "bare_manifest_sha256": (wh_proof.get("parents") or {}).get("bare_manifest_sha256"),
+        "plate_manifest_sha256": (wh_proof.get("parents") or {}).get("plate_manifest_sha256"),
+    }
+
+
 def create(root: Path, out: Path, config: dict, allow_draft: bool = False, root_name: str = "hand20") -> tuple[bool, dict, list[str]]:
     """Create a deterministic portable zip archive. Never marks a draft as a release."""
     root = root.resolve()
@@ -227,18 +248,7 @@ def create(root: Path, out: Path, config: dict, allow_draft: bool = False, root_
         else:
             records.append({"path": rel, "bytes": path.stat().st_size, "sha256": sha256(path)})
 
-    wh_dir = root / (config.get("working_hand") or {}).get("folder", "dist/slim/working")
-    wh_proof_path = wh_dir / "working_hand.json"
-    working_meta = None
-    if wh_proof_path.is_file():
-        wh_proof = json.loads(wh_proof_path.read_text(encoding="utf-8"))
-        working_meta = {
-            "variant": wh_proof.get("variant"),
-            "parts": wh_proof.get("parts"),
-            "manifest_sha256": wh_proof.get("manifest_sha256"),
-            "bare_manifest_sha256": (wh_proof.get("parents") or {}).get("bare_manifest_sha256"),
-            "plate_manifest_sha256": (wh_proof.get("parents") or {}).get("plate_manifest_sha256"),
-        }
+    working_meta = _working_metadata(root, config)
     manifest = {
         "schema": SCHEMA,
         "draft": draft,
@@ -341,6 +351,11 @@ def verify(archive_path: Path, config: dict, require_release: bool = False) -> t
                     return False, {}, [f"{MANIFEST} or {PKG_SUMS} is missing from archive"], notes
 
                 manifest = json.loads(m_path.read_text(encoding="utf-8"))
+                if not isinstance(manifest, dict):
+                    return False, {}, [f"{MANIFEST} must be an object"], notes
+                for flag in ("draft", "source_links"):
+                    if type(manifest.get(flag)) is not bool:
+                        errors.append(f"{MANIFEST} {flag} must be a boolean")
                 if manifest.get("schema") != SCHEMA:
                     errors.append(f"{MANIFEST} schema is not {SCHEMA}")
                 if manifest.get("root_name") != root_name:
@@ -357,6 +372,22 @@ def verify(archive_path: Path, config: dict, require_release: bool = False) -> t
                     if listed.get(rel) != actual.get(rel):
                         state = "not listed" if rel not in listed else "missing" if rel not in actual else "changed"
                         errors.append(f"{rel}: {state} vs {PKG_SUMS}")
+
+                # The archive checksum file and its human-facing manifest must agree.
+                # This verifies consistency, not the identity of an external signer.
+                expected_records = [
+                    {"path": rel, "bytes": (relocated / rel).stat().st_size, "sha256": digest}
+                    for rel, digest in sorted(actual.items()) if rel != MANIFEST
+                ]
+                if manifest.get("files") != expected_records:
+                    errors.append(f"{MANIFEST} files disagree with the extracted payload")
+                if type(manifest.get("file_count")) is not int or manifest["file_count"] != len(expected_records):
+                    errors.append(f"{MANIFEST} file_count disagrees with the extracted payload")
+                expected_bytes = sum(row["bytes"] for row in expected_records)
+                if type(manifest.get("total_bytes")) is not int or manifest["total_bytes"] != expected_bytes:
+                    errors.append(f"{MANIFEST} total_bytes disagrees with the extracted payload")
+                if manifest.get("working_hand") != _working_metadata(relocated, config):
+                    errors.append(f"{MANIFEST} working_hand disagrees with the included proof")
 
                 check_cfg = dict(config, source_links=bool(manifest.get("source_links", True)))
                 check_errors, check_notes = check.check(relocated, check_cfg, sums=True)

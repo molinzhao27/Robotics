@@ -28,7 +28,7 @@ The primary interactive and mechanical reference is the **416-part working hand*
 
 * **Thumb architecture (R120 L8).** Opposition and CMC axes and motors stay fixed (`thumb_opposition`, `thumb_cmc`, `thumb_mcp`, `thumb_ip`). Only **`thumb_cmc_yoke`** changes structurally into a single canted, re-clocked `17-4PH H900` machined carrier (`+8°` lift before the MCP offset, `-120°` roll at the MCP seat, preserving the factory root screw pattern and seat, with `0.65 mm` rear web setback and `5.95 mm` `+Z` corner). All 15 PETG printed mechanism parts keep their same local meshes.
 * **Warm-white structural finish.** Warm-white `#E6E5E0` is applied to 40 named structural parts and the 5 fingertip pads, while retaining all purchased motors, fasteners, inserts, board, and wires in engineering colors and preserving all underlying materials and processes.
-* **Named poses and motion boundaries.** Canonical R120 L8 motion checks cover staged paired paths on the primary **416 working hand** (`44` native + `12` display = `56` paths, [working-program.md](docs/working-program.md)) and **443 Plate** (`44` native paths). Independent thumb jogs in either CMC direction can put wire through metal ([cmc_interference](verification/cmc_interference/README.md)) — use staged paired paths only, never treat manual sliders as interlocked or checked playback. All six direct fist shortcuts collide at the `75%` sample; route through `fold` (`via_fold`) and stop at contact. **`round_ok`** (`81.305°` thumb pitch) is a viewer-only display pose staged through `ready_ok` (no shortcut, not physical contact). **Nominal digital geometry only — not motor commands, not load or contact-force proofs.**
+* **Named poses and motion boundaries.** Canonical R120 L8 motion checks cover staged paired paths on the primary **416 working hand** (`44` native + `12` display = `56` paths, [working-program.md](docs/working-program.md)) and **443 Plate** (`44` native paths). Independent thumb jogs in either CMC direction can put wire through metal ([cmc_interference](verification/cmc_interference/README.md)) — use staged paired paths only, never treat manual sliders as interlocked or checked playback. All seven sampled direct fist shortcuts in Working 416 and all six in Plate 443 collide at the `75%` sample; route through `fold` (`via_fold`) and stop at contact. **`round_ok`** (`81.305°` thumb pitch) is a viewer-only display pose staged through `ready_ok` (no shortcut, not physical contact). **Nominal digital geometry only — not motor commands, not load or contact-force proofs.**
 
 ### Variants (all share the same R120 L8 thumb mount)
 
@@ -77,5 +77,7 @@ python3 -B -m tools.working_program validate --proof verification/working416
 ```
 
 ## More
+
+[Independent engineering review and regression results (2026-12-31)](docs/review-2026-12-31.md)
 
 [STATUS](STATUS.md) · [Verification](docs/verification.md) · [First prints](docs/first-print.md) · [Kobra filament](docs/kobra-filament.md) · [Build sequence](docs/build-sequence.md) · [Hardware decisions](docs/hardware-decisions.md) · [Working 416 program](docs/working-program.md) · [Thermal study](engineering/thermal/README.md) · [Source rebuild](docs/reproduce.md) · [Slim architecture](slim/architecture/contract.md) · [Electronics](electronics/README.md) · [Factory leads](electronics/factory-leads.md)

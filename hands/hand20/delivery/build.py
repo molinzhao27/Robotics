@@ -123,6 +123,10 @@ class Release:
             if len(hits) != 1:  # a line-up, or a view that belongs to no single covering
                 lead.append(path)
             else:
+                shown = {e.get("variant") for e in record["exports"]}
+                if shown != {hits[0]}:
+                    self.need(f"{path.relative_to(self.root).as_posix()}: render filename disagrees with render record exports")
+                    continue
                 looks[hits[0]].append(path)
 
         def rank(path):
