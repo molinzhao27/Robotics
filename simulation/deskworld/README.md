@@ -8,19 +8,20 @@ A simulated desk for the Deskarm: the arm clamped to the edge, a MacBook, and wh
 </p>
 
 ```sh
-uv run python -m deskworld.live --open     # http://127.0.0.1:8777
+uv run python -m deskworld.live --open                       # http://127.0.0.1:8777
+uv run python -m deskworld.live --project hand20 --open      # start on a specific project
 ```
 
-Run these commands from `simulation/deskworld`. The simulator includes its own copy of [Deskarm Talon V1](../../arms/deskarm/README.md). The three hand previews use the same local server.
+Run these commands from `simulation/deskworld`. One server runs all four live MuJoCo projects at `http://127.0.0.1:8777/`. Switch between them in-app, pass `--project <id>`, or open a `?project=` link directly. The simulator includes its own copy of [Deskarm Talon V1](../../arms/deskarm/README.md).
 
-| Local page | Model |
-| --- | --- |
-| [Desk and arm](http://127.0.0.1:8777/) | Interactive Talon with its claw |
-| [Motion studio](http://127.0.0.1:8777/hardware.html) | Current hand, earlier ten pulls and 19 joint controls |
-| [Personal hand](http://127.0.0.1:8777/personal.html) | Earlier five-pull hand mounted on Talon |
-| [AmazingHand](http://127.0.0.1:8777/amazing.html) | Five-finger palm-servo study on Talon |
+| Project | Local link | Model |
+| --- | --- | --- |
+| `talon` | [http://127.0.0.1:8777/](http://127.0.0.1:8777/) | Deskarm Talon V1 — interactive desk, MacBook, movable objects, claw |
+| `hand20` | [/?project=hand20](http://127.0.0.1:8777/?project=hand20) | HAND20 Slim R120 L8 — 20-DOF direct-drive right hand, 11 poses, coupled-limit warnings |
+| `personal` | [/?project=personal](http://127.0.0.1:8777/?project=personal) | Personal Right Hand — 19-DOF tendon hand from `hand.zip`, 7 poses, bottle guide |
+| `amazing-hand` | [/?project=amazing-hand](http://127.0.0.1:8777/?project=amazing-hand) | AmazingHand 5F 3S + Wrist — 12-DOF open-chain hand + 2-DOF wrist, 9 poses, removable palm shells |
 
-The hand pages preview motion and geometry. They do not measure grip or command motors.
+The hand projects simulate motion, poses, and joint limits in MuJoCo. They do not measure grip or command real motors.
 
 - **Drag the claw** to move the arm. Hold Shift, or use the small arrows, to change height.
 - **Drag a joint's number** to turn that joint, or click it and type. Dragging the link itself works too.

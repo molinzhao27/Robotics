@@ -7,6 +7,7 @@ Lengths are metres in this file unless a name ends in _mm.
 
 from __future__ import annotations
 
+import copy
 import io
 from dataclasses import dataclass, field, replace
 from functools import cache
@@ -151,6 +152,7 @@ LOOSE = dict(contype="2", conaffinity="7", condim="4", solref="0.005 1")
 SEEN = dict(contype="0", conaffinity="0", density="0")
 
 
+@cache
 def legend(name, w, d):
     scale = 5000
     img = Image.new("RGB", (max(16, round(w * scale)), max(16, round(d * scale))), (24, 24, 26))
@@ -300,7 +302,8 @@ def clears_base(s: Layout, margin=0.004):
     return not any(on_laptop(s, p, margin) for p in footprint())
 
 
-def build(s: Layout = Layout()):
+@cache
+def _arm_xml_root():
     root = ET.parse(ARM_XML).getroot()
     root.set("model", "Deskworld")
     world, asset = root.find("worldbody"), root.find("asset")
@@ -315,10 +318,16 @@ def build(s: Layout = Layout()):
     table = world.find('geom[@name="table"]')
     table.set("pos", nums([sum(DESK_X) / 2, sum(DESK_Y) / 2, -DESK_T / 2]))
     table.set("size", nums([np.ptp(DESK_X) / 2, np.ptp(DESK_Y) / 2, DESK_T / 2]))
-    asset.find('material[@name="surface"]').set("rgba", nums(s.desk_rgba))
     glob = root.find("visual/global")
     glob.set("offwidth", "1600")
     glob.set("offheight", "1200")
+    return root
+
+
+def build(s: Layout = Layout()):
+    root = copy.deepcopy(_arm_xml_root())
+    world, asset = root.find("worldbody"), root.find("asset")
+    asset.find('material[@name="surface"]').set("rgba", nums(s.desk_rgba))
     files = {}
     if s.mac:
         add_laptop(world, asset, files, s)

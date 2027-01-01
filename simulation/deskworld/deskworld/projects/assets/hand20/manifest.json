@@ -1,0 +1,1305 @@
+{
+  "schema": "deskworld.hand20.assets.v1",
+  "source": "HAND20 Slim R120 L8 Working 416-part (warm-white finish)",
+  "units": "m",
+  "total_cad_parts": 416,
+  "included_parts": 396,
+  "skipped_parts": [
+    "loom_index_dip",
+    "loom_index_mcp",
+    "loom_index_pip",
+    "loom_j1",
+    "loom_j2",
+    "loom_j3",
+    "loom_j4",
+    "loom_j5",
+    "loom_little_dip",
+    "loom_little_mcp",
+    "loom_little_pip",
+    "loom_middle_dip",
+    "loom_middle_mcp",
+    "loom_middle_pip",
+    "loom_ring_dip",
+    "loom_ring_mcp",
+    "loom_ring_pip",
+    "loom_thumb_cmc",
+    "loom_thumb_ip",
+    "loom_thumb_mcp"
+  ],
+  "mesh_count": 86,
+  "total_faces": 73610,
+  "total_raw_faces": 903734,
+  "total_bytes": 3687724,
+  "palm_bounds_m": [
+    [
+      -0.045004,
+      -0.025,
+      -0.0156
+    ],
+    [
+      0.047157,
+      0.076281,
+      0.0155
+    ]
+  ],
+  "wrist_base_bounds_m": [
+    [
+      -0.03,
+      -0.025,
+      -0.0155
+    ],
+    [
+      0.03,
+      -0.020058,
+      0.0155
+    ]
+  ],
+  "links": {
+    "palm": [
+      {
+        "file": "palm__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 14100,
+        "raw_faces": 49152,
+        "parts": 7,
+        "bytes": 705084
+      },
+      {
+        "file": "palm__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 2600,
+        "raw_faces": 39060,
+        "parts": 5,
+        "bytes": 130084
+      },
+      {
+        "file": "palm__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 2348,
+        "raw_faces": 13408,
+        "parts": 60,
+        "bytes": 117484
+      },
+      {
+        "file": "palm__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 1013,
+        "raw_faces": 14360,
+        "parts": 29,
+        "bytes": 50734
+      },
+      {
+        "file": "palm__wire_amber.stl",
+        "bucket": "wire_amber",
+        "rgba": [
+          0.82,
+          0.48,
+          0.14,
+          1.0
+        ],
+        "faces": 2196,
+        "raw_faces": 234680,
+        "parts": 5,
+        "bytes": 109884
+      },
+      {
+        "file": "palm__pcb.stl",
+        "bucket": "pcb",
+        "rgba": [
+          0.08,
+          0.26,
+          0.19,
+          1.0
+        ],
+        "faces": 582,
+        "raw_faces": 1036,
+        "parts": 1,
+        "bytes": 29184
+      }
+    ],
+    "index_spread": [
+      {
+        "file": "index_spread__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 519,
+        "raw_faces": 9212,
+        "parts": 1,
+        "bytes": 26034
+      },
+      {
+        "file": "index_spread__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "index_spread__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 416,
+        "raw_faces": 2444,
+        "parts": 10,
+        "bytes": 20884
+      },
+      {
+        "file": "index_spread__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "index_mcp": [
+      {
+        "file": "index_mcp__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1708,
+        "raw_faces": 12866,
+        "parts": 2,
+        "bytes": 85484
+      },
+      {
+        "file": "index_mcp__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "index_mcp__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2916,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "index_mcp__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "index_pip": [
+      {
+        "file": "index_pip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1825,
+        "raw_faces": 11160,
+        "parts": 2,
+        "bytes": 91334
+      },
+      {
+        "file": "index_pip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "index_pip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2880,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "index_pip__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 928,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "index_dip": [
+      {
+        "file": "index_dip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1302,
+        "raw_faces": 13846,
+        "parts": 2,
+        "bytes": 65184
+      },
+      {
+        "file": "index_dip__tip_soft.stl",
+        "bucket": "tip_soft",
+        "rgba": [
+          0.935,
+          0.925,
+          0.905,
+          1.0
+        ],
+        "faces": 760,
+        "raw_faces": 16324,
+        "parts": 1,
+        "bytes": 38084
+      },
+      {
+        "file": "index_dip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 234,
+        "raw_faces": 3720,
+        "parts": 1,
+        "bytes": 11784
+      },
+      {
+        "file": "index_dip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 168,
+        "raw_faces": 1652,
+        "parts": 7,
+        "bytes": 8484
+      }
+    ],
+    "middle_spread": [
+      {
+        "file": "middle_spread__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 519,
+        "raw_faces": 9212,
+        "parts": 1,
+        "bytes": 26034
+      },
+      {
+        "file": "middle_spread__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "middle_spread__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 416,
+        "raw_faces": 2444,
+        "parts": 10,
+        "bytes": 20884
+      },
+      {
+        "file": "middle_spread__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "middle_mcp": [
+      {
+        "file": "middle_mcp__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1738,
+        "raw_faces": 13128,
+        "parts": 2,
+        "bytes": 86984
+      },
+      {
+        "file": "middle_mcp__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "middle_mcp__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2916,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "middle_mcp__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "middle_pip": [
+      {
+        "file": "middle_pip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 2996,
+        "raw_faces": 11418,
+        "parts": 2,
+        "bytes": 149884
+      },
+      {
+        "file": "middle_pip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "middle_pip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2880,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "middle_pip__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "middle_dip": [
+      {
+        "file": "middle_dip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1170,
+        "raw_faces": 13818,
+        "parts": 2,
+        "bytes": 58584
+      },
+      {
+        "file": "middle_dip__tip_soft.stl",
+        "bucket": "tip_soft",
+        "rgba": [
+          0.935,
+          0.925,
+          0.905,
+          1.0
+        ],
+        "faces": 760,
+        "raw_faces": 17428,
+        "parts": 1,
+        "bytes": 38084
+      },
+      {
+        "file": "middle_dip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 234,
+        "raw_faces": 3720,
+        "parts": 1,
+        "bytes": 11784
+      },
+      {
+        "file": "middle_dip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 168,
+        "raw_faces": 1652,
+        "parts": 7,
+        "bytes": 8484
+      }
+    ],
+    "ring_spread": [
+      {
+        "file": "ring_spread__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 519,
+        "raw_faces": 9212,
+        "parts": 1,
+        "bytes": 26034
+      },
+      {
+        "file": "ring_spread__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "ring_spread__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 416,
+        "raw_faces": 2444,
+        "parts": 10,
+        "bytes": 20884
+      },
+      {
+        "file": "ring_spread__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "ring_mcp": [
+      {
+        "file": "ring_mcp__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 3068,
+        "raw_faces": 12844,
+        "parts": 2,
+        "bytes": 153484
+      },
+      {
+        "file": "ring_mcp__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "ring_mcp__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2916,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "ring_mcp__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "ring_pip": [
+      {
+        "file": "ring_pip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 2560,
+        "raw_faces": 11180,
+        "parts": 2,
+        "bytes": 128084
+      },
+      {
+        "file": "ring_pip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "ring_pip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2880,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "ring_pip__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "ring_dip": [
+      {
+        "file": "ring_dip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1170,
+        "raw_faces": 13804,
+        "parts": 2,
+        "bytes": 58584
+      },
+      {
+        "file": "ring_dip__tip_soft.stl",
+        "bucket": "tip_soft",
+        "rgba": [
+          0.935,
+          0.925,
+          0.905,
+          1.0
+        ],
+        "faces": 760,
+        "raw_faces": 16318,
+        "parts": 1,
+        "bytes": 38084
+      },
+      {
+        "file": "ring_dip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 234,
+        "raw_faces": 3720,
+        "parts": 1,
+        "bytes": 11784
+      },
+      {
+        "file": "ring_dip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 168,
+        "raw_faces": 1652,
+        "parts": 7,
+        "bytes": 8484
+      }
+    ],
+    "little_spread": [
+      {
+        "file": "little_spread__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 519,
+        "raw_faces": 9212,
+        "parts": 1,
+        "bytes": 26034
+      },
+      {
+        "file": "little_spread__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "little_spread__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 416,
+        "raw_faces": 2444,
+        "parts": 10,
+        "bytes": 20884
+      },
+      {
+        "file": "little_spread__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "little_mcp": [
+      {
+        "file": "little_mcp__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1178,
+        "raw_faces": 11320,
+        "parts": 2,
+        "bytes": 58984
+      },
+      {
+        "file": "little_mcp__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "little_mcp__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2916,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "little_mcp__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "little_pip": [
+      {
+        "file": "little_pip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1223,
+        "raw_faces": 9966,
+        "parts": 2,
+        "bytes": 61234
+      },
+      {
+        "file": "little_pip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "little_pip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 464,
+        "raw_faces": 2880,
+        "parts": 12,
+        "bytes": 23284
+      },
+      {
+        "file": "little_pip__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "little_dip": [
+      {
+        "file": "little_dip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1318,
+        "raw_faces": 13742,
+        "parts": 2,
+        "bytes": 65984
+      },
+      {
+        "file": "little_dip__tip_soft.stl",
+        "bucket": "tip_soft",
+        "rgba": [
+          0.935,
+          0.925,
+          0.905,
+          1.0
+        ],
+        "faces": 760,
+        "raw_faces": 15588,
+        "parts": 1,
+        "bytes": 38084
+      },
+      {
+        "file": "little_dip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 234,
+        "raw_faces": 3720,
+        "parts": 1,
+        "bytes": 11784
+      },
+      {
+        "file": "little_dip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 168,
+        "raw_faces": 1652,
+        "parts": 7,
+        "bytes": 8484
+      }
+    ],
+    "thumb_opposition": [
+      {
+        "file": "thumb_opposition__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 656,
+        "raw_faces": 5994,
+        "parts": 1,
+        "bytes": 32884
+      },
+      {
+        "file": "thumb_opposition__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "thumb_opposition__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 416,
+        "raw_faces": 2444,
+        "parts": 10,
+        "bytes": 20884
+      },
+      {
+        "file": "thumb_opposition__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "thumb_cmc": [
+      {
+        "file": "thumb_cmc__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 580,
+        "raw_faces": 5214,
+        "parts": 1,
+        "bytes": 29084
+      },
+      {
+        "file": "thumb_cmc__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "thumb_cmc__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 416,
+        "raw_faces": 2444,
+        "parts": 10,
+        "bytes": 20884
+      },
+      {
+        "file": "thumb_cmc__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 47,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2434
+      }
+    ],
+    "thumb_mcp": [
+      {
+        "file": "thumb_mcp__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 580,
+        "raw_faces": 5344,
+        "parts": 1,
+        "bytes": 29084
+      },
+      {
+        "file": "thumb_mcp__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 754,
+        "raw_faces": 11532,
+        "parts": 2,
+        "bytes": 37784
+      },
+      {
+        "file": "thumb_mcp__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 416,
+        "raw_faces": 2408,
+        "parts": 10,
+        "bytes": 20884
+      },
+      {
+        "file": "thumb_mcp__copper.stl",
+        "bucket": "copper",
+        "rgba": [
+          0.84,
+          0.58,
+          0.2,
+          1.0
+        ],
+        "faces": 48,
+        "raw_faces": 1720,
+        "parts": 1,
+        "bytes": 2484
+      }
+    ],
+    "thumb_ip": [
+      {
+        "file": "thumb_ip__warm_white.stl",
+        "bucket": "warm_white",
+        "rgba": [
+          0.902,
+          0.898,
+          0.878,
+          1.0
+        ],
+        "faces": 1160,
+        "raw_faces": 11792,
+        "parts": 2,
+        "bytes": 58084
+      },
+      {
+        "file": "thumb_ip__tip_soft.stl",
+        "bucket": "tip_soft",
+        "rgba": [
+          0.935,
+          0.925,
+          0.905,
+          1.0
+        ],
+        "faces": 760,
+        "raw_faces": 6944,
+        "parts": 1,
+        "bytes": 38084
+      },
+      {
+        "file": "thumb_ip__silver_metal.stl",
+        "bucket": "silver_metal",
+        "rgba": [
+          0.495,
+          0.5,
+          0.505,
+          1.0
+        ],
+        "faces": 234,
+        "raw_faces": 3720,
+        "parts": 1,
+        "bytes": 11784
+      },
+      {
+        "file": "thumb_ip__dark_cap.stl",
+        "bucket": "dark_cap",
+        "rgba": [
+          0.14,
+          0.15,
+          0.165,
+          1.0
+        ],
+        "faces": 168,
+        "raw_faces": 1700,
+        "parts": 7,
+        "bytes": 8484
+      }
+    ]
+  }
+}

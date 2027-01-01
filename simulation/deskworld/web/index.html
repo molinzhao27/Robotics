@@ -9,7 +9,7 @@
 <script type="importmap">{"imports": {"three": "./vendor/three.module.js"}}</script>
 <script type="module" src="app.js"></script>
 
-<canvas id="desk" aria-label="Robot arm on a desk"></canvas>
+<canvas id="desk" aria-label="Robot simulator"></canvas>
 <svg id="marks" aria-hidden="true">
   <path id="wish"></path>
   <path id="drop"></path>
@@ -19,13 +19,21 @@
     <path d="M-6 -35 L0 -41 L6 -35 M-6 35 L0 41 L6 35"></path>
   </g>
 </svg>
-<div id="joints" role="group" aria-label="Joints"></div>
+<header id="projects" role="tablist" aria-label="Projects" hidden></header>
+<div id="warn" role="alert" hidden></div>
 <nav>
+  <div id="options" hidden></div>
   <button id="reset" hidden>Reset</button>
   <div id="shapes" hidden></div>
-  <button id="plus" aria-label="Add an object" aria-expanded="false">
+  <button id="plus" aria-label="Add an object" aria-expanded="false" hidden>
     <svg viewBox="-10 -10 20 20"><path d="M-7 0H7M0 -7V7"></path></svg>
   </button>
 </nav>
+<aside id="joints" role="region" aria-label="Joints"></aside>
+<div id="bar" hidden>
+  <div id="poses" role="group" aria-label="Poses" hidden></div>
+  <span id="bar-sep" aria-hidden="true" hidden></span>
+  <div id="cameras" role="group" aria-label="Cameras" hidden></div>
+</div>
 <p id="line" role="status"></p>
 </html>

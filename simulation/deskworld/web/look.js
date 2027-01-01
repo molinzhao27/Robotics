@@ -77,35 +77,74 @@ function soft(shape, limit) {
   return crease(pos, whole, limit)
 }
 
-/** One arm link: every part merged into one plastic and one metal mesh, coloured per vertex. */
-export function link(geoms, meshes) {
-  const root = new THREE.Group(), piles = { plastic: [], metal: [] }
-  for (const g of geoms) {
-    const [r, green, b] = g.rgba, brass = r > 0.8 && green > 0.6 && b < 0.4
-    const steel = Math.max(r, green, b) - Math.min(r, green, b) < 0.08 && r > 0.21 && r < 0.5
-    const color = brass ? srgb(g.rgba) : steel ? srgb([r + 0.25, green + 0.25, b + 0.25]) : srgb(g.rgba)
-    const part = meshes.get(g.mesh).clone().applyMatrix4(poseOf(g)), n = part.attributes.position.count
-    const colors = new Float32Array(3 * n)
-    for (let i = 0; i < n; i++) color.toArray(colors, 3 * i)
-    part.setAttribute('color', new THREE.BufferAttribute(colors, 3))
-    piles[brass || steel ? 'metal' : 'plastic'].push(part)
-  }
-  const look = { plastic: [0.5, 0], metal: [0.36, 0.9] }
-  for (const [kind, parts] of Object.entries(piles)) {
-    if (parts.length) root.add(mesh(mergeGeometries(parts), paint(0xffffff, ...look[kind], { vertexColors: true })))
-  }
-  return root
-}
-
 const upright = g => g.rotateX(Math.PI / 2) // three.js turns things about Y, the simulator about Z
 
 function plain({ type, size: [a, b, c] }) {
-  if (type === 'box') return new RoundedBoxGeometry(2 * a, 2 * b, 2 * c, 4, Math.min(0.0016, a, b, c))
-  if (type === 'sphere') return new THREE.SphereGeometry(a, 48, 32)
-  if (type === 'capsule') return upright(new THREE.CapsuleGeometry(a, 2 * b, 12, 32))
-  const r = Math.min(0.0016, b / 2)
+  if (type === 'box') return new RoundedBoxGeometry(2 * a, 2 * b, 2 * c, 3, Math.min(0.0016, a, b, c))
+  if (type === 'sphere') return new THREE.SphereGeometry(a, 32, 24)
+  if (type === 'capsule') return upright(new THREE.CapsuleGeometry(a, 2 * b, 10, 24))
+  const r = Math.min(0.0016, a * 0.35, b * 0.45)
   const side = [[0, -b], [a - r, -b], [a - r * 0.3, -b + r * 0.3], [a, -b + r], [a, b - r], [a - r * 0.3, b - r * 0.3], [a - r, b], [0, b]]
-  return upright(soft(new THREE.LatheGeometry(side.map(p => new THREE.Vector2(...p)), 64)))
+  return upright(soft(new THREE.LatheGeometry(side.map(p => new THREE.Vector2(...p)), 48)))
+}
+
+/** Ensure consistent indexed geometry with only position + normal for merging. */
+function normalizeForMerge(part) {
+  for (const name of Object.keys(part.attributes)) {
+    if (name !== 'position' && name !== 'normal') part.deleteAttribute(name)
+  }
+  if (!part.attributes.normal) part.computeVertexNormals()
+  if (!part.index) {
+    const count = part.attributes.position.count
+    const idx = count > 65535 ? new Uint32Array(count) : new Uint16Array(count)
+    for (let i = 0; i < count; i++) idx[i] = i
+    part.setIndex(new THREE.BufferAttribute(idx, 1))
+  }
+  return part
+}
+
+/** One robot body: meshes and primitives merged into plastic/metal/rubber buckets, plus translucent parts. */
+export function link(geoms, meshes) {
+  const root = new THREE.Group(), piles = { plastic: [], metal: [], rubber: [] }
+  for (const g of geoms) {
+    let part
+    if (g.type === 'mesh') {
+      const src = meshes?.get(g.mesh)
+      if (!src) continue
+      part = src.clone()
+    } else if (g.type === 'box' || g.type === 'sphere' || g.type === 'cylinder' || g.type === 'capsule') {
+      part = plain(g)
+    } else {
+      continue
+    }
+    part.applyMatrix4(poseOf(g))
+    const rgba = g.rgba ?? [0.7, 0.7, 0.7, 1]
+    const [r, green, b, alpha = 1] = rgba
+    if (alpha < 0.98) {
+      const mat = paint(srgb(rgba), 0.35, 0.05, { transparent: true, opacity: alpha, depthWrite: false, side: THREE.DoubleSide })
+      root.add(mesh(part, mat, { cast: false, receive: true }))
+      continue
+    }
+    normalizeForMerge(part)
+    const hi = Math.max(r, green, b), lo = Math.min(r, green, b), sat = hi - lo
+    const brass = r > 0.78 && green > 0.55 && b < 0.4
+    const steel = sat < 0.08 && r > 0.21 && r < 0.52
+    const rubber = hi < 0.22 && sat < 0.06
+    const color = brass ? srgb(rgba) : steel ? srgb([Math.min(1, r + 0.25), Math.min(1, green + 0.25), Math.min(1, b + 0.25)]) : srgb(rgba)
+    const n = part.attributes.position.count
+    const colors = new Float32Array(3 * n)
+    for (let i = 0; i < n; i++) color.toArray(colors, 3 * i)
+    part.setAttribute('color', new THREE.BufferAttribute(colors, 3))
+    piles[(brass || steel) ? 'metal' : rubber ? 'rubber' : 'plastic'].push(part)
+  }
+  const look = { plastic: [0.48, 0], metal: [0.34, 0.88], rubber: [0.85, 0] }
+  for (const [kind, parts] of Object.entries(piles)) {
+    if (!parts.length) continue
+    const merged = parts.length === 1 ? parts[0] : mergeGeometries(parts, false)
+    if (parts.length > 1) for (const p of parts) p.dispose()
+    root.add(mesh(merged, paint(0xffffff, ...look[kind], { vertexColors: true })))
+  }
+  return root
 }
 
 /** The simulator makes a cup from a ring of flat panels. Turn that back into one round cup. */
@@ -125,13 +164,19 @@ function cup(geoms) {
       .map(([px, pz]) => new Vector3(px, 0, pz)))
     parts.push(new THREE.TubeGeometry(path, 48, 0.0048, 16).deleteAttribute('uv'))
   }
-  return mergeGeometries(parts)
+  const merged = mergeGeometries(parts, false)
+  for (const p of parts) p.dispose()
+  return merged
 }
 
-export function object(geoms) {
-  const root = new THREE.Group(), material = paint(srgb(geoms[0].rgba), 0.6)
-  if (geoms.length > 12) root.add(mesh(cup(geoms), material))
-  else for (const g of geoms) root.add(mesh(plain(g).applyMatrix4(poseOf(g)), material))
+export function object(geoms, meshes) {
+  const root = new THREE.Group(), rgba = geoms[0]?.rgba ?? [0.7, 0.7, 0.7, 1], alpha = rgba[3] ?? 1
+  const material = paint(srgb(rgba), 0.6, 0, alpha < 0.98 ? { transparent: true, opacity: alpha, depthWrite: false } : undefined)
+  if (geoms.length > 12 && geoms[0].type === 'box') root.add(mesh(cup(geoms), material))
+  else for (const g of geoms) {
+    const geo = g.type === 'mesh' ? meshes?.get(g.mesh)?.clone() : plain(g)
+    if (geo) root.add(mesh(geo.applyMatrix4(poseOf(g)), material, { cast: alpha >= 0.98 }))
+  }
   return root
 }
 
@@ -153,12 +198,13 @@ function plate(w, d, h, r, bevel, { hole, fine = 3 } = {}) {
 
 const span = g => ({ x0: g.pos[0] - g.size[0], x1: g.pos[0] + g.size[0], y0: g.pos[1] - g.size[1], y1: g.pos[1] + g.size[1], z0: g.pos[2] - g.size[2], z1: g.pos[2] + g.size[2] })
 const LEGENDS = { caps: 'caps lock', rshift: 'shift', ctrl: 'control', opt: 'option', ropt: 'option', cmd: 'command', rcmd: 'command', space: '', power: '', left: '◀', right: '▶', up: '▲', down: '▼' }
+const keyGeoCache = new Map() // `${hx}x${hy}` -> cached beveled keycap BufferGeometry
 
 /** Keys share one picture of the whole keyboard, so all of them are one draw call. */
 function keyboard(keys, field) {
   const scale = 7400, canvas = document.createElement('canvas'), c = canvas.getContext('2d')
   const w = field.x1 - field.x0, d = field.y1 - field.y0
-  canvas.width = w * scale; canvas.height = d * scale
+  canvas.width = Math.round(w * scale); canvas.height = Math.round(d * scale)
   c.fillStyle = '#17181a'; c.fillRect(0, 0, canvas.width, canvas.height)
   c.fillStyle = '#e9eaea'; c.textAlign = 'center'; c.textBaseline = 'middle'
   const caps = new THREE.BatchedMesh(keys.length, 40000, 80000, paint(0xffffff, 0.62))
@@ -167,11 +213,18 @@ function keyboard(keys, field) {
     const arrow = '◀▶▲▼'.includes(text)
     c.font = `500 ${text.length === 1 ? (arrow ? 22 : 46) : 25}px system-ui, sans-serif`
     if (text) c.fillText(text, (k.x - field.x0) * scale, (field.y1 - k.y) * scale + 2)
-    const g = plate(2 * hx, 2 * hy, 2 * hz, 0.0016, 0.0002, { fine: 1 }).translate(0, 0, -hz)
+    const cacheKey = `${Math.round(hx * 1e5)}x${Math.round(hy * 1e5)}`
+    let base = keyGeoCache.get(cacheKey)
+    if (!base) {
+      base = plate(2 * hx, 2 * hy, 2 * hz, 0.0016, 0.0002, { fine: 1 }).translate(0, 0, -hz)
+      keyGeoCache.set(cacheKey, base)
+    }
+    const g = base.clone()
     const { position } = g.attributes, uv = new THREE.Float32BufferAttribute(2 * position.count, 2)
     for (let i = 0; i < position.count; i++) uv.setXY(i, (k.x + position.getX(i) - field.x0) / w, (k.y + position.getY(i) - field.y0) / d)
     g.setAttribute('uv', uv)
     k.id = caps.addInstance(caps.addGeometry(g))
+    g.dispose()
   }
   caps.material.map = new THREE.CanvasTexture(canvas)
   caps.material.map.colorSpace = SRGBColorSpace
@@ -210,7 +263,15 @@ export function laptop(baseGeoms, lidGeoms, keys) {
   screen.rotation.x = Math.PI / 2
   screen.position.set(0, -0.0008, glass.pos[2])
   lid.add(screen)
-  return { base, lid, caps: keyboard(keys, field), show: (text, dark) => { write(canvas, text, dark); picture.needsUpdate = true } }
+  const caps = keyboard(keys, field)
+  const dispose = () => {
+    picture.dispose()
+    caps.material.map?.dispose()
+    caps.material.dispose()
+    caps.dispose()
+    for (const grp of [base, lid]) grp.traverse(o => { o.geometry?.dispose(); o.material?.dispose() })
+  }
+  return { base, lid, caps, show: (text, dark) => { write(canvas, text, dark); picture.needsUpdate = true }, dispose }
 }
 
 /** The laptop's screen: only what has been typed, newest lines last. */
@@ -221,7 +282,7 @@ function write(canvas, text, dark) {
   c.beginPath(); c.roundRect(0, 0, w, h, 22); c.fill()
   c.font = `500 ${size}px system-ui, sans-serif`
   const lines = []
-  for (const paragraph of text.split('\n')) {
+  for (const paragraph of (text || '').split('\n')) {
     let line = ''
     for (const ch of paragraph) {
       if (c.measureText(line + ch).width > w - 2 * edge) {
@@ -238,12 +299,14 @@ function write(canvas, text, dark) {
   c.textBaseline = 'middle'
   seen.forEach((l, i) => c.fillText(l, edge, edge + step * (i + 0.4)))
   c.fillStyle = dark ? '#5cc885' : '#1f7f45'
-  c.fillRect(edge + c.measureText(seen.at(-1)).width + 6, edge + step * (seen.length - 0.6) - 52, 6, 100)
+  c.fillRect(edge + c.measureText(seen.at(-1) ?? '').width + 6, edge + step * (seen.length - 0.6) - 52, 6, 100)
 }
 
-/** Fine straight grain, stretched along the desk. */
+/** Fine straight grain, stretched along the desk. Generated once per page load and cached. */
+let cachedGrain = null
 function grain() {
-  const w = 1024, h = 1024, canvas = document.createElement('canvas'), c = canvas.getContext('2d')
+  if (cachedGrain) return cachedGrain
+  const w = 512, h = 512, canvas = document.createElement('canvas'), c = canvas.getContext('2d')
   canvas.width = w; canvas.height = h
   const table = Float32Array.from({ length: 65536 }, (_, i) => { const s = Math.sin(i * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s) })
   const noise = (x, y) => {
@@ -253,8 +316,8 @@ function grain() {
   }
   const image = c.createImageData(w, h)
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-    const bend = 7 * noise(x / 330, y / 260), ring = 0.5 + 0.5 * Math.sin((y / 21 + bend) * 2)
-    const v = 236 - 13 * ring * noise(x / 200, y / 30) - 20 * noise(x / 90, y / 2.2) + 14 * noise(x / 300, y / 60)
+    const bend = 7 * noise(x / 165, y / 130), ring = 0.5 + 0.5 * Math.sin((y / 10.5 + bend) * 2)
+    const v = 236 - 13 * ring * noise(x / 100, y / 15) - 20 * noise(x / 45, y / 1.1) + 14 * noise(x / 150, y / 30)
     image.data.set([v, v - 2, v - 5, 255], 4 * (y * w + x))
   }
   c.putImageData(image, 0, 0)
@@ -262,11 +325,16 @@ function grain() {
   t.colorSpace = SRGBColorSpace
   t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping
   t.anisotropy = 16
-  return t
+  return (cachedGrain = t)
 }
 
 export function desk({ size: [x, y, z], rgba }) {
-  const g = new RoundedBoxGeometry(2 * x, 2 * y, 2 * z, 5, 0.004), { position, uv } = g.attributes
+  const g = new RoundedBoxGeometry(2 * x, 2 * y, 2 * z, 4, Math.min(0.004, x, y, z))
+  if (x <= 0.4) {
+    // Small hand bench pedestal: sleek satin matte dark neutral studio tabletop.
+    return mesh(g, paint(0x31353b, 0.7, 0.08), { cast: false })
+  }
+  const { position, uv } = g.attributes
   for (let i = 0; i < position.count; i++) uv.setXY(i, position.getX(i) / 0.62, (position.getY(i) + position.getZ(i)) / 0.5)
   return mesh(g, paint(srgb(rgba).lerp(new THREE.Color(0xffffff), 0.05).offsetHSL(0, -0.05, 0), 0.58, 0, { map: grain() }), { cast: false })
 }
@@ -274,7 +342,8 @@ export function desk({ size: [x, y, z], rgba }) {
 /** Soft dark patches where things meet the desk: a blurred picture of what is just above it. */
 export class Contact {
   constructor({ pos, size: [x, y, z] }, reach = 0.09) {
-    const target = () => new THREE.WebGLRenderTarget(1024, Math.round(1024 * y / x))
+    const h = Math.max(32, Math.round(512 * y / x))
+    const target = () => new THREE.WebGLRenderTarget(512, h)
     this.a = target(); this.b = target()
     this.eye = new THREE.OrthographicCamera(-x, x, y, -y, 0, reach)
     this.eye.position.set(pos[0], pos[1], pos[2] + z)
@@ -290,7 +359,7 @@ export class Contact {
       vertexShader: 'varying vec2 at; void main() { at = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
       fragmentShader: `uniform sampler2D map; uniform vec2 step; varying vec2 at;
         void main() { float sum = 0.0, all = 0.0;
-          for (int i = -12; i <= 12; i++) { float w = exp(-float(i * i) / 60.0); sum += w * texture2D(map, at + step * float(i)).a; all += w; }
+          for (int i = -4; i <= 4; i++) { float w = exp(-float(i * i) / 9.0); sum += w * texture2D(map, at + step * float(i)).a; all += w; }
           gl_FragColor = vec4(0.0, 0.0, 0.0, sum / all); }`,
       blending: THREE.NoBlending, depthTest: false, depthWrite: false,
     })
@@ -317,9 +386,20 @@ export class Contact {
     renderer.clear()
     renderer.render(scene, this.eye)
     scene.overrideMaterial = null
-    pass(a, b, 1.1, 0); pass(b, a, 0, 1.1); pass(a, b, 0.5, 0); pass(b, a, 0, 0.5)
+    pass(a, b, 1.35, 0)
+    pass(b, a, 0, 1.35)
     renderer.setRenderTarget(null)
     renderer.shadowMap.autoUpdate = auto
+  }
+
+  dispose() {
+    this.a.dispose()
+    this.b.dispose()
+    this.depth.dispose()
+    this.blur.dispose()
+    this.page.geometry.dispose()
+    this.sheet.geometry.dispose()
+    this.sheet.material.dispose()
   }
 }
 
@@ -337,18 +417,43 @@ export function studio(renderer, scene) {
   const bake = new THREE.PMREMGenerator(renderer)
   scene.environment = bake.fromScene(room, 0.09).texture
   bake.dispose()
+  room.traverse(o => { o.geometry?.dispose(); o.material?.dispose() })
+
   const key = new THREE.DirectionalLight(0xfffaf3)
   key.position.set(-0.1, -0.5, 1.6)
   key.target.position.set(0.35, 0, 0)
   key.castShadow = true
-  key.shadow.mapSize.set(4096, 4096)
-  key.shadow.radius = 5
-  key.shadow.normalBias = 0.0008
+  key.shadow.mapSize.set(2048, 2048)
+  key.shadow.radius = 3
+  key.shadow.normalBias = 0.0006
   key.shadow.bias = -0.0002
   Object.assign(key.shadow.camera, { left: -0.75, right: 0.85, top: 0.7, bottom: -0.6, near: 0.4, far: 3 })
   scene.add(key, key.target)
-  return dark => {
+
+  const keyDir = new Vector3(-0.45, -0.5, 1.6).normalize()
+  const fit = (center, radius) => {
+    const cx = Array.isArray(center) ? center[0] : center.x
+    const cy = Array.isArray(center) ? center[1] : center.y
+    const cz = Array.isArray(center) ? center[2] : center.z
+    const r = Math.max(radius || 0.25, 0.16)
+    const dist = Math.max(r * 2.4, 0.85)
+    key.target.position.set(cx, cy, cz)
+    key.position.set(cx + keyDir.x * dist, cy + keyDir.y * dist, cz + keyDir.z * dist)
+    const pad = r * 1.18
+    Object.assign(key.shadow.camera, {
+      left: -pad, right: pad, top: pad, bottom: -pad,
+      near: Math.max(0.05, dist - r * 2.1), far: dist + r * 2.1,
+    })
+    key.shadow.camera.updateProjectionMatrix()
+    key.target.updateMatrixWorld()
+  }
+
+  const setTheme = dark => {
     scene.environmentIntensity = dark ? 0.55 : 0.66
     key.intensity = dark ? 1.6 : 2.3
   }
+  setTheme.setTheme = setTheme
+  setTheme.fit = fit
+  setTheme.fitShadow = fit
+  return setTheme
 }

@@ -6,12 +6,15 @@ through `tick`, which limits joint speed the same way for people, agents and lea
 
 from __future__ import annotations
 
+import math
 from functools import cache
 
 import mujoco as mj
 import numpy as np
 from deskarm.geometry import (  # the frozen arm
+    CX,
     ECC,
+    FORE,
     GAP_MAX,
     GAP_MIN,
     HIGH,
@@ -19,8 +22,9 @@ from deskarm.geometry import (  # the frozen arm
     NAMES,
     POKE,
     ROUND_CENTRE,
+    SHOULDER,
     TIP,
-    frames,
+    UPPER,
     gap,
     inverse,
     opening_angle,
@@ -99,14 +103,109 @@ def hits(q, desk=True):
     return False
 
 
+def fast_frames(q):
+    """Analytical NumPy equivalent of `deskarm.geometry.frames(q)` without scipy Rotation."""
+    yaw, shoulder, elbow, pitch, roll, grip = (
+        float(q[0]), float(q[1]), float(q[2]), float(q[3]), float(q[4]), float(q[5])
+    )
+    cy, sy = math.cos(yaw), math.sin(yaw)
+    c1, s1 = math.cos(shoulder), math.sin(shoulder)
+    a2 = shoulder + elbow
+    c2, s2 = math.cos(a2), math.sin(a2)
+    a3 = a2 + pitch
+    c3, s3 = math.cos(a3), math.sin(a3)
+    cr, sr = math.cos(roll), math.sin(roll)
+    cg, sg = math.cos(grip), math.sin(grip)
+
+    b = np.array([
+        [cy, -sy, 0.0, 0.0],
+        [sy,  cy, 0.0, 0.0],
+        [0.0, 0.0, 1.0, 0.0],
+        [0.0, 0.0, 0.0, 1.0],
+    ])
+
+    u = np.array([
+        [cy * c1, -sy, -cy * s1, 0.0],
+        [sy * c1,  cy, -sy * s1, 0.0],
+        [s1,      0.0,  c1,      SHOULDER],
+        [0.0,     0.0,  0.0,     1.0],
+    ])
+
+    fx = UPPER * cy * c1
+    fy = UPPER * sy * c1
+    fz = SHOULDER + UPPER * s1
+    f = np.array([
+        [cy * c2, -sy, -cy * s2, fx],
+        [sy * c2,  cy, -sy * s2, fy],
+        [s2,      0.0,  c2,      fz],
+        [0.0,     0.0,  0.0,     1.0],
+    ])
+
+    wx = fx + FORE * cy * c2
+    wy = fy + FORE * sy * c2
+    wz = fz + FORE * s2
+    w00, w01, w02 = cy * c3, -sy, -cy * s3
+    w10, w11, w12 = sy * c3,  cy, -sy * s3
+    w20, w21, w22 = s3,      0.0,  c3
+    w = np.array([
+        [w00, w01, w02, wx],
+        [w10, w11, w12, wy],
+        [w20, w21, w22, wz],
+        [0.0, 0.0, 0.0, 1.0],
+    ])
+
+    # h = w @ T(0, ECC, 0) @ Rx(roll) @ T(0, -ECC, 0)
+    dy = ECC * (1.0 - cr)
+    dz = -ECC * sr
+    h00 = w00
+    h10 = w10
+    h20 = w20
+    h01 = cr * w01 + sr * w02
+    h11 = cr * w11 + sr * w12
+    h21 = cr * w21 + sr * w22
+    h02 = -sr * w01 + cr * w02
+    h12 = -sr * w11 + cr * w12
+    h22 = -sr * w21 + cr * w22
+    hx = wx + dy * w01 + dz * w02
+    hy = wy + dy * w11 + dz * w12
+    hz = wz + dy * w21 + dz * w22
+    h = np.array([
+        [h00, h01, h02, hx],
+        [h10, h11, h12, hy],
+        [h20, h21, h22, hz],
+        [0.0, 0.0, 0.0, 1.0],
+    ])
+
+    # hook = h @ T(CX, ECC, CZ) @ Rz(grip) @ T(-CX, -ECC, -CZ)
+    tx = CX * (1.0 - cg) + ECC * sg
+    ty = ECC * (1.0 - cg) - CX * sg
+    hook = np.array([
+        [cg * h00 + sg * h01, -sg * h00 + cg * h01, h02, hx + tx * h00 + ty * h01],
+        [cg * h10 + sg * h11, -sg * h10 + cg * h11, h12, hy + tx * h10 + ty * h11],
+        [cg * h20 + sg * h21, -sg * h20 + cg * h21, h22, hz + tx * h20 + ty * h21],
+        [0.0,                 0.0,                  0.0, 1.0],
+    ])
+
+    return {
+        "base": np.eye(4),
+        "turret": b,
+        "upper": u,
+        "fore": f,
+        "wrist": w,
+        "hand": h,
+        "hook": hook,
+    }
+
+
 def point(q, tool=GRIP):
     """Where a tool point is, in desk mm, from joint angles alone."""
-    return (frames(q)["hand"] @ [*tool, 1.0])[:3]
+    h = fast_frames(q)["hand"]
+    return h[:3, :3] @ tool + h[:3, 3]
 
 
 def middle(claw):
     """Halfway between the fingertips in the hand's frame. It moves as the hook swings."""
-    f = frames([0, 0, 0, 0, 0, claw])
+    f = fast_frames((0.0, 0.0, 0.0, 0.0, 0.0, claw))
     x, y = ROUND_CENTRE
     hook = np.linalg.inv(f["hand"]) @ f["hook"] @ [x, y, 0, 1]
     return tuple((hook[:3] + [x, -y, 0]) / 2)
@@ -171,9 +270,13 @@ class World:
         self.names = [m.geom(i).name for i in range(m.ngeom)]
         self.is_arm = m.geom_contype == 4
         self.key_adr = {k: m.joint(f"key:{k}").qposadr[0] for k in KEYS} if layout.mac else {}
+        self._key_names = list(self.key_adr.keys())
+        self._key_adr = np.array(list(self.key_adr.values()), dtype=np.intp)
+        self._is_env = np.array([n == "table" or n.startswith(LAPTOP) for n in self.names], dtype=bool)
         self.loose = {o.name: m.joint(o.name).qposadr[0] for o in layout.objects}
         self.offset = np.zeros(6)
         self.pull = {}  # object name -> desk point (mm) a person is dragging it to
+        self._had_pull = False
 
     def reset(self, q=None, offset=None):
         """offset = constant joint error the controller does not know about (rad)."""
@@ -184,6 +287,7 @@ class World:
         self.d.qpos[:6] = self.d.ctrl[:] = start + self.offset
         mj.mj_forward(self.m, self.d)
         self.pull = {}
+        self._had_pull = False
         self.bumps = set()
         self.log = []  # (time, key, "down" | "up")
         self.down = set()
@@ -283,6 +387,12 @@ class World:
     def apply_pull(self):
         """A person's hand: a soft spring that still respects collisions."""
         d = self.d
+        if not self.pull:
+            if self._had_pull:
+                d.xfrc_applied[:] = 0
+                self._had_pull = False
+            return
+        self._had_pull = True
         d.xfrc_applied[:] = 0
         for name, goal in self.pull.items():
             b, v = self.m.body(name).id, self.m.joint(name).dofadr[0]
@@ -295,24 +405,35 @@ class World:
             d.xfrc_applied[b, 3:] = inertia * (300 * np.cross(up, [0, 0, up[2] or 1]) - 30 * spin)
 
     def scan(self):
-        for k, a in self.key_adr.items():
-            travel = self.d.qpos[a]
-            if k not in self.down and travel > PRESSED:
-                self.down.add(k)
-                self.log.append((round(self.d.time, 3), k, "down"))
-            elif k in self.down and travel < RELEASED:
-                self.down.discard(k)
-                self.log.append((round(self.d.time, 3), k, "up"))
-        for c in self.d.contact:
-            a, b = c.geom1, c.geom2
-            if self.is_arm[a] == self.is_arm[b]:
-                if self.is_arm[a]:
+        d = self.d
+        if len(self._key_adr):
+            vals = d.qpos[self._key_adr]
+            if self.down or (vals > PRESSED).any():
+                t = round(d.time, 3)
+                for k, travel in zip(self._key_names, vals):
+                    if k not in self.down:
+                        if travel > PRESSED:
+                            self.down.add(k)
+                            self.log.append((t, k, "down"))
+                    elif travel < RELEASED:
+                        self.down.discard(k)
+                        self.log.append((t, k, "up"))
+        if d.ncon:
+            g1 = d.contact.geom1
+            g2 = d.contact.geom2
+            a1 = self.is_arm[g1]
+            a2 = self.is_arm[g2]
+            if a1.any() or a2.any():
+                if (a1 & a2).any():
                     self.bumps.add("arm/arm")
-                continue
-            arm, other = (self.names[a], self.names[b]) if self.is_arm[a] else (
-                self.names[b], self.names[a])
-            if other == "table" or other.startswith(LAPTOP):
-                self.bumps.add(f"{arm}/{other}")
+                for i in np.flatnonzero(a1 & ~a2):
+                    other = g2[i]
+                    if self._is_env[other]:
+                        self.bumps.add(f"{self.names[g1[i]]}/{self.names[other]}")
+                for i in np.flatnonzero(~a1 & a2):
+                    other = g1[i]
+                    if self._is_env[other]:
+                        self.bumps.add(f"{self.names[g2[i]]}/{self.names[other]}")
 
     def touching(self, name):
         """Which fingertips touch an object."""
@@ -339,5 +460,5 @@ class World:
 
 __all__ = [
     "CAP", "ECC", "GAP_MAX", "GAP_MIN", "GRIP", "HIGH", "LOW", "NAMES", "PERIOD", "POKE", "REST",
-    "SPEED", "STEP_TICKS", "Layout", "World", "free_joints", "gap", "hits", "joints", "middle", "opening_angle", "point", "pose_of", "solve", "tilt_of",
+    "SPEED", "STEP_TICKS", "Layout", "World", "fast_frames", "free_joints", "gap", "hits", "joints", "middle", "opening_angle", "point", "pose_of", "solve", "tilt_of",
 ]

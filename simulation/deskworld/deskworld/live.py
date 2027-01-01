@@ -1,9 +1,9 @@
-"""Run the desk in real time for a browser and coding agents. docs/CONTRACT.md is the interface.
+"""Run the desk and hand projects in real time for a browser and coding agents. docs/CONTRACT.md is the interface.
 
-    uv run python -m deskworld.live [--port 8777] [--open]
+    uv run python -m deskworld.live [--port 8777] [--project talon] [--open]
 
-One thread owns the World: it steps the physics and renders the cameras. Everything else hands it
-work through `Sim.ask`.
+One thread owns the active world: it steps the physics and renders the cameras. Everything else
+hands it work through `Sim.ask`.
 """
 
 from __future__ import annotations
@@ -28,13 +28,15 @@ from queue import SimpleQueue
 import mujoco as mj
 import numpy as np
 import uvicorn
-from deskarm.geometry import frames
 from PIL import Image
+from scipy.spatial import ConvexHull, QhullError
 from starlette.applications import Starlette
-from starlette.responses import JSONResponse, Response
+from starlette.responses import JSONResponse, RedirectResponse, Response
 from starlette.routing import Mount, Route, WebSocketRoute
 from starlette.staticfiles import StaticFiles
 
+from .meshpack import pack_bundle, pack_raw
+from .projects import PROJECT_MAP, create_hand_world, list_projects
 from .scene import (
     DESK_X,
     DESK_Y,
@@ -66,17 +68,29 @@ from .world import (
     tilt_of,
 )
 
+try:
+    from .world import fast_frames
+except ImportError:
+    from deskarm.geometry import frames as fast_frames
+
 WEB = Path(__file__).resolve().parents[1] / "web"
 FLOOR = 0.5  # mm a person's drag keeps between the arm and the desk
 EDGE = np.array([*DESK_X, *DESK_Y]) * 1000 + [-1, 1, -1, 1]
 PACE = 9.0  # mm per tick, the fastest a drag moves the claw
 PICTURE = 1600, 1200  # every look is rendered at this size, then shrunk
-IDLE = 20.0  # s after the last look before giving back the renderer's half gigabyte
+IDLE = 60.0  # s after the last look before giving back the renderer's half gigabyte
 MOST = 24  # loose objects; more than this and a tick gets slow
 TEXT = {"space": " ", "return": "\n", "tab": "\t"}
 CORNERS = np.array(list(itertools.product((-1, 1), repeat=3)))
 WAYS = np.array([d for d in itertools.product((-1, 0, 1), repeat=3) if any(d)])
 WAYS = WAYS / np.linalg.norm(WAYS, axis=1)[:, None]
+TALON_LABELS = {"yaw": "Turn", "pitch": "Wrist"}
+TALON_BODIES = ("turret", "upper", "fore", "wrist", "hand", "hook")
+TALON_CAMERAS = [
+    {"name": "home", "label": "Home", "pos": [0.96, -1.13, 0.92], "target": [0.21, -0.02, 0.15]},
+    {"name": "front", "label": "Front", "pos": [0.32, -0.62, 0.52], "target": [0.30, 0.0, 0.03]},
+    {"name": "side", "label": "Side", "pos": [0.86, -0.40, 0.58], "target": [0.28, 0.0, 0.04]},
+]
 
 
 class Busy(Exception):
@@ -111,19 +125,51 @@ def footprint_of(kind):
     return sum(size) if form == "capsule" else size[0], 2 * rest
 
 
+def describe_geom(m, g, names):
+    """JSON description of a single MuJoCo geom, in metres."""
+    name, mat = names[g], m.geom_matid[g]
+    form = mj.mjtGeom(m.geom_type[g]).name[7:].lower()
+    out = dict(
+        type=form,
+        size=m.geom_size[g].tolist(),
+        pos=m.geom_pos[g].tolist(),
+        quat=m.geom_quat[g].tolist(),
+        rgba=(m.geom_rgba[g] if mat < 0 else m.mat_rgba[mat]).round(4).tolist(),
+    )
+    if form == "mesh":
+        out["mesh"] = int(m.geom_dataid[g])
+    if name.startswith("key:"):
+        out |= dict(key=name[4:], rgba=[0.094, 0.094, 0.102, 1])  # the legend's own background
+    return out
+
+
 class Sim(threading.Thread):
-    def __init__(self, ops=None):
+    def __init__(self, ops=None, project: str = "talon"):
         super().__init__(daemon=True)
+        if project not in PROJECT_MAP:
+            raise ValueError(f"unknown project {project!r}, only {', '.join(PROJECT_MAP)}")
         self.ops = ops
+        self.project = project
+        self.world = None
+        self.hand = None
+        self.meshes = []
+        self.mesh_bundle = b""
+        self._packed_mesh_ids = None
+        self.n_json_clients = 0
+        self.n_bin_clients = 0
         self.inbox = SimpleQueue()
         self.looks = deque()
         self.ready = threading.Event()
         self.quit = False
         self.changed = self.ended = lambda: None
-        self.out = None  # (scene text, state text), replaced whole
+        self.out = None  # (scene text, state text | None, state bytes | None), replaced whole
         self.memory = {}
         self.looked = 0.0
         self.version = int(time.time())  # new for every server, so browsers never reuse old meshes
+
+    @property
+    def active(self):
+        return self.world if self.world is not None else self.hand
 
     # --- called from other threads
 
@@ -140,13 +186,48 @@ class Sim(threading.Thread):
 
     # --- the loop
 
+    def _load_project(self, project_id: str):
+        if project_id == "talon":
+            self.world, self.hand = World(), None
+            self.shape()
+        else:
+            self.world, self.hand = None, create_hand_world(project_id)
+            self.parts = {}
+        self.project = project_id
+        self.meshes = pack_raw(self.active.m)
+        self._packed_mesh_ids = None
+        self.clean()
+        self.publish()
+
+    def select(self, project_id: str) -> str:
+        """Switch to another project on the sim thread."""
+        if project_id not in PROJECT_MAP:
+            raise ValueError(f"unknown project {project_id!r}, only {', '.join(PROJECT_MAP)}")
+        if project_id == self.project:
+            return self.project
+        if project_id == "talon":
+            new_world, new_hand = World(), None
+        else:
+            new_world, new_hand = None, create_hand_world(project_id)
+        if getattr(self, "op", None):
+            self.end_op(error=Busy("switched project"))
+        if self.active is not None:
+            self.active.close()
+        self.project = project_id
+        self.world, self.hand = new_world, new_hand
+        if self.world is not None:
+            self.shape()
+        else:
+            self.parts = {}
+        self.meshes = pack_raw(self.active.m)
+        self._packed_mesh_ids = None
+        self.clean()
+        self.publish()
+        return self.project
+
     def run(self):
         try:
-            self.world = World()
-            self.shape()
-            self.meshes = self.pack_meshes()
-            self.clean()
-            self.publish()
+            self._load_project(self.project)
             self.ready.set()
             due = time.perf_counter()
             for n in itertools.count(1):
@@ -162,8 +243,8 @@ class Sim(threading.Thread):
                 if self.looks and time.perf_counter() < due:
                     self.answer(*self.looks.popleft())
                     self.looked = time.perf_counter()
-                elif self.world.renderers and time.perf_counter() > self.looked + IDLE:
-                    self.world.close()
+                elif self.active and self.active.renderers and time.perf_counter() > self.looked + IDLE:
+                    self.active.close()
                 late = time.perf_counter() - due
                 if late < 0:
                     time.sleep(-late)
@@ -173,8 +254,8 @@ class Sim(threading.Thread):
             self.ready.set()
             if getattr(self, "op", None):
                 self.end_op(error=Busy("the simulator is stopping"))
-            if hasattr(self, "world"):
-                self.world.close()
+            if self.active is not None:
+                self.active.close()
             self.ended()
 
     def answer(self, work, future):
@@ -197,6 +278,9 @@ class Sim(threading.Thread):
         self.describe()
 
     def step(self):
+        if self.world is None:
+            self.hand.tick()
+            return
         w = self.world
         if self.mac:
             self.move_mac(*self.mac)
@@ -222,6 +306,8 @@ class Sim(threading.Thread):
 
     def start_op(self, name, args, future):
         future.set_running_or_notify_cancel()
+        if self.world is None:
+            return future.set_exception(ValueError(f"ops are only available for 'talon', not {self.project!r}"))
         if self.op:
             return future.set_exception(Busy(f"already running {self.op['label']}"))
         if "arm" in self.hands or (self.jog and self.jogged):
@@ -263,6 +349,8 @@ class Sim(threading.Thread):
         """Stay here. If something held the arm back, stop pushing on it but keep the grip."""
         self.goal, self.jog, self.jogged, self.reach = None, {}, False, True
         self.hands.pop("arm", None)
+        if self.world is None:
+            return
         q = self.world.q
         if np.abs(q - self.world.setpoint)[:5].max() > 0.15:
             self.jog = dict(enumerate(q[:5]))
@@ -276,7 +364,39 @@ class Sim(threading.Thread):
             print(f"ignored a bad message: {text[:200]} ({e!r})")
 
     def message(self, who, msg):
-        w, kind = self.world, msg["t"]
+        kind = msg["t"]
+        if kind == "select":
+            self.select(msg["project"])
+            return
+        if kind == "reset":
+            self.reset()
+            return
+        if kind == "pose":
+            if self.hand is not None:
+                self.hand.set_pose(msg["name"])
+            return
+        if kind == "option":
+            if self.hand is not None and self.hand.set_option(msg["key"], bool(msg["value"])):
+                self.describe()
+                self.publish()
+            return
+        if kind == "joint":
+            i, v = int(msg["i"]), float(numbers([msg["v"]], 1)[0])
+            if self.world is not None:
+                if not 0 <= i < 6:
+                    raise ValueError("joints are numbered 0 to 5")
+                v = opening_angle(np.clip(v, gap(LOW[5]), gap(HIGH[5]))) if i == 5 else np.radians(v)
+                if self.op or self.goal is not None:
+                    self.stop("a person took the arm")
+                self.jog[i], self.jogged = float(np.clip(v, LOW[i], HIGH[i])), True
+            else:
+                if not 0 <= i < len(self.hand.joints):
+                    raise ValueError(f"joints are numbered 0 to {len(self.hand.joints) - 1}")
+                self.hand.set_joint(i, v)
+            return
+        if self.world is None:
+            return
+        w = self.world
         if kind == "arm":
             goal = numbers(msg["xyz"], 3)
             if self.op or self.goal is None:
@@ -288,14 +408,6 @@ class Sim(threading.Thread):
         elif kind == "arm_end":
             if self.hands.get("arm") == who:
                 self.hold()
-        elif kind == "joint":
-            i, v = int(msg["i"]), float(numbers([msg["v"]], 1)[0])
-            if not 0 <= i < 6:
-                raise ValueError("joints are numbered 0 to 5")
-            v = opening_angle(np.clip(v, gap(LOW[5]), gap(HIGH[5]))) if i == 5 else np.radians(v)
-            if self.op or self.goal is not None:
-                self.stop("a person took the arm")
-            self.jog[i], self.jogged = float(np.clip(v, LOW[i], HIGH[i])), True
         elif kind == "pull" and msg["name"] in w.loose:
             w.pull[msg["name"]] = numbers(msg["xyz"], 3)
             self.hands[msg["name"]] = who
@@ -308,8 +420,6 @@ class Sim(threading.Thread):
             self.add(msg["kind"], numbers(msg["xy"], 2) / 1000)
         elif kind == "remove" and msg["name"] in w.loose:
             self.keep(lambda o: o.name != msg["name"])
-        elif kind == "reset":
-            self.reset()
 
     def leave(self, who):
         """A browser went away in the middle of something."""
@@ -334,7 +444,7 @@ class Sim(threading.Thread):
     def shape(self):
         """Outline of each moving arm part in its own frame, mm, to know what is lowest."""
         m, d = self.world.m, self.world.d
-        parts, self.parts = frames(self.world.q), {}
+        parts, self.parts = fast_frames(self.world.q), {}
         for name in ("upper", "fore", "wrist", "hand", "hook"):
             points = []
             for g in np.flatnonzero((m.geom_bodyid == m.body(name).id) & self.world.is_arm):
@@ -345,11 +455,16 @@ class Sim(threading.Thread):
                     p = m.geom_aabb[g, :3] + m.geom_aabb[g, 3:] * CORNERS
                 points.append(p @ d.geom_xmat[g].reshape(3, 3).T + d.geom_xpos[g])
             points = np.vstack(points) * 1000
+            if len(points) >= 4:
+                try:
+                    points = points[ConvexHull(points).vertices]
+                except QhullError:
+                    pass
             self.parts[name] = np.c_[points, np.ones(len(points))] @ np.linalg.inv(parts[name]).T
 
     def lowest(self, q):
         """Height (mm) of the lowest point over the desk. Beside the desk there is no floor."""
-        f, low = frames(q), np.inf
+        f, low = fast_frames(q), np.inf
         for name, p in self.parts.items():
             x, y, z = f[name][:3] @ p.T
             over = (x > EDGE[0]) & (x < EDGE[1]) & (y > EDGE[2]) & (y < EDGE[3])
@@ -523,72 +638,244 @@ class Sim(threading.Thread):
         self.describe()
 
     def reset(self):
-        self.stop("the desk was reset")
-        self.world.load(Layout())
-        self.world.reset()
-        self.clean()
+        if self.world is not None:
+            self.stop("the desk was reset")
+            self.world.load(Layout())
+            self.world.reset()
+            self.clean()
+        else:
+            self.hand.reset()
+            self.publish()
 
     # --- what clients see
 
     def describe(self):
         """The scene message: every visible body and geom, in metres."""
-        w, m = self.world, self.world.m
         self.version += 1
         bodies, self.shown = [], []
-        for b in range(m.nbody):
-            name = m.body(b).name
-            geoms = [self.describe_geom(g) for g in np.flatnonzero(m.geom_bodyid == b)
-                     if m.geom_group[g] <= 2]
-            if not geoms:
-                continue
-            kind = ("desk" if b == 0 else "object" if name in w.loose else
-                    "mac" if name in ("mac", "lid") or name.startswith("key:") else "arm")
-            bodies.append(dict(name=name if b else "desk", kind=kind, geoms=geoms))
-            self.shown.append(b)
-        g = m.geom("screen").id
-        screen = dict(body="lid", pos=m.geom_pos[g].tolist(), quat=m.geom_quat[g].tolist(),
-                      size=m.geom_size[g].tolist())
-        limits = np.array([units(LOW), units(HIGH)]).T.tolist()
-        joints = [dict(name=n, min=a, max=b, unit="deg" if i < 5 else "mm")
-                  for i, (n, (a, b)) in enumerate(zip(NAMES, limits))]
-        self.scene = json.dumps(dict(t="scene", v=self.version, bodies=bodies, joints=joints,
-                                     kinds=list(KINDS), screen=screen))
+        if self.world is not None:
+            w, m = self.world, self.world.m
+            for b in range(m.nbody):
+                name = m.body(b).name
+                geoms = [
+                    describe_geom(m, g, w.names)
+                    for g in np.flatnonzero(m.geom_bodyid == b)
+                    if m.geom_group[g] <= 2
+                ]
+                if not geoms:
+                    continue
+                kind = (
+                    "desk" if b == 0 else
+                    "object" if name in w.loose else
+                    "mac" if name in ("mac", "lid") or name.startswith("key:") else
+                    "arm"
+                )
+                bodies.append(dict(name=name if b else "desk", kind=kind, geoms=geoms))
+                self.shown.append(b)
+            g = m.geom("screen").id
+            screen = dict(
+                body="lid",
+                pos=m.geom_pos[g].tolist(),
+                quat=m.geom_quat[g].tolist(),
+                size=m.geom_size[g].tolist(),
+            )
+            limits = np.array([units(LOW), units(HIGH)]).T.tolist()
+            joints = [
+                dict(
+                    name=n,
+                    label=TALON_LABELS.get(n, n.capitalize()),
+                    group="arm",
+                    body=TALON_BODIES[i],
+                    min=a,
+                    max=b,
+                    unit="deg" if i < 5 else "mm",
+                )
+                for i, (n, (a, b)) in enumerate(zip(NAMES, limits))
+            ]
+            payload = dict(
+                t="scene",
+                v=self.version,
+                project=self.project,
+                projects=list_projects(),
+                capabilities=dict(desk=True, ik=True, objects=True, mac=True),
+                bodies=bodies,
+                joints=joints,
+                poses=[],
+                cameras=TALON_CAMERAS,
+                options=[],
+                extent=[
+                    [-0.1, -0.03, 0.36],
+                    [0.0, 0.0, 0.38],
+                    [0.12, 0.27, 0.25],
+                    [0.48, 0.27, 0.25],
+                    [0.48, -0.07, 0.0],
+                    [0.33, -0.22, 0.0],
+                    [0.16, -0.22, 0.0],
+                    [-0.038, -0.3, 0.0],
+                ],
+                center=[0.21, -0.02, 0.15],
+                kinds=list(KINDS),
+                screen=screen,
+            )
+        else:
+            h, m = self.hand, self.hand.m
+            for b in range(m.nbody):
+                name = m.body(b).name
+                geoms = [
+                    describe_geom(m, g, h.names)
+                    for g in np.flatnonzero(m.geom_bodyid == b)
+                    if h.is_geom_visible(g)
+                ]
+                if not geoms:
+                    continue
+                kind = h.body_kind(b)
+                body_name = name if name else (f"body_{b}" if b else "world")
+                bodies.append(dict(name=body_name, kind=kind, geoms=geoms))
+                self.shown.append(b)
+            joints = [
+                dict(
+                    name=j.name,
+                    label=j.label,
+                    group=j.group,
+                    body=j.body,
+                    min=float(j.min),
+                    max=float(j.max),
+                    unit=j.unit,
+                )
+                for j in h.joints
+            ]
+            cameras = [
+                dict(
+                    name=c.name,
+                    label=c.label,
+                    pos=[float(x) for x in c.pos],
+                    target=[float(x) for x in c.target],
+                )
+                for c in h.cameras
+            ]
+            options = [
+                dict(key=o.key, label=o.label, value=o.value)
+                for o in h.options
+            ]
+            payload = dict(
+                t="scene",
+                v=self.version,
+                project=self.project,
+                projects=list_projects(),
+                capabilities=dict(desk=False, ik=False, objects=False, mac=False),
+                bodies=bodies,
+                joints=joints,
+                poses=list(h.poses.keys()),
+                cameras=cameras,
+                options=options,
+                extent=[[float(x) for x in p] for p in h.extent],
+                center=[float(x) for x in h.center],
+                kinds=[],
+                screen=None,
+            )
+            extras = h.scene_extras()
+            if extras:
+                payload.update(extras)
+        visible_mesh_ids = sorted({
+            geom["mesh"]
+            for body in bodies
+            for geom in body["geoms"]
+            if geom["type"] == "mesh"
+        })
+        visible_set = set(visible_mesh_ids)
+        if self._packed_mesh_ids is None:
+            self.mesh_bundle = pack_bundle(m, visible_mesh_ids, cache_key=self.project)
+            self._packed_mesh_ids = visible_set
+        elif not (visible_set <= self._packed_mesh_ids):
+            all_ids = sorted(self._packed_mesh_ids | visible_set)
+            self.mesh_bundle = pack_bundle(m, all_ids, cache_key=self.project)
+            self._packed_mesh_ids = set(all_ids)
+        self.scene = json.dumps(payload)
 
     def describe_geom(self, g):
-        m = self.world.m
-        name, mat = self.world.names[g], m.geom_matid[g]
-        form = mj.mjtGeom(m.geom_type[g]).name[7:].lower()
-        out = dict(type=form, size=m.geom_size[g].tolist(), pos=m.geom_pos[g].tolist(),
-                   quat=m.geom_quat[g].tolist(),
-                   rgba=(m.geom_rgba[g] if mat < 0 else m.mat_rgba[mat]).round(4).tolist())
-        if form == "mesh":
-            out["mesh"] = int(m.geom_dataid[g])
-        if name.startswith("key:"):
-            out |= dict(key=name[4:], rgba=[0.094, 0.094, 0.102, 1])  # the legend's own background
-        return out
-
-    def pack_meshes(self):
-        """Only the arm has meshes and it is always first in the model, so ids never change."""
-        m, out = self.world.m, []
-        for a, n, b, k in zip(m.mesh_vertadr, m.mesh_vertnum, m.mesh_faceadr, m.mesh_facenum):
-            out.append(struct.pack("<II", n, 3 * k) + m.mesh_vert[a : a + n].astype("<f4").tobytes()
-                       + m.mesh_face[b : b + k].astype("<u4").tobytes())
-        return out
+        return describe_geom(self.active.m, g, self.active.names)
 
     def publish(self):
-        w = self.world
-        q = w.q
-        poses = np.hstack([w.d.xpos[self.shown], w.d.xquat[self.shown]]).ravel().round(5).tolist()
-        self.out = self.scene, json.dumps(dict(
-            t="state", v=self.version, p=poses, q=units(q), cmd=units(w.setpoint),
-            tip=point(q, middle(q[5])).round(2).tolist(), load=w.load_fraction.round(3).tolist(),
-            typed=self.typed, agent=self.op and self.op["label"], reach=self.reach),
-            separators=(",", ":"))
+        build_json = self.n_json_clients > 0 or self.out is None
+        build_bin = self.n_bin_clients > 0
+        if not build_json and not build_bin:
+            self.out = (self.scene, None, None)
+            return
+        if self.world is not None:
+            w = self.world
+            d = w.d
+            q = w.q
+            meta = dict(
+                q=units(q),
+                cmd=units(w.setpoint),
+                tip=point(q, middle(q[5])).round(2).tolist(),
+                load=w.load_fraction.round(3).tolist(),
+                typed=self.typed,
+                agent=self.op and self.op["label"],
+                reach=self.reach,
+                warn=[],
+            )
+        else:
+            h = self.hand
+            d = h.d
+            meta = dict(
+                q=[round(float(v), 2) for v in h.q_units()],
+                cmd=[round(float(v), 2) for v in h.cmd_units()],
+                tip=None,
+                load=[round(float(v), 3) for v in h.load_fraction()],
+                typed="",
+                agent=None,
+                reach=True,
+                warn=list(h.warnings),
+            )
+        poses_arr = (
+            np.hstack([d.xpos[self.shown], d.xquat[self.shown]])
+            if self.shown
+            else np.empty((0, 7))
+        )
+        state_json = None
+        if build_json:
+            state_json = json.dumps(
+                dict(
+                    t="state",
+                    v=self.version,
+                    p=poses_arr.ravel().round(5).tolist(),
+                    **meta,
+                ),
+                separators=(",", ":"),
+            )
+        state_bin = None
+        if build_bin:
+            poses_f32 = poses_arr.astype("<f4").tobytes()
+            meta_bytes = json.dumps(meta, separators=(",", ":")).encode("utf-8")
+            state_bin = (
+                struct.pack("<II", self.version, len(self.shown))
+                + poses_f32
+                + struct.pack("<I", len(meta_bytes))
+                + meta_bytes
+            )
+        self.out = (self.scene, state_json, state_bin)
         self.changed()
+
+    def api_state(self):
+        if self.world is not None:
+            from .ops import state
+
+            return state(self.world)
+        h = self.hand
+        return {
+            "project": self.project,
+            "joints": [round(float(v), 2) for v in h.q_units()],
+            "cmd": [round(float(v), 2) for v in h.cmd_units()],
+            "load": [round(float(v), 3) for v in h.load_fraction()],
+            "warnings": list(h.warnings),
+        }
 
     # --- cameras
 
     def camera(self, name):
+        if self.world is None:
+            raise ValueError(f"cameras are only available for 'talon', not {self.project!r}")
         cameras = self.world.layout.cameras
         if name not in cameras:
             raise ValueError(f"no camera called {name!r}, only {', '.join(cameras)}")
@@ -645,37 +932,79 @@ def make_app(sim, url, browser):
 
     async def ws(socket):
         await socket.accept()
+        use_bin = socket.query_params.get("fmt") == "bin"
         who, fresh = object(), asyncio.Event()
+        if use_bin:
+            sim.n_bin_clients += 1
+        else:
+            sim.n_json_clients += 1
 
         async def send():
             sent = None
             while True:
                 await fresh.wait()
                 fresh.clear()
-                scene, state = sim.out  # the newest, however long the last send took
+                scene, state_json, state_bin = sim.out  # the newest, however long the last send took
+                payload = state_bin if use_bin else state_json
+                if payload is None:
+                    continue
                 if scene is not sent:
                     await socket.send_text(scene)
                     sent = scene
-                await socket.send_text(state)
+                if use_bin:
+                    await socket.send_bytes(payload)
+                else:
+                    await socket.send_text(payload)
 
-        fresh.set()
         clients.add(fresh)
+        if (sim.out[2] if use_bin else sim.out[1]) is not None:
+            fresh.set()
+        sim.ask(sim.publish)
         sender = asyncio.create_task(send())
         try:
             async for text in socket.iter_text():
                 sim.ask(lambda text=text: sim.hear(who, text))
         finally:
             clients.discard(fresh)
+            if use_bin:
+                sim.n_bin_clients -= 1
+            else:
+                sim.n_json_clients -= 1
             sim.ask(lambda: sim.leave(who))
             sender.cancel()
             await asyncio.gather(sender, return_exceptions=True)
 
+    async def meshes_bin(request):
+        return Response(
+            sim.mesh_bundle,
+            media_type="application/octet-stream",
+            headers={"Cache-Control": "max-age=86400"},
+        )
+
     async def mesh(request):
         i = request.path_params["i"]
-        if i >= len(sim.meshes):
+        meshes = sim.meshes
+        if i >= len(meshes):
             return JSONResponse({"error": "no such mesh"}, 404)
-        return Response(sim.meshes[i], media_type="application/octet-stream",
+        return Response(meshes[i], media_type="application/octet-stream",
                         headers={"Cache-Control": "max-age=86400"})
+
+    async def redirect_personal(request):
+        return RedirectResponse("/?project=personal", status_code=302)
+
+    async def redirect_amazing(request):
+        return RedirectResponse("/?project=amazing-hand", status_code=302)
+
+    async def projects(request):
+        return JSONResponse({"active": sim.project, "projects": list_projects()})
+
+    async def select(request):
+        body = await request.body()
+        data = json.loads(body) if body else {}
+        if not isinstance(data, dict) or "project" not in data:
+            raise ValueError("the body must be a JSON object with 'project'")
+        active = await ask(lambda: sim.select(data["project"]))
+        return JSONResponse({"active": active})
 
     async def run_op(request):
         name = request.path_params["op"]
@@ -700,9 +1029,7 @@ def make_app(sim, url, browser):
         return Response(status_code=499)
 
     async def state(request):
-        from .ops import state
-
-        return JSONResponse(await ask(lambda: state(sim.world)))
+        return JSONResponse(await ask(sim.api_state))
 
     async def stop(request):
         await ask(sim.stop)
@@ -740,7 +1067,13 @@ def make_app(sim, url, browser):
         lifespan=life,
         routes=[
             WebSocketRoute("/ws", ws),
+            Route("/meshes.bin", meshes_bin),
             Route("/mesh/{i:int}", mesh),
+            Route("/hardware.html", redirect_personal),
+            Route("/personal.html", redirect_personal),
+            Route("/amazing.html", redirect_amazing),
+            Route("/api/projects", projects),
+            Route("/api/select", select, methods=["POST"]),
             Route("/api/state", state),
             Route("/api/look", look),
             Route("/api/locate", locate),
@@ -756,6 +1089,8 @@ def make_app(sim, url, browser):
 def main(argv=None, ops=None):
     args = argparse.ArgumentParser(prog="deskworld.live", description=__doc__.splitlines()[0])
     args.add_argument("--port", type=int, default=8777)
+    args.add_argument("--project", default="talon", choices=list(PROJECT_MAP),
+                      help="initial project to load (default: talon)")
     args.add_argument("--open", action="store_true", help="open the page in the browser")
     args.add_argument("--design-limits", action="store_true",
                       help="stop each joint where the real arm's design does")
@@ -768,7 +1103,7 @@ def main(argv=None, ops=None):
         sock.bind(("127.0.0.1", args.port))
     except OSError:
         raise SystemExit(f"port {args.port} is taken; is the desk already running?") from None
-    sim = Sim(ops)
+    sim = Sim(ops, project=args.project)
     sim.start()
     sim.ready.wait()
     if sim.out is None:

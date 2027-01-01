@@ -76,14 +76,14 @@ python3 hands/personal/hardware/viewer/portable.py --installed
 
 Open `hands/personal/out/Right-hand.html` in a browser. It works offline without a CAD build.
 
-With [uv](https://docs.astral.sh/uv/) installed, start the desk and all three hand previews from the repository root.
+With [uv](https://docs.astral.sh/uv/) installed, start the unified simulator for the desk and all three live MuJoCo hands from the repository root.
 
 ```sh
 cd simulation/deskworld
 uv run --frozen python -m deskworld.live --open
 ```
 
-[Desk](http://127.0.0.1:8777/) · [Motion studio](http://127.0.0.1:8777/hardware.html) · [Five-pull hand on Talon](http://127.0.0.1:8777/personal.html) · [AmazingHand on Talon](http://127.0.0.1:8777/amazing.html)
+[Deskarm Talon V1](http://127.0.0.1:8777/) · [HAND20](http://127.0.0.1:8777/?project=hand20) · [Personal hand](http://127.0.0.1:8777/?project=personal) · [AmazingHand](http://127.0.0.1:8777/?project=amazing-hand)
 
 [Hand checks](hands/personal/reference/) · [Talon checks](arms/deskarm/docs/TALON.md) · [Simulator checks](simulation/deskworld/README.md#when-the-arm-design-changes)
 
